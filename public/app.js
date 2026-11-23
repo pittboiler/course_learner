@@ -878,6 +878,10 @@ function createInkPad(mount, storageKey) {
       const page = order.pop();
       if (page) { page.strokes.pop(); redraw(page); persist(); }
     } else if (act === "clear") {
+      // Clear wipes every page and Undo can't bring it back — ask first. (An empty
+      // pad has nothing to lose, so no prompt.)
+      if (!pages.some((p) => p.strokes.length)) return;
+      if (!confirm("Clear every page on this pad? This can't be undone.")) return;
       pages.forEach((p) => { p.strokes.length = 0; redraw(p); });
       order.length = 0;
       persist();
