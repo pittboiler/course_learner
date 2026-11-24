@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" width="760" height="470" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="470" fill="#ffffff"/>
+<rect x="373.5" y="60" width="346.5" height="340" fill="#2e8b57" fill-opacity="0.08"/>
+<line x1="90" y1="400" x2="720" y2="400" stroke="#111" stroke-width="2"/>
+<line x1="90" y1="400" x2="90" y2="60" stroke="#111" stroke-width="2"/>
+<text x="405" y="434" font-size="14" fill="#111" text-anchor="middle">fit with the precedents and the wider law &#8594;</text>
+<text x="30" y="230" font-size="14" fill="#111" text-anchor="middle" transform="rotate(-90 30 230)">justification (principle, not policy) &#8594;</text>
+<line x1="373.5" y1="400" x2="373.5" y2="60" stroke="#2e8b57" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="373.5" y="48" font-size="13" fill="#2e8b57" text-anchor="middle">threshold of fit</text>
+<text x="383.5" y="388" font-size="12" fill="#2e8b57" text-anchor="start">eligible readings</text>
+<text x="363.5" y="388" font-size="12" fill="#d1495b" text-anchor="end">ineligible</text>
+<circle cx="228.6" cy="230.0" r="7" fill="#d1495b"/>
+<text x="240.6" y="234.0" font-size="13" fill="#111" text-anchor="start">R0: no recovery</text>
+<text x="240.6" y="250.0" font-size="13" fill="#111" text-anchor="start">without physical injury</text>
+<circle cx="480.6" cy="338.8" r="7" fill="#333333"/>
+<text x="492.6" y="342.8" font-size="13" fill="#111" text-anchor="start">R1: scene only</text>
+<text x="492.6" y="358.8" font-size="13" fill="#111" text-anchor="start">(a policy line)</text>
+<circle cx="631.8" cy="128.0" r="7" fill="#1a6fb5"/>
+<text x="617.8" y="110.0" font-size="13" fill="#111" text-anchor="end">R2: any foreseeable</text>
+<text x="617.8" y="126.0" font-size="13" fill="#111" text-anchor="end">psychiatric injury</text>
+<circle cx="600.3" cy="155.2" r="7" fill="#1a6fb5"/>
+<text x="586.3" y="179.2" font-size="13" fill="#111" text-anchor="end">R3: foreseeable, unless</text>
+<text x="586.3" y="195.2" font-size="13" fill="#111" text-anchor="end">out of proportion to fault</text>
+<path d="M 641.8 128.0 L 688.5 128.0 L 688.5 155.2 L 610.3 155.2" fill="none" stroke="#1a6fb5" stroke-width="1.5"/>
+<text x="746.0" y="203.2" font-size="12" fill="#1a6fb5" text-anchor="end">close: the choice</text>
+<text x="746.0" y="218.2" font-size="12" fill="#1a6fb5" text-anchor="end">Hercules must make</text>
+</svg>

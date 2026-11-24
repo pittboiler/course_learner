@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 484" width="780" height="484" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="780" height="484" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<text x="390.0" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#111">Rex&#8217;s eight failures and Fuller&#8217;s eight desiderata</text>
+<text x="220.0" y="68" text-anchor="middle" font-size="14" font-weight="bold" fill="#d1495b">How Rex failed to make law</text>
+<text x="640.0" y="68" text-anchor="middle" font-size="14" font-weight="bold" fill="#1a6fb5">The desideratum it violates</text>
+<rect x="20" y="92" width="400" height="32" rx="5" fill="#fbe9ec" stroke="#d1495b" stroke-width="1.5"/>
+<text x="32" y="113" font-size="13" fill="#111">1. decides each dispute ad hoc; no rules emerge</text>
+<line x1="426" y1="108" x2="512" y2="108" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="520" y="92" width="240" height="32" rx="5" fill="#e8f1fa" stroke="#1a6fb5" stroke-width="1.5"/>
+<text x="640.0" y="113" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">Generality</text>
+<rect x="20" y="136" width="400" height="32" rx="5" fill="#fbe9ec" stroke="#d1495b" stroke-width="1.5"/>
+<text x="32" y="157" font-size="13" fill="#111">2. keeps his code a state secret</text>
+<line x1="426" y1="152" x2="512" y2="152" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="520" y="136" width="240" height="32" rx="5" fill="#e8f1fa" stroke="#1a6fb5" stroke-width="1.5"/>
+<text x="640.0" y="157" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">Promulgation</text>
+<rect x="20" y="180" width="400" height="32" rx="5" fill="#fbe9ec" stroke="#d1495b" stroke-width="1.5"/>
+<text x="32" y="201" font-size="13" fill="#111">3. decides each year's disputes after the year</text>
+<line x1="426" y1="196" x2="512" y2="196" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="520" y="180" width="240" height="32" rx="5" fill="#e8f1fa" stroke="#1a6fb5" stroke-width="1.5"/>
+<text x="640.0" y="201" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">Non-retroactivity</text>
+<rect x="20" y="224" width="400" height="32" rx="5" fill="#fbe9ec" stroke="#d1495b" stroke-width="1.5"/>
+<text x="32" y="245" font-size="13" fill="#111">4. publishes a code nobody can understand</text>
+<line x1="426" y1="240" x2="512" y2="240" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="520" y="224" width="240" height="32" rx="5" fill="#e8f1fa" stroke="#1a6fb5" stroke-width="1.5"/>
+<text x="640.0" y="245" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">Clarity</text>
+<rect x="20" y="268" width="400" height="32" rx="5" fill="#fbe9ec" stroke="#d1495b" stroke-width="1.5"/>
+<text x="32" y="289" font-size="13" fill="#111">5. a clear code riddled with contradictions</text>
+<line x1="426" y1="284" x2="512" y2="284" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="520" y="268" width="240" height="32" rx="5" fill="#e8f1fa" stroke="#1a6fb5" stroke-width="1.5"/>
+<text x="640.0" y="289" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">Non-contradiction</text>
+<rect x="20" y="312" width="400" height="32" rx="5" fill="#fbe9ec" stroke="#d1495b" stroke-width="1.5"/>
+<text x="32" y="333" font-size="13" fill="#111">6. demands what no subject can do</text>
+<line x1="426" y1="328" x2="512" y2="328" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="520" y="312" width="240" height="32" rx="5" fill="#e8f1fa" stroke="#1a6fb5" stroke-width="1.5"/>
+<text x="640.0" y="333" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">Possibility of compliance</text>
+<rect x="20" y="356" width="400" height="32" rx="5" fill="#fbe9ec" stroke="#d1495b" stroke-width="1.5"/>
+<text x="32" y="377" font-size="13" fill="#111">7. amends the code every day</text>
+<line x1="426" y1="372" x2="512" y2="372" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="520" y="356" width="240" height="32" rx="5" fill="#e8f1fa" stroke="#1a6fb5" stroke-width="1.5"/>
+<text x="640.0" y="377" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">Constancy</text>
+<rect x="20" y="400" width="400" height="32" rx="5" fill="#fbe9ec" stroke="#d1495b" stroke-width="1.5"/>
+<text x="32" y="421" font-size="13" fill="#111">8. his judgments ignore his own code</text>
+<line x1="426" y1="416" x2="512" y2="416" stroke="#333" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="520" y="400" width="240" height="32" rx="5" fill="#e8f1fa" stroke="#1a6fb5" stroke-width="1.5"/>
+<text x="640.0" y="421" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">Congruence</text>
+<text x="390.0" y="462" text-anchor="middle" font-size="12" fill="#333">Total failure in any one: not a bad legal system but none (Fuller, The Morality of Law, rev. ed., p. 39)</text>
+</svg>

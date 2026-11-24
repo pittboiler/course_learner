@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="820" height="430" fill="#fff"/>
+<text x="410.0" y="34" text-anchor="middle" font-size="16" fill="#111">Hohfeld&#8217;s eight positions (1913): two primitives, each read four ways</text>
+<text x="200" y="78" text-anchor="middle" font-size="15" fill="#111">First order: conduct</text>
+<text x="85" y="112" text-anchor="middle" font-size="12" fill="#333">A against B</text>
+<text x="315" y="112" text-anchor="middle" font-size="12" fill="#333">B against A</text>
+<line x1="125" y1="173.0" x2="275" y2="297.0" stroke="#2e8b57" stroke-width="1.8" stroke-dasharray="6 5"/>
+<line x1="275" y1="173.0" x2="125" y2="297.0" stroke="#2e8b57" stroke-width="1.8" stroke-dasharray="6 5"/>
+<line x1="153.0" y1="150" x2="247.0" y2="150" stroke="#1a6fb5" stroke-width="2.2"/>
+<line x1="153.0" y1="320" x2="247.0" y2="320" stroke="#1a6fb5" stroke-width="2.2"/>
+<line x1="85" y1="173.0" x2="85" y2="297.0" stroke="#d1495b" stroke-width="2.2"/>
+<line x1="315" y1="173.0" x2="315" y2="297.0" stroke="#d1495b" stroke-width="2.2"/>
+<text x="200" y="143" text-anchor="middle" font-size="11" fill="#1a6fb5">correlatives</text>
+<text x="200" y="313" text-anchor="middle" font-size="11" fill="#1a6fb5">correlatives</text>
+<text x="73" y="235.0" text-anchor="middle" font-size="12" fill="#d1495b" transform="rotate(-90 73 235.0)">opposites</text>
+<text x="327" y="235.0" text-anchor="middle" font-size="12" fill="#d1495b" transform="rotate(90 327 235.0)">opposites</text>
+<rect x="154" y="225.0" width="92" height="18" fill="#fff"/>
+<text x="200" y="239.0" text-anchor="middle" font-size="11" fill="#2e8b57">contradictories</text>
+<rect x="17.0" y="127.0" width="136" height="46" rx="8" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="85" y="147" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">claim-right</text><text x="85" y="164" text-anchor="middle" font-size="11" fill="#333">A can demand</text>
+<rect x="247.0" y="127.0" width="136" height="46" rx="8" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="315" y="147" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">duty</text><text x="315" y="164" text-anchor="middle" font-size="11" fill="#333">B must</text>
+<rect x="17.0" y="297.0" width="136" height="46" rx="8" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="85" y="317" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">no-right</text><text x="85" y="334" text-anchor="middle" font-size="11" fill="#333">no claim on B</text>
+<rect x="247.0" y="297.0" width="136" height="46" rx="8" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="315" y="317" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">privilege</text><text x="315" y="334" text-anchor="middle" font-size="11" fill="#333">B owes no duty not to</text>
+<text x="620" y="78" text-anchor="middle" font-size="15" fill="#111">Second order: changing positions</text>
+<text x="505" y="112" text-anchor="middle" font-size="12" fill="#333">A against B</text>
+<text x="735" y="112" text-anchor="middle" font-size="12" fill="#333">B against A</text>
+<line x1="545" y1="173.0" x2="695" y2="297.0" stroke="#2e8b57" stroke-width="1.8" stroke-dasharray="6 5"/>
+<line x1="695" y1="173.0" x2="545" y2="297.0" stroke="#2e8b57" stroke-width="1.8" stroke-dasharray="6 5"/>
+<line x1="573.0" y1="150" x2="667.0" y2="150" stroke="#1a6fb5" stroke-width="2.2"/>
+<line x1="573.0" y1="320" x2="667.0" y2="320" stroke="#1a6fb5" stroke-width="2.2"/>
+<line x1="505" y1="173.0" x2="505" y2="297.0" stroke="#d1495b" stroke-width="2.2"/>
+<line x1="735" y1="173.0" x2="735" y2="297.0" stroke="#d1495b" stroke-width="2.2"/>
+<text x="620" y="143" text-anchor="middle" font-size="11" fill="#1a6fb5">correlatives</text>
+<text x="620" y="313" text-anchor="middle" font-size="11" fill="#1a6fb5">correlatives</text>
+<text x="493" y="235.0" text-anchor="middle" font-size="12" fill="#d1495b" transform="rotate(-90 493 235.0)">opposites</text>
+<text x="747" y="235.0" text-anchor="middle" font-size="12" fill="#d1495b" transform="rotate(90 747 235.0)">opposites</text>
+<rect x="574" y="225.0" width="92" height="18" fill="#fff"/>
+<text x="620" y="239.0" text-anchor="middle" font-size="11" fill="#2e8b57">contradictories</text>
+<rect x="437.0" y="127.0" width="136" height="46" rx="8" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="505" y="147" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">power</text><text x="505" y="164" text-anchor="middle" font-size="11" fill="#333">A can change</text>
+<rect x="667.0" y="127.0" width="136" height="46" rx="8" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="735" y="147" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">liability</text><text x="735" y="164" text-anchor="middle" font-size="11" fill="#333">B exposed to change</text>
+<rect x="437.0" y="297.0" width="136" height="46" rx="8" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="505" y="317" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">disability</text><text x="505" y="334" text-anchor="middle" font-size="11" fill="#333">A cannot change</text>
+<rect x="667.0" y="297.0" width="136" height="46" rx="8" fill="#fff" stroke="#111" stroke-width="1.6"/><text x="735" y="317" text-anchor="middle" font-size="15" font-weight="bold" fill="#111">immunity</text><text x="735" y="334" text-anchor="middle" font-size="11" fill="#333">B protected from A</text>
+<text x="410.0" y="382" text-anchor="middle" font-size="12" fill="#333">Across: one fact seen from each party. Down: the same party&#8217;s negation.</text>
+<text x="410.0" y="402" text-anchor="middle" font-size="12" fill="#333">Diagonals: one of the pair holds, never both (A&#8217;s claim that B stay off excludes B&#8217;s privilege to enter).</text>
+</svg>

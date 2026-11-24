@@ -271,7 +271,7 @@ changes the brief lists) → roots (`ethics`, `fundamental-theology`,
 - [ ] `constitutional-law` — Constitutional Law (1, 26) — syllabus ✓ (2026-09-15), lessons pending
 - [x] `history-of-debt` — A History of Debt (1, 29) — syllabus ✓ (2026-09-15) — **lessons ✓** (29 lessons + reference card, prepped 2026-09-17)
 - [x] `political-economy` — Political Economy & Social Choice (2, 25) — syllabus ✓ (2026-09-15), built 2026-10-08 (25 lessons + reference card)
-- [ ] `philosophy-of-law` — Philosophy of Law (2, 23) — syllabus ✓ (2026-09-15), lessons pending
+- [x] `philosophy-of-law` — Philosophy of Law (2, 23) — syllabus ✓ (2026-09-15; boss problems revised 2026-11-23), built 2026-11-24 (23 lessons + reference card)
 - [x] `social-choice` — Social Choice Theory (2, 24) — syllabus ✓ (2026-09-15), built 2026-10-08 (24 lessons + reference card)
 - [ ] `institutions-and-development` — Institutions & Development (2, 24) — syllabus ✓ (2026-09-15), lessons pending
 - [ ] `conflict-and-bargaining` — Conflict & Bargaining (2, 23) — syllabus ✓ (2026-09-15), lessons pending
