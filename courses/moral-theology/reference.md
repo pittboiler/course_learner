@@ -2983,8 +2983,8 @@ up is a bug.
 | Confession, absolution, the sacramental questions of *Amoris Laetitia* | [`sacraments-and-liturgy` syllabus](../sacraments-and-liturgy/syllabus.md) |
 | Economic justice, war, structures of sin applied to development | [`catholic-social-teaching` syllabus](../catholic-social-teaching/syllabus.md) |
 | The personalistic norm; love as self-gift (Wojtyła) | [`phenomenology-and-personalism` syllabus](../phenomenology-and-personalism/syllabus.md) |
-| Human law and its authority | [`philosophy-of-law` syllabus](../philosophy-of-law/syllabus.md) |
-| The state's authority to punish | [`political-philosophy` syllabus](../political-philosophy/syllabus.md) |
+| Human law and its authority | As jurisprudence, [`philosophy-of-law` 2.1](../philosophy-of-law/lessons/02-01-aquinas-an-unjust-law-as-a-theory-of-law.md) (validity) and [4.1](../philosophy-of-law/lessons/04-01-is-there-an-obligation-to-obey-the-law.md) (obligation to obey); as Church teaching, [`catholic-social-teaching` 5.1](../catholic-social-teaching/lessons/05-01-the-political-community-and-the-limits-of-the-state.md) |
+| The state's authority to punish | [`philosophy-of-law` syllabus](../philosophy-of-law/syllabus.md) [5.1](../philosophy-of-law/lessons/05-01-the-consequentialist-case.md), [5.2](../philosophy-of-law/lessons/05-02-retributivism.md), [5.3](../philosophy-of-law/lessons/05-03-mixed-and-expressive-theories.md) |
 | Probability and decision under uncertainty, as mathematics | [`decision-theory` syllabus](../decision-theory/syllabus.md) |
 | Usury and the extrinsic titles | [`theology-of-debt` syllabus](../theology-of-debt/syllabus.md) |
 | The Blessed Virgin's privilege (Trent VI can. 23) | [`ecclesiology-and-mariology` syllabus](../ecclesiology-and-mariology/syllabus.md) |

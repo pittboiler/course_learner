@@ -14,7 +14,7 @@ Start with the verb. *Owe* takes three places: **someone owes something to someo
 
 That third place is the course's first distinction.
 
-- A **[directed obligation](../reference.md#directed-obligation)** is owed *to* someone. Break it and you do not just act wrongly; you wrong *her*. She can demand it as hers, complain in her own right, and let you off. In Hohfeld's terms your duty is the correlative of her claim-right ([`philosophy-of-law`](../../philosophy-of-law/syllabus.md) 6.1).
+- A **[directed obligation](../reference.md#directed-obligation)** is owed *to* someone. Break it and you do not just act wrongly; you wrong *her*. She can demand it as hers, complain in her own right, and let you off. In Hohfeld's terms your duty is the correlative of her claim-right ([`philosophy-of-law`](../../philosophy-of-law/syllabus.md) [6.1](../../philosophy-of-law/lessons/06-01-hohfelds-analysis-of-rights.md)).
 - An **undirected duty** concerns others without being owed to any of them. Kant's imperfect duty of beneficence ([`ethics` 2.2](../../ethics/lessons/02-02-the-formula-of-universal-law.md)) is the standard case: you must make others' good your end, but on the usual reading no one can demand your help as hers.
 
 The quick test for direction is *who could release me?* Ana can cancel the 50 dollars you owe her. No one can cancel your duty to be generous.
@@ -90,7 +90,7 @@ The same wrong produced first a directed claim, then a debt. The strain is in th
 ## Watch out
 
 - **You might think that classifying something as a debt settles whether it must be paid.** It settles only its shape. That a payday loan or a tyrant's loan has all four marks is a conceptual claim. Whether it binds is normative ([3.2](03-02-predatory-lending-and-usury-caps.md), [6.3](06-03-whose-debt-is-it.md)). How the words got their weight (*credere*, *ought* from *owe*, German *Schuld* for both debt and guilt) is history ([4.1](04-01-the-animal-with-the-right-to-make-promises.md)). Most bad arguments about debt slide between the three.
-- **You might think the creditor is whoever benefits.** If you promise me that you will pay my mother 100 dollars, she benefits, but the promise was made to me, and my say-so can let you off. Whether she can also sue is settled differently by different legal systems, and the will and interest theories of rights give the rival rationales ([`philosophy-of-law`](../../philosophy-of-law/syllabus.md) 6.2).
+- **You might think the creditor is whoever benefits.** If you promise me that you will pay my mother 100 dollars, she benefits, but the promise was made to me, and my say-so can let you off. Whether she can also sue is settled differently by different legal systems, and the will and interest theories of rights give the rival rationales ([`philosophy-of-law`](../../philosophy-of-law/syllabus.md) [6.2](../../philosophy-of-law/lessons/06-02-will-and-interest-theories.md)).
 - **You might think "Is gratitude really a debt?" is a quarrel about a word.** Often it is ([`philosophical-method` 3.2](../../philosophical-method/lessons/03-02-distinctions-and-verbal-disputes.md)). It stops being one when someone draws a debt's consequences from [gratitude](../reference.md#gratitude): that it can be demanded, priced, or paid off and closed. [6.4](06-04-debts-of-gratitude.md) asks whether that is ever legitimate.
 
 ## One-liner

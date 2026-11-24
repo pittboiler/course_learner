@@ -1150,7 +1150,7 @@ Every ceded topic in the syllabus's Scope table, with the course that owns it. A
 | Stein's and Wojtyła's joins of phenomenology and Thomism; the Lublin school | [`phenomenology-and-personalism`](../phenomenology-and-personalism/syllabus.md) 4.4, 5.1, 5.5 |
 | The Big Bang and modern cosmology | [`cosmology`](../cosmology/syllabus.md) |
 | Meaning and reference in general | [`philosophy-of-language-and-logic`](../philosophy-of-language-and-logic/syllabus.md) |
-| How a law's authority differs from its content | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) |
+| How a law's authority differs from its content | [`philosophy-of-law` 1.4](../philosophy-of-law/lessons/01-04-raz-authority-and-the-sources-thesis.md) |
 
 ## Sources and hedges
 

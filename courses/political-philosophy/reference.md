@@ -456,8 +456,8 @@ gunpoint is null, so a "no" can be null too.
 
 **Those who benefit from others' rule-governed restraint in a cooperative scheme owe a similar
 restraint; the wrong is free riding.** Hart, "Are There Any Natural Rights?" (*Philosophical
-Review*, 1955); named the duty of fair play by Rawls ("Legal Obligation and the Duty of Fair
-Play", 1964).
+Review*, 1955); named the duty of fair play by Rawls ("Justice as Fairness", 1958), who applied it to
+legal obligation in "Legal Obligation and the Duty of Fair Play" (1964).
 
 1. (Normative) When people run a mutually beneficial scheme by rules that restrict their liberty,
    those who benefit from others' compliance owe similar compliance.
@@ -613,8 +613,9 @@ openness and willingness to accept the penalty).** Rawls, *A Theory of Justice* 
   scheme.
 - **Three verdicts on the same act** ([1.4](lessons/01-04-natural-duty-and-philosophical-anarchism.md) Example 2): natural-duty theorist (justified if the
   conditions hold; fidelity to law matters morally); philosophical anarchist (lawbreaking needs no
-  special justification, judge the content); natural law (Aquinas, ST I-II q.96 a.4: an unjust law
-  does not bind in conscience, though one may keep it to avoid scandal or disturbance; King's
+  special justification, judge the content); natural law (Aquinas, ST I-II q.96 a.4: a law unjust
+  in its end, author or form does not bind in conscience, though one may keep it to avoid scandal
+  or disturbance, and a law against the divine good must not be obeyed at all; King's
   "Letter from Birmingham Jail", 1963, drew on this while insisting on open disobedience).
 - **Covert, violent and purely personal acts** fall outside the definition; meeting the definition
   is not being justified.
@@ -2983,7 +2984,7 @@ year, so does the card. **PD** marks public-domain texts, the only ones the cour
 | Ronald Dworkin | "The Original Position" (1973), *Taking Rights Seriously* (1977) | a hypothetical contract is no contract at all | [1.2](lessons/01-02-consent-actual-tacit-and-hypothetical.md), [2.2](lessons/02-02-rawls-the-original-position.md) |
 | David Estlund | *Democratic Authority* (2008) | normative consent; qualified acceptability; epistemic proceduralism | [1.2](lessons/01-02-consent-actual-tacit-and-hypothetical.md), [5.1](lessons/05-01-why-democracy.md) |
 | H. L. A. Hart | "Are There Any Natural Rights?" (*Philosophical Review*, 1955) | the principle of fairness | [1.3](lessons/01-03-fair-play-gratitude-and-associative-obligation.md) |
-| John Rawls | "Legal Obligation and the Duty of Fair Play" (1964) | names the duty of fair play | [1.3](lessons/01-03-fair-play-gratitude-and-associative-obligation.md) |
+| John Rawls | "Justice as Fairness" (1958); "Legal Obligation and the Duty of Fair Play" (1964) | names the duty of fair play (1958); applies it to legal obligation (1964) | [1.3](lessons/01-03-fair-play-gratitude-and-associative-obligation.md) |
 | Robert Nozick | *Anarchy, State, and Utopia* (1974), pp. 90-95 | the public address objection | [1.3](lessons/01-03-fair-play-gratitude-and-associative-obligation.md) |
 | George Klosko | *The Principle of Fairness and Political Obligation* (1992); *Political Obligations* (2005) | presumptive public goods; multiple principle | [1.3](lessons/01-03-fair-play-gratitude-and-associative-obligation.md) |
 | Plato | *Crito* **PD** | the Laws' speech: gratitude to the city | [1.3](lessons/01-03-fair-play-gratitude-and-associative-obligation.md) |
@@ -2992,7 +2993,7 @@ year, so does the card. **PD** marks public-domain texts, the only ones the cour
 | John Horton | *Political Obligation* (1992) | membership itself obliges | [1.3](lessons/01-03-fair-play-gratitude-and-associative-obligation.md) |
 | Jeremy Waldron | "Special Ties and Natural Duties" (*Philosophy & Public Affairs*, 1993) | range-limited institutions answer particularity | [1.4](lessons/01-04-natural-duty-and-philosophical-anarchism.md) |
 | John Rawls | *A Theory of Justice* (1971), §19, §§55-56 | natural duty of justice; civil disobedience vs conscientious refusal | [1.4](lessons/01-04-natural-duty-and-philosophical-anarchism.md) |
-| Thomas Aquinas | *Summa Theologiae* I-II q.96 a.4 | unjust laws do not bind in conscience, save to avoid scandal or disturbance | [1.4](lessons/01-04-natural-duty-and-philosophical-anarchism.md) |
+| Thomas Aquinas | *Summa Theologiae* I-II q.96 a.4 | laws unjust in end, author or form do not bind in conscience, save to avoid scandal or disturbance; laws against the divine good must not be obeyed | [1.4](lessons/01-04-natural-duty-and-philosophical-anarchism.md) |
 | Martin Luther King Jr. | "Letter from Birmingham Jail" (1963) | open disobedience accepting the penalty | [1.4](lessons/01-04-natural-duty-and-philosophical-anarchism.md), [4.2](lessons/04-02-public-reason-and-religious-argument.md) |
 
 ### Thinkers for distributive justice
@@ -3211,7 +3212,7 @@ built lessons go to the lesson, syllabus-only courses to their syllabus.
 | Church teaching on the state, property, labor, migration and religious liberty (*Gaudium et spes*, *Dignitatis humanae*, *Quadragesimo Anno*, *Pacem in terris*, *Populorum progressio*, *Sollicitudo rei socialis*); subsidiarity and the universal destination of goods from within | [2.2](lessons/02-02-rawls-the-original-position.md), [4.3](lessons/04-03-perfectionism-and-the-common-good.md), [6.1](lessons/06-01-global-justice-cosmopolitans-and-statists.md)-[6.4](lessons/06-04-welfare-property-and-subsidiarity.md) | [`catholic-social-teaching`](../catholic-social-teaching/syllabus.md) (3.3, 3.5) |
 | US speech doctrine (*Brandenburg*); theories of constitutional interpretation | [3.4](lessons/03-04-free-speech.md), [5.2](lessons/05-02-majority-rule-vs-rights-judicial-review.md) | [`constitutional-law`](../constitutional-law/syllabus.md) (6.1) |
 | Courts' observed powers; review designs (notwithstanding clause, declarations of incompatibility) | [5.2](lessons/05-02-majority-rule-vs-rights-judicial-review.md) | [`political-institutions`](../political-institutions/syllabus.md) ([5.3](../political-institutions/lessons/05-03-judicial-review-compared.md)-[5.4](../political-institutions/lessons/05-04-weak-form-review-appointments-and-independence.md)) |
-| Legal obligation; Hart vs Dworkin on law; punishment; how law should respond to civil disobedience | [1.1](lessons/01-01-the-problem-of-political-authority.md), [1.4](lessons/01-04-natural-duty-and-philosophical-anarchism.md) | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) |
+| Legal obligation; Hart vs Dworkin on law; punishment; how law should respond to civil disobedience | [1.1](lessons/01-01-the-problem-of-political-authority.md), [1.4](lessons/01-04-natural-duty-and-philosophical-anarchism.md) | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) [4.1](../philosophy-of-law/lessons/04-01-is-there-an-obligation-to-obey-the-law.md); [3.1](../philosophy-of-law/lessons/03-01-hard-cases-discretion-or-principles.md), [3.3](../philosophy-of-law/lessons/03-03-dworkin-law-as-integrity.md); [5.1](../philosophy-of-law/lessons/05-01-the-consequentialist-case.md)–[5.4](../philosophy-of-law/lessons/05-04-mercy-abolition-and-the-death-penalty.md); [4.2](../philosophy-of-law/lessons/04-02-civil-disobedience-and-the-laws-response.md) |
 | Positive models of elections and institutions | [5.4](lessons/05-04-does-social-choice-wound-democracy.md) | [`political-economy`](../political-economy/syllabus.md) |
 | The WTO as an organization | [6.1](lessons/06-01-global-justice-cosmopolitans-and-statists.md) | [`international-relations`](../international-relations/syllabus.md) |
 

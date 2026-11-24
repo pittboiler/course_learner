@@ -2774,7 +2774,7 @@ George Wilson calls C1 the *basic* and C2 the *radical* sceptical conclusion.
 - **4.4's hook: *Bronston v. United States* (1973).** At a 1966 bankruptcy hearing Samuel Bronston, asked whether he had ever had an account in a Swiss bank, answered that the company had an account there for about six months, in Zurich. True; he had also kept a personal account in Geneva for nearly five years. The Supreme Court reversed his perjury conviction: the answer was at most "misleading by negative implication", and the questioner should have pinned him down. US perjury law reaches what is said, not what is implicated.
 - **Why Grice drew it.** Against Oxford colleagues who read every oddity of use as a fact about meaning (Grice's razor: [scalar implicature](#scalar-implicature)).
 - **The line is contested at the conventional end.** Kent Bach ("The Myth of Conventional Implicature", 1999) puts alleged conventional implicatures into what is said ([conventional implicature](#conventional-implicature)).
-- **Applied.** The line between saying and implicating is what [`moral-theology` 6.4](../moral-theology/lessons/06-04-truthfulness-and-the-lie.md)'s classes rely on ([lying and misleading](#lying-and-misleading)); constitutional interpretation by original public meaning applies it ([`constitutional-law`](../constitutional-law/syllabus.md) 8.1, not yet built), and communicative content against legal effect is [`philosophy-of-law`](../philosophy-of-law/syllabus.md) 3.4's.
+- **Applied.** The line between saying and implicating is what [`moral-theology` 6.4](../moral-theology/lessons/06-04-truthfulness-and-the-lie.md)'s classes rely on ([lying and misleading](#lying-and-misleading)); constitutional interpretation by original public meaning applies it ([`constitutional-law`](../constitutional-law/syllabus.md) 8.1, not yet built), and communicative content against legal effect is [`philosophy-of-law`](../philosophy-of-law/syllabus.md) [3.4](../philosophy-of-law/lessons/03-04-interpretation-in-general.md)'s.
 - **Trap: what is said is not the bare words.** Reference and indexicals are fixed by the context.
 - **Trap: *Bronston* did not treat implicating a falsehood as perjury.** It held that a literally true answer is not perjury, however misleading.
 
@@ -3745,7 +3745,7 @@ with $v$ a degree in $[0,1]$. So "if $A$ then $A$" always gets 1, where Strong K
 - **5.5's tile board.** Thirty tiles, tile 1 deepest blue, tile 30 green. An admissible precisification of "blue" is a cutoff $c$ with $12 \le c \le 19$, inclusive, eight in all; on precisification $c$, tiles $1, \dots, c$ are blue and the rest are not. Write $b_n$ for "tile $n$ is blue".
 - **Uniform through a sentence.** An ambiguous word can take two readings in one sentence ("he walked along the bank to the bank"), while a precisification sharpens "blue" the same way throughout; that is what makes "blue and not blue" superfalse (SEP, "Vagueness", §5).
 - **"Admissible" is itself vague,** which is where [higher-order vagueness](#higher-order-vagueness) presses.
-- **In law.** Gap-filling by precisification has been offered as a model of judicial discretion (Timothy Endicott, *Vagueness in the Law*, 2000); vague statutes belong to [`philosophy-of-law`](../philosophy-of-law/syllabus.md).
+- **In law.** Gap-filling by precisification has been offered as a model of judicial discretion (Timothy Endicott, *Vagueness in the Law*, 2000); vague statutes and Hart's open texture belong to [`philosophy-of-law` 3.1](../philosophy-of-law/lessons/03-01-hard-cases-discretion-or-principles.md).
 - **Trap: vagueness is not ambiguity with many readings.** The precisifications are ways of sharpening one meaning, applied uniformly.
 
 *Lessons:* [5.5](lessons/05-05-supervaluationism-and-epistemicism.md)
@@ -5006,7 +5006,7 @@ The lessons use these without deriving them, or hand them to the course that own
 | Winch: understanding an action is grasping the rules that make it what it is (4.2) | [social-theory 1.3](../social-theory/lessons/01-03-understanding-webers-interpretive-method.md) |
 | Cheap talk collapses to babbling when interests diverge (4.4) | [political-economy 1.4](../political-economy/lessons/01-04-persuasion-and-the-media.md) |
 | Original public meaning against original intent: speaker meaning against sentence meaning, one level up (not yet built) (1.4, 4.4) | [constitutional-law](../constitutional-law/syllabus.md) 8.1 |
-| Vague statutes and Hart's open texture; communicative content against legal effect (not yet built) (4.4, 5.4, 5.5) | [philosophy-of-law](../philosophy-of-law/syllabus.md) 3.1, 3.4 |
+| Vague statutes and Hart's open texture; communicative content against legal effect (4.4, 5.4, 5.5) | [philosophy-of-law](../philosophy-of-law/syllabus.md) [3.1](../philosophy-of-law/lessons/03-01-hard-cases-discretion-or-principles.md), [3.4](../philosophy-of-law/lessons/03-04-interpretation-in-general.md) |
 
 ## Pitfalls
 

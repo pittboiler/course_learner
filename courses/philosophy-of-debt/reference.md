@@ -138,7 +138,7 @@ with a full entry below link to it.
 | [primordial debt](#primordial-debt-theory) | the theory that we are born owing society, and taxes measure the debt | [4.3](lessons/04-03-graebers-thesis-examined.md) |
 | bridge premise | the premise that carries a claim about origin to one about validity | [4.3](lessons/04-03-graebers-thesis-examined.md) |
 | debunking | showing that a belief's best explanation never involves its truth | [4.3](lessons/04-03-graebers-thesis-examined.md) |
-| power / liability (Hohfeld) | the ability to change another's duties / exposure to that change | [5.1](lessons/05-01-forgiving-a-debt-forgiving-a-wrong.md) |
+| power / liability (Hohfeld) | the ability to change legal relations, another's or one's own / exposure to having one's relations so changed | [5.1](lessons/05-01-forgiving-a-debt-forgiving-a-wrong.md) |
 | will theory | the right-holder as a small-scale sovereign over another's duty (Hart) | [5.1](lessons/05-01-forgiving-a-debt-forgiving-a-wrong.md) |
 | settled [resentment](#resentment) | continuing anger at injury, as against sudden anger at harm (Butler) | [5.1](lessons/05-01-forgiving-a-debt-forgiving-a-wrong.md) |
 | [condonation](#condonation) | treating a wrong as though it were no wrong | [5.1](lessons/05-01-forgiving-a-debt-forgiving-a-wrong.md) |
@@ -401,7 +401,7 @@ Lessons: [1.1](lessons/01-01-the-grammar-of-owing.md), [1.4](lessons/01-04-contr
 
 **Owed *to* someone, who can demand it as hers, complain in her own right, and release
 it.** The duty is the correlative of her Hohfeldian claim-right
-([`philosophy-of-law`](../philosophy-of-law/syllabus.md) 6.1). Break it and you do not just
+([`philosophy-of-law`](../philosophy-of-law/syllabus.md) [6.1](../philosophy-of-law/lessons/06-01-hohfelds-analysis-of-rights.md)). Break it and you do not just
 act wrongly; you wrong *her*.
 
 - **Undirected duty:** concerns others without being owed to any of them. Kant's imperfect
@@ -411,7 +411,7 @@ act wrongly; you wrong *her*.
 - **The creditor is not whoever benefits.** Promise me that you will pay my mother 100
   dollars and the promise is directed to me; whether she can also sue varies by legal
   system, and the will and interest theories of rights give the rival rationales
-  ([`philosophy-of-law`](../philosophy-of-law/syllabus.md) 6.2).
+  ([`philosophy-of-law`](../philosophy-of-law/syllabus.md) [6.2](../philosophy-of-law/lessons/06-02-will-and-interest-theories.md)).
 - **The complaint against Hume** ([1.2](lessons/01-02-hume-promises-as-artificial-obligation.md)): his account explains why a defaulter is blamed
   without showing that she owes anything *to* the lender. On the practice view the first
   wronged are all who keep the practice going; on the assurance and authority views, the
@@ -814,7 +814,7 @@ the idea to Coke.
   damages" to "I owe only damages" is the slide his own paragraph attacks.
 - **Jurisprudence elsewhere:** H. L. A. Hart replied that judges and citizens use legal rules
   as standards, and that being obliged differs from having an obligation
-  ([`philosophy-of-law`](../philosophy-of-law/syllabus.md) 1.2). Here the thesis is taken as
+  ([`philosophy-of-law`](../philosophy-of-law/syllabus.md) [1.2](../philosophy-of-law/lessons/01-02-being-obliged-vs-having-an-obligation.md)). Here the thesis is taken as
   a claim about law.
 - **For a loan the option is empty:** the damages *are* the performance.
 - Boss problem 1 in the [syllabus](syllabus.md) reads the sentence closely; that reading is
@@ -1950,7 +1950,7 @@ flesh, to be cut off and taken / In what part of your body pleaseth me".
   which bonds to honour, under a statute that binds only aliens, holds the discretionary power
   the argument forbids to creditors; a defender replies that this is a reason to state the rule
   in advance and for everyone.
-- Portia's mercy speech belongs to [`philosophy-of-law`](../philosophy-of-law/syllabus.md) 5.4.
+- Portia's mercy speech belongs to [`philosophy-of-law`](../philosophy-of-law/syllabus.md) [5.4](../philosophy-of-law/lessons/05-04-mercy-abolition-and-the-death-penalty.md).
   Boss problem 3(c) close-reads her judgment; the card leaves that reading to it.
 
 Lessons: [3.3](lessons/03-03-what-may-be-pledged.md)
@@ -2527,7 +2527,7 @@ Lessons: [5.1](lessons/05-01-forgiving-a-debt-forgiving-a-wrong.md)
 ### Paradox of mercy
 
 **If a lighter sentence is what justice requires, it is not mercy; if it is less than justice
-requires, it is unjust.** Owned by [`philosophy-of-law`](../philosophy-of-law/syllabus.md) 5.4
+requires, it is unjust.** Owned by [`philosophy-of-law`](../philosophy-of-law/syllabus.md) [5.4](../philosophy-of-law/lessons/05-04-mercy-abolition-and-the-death-penalty.md)
 and cited, not re-derived.
 
 - **A creditor escapes it:** waiving what is owed to *her* wrongs no one, so her mercy is neither
@@ -3779,10 +3779,10 @@ number the syllabus gives.
 
 | Fact | Where it's taught |
 |---|---|
-| Holmes's prediction theory as jurisprudence; Hart's reply | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) 1.2 |
-| Hohfeld's claims, powers and liabilities; will vs interest theories of rights | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) 6.1–6.2 |
-| Retributivism; punishment theory | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) 5.2 (Module 5) |
-| The paradox of mercy; Portia's mercy speech | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) 5.4 |
+| Holmes's prediction theory as jurisprudence; Hart's reply | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) [1.2](../philosophy-of-law/lessons/01-02-being-obliged-vs-having-an-obligation.md) |
+| Hohfeld's claims, powers and liabilities; will vs interest theories of rights | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) [6.1](../philosophy-of-law/lessons/06-01-hohfelds-analysis-of-rights.md), [6.2](../philosophy-of-law/lessons/06-02-will-and-interest-theories.md) |
+| Retributivism; punishment theory | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) [5.2](../philosophy-of-law/lessons/05-02-retributivism.md) (Module 5) |
+| The paradox of mercy; Portia's mercy speech | [`philosophy-of-law`](../philosophy-of-law/syllabus.md) [5.4](../philosophy-of-law/lessons/05-04-mercy-abolition-and-the-death-penalty.md) |
 | Hypothetical and tacit consent as grounds of obligation (the "no contract at all" objection; Hume's peasant) | [`political-philosophy` 1.2](../political-philosophy/lessons/01-02-consent-actual-tacit-and-hypothetical.md) |
 | Fair play, gratitude and associative obligation as political obligation; Nozick's public address system | [`political-philosophy` 1.3](../political-philosophy/lessons/01-03-fair-play-gratitude-and-associative-obligation.md) |
 | Nozick's entitlement theory | [`political-philosophy` 2.4](../political-philosophy/lessons/02-04-nozick-entitlement-and-the-challenge-to-patterns.md) |

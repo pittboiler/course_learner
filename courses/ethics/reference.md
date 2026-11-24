@@ -1305,7 +1305,9 @@ An agent-centred prerogative lets you weight your own interests $M$ times as hea
 | A priori knowledge and self-evidence in general; bootstrapping and reliability; the nature of epistemic reasons | [epistemology](../epistemology/syllabus.md) 2.4, 4.1 |
 | Arguments for God's existence; whether God could be necessarily good; God as a third factor | [philosophy-of-religion](../philosophy-of-religion/syllabus.md) |
 | Natural law in light of revelation; conscience; the moral object; double effect as Catholic method; *Veritatis Splendor*; the prohibition on lying | [moral-theology](../moral-theology/syllabus.md) 1.3, 2.2, 4.2, 4.4 |
-| Natural-law jurisprudence; omissions and duties to rescue in criminal law; rules versus standards | [philosophy-of-law](../philosophy-of-law/syllabus.md) 2.1–2.2 |
+| Natural-law jurisprudence | [philosophy-of-law](../philosophy-of-law/syllabus.md) [2.1](../philosophy-of-law/lessons/02-01-aquinas-an-unjust-law-as-a-theory-of-law.md), [2.2](../philosophy-of-law/lessons/02-02-finnis-the-central-case-of-law.md), [2.3](../philosophy-of-law/lessons/02-03-fuller-the-inner-morality-of-law.md), [2.4](../philosophy-of-law/lessons/02-04-the-hart-fuller-debate-and-law-under-tyranny.md) |
+| Omissions and duties to rescue in criminal law | [philosophy-of-law](../philosophy-of-law/syllabus.md) [6.3](../philosophy-of-law/lessons/06-03-responsibility-justification-and-excuse.md) |
+| Rules versus standards | [philosophy-of-law 3.1](../philosophy-of-law/lessons/03-01-hard-cases-discretion-or-principles.md) |
 | Wojtyła's personalistic norm | [phenomenology-and-personalism 5.2](../phenomenology-and-personalism/lessons/05-02-the-personalistic-norm.md) |
 
 ## Pitfalls

@@ -1644,7 +1644,7 @@ Premise 4's first reason is Aristotle's summation argument ([1.4](lessons/01-04-
 | Distributive justice; epistocracy and its critics; natural hierarchy today | [political-philosophy](../political-philosophy/syllabus.md) |
 | The Condorcet jury theorem | [social-choice](../social-choice/syllabus.md) |
 | The public-goods and free-rider problem | [grad-micro 6.4](../grad-micro/lessons/06-04-public-goods.md) |
-| Rules versus discretion in law | [philosophy-of-law](../philosophy-of-law/syllabus.md) |
+| Rules versus discretion in law | [philosophy-of-law 3.1](../philosophy-of-law/lessons/03-01-hard-cases-discretion-or-principles.md) |
 | Regime typologies against modern measures | [comparative-politics](../comparative-politics/syllabus.md) |
 | The Stoic inheritance: *logos*, nature, right reason | [ancient-medieval-philosophy 4.2](../ancient-medieval-philosophy/lessons/04-02-the-stoics-logos-fate-and-virtue.md) |
 | Augustine on evil and the will | [ancient-medieval-philosophy 5.2](../ancient-medieval-philosophy/lessons/05-02-augustine-evil-and-the-will.md) |
@@ -1652,7 +1652,7 @@ Premise 4's first reason is Aristotle's summation argument ([1.4](lessons/01-04-
 | Natural law's first principles and inclinations (Aquinas as ethical theory) | [ethics 4.4](../ethics/lessons/04-04-natural-law-aquinas.md) |
 | Aquinas's metaphysics and method | [thomistic-synthesis](../thomistic-synthesis/syllabus.md); survey in [ancient-medieval-philosophy](../ancient-medieval-philosophy/syllabus.md) |
 | Reading a scholastic article (objections, *sed contra*, *respondeo*, replies) | [philosophical-method 4.4](../philosophical-method/lessons/04-04-arguing-within-a-tradition-the-disputed-question.md) |
-| Natural-law jurisprudence | [philosophy-of-law](../philosophy-of-law/syllabus.md) |
+| Natural-law jurisprudence | [philosophy-of-law](../philosophy-of-law/syllabus.md) [2.1](../philosophy-of-law/lessons/02-01-aquinas-an-unjust-law-as-a-theory-of-law.md), [2.2](../philosophy-of-law/lessons/02-02-finnis-the-central-case-of-law.md), [2.3](../philosophy-of-law/lessons/02-03-fuller-the-inner-morality-of-law.md), [2.4](../philosophy-of-law/lessons/02-04-the-hart-fuller-debate-and-law-under-tyranny.md) |
 | Just war (ST II-II q.40) | [philosophical-method](../philosophical-method/syllabus.md) Boss 4; not re-taught |
 | Church teaching on state, property and labor; the universal destination of goods | [catholic-social-teaching](../catholic-social-teaching/syllabus.md) |
 | The theological weight of *Unam Sanctam* and *Haec Sancta* | [fundamental-theology 4.5](../fundamental-theology/lessons/04-05-reading-a-documents-weight.md); [ecclesiology-and-mariology](../ecclesiology-and-mariology/syllabus.md) |

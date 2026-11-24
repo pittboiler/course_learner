@@ -1622,7 +1622,7 @@ Prerequisites the lessons use without deriving, and questions the course flags b
 | Falsifiability; progressive and degenerating research programmes | [philosophy-of-science](../philosophy-of-science/syllabus.md) |
 | Rousseau on the division of labor turning natural into conventional inequality | [history-of-political-thought 4.3](../history-of-political-thought/lessons/04-03-rousseau-discourse-on-inequality.md) |
 | Smith's propensity to truck and barter, an individual-benefit account Book II sets aside | [history-of-debt 1.1](../history-of-debt/lessons/01-01-credit-before-coins.md) |
-| Whether a legal order should punish or repair | [philosophy-of-law](../philosophy-of-law/syllabus.md) |
+| Whether a legal order should punish or repair | [philosophy-of-law 5.3](../philosophy-of-law/lessons/05-03-mixed-and-expressive-theories.md), [5.4](../philosophy-of-law/lessons/05-04-mercy-abolition-and-the-death-penalty.md) |
 | Selection on observables, formalized | [econometrics 3.2](../econometrics/lessons/03-02-selection-on-observables-propensity-score.md) |
 | Whether a social explanation of religious belief bears on its truth; Feuerbach's projection theory | [philosophy-of-religion 3.4](../philosophy-of-religion/lessons/03-04-the-argument-from-religious-experience.md) |
 | The birthplace argument from religious diversity | [philosophy-of-religion 5.5](../philosophy-of-religion/lessons/05-05-religious-diversity.md) |
