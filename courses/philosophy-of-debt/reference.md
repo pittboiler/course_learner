@@ -3799,7 +3799,7 @@ number the syllabus gives.
 | Marx as social theorist, and how his predictions fared | [`social-theory`](../social-theory/syllabus.md) Module 2 |
 | Simmel on credit as trust | [`social-theory`](../social-theory/syllabus.md) [5.2](../social-theory/lessons/05-02-simmels-philosophy-of-money.md) |
 | Polanyi's embeddedness | [`social-theory`](../social-theory/syllabus.md) [5.3](../social-theory/lessons/05-03-polanyis-great-transformation.md) |
-| The Contracts Clause and state insolvency laws as doctrine | [`constitutional-law`](../constitutional-law/syllabus.md) 4.2 |
+| The Contracts Clause and state insolvency laws as doctrine | [`constitutional-law`](../constitutional-law/syllabus.md) [4.2](../constitutional-law/lessons/04-02-economic-liberty-lochner-the-contracts-clause-and-1937.md) |
 | The universal destination of goods | [`catholic-social-teaching`](../catholic-social-teaching/syllabus.md) [3.5](../catholic-social-teaching/lessons/03-05-the-universal-destination-of-goods-and-private-property.md) |
 | Intergenerational solidarity (*Laudato Si'* 159) | [`catholic-social-teaching`](../catholic-social-teaching/syllabus.md) [6.1](../catholic-social-teaching/lessons/06-01-integral-ecology-laudato-si.md) |
 

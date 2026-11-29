@@ -5257,7 +5257,7 @@ The lessons use these without deriving them, or hand them to the course that own
 | An unseen perturber as a *quia* demonstration | [thomistic-synthesis 3.1](../thomistic-synthesis/lessons/03-01-demonstrating-that-god-exists.md) |
 | Husserl on the lifeworld; Sellars's two images | [phenomenology-and-personalism 1.4](../phenomenology-and-personalism/lessons/01-04-the-lifeworld-and-the-crisis-of-the-sciences.md) |
 | Popper's *Open Society* on Plato | [history-of-political-thought 1.1](../history-of-political-thought/lessons/01-01-platos-republic-justice-in-city-and-soul.md) |
-| Establishment Clause tests | [constitutional-law](../constitutional-law/syllabus.md) |
+| Establishment Clause tests | [constitutional-law](../constitutional-law/syllabus.md) [7.1](../constitutional-law/lessons/07-01-the-establishment-clause-from-everson-to-lemon.md), [7.2](../constitutional-law/lessons/07-02-history-and-tradition-marsh-to-kennedy.md) |
 | Waltz's structural realism in international relations, an unrelated doctrine | [international-relations](../international-relations/syllabus.md) |
 | Analyticity; reference and meaning change in general | [philosophy-of-language-and-logic 4.5](../philosophy-of-language-and-logic/lessons/04-05-analyticity-and-two-dogmas.md), [3.2](../philosophy-of-language-and-logic/lessons/03-02-rigid-designation-and-the-causal-picture.md) |
 

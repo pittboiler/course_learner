@@ -2381,7 +2381,7 @@ for 5.3). The static commons game is [`game-theory-refresher` 1.4](../game-theor
 | Contests for arming, alliances, trade agreements, two-level games (3.2, 3.5, 4.3, 4.5) | `conflict-and-bargaining` ([syllabus](../conflict-and-bargaining/syllabus.md)) |
 | Collective action of revolt and cascades (3.1) | `comparative-politics` ([syllabus](../comparative-politics/syllabus.md)) |
 | Hegemonic stability (3.2) | `international-relations` ([syllabus](../international-relations/syllabus.md)) |
-| Constitutional decision thresholds (3.4) | `constitutional-law` ([syllabus](../constitutional-law/syllabus.md)) |
+| Article V's supermajorities as the route around a constitutional ruling (3.4) | [`constitutional-law` 1.3](../constitutional-law/lessons/01-03-the-last-word-and-its-limits.md) |
 
 ## Pitfalls
 

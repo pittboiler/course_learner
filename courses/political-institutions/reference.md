@@ -1262,7 +1262,7 @@ the opponent wins by huge margins) and **cracking** (many districts it narrowly 
 - [2.4](lessons/02-04-districts-and-electoral-reform.md) Example 1: the same 46% Blue vote gives 0, 3 or 2 of 5 seats under three equal-size maps.
 - Equal-size, contiguous, compact rules can still leave both a 0-seat and a 2-seat map legal; then
   discretion ("local ties ... if and to such extent as they think fit", UK) and who holds the pen decide.
-- US justiciability of partisan maps is [`constitutional-law`](../constitutional-law/syllabus.md)'s.
+- US justiciability of partisan maps is [`constitutional-law` 1.4](../constitutional-law/lessons/01-04-who-may-sue-and-what-a-court-will-not-decide.md)'s.
 
 *Lessons:* [2.4](lessons/02-04-districts-and-electoral-reform.md)
 
@@ -2138,7 +2138,7 @@ administration below.**
 
 - **Dual (US):** each level runs its own programmes with its own officials; Congress may not commandeer
   state officers (*Printz v. United States*, 1997; doctrine owned by
-  [`constitutional-law`](../constitutional-law/syllabus.md)).
+  [`constitutional-law` 2.3](../constitutional-law/lessons/02-03-spending-coercion-and-commandeering.md)).
 - **Administrative (Germany):** Basic Law Art. 83, the Länder "execute federal laws in their own right",
   which is why Land governments care about Bundesrat consent rights over laws they must carry out.
 
@@ -2172,7 +2172,7 @@ with what effect.**
 
 - **American template:** review as a by-product of deciding cases (*Federalist* 78: "the Constitution
   ought to be preferred to the statute"; *Marbury v. Madison*, 1803, doctrine owned by
-  [`constitutional-law`](../constitutional-law/syllabus.md)): every court, only inside a case.
+  [`constitutional-law` 1.1](../constitutional-law/lessons/01-01-marbury-v-madison-and-how-to-read-an-opinion.md)): every court, only inside a case.
 - **Kelsenian template:** Austria's 1920 constitution, one dedicated constitutional court outside the
   ordinary judiciary, a "negative legislator" (Hans Kelsen). Followed by Germany (court sitting since
   1951), Italy, Spain and many post-1989 Central European democracies.
@@ -2498,11 +2498,13 @@ budget outside annual appropriation; a mandate in statute or treaty; any overrid
 mechanical.
 
 - **US, as of 2026:** *Trump v. Slaughter* (2026) held that Congress may not require cause for the
-  President to remove officials exercising executive power, overruling *Humphrey's Executor* (1935).
-  *Trump v. Cook*, decided the same day (29 June 2026), refused to let the removal of a Federal Reserve
-  governor take effect while the case proceeds, treating the Fed's for-cause protection as part of a distinct
-  central-banking tradition. The for-cause lever now survives most clearly for the US central bank.
-  Doctrine owned by [`constitutional-law`](../constitutional-law/syllabus.md).
+  President to remove the heads of agencies exercising executive power, overruling *Humphrey's Executor*
+  (1935). *Trump v. Cook*, decided the same day (29 June 2026) on a stay application (5–4), refused to let
+  the removal of a Federal Reserve governor take effect while the case proceeds, on the narrow ground that
+  she had not received the notice and opportunity to respond that the statute requires; answering a
+  dissent, it placed the Fed's for-cause protection in a distinct central-banking tradition. The for-cause
+  lever now survives most clearly for the US central bank. Doctrine owned by
+  [`constitutional-law` 3.2](../constitutional-law/lessons/03-02-removal-and-the-legislative-veto.md).
 - Independence is not unaccountability: insulated agencies still report, and a statute can redesign them.
 
 *Lessons:* [6.2](lessons/06-02-delegation-and-oversight.md)
@@ -2956,13 +2958,13 @@ are paraphrased in the lessons, never quoted.
 
 | Case | Court, year | Holding as the course uses it | Lesson |
 |---|---|---|---|
-| *Marbury v. Madison* | US Supreme Court, 1803 | canonical statement of US review (doctrine owned by `constitutional-law`) | [5.3](lessons/05-03-judicial-review-compared.md) |
+| *Marbury v. Madison* | US Supreme Court, 1803 | canonical statement of US review (doctrine owned by [`constitutional-law` 1.1](../constitutional-law/lessons/01-01-marbury-v-madison-and-how-to-read-an-opinion.md)) | [5.3](lessons/05-03-judicial-review-compared.md) |
 | *Missouri Pacific Railway Co. v. Kansas* | US Supreme Court, 1919 | override needs two-thirds of members present | [3.3](lessons/03-03-presidential-government.md) |
 | *Humphrey's Executor* | US Supreme Court, 1935 | for-cause removal protection upheld; overruled 2026 | [6.2](lessons/06-02-delegation-and-oversight.md) |
 | *Printz v. United States* | US Supreme Court, 1997 | Congress may not commandeer state officers | [5.2](lessons/05-02-decentralization-in-practice.md), [5.4](lessons/05-04-weak-form-review-appointments-and-independence.md) |
 | *Clinton v. City of New York* | US Supreme Court, 1998 | Line Item Veto Act struck down | [3.3](lessons/03-03-presidential-government.md) |
-| *Trump v. Slaughter* | US Supreme Court, 2026 | Congress may not require cause to remove officials exercising executive power | [6.2](lessons/06-02-delegation-and-oversight.md) |
-| *Trump v. Cook* | US Supreme Court, 29 June 2026 | removal of a Fed governor not allowed to take effect pending litigation | [6.2](lessons/06-02-delegation-and-oversight.md) |
+| *Trump v. Slaughter* | US Supreme Court, 2026 | Congress may not require cause to remove the heads of agencies exercising executive power | [6.2](lessons/06-02-delegation-and-oversight.md) |
+| *Trump v. Cook* | US Supreme Court, 29 June 2026 | removal of a Fed governor not allowed to take effect pending litigation (stay denied 5–4 on the statute's notice-and-hearing ground) | [6.2](lessons/06-02-delegation-and-oversight.md) |
 | *Liberte d'association* | Conseil constitutionnel, 1971 | review extended to the 1789 Declaration and the 1946 Preamble | [5.3](lessons/05-03-judicial-review-compared.md) |
 | BVerfGE 62, 1 | Federal Constitutional Court, 16 February 1983 | let the January 1983 dissolution stand | [3.1](lessons/03-01-parliamentary-government.md) |
 | splitting bills to avoid consent | Federal Constitutional Court, 2002 | constitutionally unobjectionable | [4.1](lessons/04-01-bicameralism.md) |
@@ -3020,7 +3022,7 @@ lessons are linked directly, syllabus-only courses through their syllabus.
 |---|---|---|
 | Strategic voting as an equilibrium (2.5); setter, veto-player and gridlock-interval models, reversion points (3.5); accountability, career-concern and capture models (Module 4, capture 4.4); coalition formation, minimal winning coalitions, Gamson's law, Baron-Ferejohn (5.1 to 5.2); Downsian convergence | [1.1](lessons/01-01-anatomy-of-an-electoral-system-plurality-and-runoff.md), [2.3](lessons/02-03-duvergers-law-observed.md), [2.4](lessons/02-04-districts-and-electoral-reform.md), [3.1](lessons/03-01-parliamentary-government.md), [3.2](lessons/03-02-forming-governments-coalitions-and-minorities.md), [3.3](lessons/03-03-presidential-government.md), [3.4](lessons/03-04-semi-presidential-government.md), [4.1](lessons/04-01-bicameralism.md), [4.2](lessons/04-02-committees-and-agenda-control.md), [4.3](lessons/04-03-parties-organization-and-discipline.md), [4.4](lessons/04-04-party-systems.md), [5.3](lessons/05-03-judicial-review-compared.md), [6.1](lessons/06-01-bureaucracy-merit-and-patronage.md), [6.2](lessons/06-02-delegation-and-oversight.md), [6.3](lessons/06-03-direct-democracy.md) | [`political-economy`](../political-economy/syllabus.md) |
 | Monotonicity and participation failures of AV and STV; scoring-rule properties; Hamilton, Jefferson and Webster apportionment, the Alabama paradox and Balinski-Young; strategic abstention | [1.1](lessons/01-01-anatomy-of-an-electoral-system-plurality-and-runoff.md), [1.2](lessons/01-02-ranked-ballots-the-alternative-vote-and-stv.md), [1.3](lessons/01-03-list-pr-quotas-and-largest-remainders.md), [1.4](lessons/01-04-list-pr-divisor-methods.md), [1.5](lessons/01-05-mixed-systems-mmp-and-parallel.md), [2.1](lessons/02-01-measuring-outcomes.md), [2.2](lessons/02-02-district-magnitude-and-thresholds.md), [6.3](lessons/06-03-direct-democracy.md) | [`social-choice`](../social-choice/syllabus.md) |
-| US doctrine: *Marbury*, standing and justiciability, redistricting justiciability, separation of powers and the line-item veto, anti-commandeering, removal doctrine | [2.4](lessons/02-04-districts-and-electoral-reform.md), [3.3](lessons/03-03-presidential-government.md), [5.2](lessons/05-02-decentralization-in-practice.md), [5.3](lessons/05-03-judicial-review-compared.md), [5.4](lessons/05-04-weak-form-review-appointments-and-independence.md), [6.2](lessons/06-02-delegation-and-oversight.md), [6.4](lessons/06-04-majoritarian-and-consensus-democracy.md) | [`constitutional-law`](../constitutional-law/syllabus.md) |
+| US doctrine: *Marbury*, standing and justiciability, redistricting justiciability, separation of powers and the line-item veto, anti-commandeering, removal doctrine | [2.4](lessons/02-04-districts-and-electoral-reform.md), [3.3](lessons/03-03-presidential-government.md), [5.2](lessons/05-02-decentralization-in-practice.md), [5.3](lessons/05-03-judicial-review-compared.md), [5.4](lessons/05-04-weak-form-review-appointments-and-independence.md), [6.2](lessons/06-02-delegation-and-oversight.md), [6.4](lessons/06-04-majoritarian-and-consensus-democracy.md) | [`constitutional-law`](../constitutional-law/syllabus.md) [1.1](../constitutional-law/lessons/01-01-marbury-v-madison-and-how-to-read-an-opinion.md), [1.4](../constitutional-law/lessons/01-04-who-may-sue-and-what-a-court-will-not-decide.md), [2.3](../constitutional-law/lessons/02-03-spending-coercion-and-commandeering.md), [3.1](../constitutional-law/lessons/03-01-youngstown-and-presidential-power.md), [3.2](../constitutional-law/lessons/03-02-removal-and-the-legislative-veto.md) |
 | Democratic breakdown (Linz's argument used there); Weimar's collapse; when a division becomes a cleavage; holding-together federalism in divided societies; consociationalism | [3.1](lessons/03-01-parliamentary-government.md), [3.3](lessons/03-03-presidential-government.md), [3.4](lessons/03-04-semi-presidential-government.md), [4.4](lessons/04-04-party-systems.md), [5.1](lessons/05-01-federal-unitary-devolved.md), [6.4](lessons/06-04-majoritarian-and-consensus-democracy.md) | [`comparative-politics`](../comparative-politics/syllabus.md) |
 | Identifying institutional effects causally (magnitude, list type, contamination, strategic voting, breakdown, gatekeeping, merit, bailouts, performance) | [1.3](lessons/01-03-list-pr-quotas-and-largest-remainders.md), [1.5](lessons/01-05-mixed-systems-mmp-and-parallel.md), [2.1](lessons/02-01-measuring-outcomes.md), [2.2](lessons/02-02-district-magnitude-and-thresholds.md), [2.3](lessons/02-03-duvergers-law-observed.md), [2.4](lessons/02-04-districts-and-electoral-reform.md), [3.3](lessons/03-03-presidential-government.md), [3.4](lessons/03-04-semi-presidential-government.md), [4.2](lessons/04-02-committees-and-agenda-control.md), [4.4](lessons/04-04-party-systems.md), [5.1](lessons/05-01-federal-unitary-devolved.md), [5.2](lessons/05-02-decentralization-in-practice.md), [6.1](lessons/06-01-bureaucracy-merit-and-patronage.md), [6.4](lessons/06-04-majoritarian-and-consensus-democracy.md) | [`empirical-political-economy`](../empirical-political-economy/syllabus.md) |
 | The wage that buys an honest official; merit versus patronage as a selection problem | [6.1](lessons/06-01-bureaucracy-merit-and-patronage.md) | [`institutions-and-development`](../institutions-and-development/syllabus.md) 4.3 |

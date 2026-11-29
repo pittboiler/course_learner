@@ -3374,7 +3374,7 @@ FT's second chapter (56–86) reads the Good Samaritan ([`new-testament` 2.3](..
 **Principle or application:** neither: a reading of the documents, weighed on the texts.
 
 - **Trap:** treating Murray's reading as what DH itself teaches because he helped write it. The declaration's words and levels are fixed by the act ([Dignitatis Humanae](#dignitatis-humanae)), not by its drafter.
-- **Bridges:** the "articles of peace" meet the religion clauses in [`constitutional-law`](../constitutional-law/syllabus.md) Module 7; whether accepting religious liberty is principled or a truce while outnumbered is the modus vivendi question of [`political-philosophy` 4.1](../political-philosophy/lessons/04-01-political-liberalism.md).
+- **Bridges:** the "articles of peace" meet the religion clauses in [`constitutional-law` 7.2](../constitutional-law/lessons/07-02-history-and-tradition-marsh-to-kennedy.md); whether accepting religious liberty is principled or a truce while outnumbered is the modus vivendi question of [`political-philosophy` 4.1](../political-philosophy/lessons/04-01-political-liberalism.md).
 
 **Reserved for Boss 5(c) and 6(c).** Stating Murray's reading and Pink's at full strength, the crux between them about whose authority to coerce DH addresses, and which reading better fits the text, are Boss 5(c)'s; stating the Catholic liberal reading as its defenders would is Boss 6(c)'s.
 

@@ -166,7 +166,7 @@ This course follows debt as a **political institution**: not a contract between 
 | Rate exportation | Under section 85 of the National Bank Act, a national bank charges the rate of the state where it is *located*, whatever the cardholder's state allows | [6.5](lessons/06-05-student-and-consumer-debt.md) |
 | Nondischargeability | Student loans survive bankruptcy absent "undue hardship" (11 U.S.C. § 523(a)(8)); the waiting period was abolished in 1998 and the bar extended to private education loans in 2005 | [6.5](lessons/06-05-student-and-consumer-debt.md) |
 | *Brunner* test | Minimal standard of living impossible while repaying, persisting for much of the repayment period, and good-faith efforts to repay — proved in a separate adversary proceeding | [6.5](lessons/06-05-student-and-consumer-debt.md) |
-| Major questions | The approach by which a program of great size and significance requires clear congressional authorization; the ground of *Biden v. Nebraska* | [6.5](lessons/06-05-student-and-consumer-debt.md) |
+| Major questions | The approach by which a program of great size and significance requires clear congressional authorization; a ground of *Biden v. Nebraska*, which first found no authorization in "waive or modify" on the ordinary reading | [6.5](lessons/06-05-student-and-consumer-debt.md) |
 
 ## Episodes and institutions
 
@@ -1336,7 +1336,8 @@ A refresher may assume; it may not hide. Every ceded topic points at the course 
 | Coercive against market institutions in development (the wider version of the lock-in dispute) | [institutions-and-development](../institutions-and-development/syllabus.md) |
 | The IMF and World Bank as international organizations with members, votes and mandates; the politics of conditionality | [international-relations](../international-relations/syllabus.md) |
 | The Monroe Doctrine, arbitration and intervention as problems of international order; sovereign immunity and the treaty-making an SDRM would have needed | [international-relations](../international-relations/syllabus.md) |
-| The bankruptcy and contracts clauses as constitutional doctrine; the Thirteenth Amendment and Congress's enforcement power; the limits of executive authority; today's criminal-justice debt | [constitutional-law](../constitutional-law/syllabus.md) |
+| The contracts clause and state insolvency laws as constitutional doctrine, with the bankruptcy clause as *Sturges* and *Ogden* read it; the limits of executive authority (*Biden v. Nebraska* as a major-questions case) | [constitutional-law](../constitutional-law/syllabus.md) [4.2](../constitutional-law/lessons/04-02-economic-liberty-lochner-the-contracts-clause-and-1937.md), [3.3](../constitutional-law/lessons/03-03-delegation-and-major-questions.md) |
+| The Thirteenth Amendment's enforcement power; the constitutional limits on jailing for unpaid court debt; the bankruptcy clause's other doctrine | **No course in the library owns them.** `constitutional-law` only names the Thirteenth Amendment (4.1, 5.1, 5.4) and skips criminal procedure |
 | Church teaching on international debt, and the papal appeals of 1994–2000 | [theology-of-debt 6.2](../theology-of-debt/lessons/06-02-international-debt-and-the-jubilee-call.md) (the call is theology-of-debt's, not catholic-social-teaching's) |
 | Hume, Smith, Hamilton, Madison and Jefferson as political theorists; Machiavelli the republican rather than the historian of Genoa; Aristotle on legislators from the middle; Locke on self-enslavement | [history-of-political-thought](../history-of-political-thought/syllabus.md) |
 | The composition and dating of the Pentateuchal codes | [old-testament](../old-testament/syllabus.md) 2.2, 2.6 |
