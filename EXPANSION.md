@@ -268,7 +268,7 @@ changes the brief lists) → roots (`ethics`, `fundamental-theology`,
 - [x] `social-theory` — Social Theory (1, 24) — syllabus ✓ (2026-09-15), built 2026-10-07 (24 lessons + reference card)
 - [ ] `comparative-politics` — Comparative Politics (1, 25) — syllabus ✓ (2026-09-15), lessons pending
 - [ ] `international-relations` — International Relations (1, 23) — syllabus ✓ (2026-09-15), lessons pending
-- [ ] `constitutional-law` — Constitutional Law (1, 26) — syllabus ✓ (2026-09-15), lessons pending
+- [x] `constitutional-law` — Constitutional Law (1, 34) — syllabus ✓ (2026-09-15; revised 2026-11-24/28: 26 → 34 lessons, boss problems audited, OT2025 decisions folded in), built 2026-11-28 (34 lessons + reference card)
 - [x] `history-of-debt` — A History of Debt (1, 29) — syllabus ✓ (2026-09-15) — **lessons ✓** (29 lessons + reference card, prepped 2026-09-17)
 - [x] `political-economy` — Political Economy & Social Choice (2, 25) — syllabus ✓ (2026-09-15), built 2026-10-08 (25 lessons + reference card)
 - [x] `philosophy-of-law` — Philosophy of Law (2, 23) — syllabus ✓ (2026-09-15; boss problems revised 2026-11-23), built 2026-11-24 (23 lessons + reference card)
