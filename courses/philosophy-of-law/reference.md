@@ -1985,7 +1985,7 @@ R1 ranks justice above a valid statute; R2 denies legal character.
 
 ### International law
 
-**The rules governing states in their relations with one another: treaties and custom that states cite.** [4.3](lessons/04-03-is-international-law-law.md) asks whether they are law at all, not whether states keep them ([`international-relations`](../international-relations/syllabus.md) 4.1's empirical question) or ought to ([4.1](lessons/04-01-is-there-an-obligation-to-obey-the-law.md)'s question, asked of states).
+**The rules governing states in their relations with one another: treaties and custom that states cite.** [4.3](lessons/04-03-is-international-law-law.md) asks whether they are law at all, not whether states keep them ([`international-relations`](../international-relations/syllabus.md) [4.1](../international-relations/lessons/04-01-what-international-law-is-and-whether-it-binds.md)'s empirical question) or ought to ([4.1](lessons/04-01-is-there-an-obligation-to-obey-the-law.md)'s question, asked of states).
 
 **The facts every theory accepts** (4.3, roughly the international law of Hart's 1961 book): treaties and custom that states cite; no legislature; a world court that hears only the cases states agree to bring; enforcement by the injured state. Sources (Article 38 of the ICJ Statute) and compliance are `international-relations` 4.1's.
 
@@ -2100,7 +2100,7 @@ R1 ranks justice above a valid statute; R2 denies legal character.
 
 - **Its job.** On this reading war is the unlimited case of sanction, beside the limited [reprisal](#reprisal); it lets Kelsen count war among the sanctions of a [primitive legal order](#primitive-legal-order).
 - **Kelsen's own concession** (4.3 P2): without an objective authority to decide which side is reacting to a delict, the principle is highly problematical.
-- **Not just-war ethics.** Kelsen's doctrine is an interpretation of positive international law; the moral criteria for when war may be fought are [`catholic-social-teaching` 5.3](../catholic-social-teaching/lessons/05-03-war-and-peace.md)'s (card: [just-war criteria](../catholic-social-teaching/reference.md#just-war-criteria)), and the law on the use of force is [`international-relations`](../international-relations/syllabus.md) 4.2's.
+- **Not just-war ethics.** Kelsen's doctrine is an interpretation of positive international law; the moral criteria for when war may be fought are [`catholic-social-teaching` 5.3](../catholic-social-teaching/lessons/05-03-war-and-peace.md)'s (card: [just-war criteria](../catholic-social-teaching/reference.md#just-war-criteria)), and the law on the use of force is [`international-relations`](../international-relations/syllabus.md) [4.2](../international-relations/lessons/04-02-the-law-of-force.md)'s.
 
 *Lessons:* [4.3](lessons/04-03-is-international-law-law.md)
 **Module 5: Punishment**
@@ -3427,7 +3427,7 @@ Every real judicial decision the lessons use, by module, in the order the course
 
 - **Held** (merits): the United States had violated obligations under customary international law (not to intervene, not to use force, not to violate sovereignty, not to interrupt peaceful maritime commerce) and a 1956 bilateral treaty, and must cease and make reparation.
 - **Afterwards.** The United States took no part in the case after January 1985; Nicaragua discontinued it in 1991, before reparation was fixed.
-- **Used for.** 4.3 Example 2, only as a real instance of an ICJ judgment not carried out. The case itself belongs to [`international-relations`](../international-relations/syllabus.md).
+- **Used for.** 4.3 Example 2, only as a real instance of an ICJ judgment not carried out. The case itself belongs to [`international-relations`](../international-relations/syllabus.md) [4.2](../international-relations/lessons/04-02-the-law-of-force.md).
 
 *Lessons:* [4.3](lessons/04-03-is-international-law-law.md)
 
@@ -4469,7 +4469,7 @@ Each is a wrong belief and its correction, one line, grouped by theme. Many sepa
 
 - **"Hart and Kelsen agree, since both call international law primitive."** Kelsen's primitive order is fully law, only decentralized; Hart compares international law with a pre-legal regime of primary rules. *([4.3](lessons/04-03-is-international-law-law.md))*
 - **"*Jus cogens* proves natural law."** Article 53 defines peremptory norms by states' acceptance and recognition, a social source on the positivist reading. *([4.3](lessons/04-03-is-international-law-law.md))*
-- **"Near-universal compliance shows international law is law."** One rule, near-universal compliance, three classifications: compliance decides nothing. Compliance theories are `international-relations`'s; whether to obey is 4.1's. *([4.3](lessons/04-03-is-international-law-law.md))*
+- **"Near-universal compliance shows international law is law."** One rule, near-universal compliance, three classifications: compliance decides nothing. Compliance theories are `international-relations` 4.1's; whether to obey is [4.1](lessons/04-01-is-there-an-obligation-to-obey-the-law.md)'s. *([4.3](lessons/04-03-is-international-law-law.md))*
 - **"Any unfriendly reply is a sanction for Kelsen."** A reprisal is an act normally unlawful, made lawful as a proportionate reaction to a delict, so a sanction; declaring an envoy *persona non grata*, lawful "at any time", is what Kelsen calls retorsion, and no sanction. *([4.3](lessons/04-03-is-international-law-law.md))*
 
 ### Trap: Punishment

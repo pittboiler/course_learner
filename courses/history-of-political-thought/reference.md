@@ -1659,7 +1659,8 @@ Premise 4's first reason is Aristotle's summation argument ([1.4](lessons/01-04-
 | Council history and the papal-imperial struggle as events | [church-history](../church-history/syllabus.md) |
 | Natural law as participation in eternal law, the view Hobbes renames | [ethics 4.4](../ethics/lessons/04-04-natural-law-aquinas.md) |
 | Promises that are not self-enforcing versus credible threats | [game-theory-refresher 2.2](../game-theory-refresher/lessons/02-02-subgame-perfection-commitment.md) |
-| Dirty hands; freedom as non-domination; the authority problem, consent and obligation analytically | [political-philosophy](../political-philosophy/syllabus.md) |
+| Freedom as non-domination; the authority problem, consent and obligation analytically | [political-philosophy](../political-philosophy/syllabus.md) |
+| Dirty hands (whether a ruler may do wrong for the public good), argued on its merits | no owner in the library yet |
 | Religion as the bond of a society (Durkheim) | [social-theory](../social-theory/syllabus.md) |
 | Consent, obligation and the grounds of authority as analytic questions; whether Locke's equality survives without God | [political-philosophy](../political-philosophy/syllabus.md) |
 | Private property as a solution to a commons problem, formalized | [political-economy](../political-economy/syllabus.md) |

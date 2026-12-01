@@ -1747,7 +1747,7 @@ Paul VI's *Missale Romanum* (3 April 1969) put the new Order of Mass in force on
 
 The Polish pope's role in the end of communist rule, 1978–1989.
 
-Karol Wojtyla elected 16 October 1978, the first non-Italian pope since 1522. Poland, 2–10 June 1979; at Mass in Warsaw on 2 June he prayed that the Spirit renew the face of the earth, "of this land" (religious language with political resonance, not a call to rise). Gdansk strikes August 1980 produced Solidarity (some ten million members within a year); martial law December 1981; semi-free elections 4 June 1989; the Berlin Wall fell that November. Gorbachev (1992) wrote the changes would not have been possible without this pope (paraphrased). Causal weight disputed: George Weigel (*The Final Revolution*, 1992) for the pope; Stephen Kotkin (*Uncivil Society*, 2009) for the regimes' implosion, with Poland's Solidarity the exception. Rival explanations of 1989: [`international-relations`](../international-relations/syllabus.md) 1.6.
+Karol Wojtyla elected 16 October 1978, the first non-Italian pope since 1522. Poland, 2–10 June 1979; at Mass in Warsaw on 2 June he prayed that the Spirit renew the face of the earth, "of this land" (religious language with political resonance, not a call to rise). Gdansk strikes August 1980 produced Solidarity (some ten million members within a year); martial law December 1981; semi-free elections 4 June 1989; the Berlin Wall fell that November. Gorbachev (1992) wrote the changes would not have been possible without this pope (paraphrased). Causal weight disputed: George Weigel (*The Final Revolution*, 1992) for the pope; Stephen Kotkin (*Uncivil Society*, 2009) for the regimes' implosion, with Poland's Solidarity the exception. Rival explanations of 1989: [`international-relations`](../international-relations/syllabus.md) [1.7](../international-relations/lessons/01-07-the-end-of-the-cold-war-and-the-unipolar-moment.md).
 
 *Introduced:* [9.3](lessons/09-03-after-the-council.md)
 
@@ -2545,7 +2545,7 @@ The course's scope table cedes these topics. Every row points at the course that
 | The Fuggers as lenders (Charles V's 1519 election) | [`history-of-debt` 2.4](../history-of-debt/lessons/02-04-lending-to-kings.md) |
 | What Trent defined: canon and tradition; justification; sacraments and marriage | [`fundamental-theology` 3.3](../fundamental-theology/lessons/03-03-the-canon-as-defined.md); [`creation-grace-last-things`](../creation-grace-last-things/syllabus.md); [`sacraments-and-liturgy`](../sacraments-and-liturgy/syllabus.md) |
 | The Tridentine and Pauline missals as liturgical history | [`sacraments-and-liturgy`](../sacraments-and-liturgy/syllabus.md) |
-| Westphalia and the state system | [`international-relations`](../international-relations/syllabus.md) 1.2 |
+| Westphalia and the state system | [`international-relations`](../international-relations/syllabus.md) [1.2](../international-relations/lessons/01-02-westphalia-myth-and-reality.md) |
 | Hobbes's sovereign as supreme pastor; Locke on toleration and its exclusions | [`history-of-political-thought` 3.4](../history-of-political-thought/lessons/03-04-hobbes-the-sovereign-and-the-church.md), [4.2](../history-of-political-thought/lessons/04-02-locke-limited-government-and-toleration.md) |
 | Confessional discipline and secularization as sociology | [`social-theory`](../social-theory/syllabus.md) |
 | *Dignitatis Humanae* on religious liberty as doctrine | [`catholic-social-teaching`](../catholic-social-teaching/syllabus.md) [5.2](../catholic-social-teaching/lessons/05-02-religious-liberty-dignitatis-humanae.md) |
@@ -2571,7 +2571,7 @@ The course's scope table cedes these topics. Every row points at the course that
 | Religious submission owed to an encyclical | [`fundamental-theology` 4.3](../fundamental-theology/lessons/04-03-religious-submission.md) |
 | *Humanae Vitae*'s teaching and level | [`moral-theology`](../moral-theology/syllabus.md) |
 | The missals of Pius V and Paul VI; *Sacrosanctum Concilium* | [`sacraments-and-liturgy`](../sacraments-and-liturgy/syllabus.md) |
-| Rival explanations of 1989 | [`international-relations`](../international-relations/syllabus.md) 1.6 |
+| Rival explanations of 1989 | [`international-relations`](../international-relations/syllabus.md) [1.7](../international-relations/lessons/01-07-the-end-of-the-cold-war-and-the-unipolar-moment.md) |
 
 ## Pitfalls
 

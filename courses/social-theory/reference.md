@@ -1645,7 +1645,7 @@ Prerequisites the lessons use without deriving, and questions the course flags b
 | What may morally be pledged | [philosophy-of-debt 3.3](../philosophy-of-debt/lessons/03-03-what-may-be-pledged.md) |
 | Graeber's "human economies", a cousin of embeddedness | [philosophy-of-debt 4.3](../philosophy-of-debt/lessons/04-03-graebers-thesis-examined.md) |
 | The gold standard's squeeze on debtors | [history-of-debt 5.3](../history-of-debt/lessons/05-03-bretton-woods-and-the-lending-boom.md) |
-| Ruggie's "embedded liberalism" | [international-relations](../international-relations/syllabus.md) 5.3 |
+| Ruggie's "embedded liberalism" | [international-relations](../international-relations/syllabus.md) [5.3](../international-relations/lessons/05-03-hegemonic-stability-and-the-liberal-economic-order.md) |
 | Interest-group explanations of protective law (the rival to the double movement) | [political-economy](../political-economy/syllabus.md) Module 4 |
 | Equality of conditions and individualism as political theory | [history-of-political-thought 6.2](../history-of-political-thought/lessons/06-02-tocqueville-equality-of-conditions.md) |
 | Associations as a check on the majority and administrative despotism | [history-of-political-thought 6.3](../history-of-political-thought/lessons/06-03-tocqueville-tyranny-of-the-majority-and-soft-despotism.md) |

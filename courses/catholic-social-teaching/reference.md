@@ -2731,7 +2731,7 @@ Not disputed on either reading: legitimate defence under strict conditions (**at
 - **Trap:** "CCC 2309 puts rulers beyond criticism", or "a bishop's verdict on this war binds". It assigns competence only (GS 43).
 - **Trap:** "PT 127 abolished defence". That drops its object, *ad violata iura sarcienda*.
 - **Never write:** "MH abolished just war", "MH defined pacifism", "MH revised the Catechism", "MH 192 is just an opinion". The 2016 Appeal ([just peace](#just-peace)) has no magisterial level either.
-- **Ceded:** double effect is [`moral-theology` 4.2](../moral-theology/lessons/04-02-double-effect-and-cooperation-as-catholic-method.md)'s and [`ethics` 3.2](../ethics/lessons/03-02-the-doctrine-of-double-effect.md)'s (strategic and terror bomber included); the law on force and humanitarian intervention are [`international-relations`](../international-relations/syllabus.md) 4.2 and 4.4; Valladolid argued this teaching for the Indies ([`church-history` 7.1](../church-history/lessons/07-01-conquest-and-conscience-in-the-americas.md)).
+- **Ceded:** double effect is [`moral-theology` 4.2](../moral-theology/lessons/04-02-double-effect-and-cooperation-as-catholic-method.md)'s and [`ethics` 3.2](../ethics/lessons/03-02-the-doctrine-of-double-effect.md)'s (strategic and terror bomber included); the law on force and humanitarian intervention are [`international-relations`](../international-relations/syllabus.md) [4.2](../international-relations/lessons/04-02-the-law-of-force.md) and [4.4](../international-relations/lessons/04-04-humanitarian-intervention-and-the-responsibility-to-protect.md); Valladolid argued this teaching for the Indies ([`church-history` 7.1](../church-history/lessons/07-01-conquest-and-conscience-in-the-americas.md)).
 
 **Reserved for Boss 5(d).** Applying 5.3's teaching to a strike on a military facility sited inside a city (what the doctrine decides, what GS 80 forbids absolutely, which judgments CCC 2309 assigns to rulers), and saying whether FT 258 and MH 192 change that answer and at what level each is taught, is the Boss's.
 
@@ -2808,15 +2808,15 @@ Not disputed on either reading: legitimate defence under strict conditions (**at
 
 ### Responsibility to protect
 
-**Every state's primary duty to protect its own population from grave violations, and the international community's duty to act when a state cannot or will not.** The *Compendium* 504 joins the right of defence to the duty to protect innocent victims; 506 (paraphrased) holds that the international community has a moral obligation to intervene for groups whose survival is threatened; that when other means prove ineffective it is legitimate and even obligatory to take concrete measures to disarm the aggressor (quoting John Paul II, World Day of Peace 2000, §11); that national sovereignty is no bar; and that measures must fully respect international law. The *Compendium* does not use the phrase itself: it is Benedict XVI's, to the UN General Assembly (18 April 2008): every state has the primary duty to protect its population, and if it cannot, the international community must intervene with the juridical means of the UN Charter. *Dignitas Infinita* 38 (2024) quotes Francis on the responsibility to protect.
+**Every state's primary duty to protect its own population from grave violations, and the international community's duty to act when a state cannot or will not.** The *Compendium* 504 joins the right of defence to the duty to protect innocent victims; 506 (paraphrased) holds that the international community has a moral obligation to intervene for groups whose survival is threatened; that when other means prove ineffective it is legitimate and even obligatory to take concrete measures to disarm the aggressor (quoting John Paul II, World Day of Peace 2000, §11); that national sovereignty is no bar; and that measures must fully respect international law. The *Compendium* does not use the phrase. The International Commission on Intervention and State Sovereignty coined it (December 2001) and the 2005 World Summit endorsed it; Benedict XVI took it up at the UN General Assembly (18 April 2008): every state has the primary duty to protect its population, and if it cannot, the international community must intervene with the juridical means of the UN Charter. *Dignitas Infinita* 38 (2024) quotes Francis on the responsibility to protect.
 
 - **Levels.** The duty to protect the innocent is principle. The acts that state the responsibility are papal messages and an address (**rung 3 at their lightest**) and DI 38 (a DDF declaration, ordinary approval); the *Compendium* is a locator with **no magisterial level**. Responsibility to protect as institutional doctrine, and every intervention decision, are **applications**.
 
 **Principle or application:** the duty is principle; whether this coalition acts, and how, is its governments' judgment. 5.3's Example 2 (invented: three neighbours weighing intervention against Tasca, the regional security council deadlocked) shows the conditions straining: authority without a mandate, prospects of success when a cornered regime may kill faster, proportion when the war may spread.
 
-- **Trap:** "the *Compendium* 506 coined the responsibility to protect". The phrase is Benedict XVI's (2008) and Francis's (in DI 38).
+- **Trap:** "the *Compendium* 506 coined the responsibility to protect". The phrase is the ICISS's (2001), endorsed at the 2005 World Summit; Benedict XVI (2008) and Francis (in DI 38) took it up.
 - **Trap:** "sovereignty forbids intervention" and its mirror "any atrocity licenses any intervention". Sovereignty is no bar (*Compendium* 506), but the just-war conditions and international law still govern ([just-war criteria](#just-war-criteria)).
-- **Ceded:** the law and history of humanitarian intervention are [`international-relations`](../international-relations/syllabus.md) 4.4's.
+- **Ceded:** the law and history of humanitarian intervention are [`international-relations`](../international-relations/syllabus.md) [4.4](../international-relations/lessons/04-04-humanitarian-intervention-and-the-responsibility-to-protect.md)'s.
 
 *Lessons:* [5.3](lessons/05-03-war-and-peace.md)
 
@@ -2831,7 +2831,7 @@ Not disputed on either reading: legitimate defence under strict conditions (**at
 - **Trap (caricature):** "realism means might makes right". That is Thucydides' Athenians or Thrasymachus, not Morgenthau, who kept some moral barriers and wrote to preserve peace by diplomacy.
 - **Trap (dating):** citing the six principles to 1948. They are the 1954 edition's.
 - **Trap:** making Morgenthau a structural realist (Waltz), or saying he held war inevitable and good.
-- **Ceded:** realism, the Melian Dialogue and Morgenthau as theory are [`international-relations`](../international-relations/syllabus.md) 2.1's; Machiavelli's counsel that rulers learn not to be good is [`history-of-political-thought` 3.1](../history-of-political-thought/lessons/03-01-machiavelli-the-prince.md)'s.
+- **Ceded:** realism, the Melian Dialogue and Morgenthau as theory are [`international-relations`](../international-relations/syllabus.md) [2.1](../international-relations/lessons/02-01-classical-realism.md)'s; Machiavelli's counsel that rulers learn not to be good is [`history-of-political-thought` 3.1](../history-of-political-thought/lessons/03-01-machiavelli-the-prince.md)'s.
 
 *Lessons:* [5.3](lessons/05-03-war-and-peace.md)
 
@@ -2859,7 +2859,7 @@ Not disputed on either reading: legitimate defence under strict conditions (**at
 
 - **Trap:** "the Church reversed itself" and "that's just this pope". Both skip the condition the 1982 judgment hung on.
 - **Not in any act:** "the arms race is in itself a grave injustice". The acts that judge the arms race are GS 81 and PT 112.
-- **Ceded:** deterrence as strategy (second strike, mutual assured destruction, counterforce against countervalue) is [`international-relations`](../international-relations/syllabus.md) 2.4's, formalized in [`conflict-and-bargaining`](../conflict-and-bargaining/syllabus.md) 2.3–2.4; the credible threat is [`grad-game-theory` 3.2](../grad-game-theory/lessons/03-02-backward-induction-subgame-perfection.md)'s. The parallel development case is the death penalty ([`moral-theology` 5.4](../moral-theology/lessons/05-04-the-death-penalty-and-ccc-2267.md)): a rung-3 text, a disputed reading.
+- **Ceded:** deterrence as strategy (second strike, mutual assured destruction, counterforce against countervalue) is [`international-relations`](../international-relations/syllabus.md) [2.5](../international-relations/lessons/02-05-nuclear-deterrence.md)'s, formalized in [`conflict-and-bargaining`](../conflict-and-bargaining/syllabus.md) 2.3–2.4; the credible threat is [`grad-game-theory` 3.2](../grad-game-theory/lessons/03-02-backward-induction-subgame-perfection.md)'s. The parallel development case is the death penalty ([`moral-theology` 5.4](../moral-theology/lessons/05-04-the-death-penalty-and-ccc-2267.md)): a rung-3 text, a disputed reading.
 
 *Lessons:* [5.4](lessons/05-04-deterrence-and-the-challenge-to-just-war.md)
 
@@ -3599,7 +3599,7 @@ Technical vocabulary in first-appearance order across all 28 lessons (problems i
 | autonomous weapons | weapons that make war easier to start, undermining force as a last resort; no lethal or irreversible decision may be left to a machine (AeN 99; MH 197-200) | [5.3](lessons/05-03-war-and-peace.md) |
 | self-defence "in the strictest sense" | MH 192's qualifier, kept when it calls just-war "theory" "now outdated" | [5.3](lessons/05-03-war-and-peace.md); taught [5.4](lessons/05-04-deterrence-and-the-challenge-to-just-war.md) |
 | *ad bellum*, *in bello* | conditions for resorting to force (CCC 2309) and limits on conduct in war (CCC 2312-2314; GS 79-80) | [5.3](lessons/05-03-war-and-peace.md) |
-| responsibility to protect | the duty of states and the international community to protect populations; Benedict XVI, UN, 18 April 2008 | [5.3](lessons/05-03-war-and-peace.md) |
+| responsibility to protect | the duty of states and the international community to protect populations; coined by the ICISS (2001), endorsed by the 2005 World Summit; Benedict XVI, UN, 18 April 2008 | [5.3](lessons/05-03-war-and-peace.md) |
 | "false realism"; "healthy realism" | MH 205, 218: the realism that accepts war as inevitable, and the realism that seeks peace | [5.3](lessons/05-03-war-and-peace.md); taught [5.4](lessons/05-04-deterrence-and-the-challenge-to-just-war.md) |
 | possession | Francis's 2017 and 2019 addresses: the very possession of nuclear weapons is to be condemned; not FT 262, not MH | [5.4](lessons/05-04-deterrence-and-the-challenge-to-just-war.md) |
 | progressive disarmament | the end to which 1982's deterrence had to be a step | [5.4](lessons/05-04-deterrence-and-the-challenge-to-just-war.md) |
@@ -4365,7 +4365,7 @@ Every ceded topic and where it is taught. The course uses these without deriving
 | Difference-in-differences, for wage-floor evidence | [`econometrics` 4.3](../econometrics/lessons/04-03-difference-in-differences.md) |
 | Credible threats and backward induction | [`grad-game-theory` 3.2](../grad-game-theory/lessons/03-02-backward-induction-subgame-perfection.md) |
 | Whether aid works | [`institutions-and-development` 5.4](../institutions-and-development/syllabus.md) |
-| Realism and the Melian Dialogue; deterrence theory; the law on force; humanitarian intervention; the UN and the economic institutions | [`international-relations` 2.1, 2.4, 4.2, 4.4, 5.1, 5.4, 5.5](../international-relations/syllabus.md) |
+| Realism and the Melian Dialogue; deterrence theory; the law on force; humanitarian intervention; the UN and the economic institutions | [`international-relations` 2.1, 2.5, 4.2, 4.4, 5.1, 5.4, 5.5](../international-relations/syllabus.md) |
 | Deterrence and terrorism as formal models | [`conflict-and-bargaining` 2.3-2.4, 4.3](../conflict-and-bargaining/syllabus.md) |
 | Climate physics: detection and attribution; extremes | [`climate-science` 3.5](../climate-science/lessons/03-05-detection-attribution.md), [`climate-science` 5.2](../climate-science/lessons/05-02-extremes-event-attribution.md) |
 

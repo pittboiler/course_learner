@@ -3873,7 +3873,7 @@ In outline: novel success is a reason to think a theory has latched onto somethi
 - **Weakest point, per 5.3:** P3. Structure must be thin enough to survive theory change and thick enough to say something. Read purely, the [Newman objection](#newman-objection) bears on it. Read with its physical interpretation, Psillos (1995) replies that structure and nature form a continuum, since mature science defines properties by the laws they obey, so the position either fails or collapses into ordinary realism.
 - **Trap: not instrumentalism.** The relations are said to hold of the unobservable world, where the [constructive empiricist](#constructive-empiricism) withholds belief.
 - **Trap: not letter for letter.** Defenders claim less: well-confirmed relations among phenomena are retained, sometimes only as a limiting case of the successor. Critics (Stanford 2003; Chakravartty 2004) answer that structure is often lost too.
-- **Trap: the name.** Unrelated to Kenneth Waltz's structural realism in [`international-relations`](../international-relations/syllabus.md) 2.2.
+- **Trap: the name.** Unrelated to Kenneth Waltz's structural realism in [`international-relations`](../international-relations/syllabus.md) [2.2](../international-relations/lessons/02-02-structural-realism-anarchy-balance-and-polarity.md).
 
 *Lessons:* [5.3](lessons/05-03-structural-realism.md)
 
@@ -5258,7 +5258,7 @@ The lessons use these without deriving them, or hand them to the course that own
 | Husserl on the lifeworld; Sellars's two images | [phenomenology-and-personalism 1.4](../phenomenology-and-personalism/lessons/01-04-the-lifeworld-and-the-crisis-of-the-sciences.md) |
 | Popper's *Open Society* on Plato | [history-of-political-thought 1.1](../history-of-political-thought/lessons/01-01-platos-republic-justice-in-city-and-soul.md) |
 | Establishment Clause tests | [constitutional-law](../constitutional-law/syllabus.md) [7.1](../constitutional-law/lessons/07-01-the-establishment-clause-from-everson-to-lemon.md), [7.2](../constitutional-law/lessons/07-02-history-and-tradition-marsh-to-kennedy.md) |
-| Waltz's structural realism in international relations, an unrelated doctrine | [international-relations](../international-relations/syllabus.md) |
+| Waltz's structural realism in international relations, an unrelated doctrine | [international-relations](../international-relations/syllabus.md) [2.2](../international-relations/lessons/02-02-structural-realism-anarchy-balance-and-polarity.md) |
 | Analyticity; reference and meaning change in general | [philosophy-of-language-and-logic 4.5](../philosophy-of-language-and-logic/lessons/04-05-analyticity-and-two-dogmas.md), [3.2](../philosophy-of-language-and-logic/lessons/03-02-rigid-designation-and-the-causal-picture.md) |
 
 ## Pitfalls
