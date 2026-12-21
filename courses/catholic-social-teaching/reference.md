@@ -3221,7 +3221,7 @@ FT's second chapter (56–86) reads the Good Samaritan ([`new-testament` 2.3](..
 - **Trap:** "CiV 58 forbids ever bypassing a corrupt government". It states a rule for involvement, not a ban on safeguards; CiV 22 admits diversion on both sides.
 - **Trap:** "corruption cancels the subsidiarity rule". It is a reason for caution and safeguards, not a licence for aid that leaves nothing behind; the recipient owes reform and transparency ([agents of their own development](#agents-of-their-own-development)).
 - **Trap:** levelling CiV 58 whole, either as binding policy or as mere counsel. The involvement rule is principle; the channel list application.
-- **Evidence:** whether aid works is [`institutions-and-development`](../institutions-and-development/syllabus.md) 5.4's empirical question.
+- **Evidence:** whether aid works is [`institutions-and-development`](../institutions-and-development/syllabus.md) [5.6](../institutions-and-development/lessons/05-06-the-aid-effectiveness-dispute.md)'s empirical question.
 
 *Lessons:* [6.2](lessons/06-02-integral-human-development-and-the-international-order.md)
 
@@ -4364,7 +4364,7 @@ Every ceded topic and where it is taught. The course uses these without deriving
 | Returns to scale | [`micro-refresher` 3.1](../micro-refresher/lessons/03-01-technology-production.md) |
 | Difference-in-differences, for wage-floor evidence | [`econometrics` 4.3](../econometrics/lessons/04-03-difference-in-differences.md) |
 | Credible threats and backward induction | [`grad-game-theory` 3.2](../grad-game-theory/lessons/03-02-backward-induction-subgame-perfection.md) |
-| Whether aid works | [`institutions-and-development` 5.4](../institutions-and-development/syllabus.md) |
+| Whether aid works | [`institutions-and-development`](../institutions-and-development/syllabus.md) [5.6](../institutions-and-development/lessons/05-06-the-aid-effectiveness-dispute.md) |
 | Realism and the Melian Dialogue; deterrence theory; the law on force; humanitarian intervention; the UN and the economic institutions | [`international-relations` 2.1, 2.5, 4.2, 4.4, 5.1, 5.4, 5.5](../international-relations/syllabus.md) |
 | Deterrence and terrorism as formal models | [`conflict-and-bargaining` 2.3-2.4, 4.3](../conflict-and-bargaining/syllabus.md) |
 | Climate physics: detection and attribution; extremes | [`climate-science` 3.5](../climate-science/lessons/03-05-detection-attribution.md), [`climate-science` 5.2](../climate-science/lessons/05-02-extremes-event-attribution.md) |

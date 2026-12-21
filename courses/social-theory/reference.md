@@ -1615,7 +1615,7 @@ Prerequisites the lessons use without deriving, and questions the course flags b
 | The *Brumaire* allotment farmers and Bonapartism; the "committee" sentence; Miliband vs Poulantzas on the state | [history-of-political-thought 6.6](../history-of-political-thought/lessons/06-06-marx-the-state-revolution-and-after.md) |
 | Hegel's system (the source of "in itself / for itself" language) | [modern-philosophy](../modern-philosophy/syllabus.md) |
 | Whether capitalism or serfdom is just; evaluative questions about class | [political-philosophy](../political-philosophy/syllabus.md) |
-| Institutional accounts of growth (North; Acemoglu and Robinson) | [institutions-and-development](../institutions-and-development/syllabus.md) |
+| Institutional accounts of growth (North; Acemoglu and Robinson) | [`institutions-and-development`](../institutions-and-development/syllabus.md) [1.1](../institutions-and-development/lessons/01-01-what-an-institution-is-and-the-deep-determinants-claim.md), [1.4](../institutions-and-development/lessons/01-04-colonial-origins-and-the-argument-about-it.md) |
 | Olson's collective-action model (group size, selective incentives) | [political-economy 3.2](../political-economy/lessons/03-02-olsons-logic-of-collective-action.md) |
 | Duverger's law (electoral rules and working-class parties) | [political-institutions 2.3](../political-institutions/lessons/02-03-duvergers-law-observed.md) |
 | Whether markets corrupt what they price | [philosophy-of-economics 5.1](../philosophy-of-economics/lessons/05-01-commodification.md) |
@@ -1656,7 +1656,7 @@ Prerequisites the lessons use without deriving, and questions the course flags b
 | Consistency axioms behind thin rationality | [decision-theory 1.3](../decision-theory/lessons/01-03-the-vnm-theorem-and-how-utility-is-built.md) |
 | The Church's role in Poland, 1979-80 | [church-history 9.3](../church-history/lessons/09-03-after-the-council.md) |
 | Subsidiarity | [catholic-social-teaching](../catholic-social-teaching/syllabus.md) |
-| Long-run institutional persistence | [institutions-and-development](../institutions-and-development/syllabus.md) |
+| Long-run institutional persistence | [`institutions-and-development`](../institutions-and-development/syllabus.md) [6.1](../institutions-and-development/lessons/06-01-colonial-legacies-what-a-boundary-estimate-identifies.md), [6.2](../institutions-and-development/lessons/06-02-the-slave-trade-trust-and-indirect-rule-separating-the-carriers.md) |
 | Reverse causation as simultaneity | [econometrics 3.5](../econometrics/lessons/03-05-measurement-error-and-simultaneity.md) |
 | Weimar's party system as polarized pluralism | [political-institutions 4.4](../political-institutions/lessons/04-04-party-systems.md) |
 | Democratic breakdown | [comparative-politics](../comparative-politics/syllabus.md) [4.6](../comparative-politics/lessons/04-06-democratic-breakdown.md) |

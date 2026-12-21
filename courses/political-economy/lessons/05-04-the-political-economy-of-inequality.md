@@ -203,7 +203,7 @@ It increases in $\delta$, equals $\tfrac12$ at $\delta = \tfrac34$, exceeds Kesh
 ## Connections
 
 - **Backward:** the Lemma is [5.3](05-03-the-meltzer-richard-model.md)'s first-order condition with the decisive income left free. Channel 1 is [1.2](01-02-turnout-and-the-paradox-of-voting.md)'s turnout made income-dependent; Channel 3 is [2.3](02-03-probabilistic-voting.md)'s weighted welfare with tax preferences plugged in; Roemer's second issue is [2.2](02-02-multidimensional-voting-and-chaos.md)'s warning about dimensions.
-- **Forward:** [`empirical-political-economy`](../../empirical-political-economy/syllabus.md) tries to separate these channels in data; [`institutions-and-development`](../../institutions-and-development/syllabus.md) asks what happens to redistribution when the rich can block democracy itself.
+- **Forward:** [`empirical-political-economy`](../../empirical-political-economy/syllabus.md) tries to separate these channels in data; [`institutions-and-development`](../../institutions-and-development/syllabus.md) 2.1–2.3 ask what happens to redistribution when the rich can block democracy itself.
 - **Sideways:** what the tax rate *should* be, with welfare weights instead of political ones, is [`public-economics` 5.1](../../public-economics/lessons/05-01-the-linear-income-tax.md); whether desert or luck should govern it is [`political-philosophy`](../../political-philosophy/lessons/02-03-rawls-the-two-principles-and-maximin.md)'s question, the normative twin of Alesina and Angeletos's positive one.
 
 ## Closing the course
