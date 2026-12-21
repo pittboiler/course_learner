@@ -698,6 +698,7 @@ function createInkPad(mount, storageKey) {
         <button type="button" data-act="undo">↶ Undo</button>
         <button type="button" data-act="clear">🗑 Clear</button>
         <button type="button" data-act="add">➕ Add page</button>
+        ${window.learnerCalc ? `<button type="button" data-act="calc" class="ink-calc" title="Open the calculator">🧮 Calc</button>` : ""}
       </span>
     </div>
     <div class="ink-hint">✍️ Apple Pencil writes; pick a colour or eraser. Your work auto-saves — add pages for long proofs.</div>
@@ -885,6 +886,8 @@ function createInkPad(mount, storageKey) {
       pages.forEach((p) => { p.strokes.length = 0; redraw(p); });
       order.length = 0;
       persist();
+    } else if (act === "calc") {
+      window.learnerCalc?.open(); // the same floating calculator as the corner button
     } else if (act === "add") {
       addPage().canvas.scrollIntoView({ block: "center", behavior: "smooth" });
     }

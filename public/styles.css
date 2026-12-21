@@ -382,12 +382,15 @@ body.ref-open { overflow: hidden; }
 .calc-fab {
   position: fixed; z-index: 45;
   right: max(18px, env(safe-area-inset-right)); bottom: max(18px, env(safe-area-inset-bottom));
-  width: 52px; height: 52px; border-radius: 50%; padding: 0;
-  display: grid; place-items: center;
-  border: 1px solid var(--line); background: var(--panel); color: var(--accent);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18); cursor: pointer; touch-action: manipulation;
+  height: 48px; padding: 0 18px 0 14px; border-radius: 24px;
+  display: inline-flex; align-items: center; gap: 7px;
+  font: inherit; font-size: 15px; font-weight: 600;
+  border: 1px solid var(--accent); background: var(--accent); color: var(--accent-ink);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.22); cursor: pointer; touch-action: manipulation;
 }
-.calc-fab svg { width: 26px; height: 26px; }
+.calc-fab svg { width: 22px; height: 22px; }
+/* the per-problem shortcut in the ink-pad toolbar */
+.ink-toolbar .ink-calc { color: var(--accent); border-color: var(--accent); font-weight: 600; }
 .calc-panel {
   position: fixed; z-index: 46; width: 340px;
   max-height: calc(100vh - 16px); overflow-y: auto; overscroll-behavior: contain;

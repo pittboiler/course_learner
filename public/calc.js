@@ -345,7 +345,7 @@
     fab.type = "button";
     fab.title = "Calculator";
     fab.setAttribute("aria-label", "Open calculator");
-    fab.innerHTML = ICON;
+    fab.innerHTML = `${ICON}<span class="calc-fab-label">Calc</span>`;
     fab.onclick = open;
 
     panel = document.createElement("div");
