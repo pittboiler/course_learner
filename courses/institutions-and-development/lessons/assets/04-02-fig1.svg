@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="430" fill="#ffffff"/>
+<rect x="78.0" y="30" width="267.8" height="330" fill="#d1495b" fill-opacity="0.10"/>
+<line x1="73" y1="332.5" x2="78" y2="332.5" stroke="#333"/>
+<text x="68" y="336.5" font-size="13" text-anchor="end" fill="#333">10</text>
+<line x1="73" y1="263.8" x2="78" y2="263.8" stroke="#333"/>
+<text x="68" y="267.8" font-size="13" text-anchor="end" fill="#333">15</text>
+<line x1="73" y1="195.0" x2="78" y2="195.0" stroke="#333"/>
+<text x="68" y="199.0" font-size="13" text-anchor="end" fill="#333">20</text>
+<line x1="73" y1="126.2" x2="78" y2="126.2" stroke="#333"/>
+<text x="68" y="130.2" font-size="13" text-anchor="end" fill="#333">25</text>
+<line x1="73" y1="57.5" x2="78" y2="57.5" stroke="#333"/>
+<text x="68" y="61.5" font-size="13" text-anchor="end" fill="#333">30</text>
+<line x1="78.0" y1="360" x2="78.0" y2="365" stroke="#333"/>
+<text x="78.0" y="381" font-size="13" text-anchor="middle" fill="#333">0</text>
+<line x1="198.5" y1="360" x2="198.5" y2="365" stroke="#333"/>
+<text x="198.5" y="381" font-size="13" text-anchor="middle" fill="#333">0.25</text>
+<line x1="319.0" y1="360" x2="319.0" y2="365" stroke="#333"/>
+<text x="319.0" y="381" font-size="13" text-anchor="middle" fill="#333">0.5</text>
+<line x1="439.5" y1="360" x2="439.5" y2="365" stroke="#333"/>
+<text x="439.5" y="381" font-size="13" text-anchor="middle" fill="#333">0.75</text>
+<line x1="560.0" y1="360" x2="560.0" y2="365" stroke="#333"/>
+<text x="560.0" y="381" font-size="13" text-anchor="middle" fill="#333">1</text>
+<line x1="78" y1="30" x2="78" y2="360" stroke="#333" stroke-width="1.5"/>
+<line x1="78" y1="360" x2="560" y2="360" stroke="#333" stroke-width="1.5"/>
+<line x1="78" y1="332.5" x2="560" y2="332.5" stroke="#333" stroke-width="1.2" stroke-dasharray="3 4"/>
+<line x1="78" y1="195.0" x2="560" y2="195.0" stroke="#2e8b57" stroke-width="2.2" stroke-dasharray="8 5"/>
+<line x1="78.0" y1="57.5" x2="560.0" y2="305.0" stroke="#1a6fb5" stroke-width="3"/>
+<line x1="345.8" y1="195.0" x2="345.8" y2="360" stroke="#d1495b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="352.8" y="352" font-size="13" fill="#d1495b">s* = 5/9</text>
+<circle cx="78.0" cy="57.5" r="5" fill="#1a6fb5"/>
+<circle cx="258.8" cy="150.3" r="5" fill="#1a6fb5"/>
+<circle cx="439.5" cy="243.1" r="5" fill="#1a6fb5"/>
+<circle cx="560.0" cy="305.0" r="5" fill="#1a6fb5"/>
+<text x="90.0" y="53.5" font-size="13" fill="#111">no network: 30</text>
+<text x="269.8" y="141.3" font-size="13" fill="#111">after the port opens: 23.25</text>
+<text x="449.5" y="234.1" font-size="13" fill="#111">before: 16.5</text>
+<text x="572.0" y="310.0" font-size="13" fill="#111">every employer in: 12</text>
+<text x="572" y="200.0" font-size="13" fill="#2e8b57">worth of the work, V = 20</text>
+<text x="572" y="346.5" font-size="13" fill="#333">outside wage 10</text>
+<text x="92.5" y="299.5" font-size="13" fill="#d1495b">hiring does not pay</text>
+<text x="319.0" y="405" font-size="14" text-anchor="middle" fill="#111">network&#8217;s share of the market, s</text>
+<text x="22" y="195.0" font-size="14" text-anchor="middle" fill="#111" transform="rotate(-90 22 195.0)">no-cheat wage w*(s)</text>
+</svg>

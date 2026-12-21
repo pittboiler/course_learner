@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 372" font-family="Helvetica, Arial, sans-serif" font-size="13">
+<rect x="0" y="0" width="820" height="372" fill="#fff"/>
+<text x="205.0" y="26.0" fill="#111" text-anchor="middle" font-size="15" font-weight="bold">The donor decides</text>
+<line x1="205" y1="78" x2="105" y2="172" stroke="#999" stroke-width="1.3"/>
+<line x1="105" y1="172" x2="55" y2="272" stroke="#d1495b" stroke-width="4.5"/>
+<line x1="105" y1="172" x2="155" y2="272" stroke="#999" stroke-width="1.3"/>
+<line x1="205" y1="78" x2="305" y2="172" stroke="#111" stroke-width="4.5"/>
+<line x1="305" y1="172" x2="255" y2="272" stroke="#d1495b" stroke-width="4.5"/>
+<line x1="305" y1="172" x2="355" y2="272" stroke="#999" stroke-width="1.3"/>
+<circle cx="205" cy="78" r="6" fill="#111"/>
+<circle cx="105" cy="172" r="6" fill="#d1495b"/>
+<circle cx="305" cy="172" r="6" fill="#d1495b"/>
+<text x="205.0" y="64.0" fill="#111" text-anchor="middle" font-size="13" font-weight="normal">ruler</text>
+<text x="140.0" y="120.0" fill="#111" text-anchor="end" font-size="13" font-weight="normal">reform</text>
+<text x="270.0" y="120.0" fill="#111" text-anchor="start" font-size="13" font-weight="normal">no reform</text>
+<text x="92.0" y="168.0" fill="#d1495b" text-anchor="end" font-size="13" font-weight="normal">donor</text>
+<text x="318.0" y="168.0" fill="#d1495b" text-anchor="start" font-size="13" font-weight="normal">donor</text>
+<text x="69.0" y="224.0" fill="#333" text-anchor="end" font-size="12" font-weight="normal">pay</text>
+<text x="141.0" y="224.0" fill="#333" text-anchor="start" font-size="12" font-weight="normal">withhold</text>
+<text x="55.0" y="298.0" fill="#111" text-anchor="middle" font-size="13" font-weight="normal">ruler 20</text>
+<text x="55.0" y="317.0" fill="#d1495b" text-anchor="middle" font-size="13" font-weight="normal">donor 60</text>
+<text x="155.0" y="298.0" fill="#111" text-anchor="middle" font-size="13" font-weight="normal">ruler &#8722;30</text>
+<text x="155.0" y="317.0" fill="#d1495b" text-anchor="middle" font-size="13" font-weight="normal">donor 0</text>
+<text x="269.0" y="224.0" fill="#333" text-anchor="end" font-size="12" font-weight="normal">pay</text>
+<text x="341.0" y="224.0" fill="#333" text-anchor="start" font-size="12" font-weight="normal">withhold</text>
+<rect x="209" y="278" width="92" height="48" fill="none" stroke="#111" stroke-width="1.8"/>
+<text x="255.0" y="298.0" fill="#111" text-anchor="middle" font-size="13" font-weight="normal">ruler 50</text>
+<text x="255.0" y="317.0" fill="#d1495b" text-anchor="middle" font-size="13" font-weight="normal">donor 20</text>
+<text x="355.0" y="298.0" fill="#111" text-anchor="middle" font-size="13" font-weight="normal">ruler 0</text>
+<text x="355.0" y="317.0" fill="#d1495b" text-anchor="middle" font-size="13" font-weight="normal">donor 0</text>
+<text x="615.0" y="26.0" fill="#111" text-anchor="middle" font-size="15" font-weight="bold">A tougher agency decides</text>
+<line x1="615" y1="78" x2="515" y2="172" stroke="#111" stroke-width="4.5"/>
+<line x1="515" y1="172" x2="465" y2="272" stroke="#1a6fb5" stroke-width="4.5"/>
+<line x1="515" y1="172" x2="565" y2="272" stroke="#999" stroke-width="1.3"/>
+<line x1="615" y1="78" x2="715" y2="172" stroke="#999" stroke-width="1.3"/>
+<line x1="715" y1="172" x2="665" y2="272" stroke="#999" stroke-width="1.3"/>
+<line x1="715" y1="172" x2="765" y2="272" stroke="#1a6fb5" stroke-width="4.5"/>
+<circle cx="615" cy="78" r="6" fill="#111"/>
+<circle cx="515" cy="172" r="6" fill="#1a6fb5"/>
+<circle cx="715" cy="172" r="6" fill="#1a6fb5"/>
+<text x="615.0" y="64.0" fill="#111" text-anchor="middle" font-size="13" font-weight="normal">ruler</text>
+<text x="550.0" y="120.0" fill="#111" text-anchor="end" font-size="13" font-weight="normal">reform</text>
+<text x="680.0" y="120.0" fill="#111" text-anchor="start" font-size="13" font-weight="normal">no reform</text>
+<text x="502.0" y="168.0" fill="#1a6fb5" text-anchor="end" font-size="13" font-weight="normal">agency</text>
+<text x="728.0" y="168.0" fill="#1a6fb5" text-anchor="start" font-size="13" font-weight="normal">agency</text>
+<text x="479.0" y="224.0" fill="#333" text-anchor="end" font-size="12" font-weight="normal">pay</text>
+<text x="551.0" y="224.0" fill="#333" text-anchor="start" font-size="12" font-weight="normal">withhold</text>
+<rect x="419" y="278" width="92" height="48" fill="none" stroke="#111" stroke-width="1.8"/>
+<text x="465.0" y="298.0" fill="#111" text-anchor="middle" font-size="13" font-weight="normal">ruler 20</text>
+<text x="465.0" y="317.0" fill="#1a6fb5" text-anchor="middle" font-size="13" font-weight="normal">agency 20</text>
+<text x="565.0" y="298.0" fill="#111" text-anchor="middle" font-size="13" font-weight="normal">ruler &#8722;30</text>
+<text x="565.0" y="317.0" fill="#1a6fb5" text-anchor="middle" font-size="13" font-weight="normal">agency 0</text>
+<text x="679.0" y="224.0" fill="#333" text-anchor="end" font-size="12" font-weight="normal">pay</text>
+<text x="751.0" y="224.0" fill="#333" text-anchor="start" font-size="12" font-weight="normal">withhold</text>
+<text x="665.0" y="298.0" fill="#111" text-anchor="middle" font-size="13" font-weight="normal">ruler 50</text>
+<text x="665.0" y="317.0" fill="#1a6fb5" text-anchor="middle" font-size="13" font-weight="normal">agency &#8722;10</text>
+<text x="765.0" y="298.0" fill="#111" text-anchor="middle" font-size="13" font-weight="normal">ruler 0</text>
+<text x="765.0" y="317.0" fill="#1a6fb5" text-anchor="middle" font-size="13" font-weight="normal">agency 0</text>
+<line x1="410" y1="14" x2="410" y2="338" stroke="#ccc" stroke-width="1"/>
+<text x="410.0" y="360.0" fill="#333" text-anchor="middle" font-size="12" font-weight="normal">Payoffs: aid 100, worth 0.5 a unit to the ruler; reform costs him 30. The agency gives the poor 0.75 of the donor&#8217;s weight.</text>
+</svg>

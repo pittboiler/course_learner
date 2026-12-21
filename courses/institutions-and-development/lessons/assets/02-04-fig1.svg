@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="800" height="500" fill="#ffffff"/>
+<defs><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2e8b57"/></marker><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d1495b"/></marker></defs>
+<line x1="78.0" y1="330.0" x2="770.0" y2="330.0" stroke="#333" stroke-width="1.5"/>
+<line x1="78.0" y1="330.0" x2="78.0" y2="30.0" stroke="#333" stroke-width="1.5"/>
+<line x1="78.0" y1="330.0" x2="78.0" y2="335.0" stroke="#333" stroke-width="1"/>
+<text x="78.0" y="350.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">&#8722;4</text>
+<line x1="154.9" y1="330.0" x2="154.9" y2="335.0" stroke="#333" stroke-width="1"/>
+<text x="154.9" y="350.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">&#8722;3</text>
+<line x1="231.8" y1="330.0" x2="231.8" y2="335.0" stroke="#333" stroke-width="1"/>
+<text x="231.8" y="350.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">&#8722;2</text>
+<line x1="308.7" y1="330.0" x2="308.7" y2="335.0" stroke="#333" stroke-width="1"/>
+<text x="308.7" y="350.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">&#8722;1</text>
+<line x1="385.6" y1="330.0" x2="385.6" y2="335.0" stroke="#333" stroke-width="1"/>
+<text x="385.6" y="350.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">0</text>
+<line x1="462.4" y1="330.0" x2="462.4" y2="335.0" stroke="#333" stroke-width="1"/>
+<text x="462.4" y="350.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">1</text>
+<line x1="539.3" y1="330.0" x2="539.3" y2="335.0" stroke="#333" stroke-width="1"/>
+<text x="539.3" y="350.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">2</text>
+<line x1="616.2" y1="330.0" x2="616.2" y2="335.0" stroke="#333" stroke-width="1"/>
+<text x="616.2" y="350.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">3</text>
+<line x1="693.1" y1="330.0" x2="693.1" y2="335.0" stroke="#333" stroke-width="1"/>
+<text x="693.1" y="350.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">4</text>
+<line x1="770.0" y1="330.0" x2="770.0" y2="335.0" stroke="#333" stroke-width="1"/>
+<text x="770.0" y="350.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">5</text>
+<line x1="73.0" y1="330.0" x2="78.0" y2="330.0" stroke="#333" stroke-width="1"/>
+<text x="69.0" y="334.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">0</text>
+<line x1="73.0" y1="255.0" x2="78.0" y2="255.0" stroke="#333" stroke-width="1"/>
+<text x="69.0" y="259.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">0.25</text>
+<line x1="73.0" y1="180.0" x2="78.0" y2="180.0" stroke="#333" stroke-width="1"/>
+<text x="69.0" y="184.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">0.5</text>
+<line x1="73.0" y1="105.0" x2="78.0" y2="105.0" stroke="#333" stroke-width="1"/>
+<text x="69.0" y="109.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">0.75</text>
+<line x1="73.0" y1="30.0" x2="78.0" y2="30.0" stroke="#333" stroke-width="1"/>
+<text x="69.0" y="34.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">1</text>
+<text x="424.0" y="372.0" font-size="14" fill="#111" text-anchor="middle" font-weight="normal">z, the elite&#8217;s net power (spending minus the citizens&#8217; de jure advantage)</text>
+<text x="24" y="180.0" font-size="14" fill="#111" text-anchor="middle" transform="rotate(-90 24 180.0)">chance the elite win</text>
+<polyline points="78.0,324.6 81.5,324.4 84.9,324.1 88.4,323.8 91.8,323.6 95.3,323.3 98.8,323.0 102.2,322.7 105.7,322.3 109.1,322.0 112.6,321.6 116.1,321.2 119.5,320.9 123.0,320.5 126.4,320.0 129.9,319.6 133.4,319.1 136.8,318.6 140.3,318.1 143.7,317.6 147.2,317.1 150.7,316.5 154.1,315.9 157.6,315.3 161.0,314.6 164.5,314.0 168.0,313.3 171.4,312.6 174.9,311.8 178.3,311.0 181.8,310.2 185.3,309.4 188.7,308.5 192.2,307.6 195.6,306.6 199.1,305.6 202.6,304.6 206.0,303.5 209.5,302.4 212.9,301.3 216.4,300.1 219.9,298.8 223.3,297.6 226.8,296.2 230.2,294.9 233.7,293.4 237.2,292.0 240.6,290.5 244.1,288.9 247.5,287.3 251.0,285.6 254.5,283.9 257.9,282.1 261.4,280.2 264.8,278.3 268.3,276.4 271.8,274.4 275.2,272.3 278.7,270.2 282.1,268.0 285.6,265.8 289.1,263.4 292.5,261.1 296.0,258.7 299.4,256.2 302.9,253.7 306.4,251.1 309.8,248.4 313.3,245.7 316.7,243.0 320.2,240.2 323.7,237.3 327.1,234.4 330.6,231.5 334.0,228.5 337.5,225.4 341.0,222.3 344.4,219.2 347.9,216.0 351.3,212.8 354.8,209.6 358.3,206.3 361.7,203.1 365.2,199.8 368.6,196.4 372.1,193.1 375.6,189.7 379.0,186.4 382.5,183.0 385.9,179.6 389.4,176.3 392.9,172.9 396.3,169.5 399.8,166.2 403.2,162.8 406.7,159.5 410.2,156.2 413.6,152.9 417.1,149.7 420.5,146.5 424.0,143.3 427.5,140.1 430.9,137.0 434.4,133.9 437.8,130.9 441.3,127.9 444.8,124.9 448.2,122.0 451.7,119.2 455.1,116.4 458.6,113.7 462.1,111.0 465.5,108.3 469.0,105.8 472.4,103.2 475.9,100.8 479.4,98.4 482.8,96.0 486.3,93.7 489.7,91.5 493.2,89.3 496.7,87.2 500.1,85.2 503.6,83.2 507.0,81.2 510.5,79.4 514.0,77.5 517.4,75.8 520.9,74.0 524.3,72.4 527.8,70.8 531.3,69.2 534.7,67.7 538.2,66.2 541.6,64.8 545.1,63.5 548.6,62.2 552.0,60.9 555.5,59.7 558.9,58.5 562.4,57.3 565.9,56.2 569.3,55.2 572.8,54.2 576.2,53.2 579.7,52.2 583.2,51.3 586.6,50.5 590.1,49.6 593.5,48.8 597.0,48.0 600.5,47.3 603.9,46.6 607.4,45.9 610.8,45.2 614.3,44.6 617.8,44.0 621.2,43.4 624.7,42.8 628.1,42.3 631.6,41.7 635.1,41.3 638.5,40.8 642.0,40.3 645.4,39.9 648.9,39.5 652.4,39.1 655.8,38.7 659.3,38.3 662.7,37.9 666.2,37.6 669.7,37.3 673.1,37.0 676.6,36.7 680.0,36.4 683.5,36.1 687.0,35.8 690.4,35.6 693.9,35.3 697.3,35.1 700.8,34.9 704.3,34.7 707.7,34.5 711.2,34.3 714.6,34.1 718.1,33.9 721.6,33.7 725.0,33.6 728.5,33.4 731.9,33.3 735.4,33.1 738.9,33.0 742.3,32.9 745.8,32.7 749.2,32.6 752.7,32.5 756.2,32.4 759.6,32.3 763.1,32.2 766.5,32.1 770.0,32.0" fill="none" stroke="#1a6fb5" stroke-width="3"/>
+<line x1="544.2" y1="63.8" x2="544.2" y2="330.0" stroke="#555" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="544.2" y1="384.0" x2="544.2" y2="478.0" stroke="#555" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="78.0" y1="63.8" x2="544.2" y2="63.8" stroke="#555" stroke-width="1.4" stroke-dasharray="5 4"/>
+<circle cx="544.2" cy="63.8" r="6" fill="#111"/>
+<text x="558.2" y="87.8" font-size="13" fill="#111" text-anchor="start" font-weight="normal">equilibrium, both regimes:</text>
+<text x="558.2" y="104.8" font-size="13" fill="#111" text-anchor="start" font-weight="bold">chance 0.887</text>
+<circle cx="385.6" cy="180.0" r="5" fill="#ffffff" stroke="#2e8b57" stroke-width="2.5"/>
+<text x="397.6" y="185.0" font-size="12.5" fill="#2e8b57" text-anchor="start" font-weight="normal">N, no spending</text>
+<circle cx="231.8" cy="294.2" r="5" fill="#ffffff" stroke="#d1495b" stroke-width="2.5"/>
+<text x="221.8" y="288.2" font-size="12.5" fill="#d1495b" text-anchor="end" font-weight="normal">D, no spending</text>
+<line x1="385.6" y1="405.0" x2="385.6" y2="419.0" stroke="#2e8b57" stroke-width="2"/>
+<line x1="385.6" y1="412.0" x2="543.2" y2="412.0" stroke="#2e8b57" stroke-width="3.5" marker-end="url(#ag)"/>
+<text x="556.2" y="410.0" font-size="13" fill="#2e8b57" text-anchor="start" font-weight="bold">Nondemocracy: total spending 2.06</text>
+<text x="556.2" y="427.0" font-size="12.5" fill="#2e8b57" text-anchor="start" font-weight="normal">0.516 per family</text>
+<line x1="231.8" y1="457.0" x2="231.8" y2="471.0" stroke="#d1495b" stroke-width="2"/>
+<line x1="231.8" y1="464.0" x2="543.2" y2="464.0" stroke="#d1495b" stroke-width="3.5" marker-end="url(#ar)"/>
+<text x="556.2" y="462.0" font-size="13" fill="#d1495b" text-anchor="start" font-weight="bold">Democracy: total spending 4.06</text>
+<text x="556.2" y="479.0" font-size="12.5" fill="#d1495b" text-anchor="start" font-weight="normal">1.016 per family</text>
+<line x1="231.8" y1="412.0" x2="379.6" y2="412.0" stroke="#555" stroke-width="1.3" stroke-dasharray="3 3"/>
+<line x1="231.8" y1="407.0" x2="231.8" y2="417.0" stroke="#555" stroke-width="1.3"/>
+<text x="308.7" y="403.0" font-size="12.5" fill="#555" text-anchor="middle" font-weight="normal">&#951; = 2: the vote</text>
+</svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" width="760" height="480" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="480" fill="#ffffff"/>
+<rect x="78" y="34" width="324.0" height="374" fill="#eef4fa"/>
+<line x1="78" y1="408.0" x2="726" y2="408.0" stroke="#dddddd"/>
+<text x="68.0" y="413.0" font-size="13" fill="#333" text-anchor="end" font-weight="normal">0</text>
+<line x1="78" y1="321.0" x2="726" y2="321.0" stroke="#dddddd"/>
+<text x="68.0" y="326.0" font-size="13" fill="#333" text-anchor="end" font-weight="normal">50</text>
+<line x1="78" y1="234.0" x2="726" y2="234.0" stroke="#dddddd"/>
+<text x="68.0" y="239.0" font-size="13" fill="#333" text-anchor="end" font-weight="normal">100</text>
+<line x1="78" y1="147.1" x2="726" y2="147.1" stroke="#dddddd"/>
+<text x="68.0" y="152.1" font-size="13" fill="#333" text-anchor="end" font-weight="normal">150</text>
+<line x1="78" y1="60.1" x2="726" y2="60.1" stroke="#dddddd"/>
+<text x="68.0" y="65.1" font-size="13" fill="#333" text-anchor="end" font-weight="normal">200</text>
+<line x1="402.0" y1="34" x2="402.0" y2="408" stroke="#1a6fb5" stroke-dasharray="3 4"/>
+<line x1="78" y1="373.2" x2="726" y2="373.2" stroke="#d1495b" stroke-width="2" stroke-dasharray="8 5"/>
+<polyline fill="none" stroke="#2e8b57" stroke-width="2.5" points="110.4,341.9 175.2,282.8 240.0,230.6 304.8,185.3 369.6,147.1 434.4,115.8 499.2,91.4 564.0,74.0 628.8,63.6 693.6,60.1"/>
+<circle cx="110.4" cy="341.9" r="5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="175.2" cy="282.8" r="5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="240.0" cy="230.6" r="5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="304.8" cy="185.3" r="5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="369.6" cy="147.1" r="5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="434.4" cy="115.8" r="5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="499.2" cy="91.4" r="5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="564.0" cy="74.0" r="5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="628.8" cy="63.6" r="5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="693.6" cy="60.1" r="5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<polyline fill="none" stroke="#1a6fb5" stroke-width="2.5" points="110.4,341.9 175.2,348.9 240.0,355.8 304.8,362.8 369.6,369.7 434.4,376.7 499.2,383.6 564.0,390.6 628.8,397.6 693.6,404.5"/>
+<circle cx="110.4" cy="341.9" r="5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="175.2" cy="348.9" r="5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="240.0" cy="355.8" r="5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="304.8" cy="362.8" r="5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="369.6" cy="369.7" r="5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="434.4" cy="376.7" r="5" fill="#ffffff" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="499.2" cy="383.6" r="5" fill="#ffffff" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="564.0" cy="390.6" r="5" fill="#ffffff" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="628.8" cy="397.6" r="5" fill="#ffffff" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="693.6" cy="404.5" r="5" fill="#ffffff" stroke="#1a6fb5" stroke-width="2"/>
+<line x1="110.4" y1="408" x2="110.4" y2="414" stroke="#111"/>
+<text x="110.4" y="431.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">1</text>
+<line x1="175.2" y1="408" x2="175.2" y2="414" stroke="#111"/>
+<text x="175.2" y="431.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">2</text>
+<line x1="240.0" y1="408" x2="240.0" y2="414" stroke="#111"/>
+<text x="240.0" y="431.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">3</text>
+<line x1="304.8" y1="408" x2="304.8" y2="414" stroke="#111"/>
+<text x="304.8" y="431.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">4</text>
+<line x1="369.6" y1="408" x2="369.6" y2="414" stroke="#111"/>
+<text x="369.6" y="431.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">5</text>
+<line x1="434.4" y1="408" x2="434.4" y2="414" stroke="#111"/>
+<text x="434.4" y="431.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">6</text>
+<line x1="499.2" y1="408" x2="499.2" y2="414" stroke="#111"/>
+<text x="499.2" y="431.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">7</text>
+<line x1="564.0" y1="408" x2="564.0" y2="414" stroke="#111"/>
+<text x="564.0" y="431.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">8</text>
+<line x1="628.8" y1="408" x2="628.8" y2="414" stroke="#111"/>
+<text x="628.8" y="431.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">9</text>
+<line x1="693.6" y1="408" x2="693.6" y2="414" stroke="#111"/>
+<text x="693.6" y="431.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">10</text>
+<line x1="78" y1="408" x2="726" y2="408" stroke="#111" stroke-width="1.5"/>
+<line x1="78" y1="34" x2="78" y2="408" stroke="#111" stroke-width="1.5"/>
+<text x="402.0" y="466.0" font-size="14" fill="#111" text-anchor="middle" font-weight="normal">Merchants at the fair, n (efficient number: 10)</text>
+<text x="20" y="221.0" font-size="14" fill="#111" text-anchor="middle" transform="rotate(-90 20 221.0)">Discounted tolls at stake</text>
+<text x="457.1" y="143.4" font-size="14" fill="#2e8b57" text-anchor="start" font-weight="bold">Guild: every merchant leaves</text>
+<text x="699.6" y="49.1" font-size="14" fill="#2e8b57" text-anchor="middle" font-weight="bold">200</text>
+<text x="457.1" y="361.2" font-size="14" fill="#d1495b" text-anchor="start" font-weight="bold">One seizure gains G = 20</text>
+<text x="110.4" y="327.9" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">38</text>
+<text x="699.6" y="394.5" font-size="14" fill="#1a6fb5" text-anchor="middle" font-weight="bold">2</text>
+<text x="90.0" y="56.0" font-size="14" fill="#1a6fb5" text-anchor="start" font-weight="bold">Bilateral reputation is</text>
+<text x="90.0" y="74.0" font-size="14" fill="#1a6fb5" text-anchor="start" font-weight="bold">enough up to n = 5</text>
+<text x="188.2" y="392.8" font-size="13" fill="#1a6fb5" text-anchor="start" font-weight="bold">Bilateral: one merchant leaves</text>
+</svg>
