@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="720" height="470" fill="#ffffff"/>
+<line x1="80" y1="400" x2="520" y2="400" stroke="#111" stroke-width="1.5"/>
+<line x1="80" y1="400" x2="80" y2="40" stroke="#111" stroke-width="1.5"/>
+<line x1="80.0" y1="400" x2="80.0" y2="405" stroke="#111"/>
+<text x="80.0" y="420" font-size="12" text-anchor="middle" fill="#333">0</text>
+<line x1="75" y1="400.0" x2="80" y2="400.0" stroke="#111"/>
+<text x="71" y="404.0" font-size="12" text-anchor="end" fill="#333">0</text>
+<line x1="168.0" y1="400" x2="168.0" y2="405" stroke="#111"/>
+<text x="168.0" y="420" font-size="12" text-anchor="middle" fill="#333">2</text>
+<line x1="75" y1="328.0" x2="80" y2="328.0" stroke="#111"/>
+<text x="71" y="332.0" font-size="12" text-anchor="end" fill="#333">2</text>
+<line x1="256.0" y1="400" x2="256.0" y2="405" stroke="#111"/>
+<text x="256.0" y="420" font-size="12" text-anchor="middle" fill="#333">4</text>
+<line x1="75" y1="256.0" x2="80" y2="256.0" stroke="#111"/>
+<text x="71" y="260.0" font-size="12" text-anchor="end" fill="#333">4</text>
+<line x1="344.0" y1="400" x2="344.0" y2="405" stroke="#111"/>
+<text x="344.0" y="420" font-size="12" text-anchor="middle" fill="#333">6</text>
+<line x1="75" y1="184.0" x2="80" y2="184.0" stroke="#111"/>
+<text x="71" y="188.0" font-size="12" text-anchor="end" fill="#333">6</text>
+<line x1="432.0" y1="400" x2="432.0" y2="405" stroke="#111"/>
+<text x="432.0" y="420" font-size="12" text-anchor="middle" fill="#333">8</text>
+<line x1="75" y1="112.0" x2="80" y2="112.0" stroke="#111"/>
+<text x="71" y="116.0" font-size="12" text-anchor="end" fill="#333">8</text>
+<line x1="520.0" y1="400" x2="520.0" y2="405" stroke="#111"/>
+<text x="520.0" y="420" font-size="12" text-anchor="middle" fill="#333">10</text>
+<line x1="75" y1="40.0" x2="80" y2="40.0" stroke="#111"/>
+<text x="71" y="44.0" font-size="12" text-anchor="end" fill="#333">10</text>
+<text x="300" y="442" font-size="14" text-anchor="middle" fill="#111">X, the supposed cause (invented units)</text>
+<text x="24" y="220" font-size="14" text-anchor="middle" fill="#111" transform="rotate(-90 24 220)">Y, the outcome (invented units)</text>
+<line x1="80" y1="220.0" x2="520" y2="220.0" stroke="#333" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="80.0" y1="339.9" x2="520.0" y2="113.9" stroke="#111" stroke-width="2.2"/>
+<line x1="213.9" y1="192.1" x2="520.0" y2="140.3" stroke="#d1495b" stroke-width="2.6"/>
+<circle cx="80.0" cy="390.4" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="99.1" cy="310.1" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="118.3" cy="324.4" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="137.4" cy="325.3" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="156.5" cy="254.9" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="175.7" cy="286.0" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="194.8" cy="292.9" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="213.9" cy="195.3" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="233.0" cy="286.8" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="252.2" cy="312.1" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="271.3" cy="309.1" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="290.4" cy="264.6" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<circle cx="309.6" cy="205.6" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="328.7" cy="189.4" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="347.8" cy="169.2" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="367.0" cy="130.6" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="386.1" cy="128.3" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="405.2" cy="166.1" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="424.3" cy="128.4" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="443.5" cy="149.6" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="462.6" cy="194.3" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="481.7" cy="126.1" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="500.9" cy="151.2" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="520.0" cy="155.0" r="5.5" fill="#1a6fb5" stroke="#1a6fb5"/>
+<circle cx="548" cy="60" r="5.5" fill="#1a6fb5"/>
+<text x="562" y="64" font-size="12" fill="#111">studied: Y above the</text>
+<text x="562" y="80" font-size="12" fill="#111">cutoff (13 cases)</text>
+<circle cx="548" cy="104" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="1.8"/>
+<text x="562" y="108" font-size="12" fill="#111">left out (11 cases)</text>
+<line x1="540" y1="138" x2="556" y2="138" stroke="#333" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="562" y="142" font-size="12" fill="#111">cutoff on Y = 5</text>
+<line x1="540" y1="172" x2="556" y2="172" stroke="#111" stroke-width="2.2"/>
+<text x="562" y="176" font-size="12" fill="#111">fit, all 24 cases:</text>
+<text x="562" y="192" font-size="12" fill="#111">slope 0.63</text>
+<line x1="540" y1="222" x2="556" y2="222" stroke="#d1495b" stroke-width="2.6"/>
+<text x="562" y="226" font-size="12" fill="#111">fit, studied cases only:</text>
+<text x="562" y="242" font-size="12" fill="#111">slope 0.21</text>
+</svg>
