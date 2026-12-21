@@ -1645,7 +1645,7 @@ Premise 4's first reason is Aristotle's summation argument ([1.4](lessons/01-04-
 | The Condorcet jury theorem | [social-choice](../social-choice/syllabus.md) |
 | The public-goods and free-rider problem | [grad-micro 6.4](../grad-micro/lessons/06-04-public-goods.md) |
 | Rules versus discretion in law | [philosophy-of-law 3.1](../philosophy-of-law/lessons/03-01-hard-cases-discretion-or-principles.md) |
-| Regime typologies against modern measures | [comparative-politics](../comparative-politics/syllabus.md) |
+| Regime typologies against modern measures | [comparative-politics](../comparative-politics/syllabus.md) [3.1](../comparative-politics/lessons/03-01-what-counts-as-a-democracy.md) |
 | The Stoic inheritance: *logos*, nature, right reason | [ancient-medieval-philosophy 4.2](../ancient-medieval-philosophy/lessons/04-02-the-stoics-logos-fate-and-virtue.md) |
 | Augustine on evil and the will | [ancient-medieval-philosophy 5.2](../ancient-medieval-philosophy/lessons/05-02-augustine-evil-and-the-will.md) |
 | Augustine's theology of grace, his controversies, and his ecclesiology of the mixed Church | [patristics](../patristics/syllabus.md) |

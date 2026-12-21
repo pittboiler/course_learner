@@ -191,11 +191,11 @@ $= 0.3136 + 0.0484 + 0.0144 + 0.0100 = 0.3864$, so $N_s = 1/0.3864 = 2.59$.
 **Must hit, strict (b):**
 
 - The effective number describes how one election's shares are spread. The dominant-party (predominant) type is defined across elections: one party winning majorities repeatedly while elections remain free. A scattered opposition can coexist with one party's repeated majorities, so a high $N$ cannot rule dominance out; five straight single-party majorities meet even the strict test.
-- Dominance is not hegemony. A dominant party wins free elections it could lose (the LDP lost office in 1993); a one-party state does not let it lose. The separating evidence is whether elections are free and whether the opposition could win and take office, not the share count.
+- Dominance is not hegemony. A dominant party wins free elections it could lose (the LDP lost office in 1993); a hegemonic party lets rivals run but does not let them win. The separating evidence is whether elections are free and whether the opposition could win and take office, not the share count.
 
 **Wrong turns:** quoting only $N_v$ and missing that the seat figure is below three; treating the effective number as a classification, when Sartori counts parties by function and defines the predominant type by repeated majorities, which no single-election index captures; accepting "one-party state" because Granary keeps winning, when repeated victory is evidence of dominance, not of unfree elections.
 
-**Model answer (b):** The effective number measures how one election's shares are spread; a dominant-party system is defined across elections, by one party winning majorities again and again under free competition. Five straight majorities meet even the strict test, however fragmented the opposition, so the index cannot rule dominance out. A one-party state is hegemonic: the party cannot lose. What separates the two is whether elections are free and the opposition could win office.
+**Model answer (b):** The effective number measures how one election's shares are spread; a dominant-party system is defined across elections, by one party winning majorities again and again under free competition. Five straight majorities meet even the strict test, however fragmented the opposition, so the index cannot rule dominance out. A hegemonic party lets rivals run but cannot lose; a single-party state bans them ([`comparative-politics` 3.4](../../comparative-politics/lessons/03-04-hybrid-regimes.md)). What separates hegemony from dominance is whether elections are free and the opposition could win office.
 
 </details>
 

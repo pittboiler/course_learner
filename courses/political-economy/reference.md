@@ -2379,7 +2379,7 @@ for 5.3). The static commons game is [`game-theory-refresher` 1.4](../game-theor
 | Evidence and identification: turnout and closeness, strategic voting, polarization, media, rules and spending, protection, revolving doors, budget cycles, Gamson vs formateur, inequality and redistribution (1.2-1.4, 2.1, 2.5, 2.6, 4.3, 4.4, 4.6, 5.2-5.4) | `empirical-political-economy` ([syllabus](../empirical-political-economy/syllabus.md)) |
 | Agency and commitment under autocracy; democratization (4.1, 4.4, 5.4) | `institutions-and-development` ([syllabus](../institutions-and-development/syllabus.md)) |
 | Contests for arming, alliances, trade agreements, two-level games (3.2, 3.5, 4.3, 4.5) | `conflict-and-bargaining` ([syllabus](../conflict-and-bargaining/syllabus.md)) |
-| Collective action of revolt and cascades (3.1) | `comparative-politics` ([syllabus](../comparative-politics/syllabus.md)) |
+| Collective action of revolt and cascades (3.1) | [`comparative-politics` 6.2](../comparative-politics/lessons/06-02-why-revolutions-surprise-grievance-expectation-and-cascades.md) |
 | Hegemonic stability (3.2) | [`international-relations`](../international-relations/syllabus.md) [5.3](../international-relations/lessons/05-03-hegemonic-stability-and-the-liberal-economic-order.md) |
 | Article V's supermajorities as the route around a constitutional ruling (3.4) | [`constitutional-law` 1.3](../constitutional-law/lessons/01-03-the-last-word-and-its-limits.md) |
 

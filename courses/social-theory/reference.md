@@ -877,7 +877,7 @@ Many economists are doubtful of a work-ethic channel after this work; Weber's de
 
 Power is any chance of imposing your will; domination is a standing relationship of command and obedience.
 
-*E&S* Kap. I §16 (my translation): *Macht* is any chance of carrying through one's will against resistance, whatever it rests on (a mugger has it); *Herrschaft* is "the chance of finding obedience for a command of specific content among specifiable persons". Every genuine domination involves some minimum will to obey. Weber's definition of the state (Kap. I §17, monopoly of legitimate physical coercion) belongs to comparative-politics.
+*E&S* Kap. I §16 (my translation): *Macht* is any chance of carrying through one's will against resistance, whatever it rests on (a mugger has it); *Herrschaft* is "the chance of finding obedience for a command of specific content among specifiable persons". Every genuine domination involves some minimum will to obey. Weber's definition of the state (Kap. I §17, monopoly of legitimate physical coercion) belongs to comparative-politics 2.1.
 
 *Lessons:* [4.3](lessons/04-03-domination-and-the-three-types-of-authority.md)
 
@@ -1634,7 +1634,7 @@ Prerequisites the lessons use without deriving, and questions the course flags b
 | Instrumental variables and the exclusion restriction | [econometrics 3.6](../econometrics/lessons/03-06-instrumental-variables.md) |
 | Pre-Reformation Italian and Flemish credit (Tawney's premise 1) | [history-of-debt 2.1](../history-of-debt/lessons/02-01-commerce-around-the-prohibition.md) |
 | Whether anyone ought to obey (legitimacy as a normative question) | [political-philosophy 1.1](../political-philosophy/lessons/01-01-the-problem-of-political-authority.md) |
-| Weber's definition of the state (monopoly of legitimate physical coercion) | [comparative-politics](../comparative-politics/syllabus.md) 2.1 |
+| Weber's definition of the state (monopoly of legitimate physical coercion) | [comparative-politics](../comparative-politics/syllabus.md) [2.1](../comparative-politics/lessons/02-01-what-a-state-is-and-state-capacity.md) |
 | Merit versus patronage; the evidence on Weberian bureaucracy | [political-institutions 6.1](../political-institutions/lessons/06-01-bureaucracy-merit-and-patronage.md) |
 | The official's discretion as a principal-agent problem | [grad-micro 5.4](../grad-micro/lessons/05-04-moral-hazard-principal-agent.md) |
 | Tocqueville on administrative centralization | [history-of-political-thought 6.3](../history-of-political-thought/lessons/06-03-tocqueville-tyranny-of-the-majority-and-soft-despotism.md) |
@@ -1659,7 +1659,7 @@ Prerequisites the lessons use without deriving, and questions the course flags b
 | Long-run institutional persistence | [institutions-and-development](../institutions-and-development/syllabus.md) |
 | Reverse causation as simultaneity | [econometrics 3.5](../econometrics/lessons/03-05-measurement-error-and-simultaneity.md) |
 | Weimar's party system as polarized pluralism | [political-institutions 4.4](../political-institutions/lessons/04-04-party-systems.md) |
-| Democratic breakdown | [comparative-politics](../comparative-politics/syllabus.md) |
+| Democratic breakdown | [comparative-politics](../comparative-politics/syllabus.md) [4.6](../comparative-politics/lessons/04-06-democratic-breakdown.md) |
 | Whether dense associational life is good | [political-philosophy](../political-philosophy/syllabus.md) |
 | Confessionalization (Reinhard, Schilling) | [church-history 6.2](../church-history/lessons/06-02-reformations-beyond-wittenberg.md) |
 | The French Revolution's assault on the Church; the Concordat | [church-history 8.1](../church-history/lessons/08-01-enlightenment-revolution-and-napoleon.md) |

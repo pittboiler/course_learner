@@ -2489,7 +2489,7 @@ GS 67 adds each person's role and productivity; MM 71 leaves pay neither to the 
 - **No Catholic party is owed.** A plurality of parties in which Catholics may serve is legitimate because many political choices are contingent (CDF Doctrinal Note, 2002, §3; GS 43), but no appeal to pluralism covers a policy that undermines fundamental ethical requirements (Note §5). The Note is a CDF act approved in ordinary form: **rung 3, light grade**.
 - **Trap (inflation):** "Catholics must vote for a Catholic party wherever one stands". Plurality is legitimate; no party carries the Church's authority (GS 43).
 - **Trap (demotion):** "the Church is no party, so Catholics should stay out of politics". GS 75 makes the vote a duty; ordering society justly is directly the laity's task ([the lay mission in temporal affairs](#the-lay-mission-in-temporal-affairs)).
-- **Ceded:** the laity's secular character is [`ecclesiology-and-mariology` 3.3](../ecclesiology-and-mariology/lessons/03-03-the-laity-charisms-and-the-sensus-fidei.md)'s; religious parties as political actors are [`comparative-politics`](../comparative-politics/syllabus.md) 6.4's.
+- **Ceded:** the laity's secular character is [`ecclesiology-and-mariology` 3.3](../ecclesiology-and-mariology/lessons/03-03-the-laity-charisms-and-the-sensus-fidei.md)'s; religious parties as political actors are [`comparative-politics`](../comparative-politics/syllabus.md) [6.4](../comparative-politics/lessons/06-04-religion-in-politics.md)'s.
 
 *Lessons:* [5.1](lessons/05-01-the-political-community-and-the-limits-of-the-state.md)
 
@@ -4344,7 +4344,7 @@ Every ceded topic and where it is taught. The course uses these without deriving
 | Polanyi: labour as a fictitious commodity | [`social-theory` 5.3](../social-theory/lessons/05-03-polanyis-great-transformation.md) |
 | Secularization | [`social-theory` 7.1](../social-theory/lessons/07-01-classical-secularization-theory.md), [`social-theory` 7.3](../social-theory/lessons/07-03-taylors-a-secular-age.md) |
 | Federal, unitary and devolved systems; peak-association corporatism | [`political-institutions` 5.1](../political-institutions/lessons/05-01-federal-unitary-devolved.md), [`political-institutions` 6.4](../political-institutions/lessons/06-04-majoritarian-and-consensus-democracy.md) |
-| Religious parties as political actors | [`comparative-politics` 6.4](../comparative-politics/syllabus.md) |
+| Religious parties as political actors | [`comparative-politics` 6.4](../comparative-politics/lessons/06-04-religion-in-politics.md) |
 | The Free Exercise and Establishment Clauses | [`constitutional-law` Module 7](../constitutional-law/syllabus.md) |
 | Whether a language model understands; whether an AI system has any experience | [`philosophy-of-mind` 6.2-6.3](../philosophy-of-mind/syllabus.md); [6.4](../philosophy-of-mind/lessons/06-04-could-a-machine-be-conscious.md) |
 | **Economics and science** | |
