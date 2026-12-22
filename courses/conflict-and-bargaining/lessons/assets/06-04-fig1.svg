@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="430" fill="#ffffff"/>
+<rect x="74.0" y="26" width="120.4" height="342" fill="#f1f1f1"/>
+<line x1="74" y1="368.0" x2="664" y2="368.0" stroke="#333" stroke-width="1"/>
+<text x="64" y="372.0" font-size="13" fill="#333" text-anchor="end">0</text>
+<line x1="74" y1="314.6" x2="664" y2="314.6" stroke="#dddddd" stroke-width="1"/>
+<text x="64" y="318.6" font-size="13" fill="#333" text-anchor="end">1</text>
+<line x1="74" y1="261.1" x2="664" y2="261.1" stroke="#dddddd" stroke-width="1"/>
+<text x="64" y="265.1" font-size="13" fill="#333" text-anchor="end">2</text>
+<line x1="74" y1="207.7" x2="664" y2="207.7" stroke="#dddddd" stroke-width="1"/>
+<text x="64" y="211.7" font-size="13" fill="#333" text-anchor="end">3</text>
+<line x1="74" y1="154.2" x2="664" y2="154.2" stroke="#dddddd" stroke-width="1"/>
+<text x="64" y="158.2" font-size="13" fill="#333" text-anchor="end">4</text>
+<line x1="74" y1="100.8" x2="664" y2="100.8" stroke="#dddddd" stroke-width="1"/>
+<text x="64" y="104.8" font-size="13" fill="#333" text-anchor="end">5</text>
+<line x1="74" y1="47.4" x2="664" y2="47.4" stroke="#dddddd" stroke-width="1"/>
+<text x="64" y="51.4" font-size="13" fill="#333" text-anchor="end">6</text>
+<line x1="104.1" y1="368.0" x2="104.1" y2="373.0" stroke="#333" stroke-width="1"/>
+<text x="104.1" y="388.0" font-size="13" fill="#333" text-anchor="middle">1</text>
+<line x1="164.3" y1="368.0" x2="164.3" y2="373.0" stroke="#333" stroke-width="1"/>
+<text x="164.3" y="388.0" font-size="13" fill="#333" text-anchor="middle">2</text>
+<line x1="224.5" y1="368.0" x2="224.5" y2="373.0" stroke="#333" stroke-width="1"/>
+<text x="224.5" y="388.0" font-size="13" fill="#333" text-anchor="middle">3</text>
+<line x1="284.7" y1="368.0" x2="284.7" y2="373.0" stroke="#333" stroke-width="1"/>
+<text x="284.7" y="388.0" font-size="13" fill="#333" text-anchor="middle">4</text>
+<line x1="344.9" y1="368.0" x2="344.9" y2="373.0" stroke="#333" stroke-width="1"/>
+<text x="344.9" y="388.0" font-size="13" fill="#333" text-anchor="middle">5</text>
+<line x1="405.1" y1="368.0" x2="405.1" y2="373.0" stroke="#333" stroke-width="1"/>
+<text x="405.1" y="388.0" font-size="13" fill="#333" text-anchor="middle">6</text>
+<line x1="465.3" y1="368.0" x2="465.3" y2="373.0" stroke="#333" stroke-width="1"/>
+<text x="465.3" y="388.0" font-size="13" fill="#333" text-anchor="middle">7</text>
+<line x1="525.5" y1="368.0" x2="525.5" y2="373.0" stroke="#333" stroke-width="1"/>
+<text x="525.5" y="388.0" font-size="13" fill="#333" text-anchor="middle">8</text>
+<line x1="585.7" y1="368.0" x2="585.7" y2="373.0" stroke="#333" stroke-width="1"/>
+<text x="585.7" y="388.0" font-size="13" fill="#333" text-anchor="middle">9</text>
+<line x1="645.9" y1="368.0" x2="645.9" y2="373.0" stroke="#333" stroke-width="1"/>
+<text x="645.9" y="388.0" font-size="13" fill="#333" text-anchor="middle">10</text>
+<text x="369.0" y="416" font-size="14" fill="#111" text-anchor="middle">Cap on retaliation, T (periods)</text>
+<text x="22" y="197.0" font-size="14" fill="#111" text-anchor="middle" transform="rotate(-90 22 197.0)">Discounted periods of retaliation</text>
+<line x1="74.0" y1="341.3" x2="417.2" y2="36.7" stroke="#333" stroke-width="1.5" stroke-dasharray="3 5"/>
+<text x="363.0" y="68.8" font-size="13" fill="#333" text-anchor="end">no discounting: the sum is T</text>
+<line x1="74" y1="234.4" x2="664" y2="234.4" stroke="#111" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="670" y="250.4" font-size="13" font-weight="bold" fill="#111">needed:</text>
+<text x="670" y="266.4" font-size="13" font-weight="bold" fill="#111">5/2 = 2.5</text>
+<text x="134.2" y="46" font-size="13" fill="#111" text-anchor="middle">no patience</text>
+<text x="134.2" y="62" font-size="13" fill="#111" text-anchor="middle">is enough</text>
+<path d="M104.1,319.9 L164.3,276.6 L224.5,237.7 L284.7,202.6 L344.9,171.1 L405.1,142.7 L465.3,117.1 L525.5,94.1 L585.7,73.4 L645.9,54.8" fill="none" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="104.1" cy="319.9" r="4" fill="#1a6fb5"/>
+<circle cx="164.3" cy="276.6" r="4" fill="#1a6fb5"/>
+<circle cx="224.5" cy="237.7" r="4" fill="#1a6fb5"/>
+<circle cx="284.7" cy="202.6" r="4" fill="#1a6fb5"/>
+<circle cx="344.9" cy="171.1" r="4" fill="#1a6fb5"/>
+<circle cx="405.1" cy="142.7" r="4" fill="#1a6fb5"/>
+<circle cx="465.3" cy="117.1" r="4" fill="#1a6fb5"/>
+<circle cx="525.5" cy="94.1" r="4" fill="#1a6fb5"/>
+<circle cx="585.7" cy="73.4" r="4" fill="#1a6fb5"/>
+<circle cx="645.9" cy="54.8" r="4" fill="#1a6fb5"/>
+<circle cx="284.7" cy="202.6" r="9" fill="none" stroke="#1a6fb5" stroke-width="2.5"/>
+<text x="284.7" y="186.6" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">T = 4</text>
+<text x="657.9" y="58.8" font-size="14" font-weight="bold" fill="#1a6fb5">&#948; = 0.9</text>
+<path d="M104.1,325.2 L164.3,291.1 L224.5,263.7 L284.7,241.8 L344.9,224.3 L405.1,210.3 L465.3,199.1 L525.5,190.1 L585.7,182.9 L645.9,177.2" fill="none" stroke="#d1495b" stroke-width="2"/>
+<circle cx="104.1" cy="325.2" r="4" fill="#d1495b"/>
+<circle cx="164.3" cy="291.1" r="4" fill="#d1495b"/>
+<circle cx="224.5" cy="263.7" r="4" fill="#d1495b"/>
+<circle cx="284.7" cy="241.8" r="4" fill="#d1495b"/>
+<circle cx="344.9" cy="224.3" r="4" fill="#d1495b"/>
+<circle cx="405.1" cy="210.3" r="4" fill="#d1495b"/>
+<circle cx="465.3" cy="199.1" r="4" fill="#d1495b"/>
+<circle cx="525.5" cy="190.1" r="4" fill="#d1495b"/>
+<circle cx="585.7" cy="182.9" r="4" fill="#d1495b"/>
+<circle cx="645.9" cy="177.2" r="4" fill="#d1495b"/>
+<circle cx="344.9" cy="224.3" r="9" fill="none" stroke="#d1495b" stroke-width="2.5"/>
+<text x="344.9" y="209.3" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">T = 5</text>
+<text x="657.9" y="181.2" font-size="14" font-weight="bold" fill="#d1495b">&#948; = 0.8</text>
+<path d="M104.1,327.9 L164.3,297.9 L224.5,275.3 L284.7,258.4 L344.9,245.7 L405.1,236.2 L465.3,229.1 L525.5,223.7 L585.7,219.7 L645.9,216.7" fill="none" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="104.1" cy="327.9" r="4" fill="#2e8b57"/>
+<circle cx="164.3" cy="297.9" r="4" fill="#2e8b57"/>
+<circle cx="224.5" cy="275.3" r="4" fill="#2e8b57"/>
+<circle cx="284.7" cy="258.4" r="4" fill="#2e8b57"/>
+<circle cx="344.9" cy="245.7" r="4" fill="#2e8b57"/>
+<circle cx="405.1" cy="236.2" r="4" fill="#2e8b57"/>
+<circle cx="465.3" cy="229.1" r="4" fill="#2e8b57"/>
+<circle cx="525.5" cy="223.7" r="4" fill="#2e8b57"/>
+<circle cx="585.7" cy="219.7" r="4" fill="#2e8b57"/>
+<circle cx="645.9" cy="216.7" r="4" fill="#2e8b57"/>
+<circle cx="465.3" cy="229.1" r="9" fill="none" stroke="#2e8b57" stroke-width="2.5"/>
+<text x="465.3" y="253.1" font-size="13" font-weight="bold" fill="#111" text-anchor="middle">T = 7</text>
+<text x="657.9" y="222.7" font-size="14" font-weight="bold" fill="#2e8b57">&#948; = 0.75</text>
+</svg>

@@ -274,7 +274,7 @@ changes the brief lists) → roots (`ethics`, `fundamental-theology`,
 - [x] `philosophy-of-law` — Philosophy of Law (2, 23) — syllabus ✓ (2026-09-15; boss problems revised 2026-11-23), built 2026-11-24 (23 lessons + reference card)
 - [x] `social-choice` — Social Choice Theory (2, 24) — syllabus ✓ (2026-09-15), built 2026-10-08 (24 lessons + reference card)
 - [x] `institutions-and-development` — Institutions & Development (2, 31) — syllabus ✓ (2026-09-15; revised 2026-12-21: 24 → 31 lessons, Modules 1–6 partly renumbered, boss problems audited, facts through December 2026), built 2026-12-21 (31 lessons + reference card)
-- [ ] `conflict-and-bargaining` — Conflict & Bargaining (2, 23) — syllabus ✓ (2026-09-15), lessons pending
+- [x] `conflict-and-bargaining` — Conflict & Bargaining (2, 33) — syllabus ✓ (2026-09-15; revised 2026-12-21: 23 → 33 lessons, modules partly renumbered, boss problems audited, facts through December 2026), built 2026-12-22 (33 lessons + reference card)
 - [ ] `empirical-political-economy` — Empirical Political Economy (2, 22) — syllabus ✓ (2026-09-15), lessons pending
 
 **Catholic Theology (Field 12)** · 16 courses · ~422 lessons

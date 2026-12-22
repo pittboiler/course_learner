@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="800" height="470" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d1495b"/></marker><marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<text x="200.0" y="44.0" font-size="17" fill="#111" text-anchor="middle" font-weight="bold">War</text>
+<text x="600.0" y="44.0" font-size="17" fill="#111" text-anchor="middle" font-weight="bold">A fair draw</text>
+<rect x="40.0" y="60" width="128.0" height="44" fill="#1a6fb5" stroke="#111" stroke-width="1.2"/>
+<text x="104.0" y="79.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">Berrindal</text>
+<text x="104.0" y="96.0" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">0.4</text>
+<rect x="168.0" y="60" width="96.0" height="44" fill="#2e8b57" stroke="#111" stroke-width="1.2"/>
+<text x="216.0" y="79.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">Oltrenza</text>
+<text x="216.0" y="96.0" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">0.3</text>
+<rect x="264.0" y="60" width="96.0" height="44" fill="#e3e3e3" stroke="#111" stroke-width="1.2"/>
+<text x="312.0" y="79.0" font-size="12" fill="#111" text-anchor="middle" font-weight="normal">burned</text>
+<text x="312.0" y="96.0" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">0.3</text>
+<rect x="440.0" y="60" width="160.0" height="44" fill="#1a6fb5" stroke="#111" stroke-width="1.2"/>
+<text x="520.0" y="79.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">Berrindal</text>
+<text x="520.0" y="96.0" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">0.5</text>
+<rect x="600.0" y="60" width="160.0" height="44" fill="#2e8b57" stroke="#111" stroke-width="1.2"/>
+<text x="680.0" y="79.0" font-size="12" fill="#fff" text-anchor="middle" font-weight="normal">Oltrenza</text>
+<text x="680.0" y="96.0" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">0.5</text>
+<text x="400.0" y="78.0" font-size="12" fill="#555" text-anchor="middle" font-weight="normal">beaten</text>
+<text x="400.0" y="92.0" font-size="12" fill="#555" text-anchor="middle" font-weight="normal">by</text>
+<rect x="500" y="260.0" width="240" height="60" rx="6" fill="#fff" stroke="#2e8b57" stroke-width="2.5"/>
+<text x="620.0" y="284.0" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">Oltrenza loses the draw</text>
+<text x="620.0" y="305.0" font-size="14" fill="#111" text-anchor="middle" font-weight="normal">holds 0; war is worth 0.3</text>
+<rect x="500" y="375.0" width="240" height="60" rx="6" fill="#fff" stroke="#1a6fb5" stroke-width="2.5"/>
+<text x="620.0" y="399.0" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">Berrindal loses the draw</text>
+<text x="620.0" y="420.0" font-size="14" fill="#111" text-anchor="middle" font-weight="normal">holds 0; war is worth 0.4</text>
+<path d="M740,106 L770,140 L770,405" fill="none" stroke="#555" stroke-width="1.8"/>
+<line x1="770" y1="290" x2="743" y2="290" stroke="#555" stroke-width="1.8" marker-end="url(#ag)"/>
+<line x1="770" y1="405" x2="743" y2="405" stroke="#555" stroke-width="1.8" marker-end="url(#ag)"/>
+<text x="760.0" y="190.0" font-size="13" fill="#555" text-anchor="end" font-weight="normal">the draw is held</text>
+<text x="760.0" y="208.0" font-size="13" fill="#555" text-anchor="end" font-weight="normal">and one side loses</text>
+<path d="M496,290 L216.0,290 L216.0,112" fill="none" stroke="#d1495b" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#ar)"/>
+<rect x="395" y="270" width="10" height="40" fill="#111"/>
+<text x="400.0" y="327.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">gate: a penalty of at least 0.3</text>
+<text x="310.0" y="281.0" font-size="14" fill="#d1495b" text-anchor="middle" font-weight="bold">0.3 &gt; 0</text>
+<path d="M496,405 L104.0,405 L104.0,112" fill="none" stroke="#d1495b" stroke-width="2.2" stroke-dasharray="7 5" marker-end="url(#ar)"/>
+<rect x="395" y="385" width="10" height="40" fill="#111"/>
+<text x="400.0" y="442.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">gate: a penalty of at least 0.4</text>
+<text x="254.0" y="396.0" font-size="14" fill="#d1495b" text-anchor="middle" font-weight="bold">0.4 &gt; 0</text>
+<text x="154.0" y="190.0" font-size="13" fill="#d1495b" text-anchor="middle" font-weight="normal">back to war</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="800" height="330" fill="#ffffff"/>
+<rect x="400.0" y="144" width="136.0" height="52" fill="#1a6fb5" fill-opacity="0.18"/>
+<rect x="536.0" y="144" width="68.0" height="52" fill="#d1495b" fill-opacity="0.20"/>
+<line x1="60.0" y1="170.0" x2="740.0" y2="170.0" stroke="#111" stroke-width="2"/>
+<line x1="60.0" y1="163.0" x2="60.0" y2="177.0" stroke="#111" stroke-width="2"/>
+<text x="60.0" y="195.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">0</text>
+<line x1="740.0" y1="163.0" x2="740.0" y2="177.0" stroke="#111" stroke-width="2"/>
+<text x="740.0" y="195.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">1</text>
+<text x="60.0" y="318.0" font-size="12" fill="#333" text-anchor="start" font-weight="normal">Madrivelle gets everything</text>
+<text x="740.0" y="318.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">Aubrentia gets everything</text>
+<text x="400.0" y="318.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">Aubrentia&#8217;s share of Ellowick &#8594;</text>
+<line x1="536.0" y1="108.0" x2="536.0" y2="196.0" stroke="#111" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="536.0" y="88.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">odds of war</text>
+<text x="536.0" y="103.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">p = 0.7</text>
+<text x="230.0" y="158.0" font-size="14" fill="#1a6fb5" text-anchor="middle" font-weight="bold">Aubrentia would rather fight</text>
+<text x="678.0" y="142.0" font-size="14" fill="#d1495b" text-anchor="middle" font-weight="bold">Madrivelle</text>
+<text x="678.0" y="158.0" font-size="14" fill="#d1495b" text-anchor="middle" font-weight="bold">would rather fight</text>
+<line x1="400.0" y1="60.0" x2="604.0" y2="60.0" stroke="#2e8b57" stroke-width="2"/>
+<line x1="400.0" y1="60.0" x2="400.0" y2="68.0" stroke="#2e8b57" stroke-width="2"/>
+<line x1="604.0" y1="60.0" x2="604.0" y2="68.0" stroke="#2e8b57" stroke-width="2"/>
+<text x="502.0" y="34.0" font-size="15" fill="#2e8b57" text-anchor="middle" font-weight="bold">bargaining range</text>
+<text x="502.0" y="51.0" font-size="13" fill="#2e8b57" text-anchor="middle" font-weight="normal">width 0.3, all that war would burn</text>
+<text x="468.0" y="161.0" font-size="13" fill="#1a6fb5" text-anchor="middle" font-weight="normal">c<tspan font-size="10" dy="3">A</tspan><tspan dy="-3"> </tspan>= 0.2</text>
+<text x="570.0" y="161.0" font-size="13" fill="#d1495b" text-anchor="middle" font-weight="normal">c<tspan font-size="10" dy="3">B</tspan><tspan dy="-3"> </tspan>= 0.1</text>
+<line x1="400.0" y1="176.0" x2="400.0" y2="214.0" stroke="#333" stroke-width="1"/>
+<circle cx="400.0" cy="170" r="6.5" fill="#111" stroke="#ffffff" stroke-width="1.5"/>
+<text x="400.0" y="228.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">Madrivelle&#8217;s offer</text>
+<text x="400.0" y="244.0" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">0.5</text>
+<line x1="502.0" y1="176.0" x2="502.0" y2="256.0" stroke="#333" stroke-width="1"/>
+<circle cx="502.0" cy="170" r="6.5" fill="#111" stroke="#ffffff" stroke-width="1.5"/>
+<text x="502.0" y="270.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">even split</text>
+<text x="502.0" y="286.0" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">0.65</text>
+<line x1="604.0" y1="176.0" x2="604.0" y2="214.0" stroke="#333" stroke-width="1"/>
+<circle cx="604.0" cy="170" r="6.5" fill="#111" stroke="#ffffff" stroke-width="1.5"/>
+<text x="604.0" y="228.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">Aubrentia&#8217;s demand</text>
+<text x="604.0" y="244.0" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">0.8</text>
+</svg>

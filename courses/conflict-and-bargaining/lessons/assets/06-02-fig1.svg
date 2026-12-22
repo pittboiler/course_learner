@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 470" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="780" height="470" fill="#ffffff"/>
+<rect x="283.1" y="50" width="144.3" height="340" fill="#f4e3c1"/>
+<text x="355.2" y="70" font-size="14" fill="#333" text-anchor="middle">Ulthavar fights,</text>
+<text x="355.2" y="88" font-size="14" fill="#333" text-anchor="middle">Idrellin does not</text>
+<line x1="80" y1="50" x2="80" y2="390" stroke="#333" stroke-width="1.5"/>
+<line x1="80" y1="216.0" x2="740" y2="216.0" stroke="#333" stroke-width="1.5"/>
+<line x1="75" y1="374.2" x2="80" y2="374.2" stroke="#333"/>
+<text x="70" y="379.2" font-size="13" fill="#333" text-anchor="end">&#8722;1</text>
+<line x1="75" y1="295.1" x2="80" y2="295.1" stroke="#333"/>
+<text x="70" y="300.1" font-size="13" fill="#333" text-anchor="end">&#8722;0.5</text>
+<line x1="75" y1="216.0" x2="80" y2="216.0" stroke="#333"/>
+<text x="70" y="221.0" font-size="13" fill="#333" text-anchor="end">0</text>
+<line x1="75" y1="137.0" x2="80" y2="137.0" stroke="#333"/>
+<text x="70" y="142.0" font-size="13" fill="#333" text-anchor="end">0.5</text>
+<line x1="75" y1="57.9" x2="80" y2="57.9" stroke="#333"/>
+<text x="70" y="62.9" font-size="13" fill="#333" text-anchor="end">1</text>
+<line x1="80" y1="390" x2="740" y2="390" stroke="#333" stroke-width="1.5"/>
+<line x1="80.0" y1="390" x2="80.0" y2="396" stroke="#333"/>
+<text x="80.0" y="412" font-size="13" fill="#333" text-anchor="middle">0</text>
+<line x1="740.0" y1="390" x2="740.0" y2="396" stroke="#333"/>
+<text x="740.0" y="412" font-size="13" fill="#333" text-anchor="middle">1</text>
+<line x1="245.0" y1="382" x2="245.0" y2="398" stroke="#2e8b57" stroke-width="3"/>
+<text x="245.0" y="414" font-size="14" fill="#2e8b57" font-weight="bold" text-anchor="middle">0.25</text>
+<text x="245.0" y="431" font-size="12" fill="#2e8b57" text-anchor="middle">small against large</text>
+<line x1="410.0" y1="382" x2="410.0" y2="398" stroke="#2e8b57" stroke-width="3"/>
+<text x="410.0" y="414" font-size="14" fill="#2e8b57" font-weight="bold" text-anchor="middle">0.5</text>
+<text x="410.0" y="431" font-size="12" fill="#2e8b57" text-anchor="middle">matched pair</text>
+<line x1="575.0" y1="382" x2="575.0" y2="398" stroke="#2e8b57" stroke-width="3"/>
+<text x="575.0" y="414" font-size="14" fill="#2e8b57" font-weight="bold" text-anchor="middle">0.75</text>
+<text x="575.0" y="431" font-size="12" fill="#2e8b57" text-anchor="middle">large against small</text>
+<text x="410.0" y="456" font-size="14" fill="#111" text-anchor="middle">chance of winning, p</text>
+<text x="72" y="32" font-size="14" fill="#111">value of starting a war (not fighting = 0)</text>
+<line x1="80.0" y1="279.3" x2="740.0" y2="73.7" stroke="#d1495b" stroke-width="3"/>
+<circle cx="283.1" cy="216.0" r="6" fill="#d1495b" stroke="#ffffff" stroke-width="1.5"/>
+<line x1="80.0" y1="374.2" x2="740.0" y2="73.7" stroke="#1a6fb5" stroke-width="3"/>
+<circle cx="427.4" cy="216.0" r="6" fill="#1a6fb5" stroke="#ffffff" stroke-width="1.5"/>
+<text x="273.1" y="204.0" font-size="14" fill="#d1495b" font-weight="bold" text-anchor="end">p* = 0.308</text>
+<text x="439.4" y="238.0" font-size="14" fill="#1a6fb5" font-weight="bold">p* = 0.526</text>
+<text x="608.0" y="100.8" font-size="14" fill="#d1495b" text-anchor="end">Ulthavar (D = 0.3)</text>
+<text x="581.6" y="167.8" font-size="14" fill="#1a6fb5">Idrellin (D = 0.9)</text>
+</svg>
