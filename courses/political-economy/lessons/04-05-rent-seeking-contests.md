@@ -1,6 +1,6 @@
 # Political Economy · Lesson 4.5: Rent-seeking contests
 
-> ⏱ ~15 min · Module 4: Accountability, interests and rents · Builds on: [4.3 Lobbying: protection for sale](04-03-lobbying-protection-for-sale.md), [4.4 Regulatory capture](04-04-regulatory-capture.md), [3.3 The commons and common-pool resources](03-03-the-commons-and-common-pool-resources.md) · Unlocks: [4.6 Political budget cycles](04-06-political-budget-cycles.md), [`conflict-and-bargaining`](../../conflict-and-bargaining/syllabus.md)
+> ⏱ ~15 min · Module 4: Accountability, interests and rents · Builds on: [4.3 Lobbying: protection for sale](04-03-lobbying-protection-for-sale.md), [4.4 Regulatory capture](04-04-regulatory-capture.md), [3.3 The commons and common-pool resources](03-03-the-commons-and-common-pool-resources.md) · Unlocks: [4.6 Political budget cycles](04-06-political-budget-cycles.md), [`conflict-and-bargaining`](../../conflict-and-bargaining/syllabus.md) [5.4](../../conflict-and-bargaining/lessons/05-04-arming-under-the-shadow-of-a-bargain.md)
 
 ## Why this matters
 
@@ -161,5 +161,5 @@ In 150 words or fewer: name the result the memo relies on, state the conditions 
 ## Connections
 
 - **Backward:** Free entry until expected profit is zero is [3.3](03-03-the-commons-and-common-pool-resources.md)'s open-access dissipation of a fishery's rent, now applied to a rent the state creates. [4.3](04-03-lobbying-protection-for-sale.md)'s menu auction treats lobbying as payment to the government; this lesson treats it as resources burned in competition with rivals. Which groups organize to compete at all is [3.2](03-02-olsons-logic-of-collective-action.md)'s question.
-- **Forward:** [4.6](04-06-political-budget-cycles.md) turns from interest groups to incumbents' own manipulation of policy. [`conflict-and-bargaining`](../../conflict-and-bargaining/syllabus.md) reuses the contest success function for arming, where "effort" is weapons and the prize is territory or a share of output.
+- **Forward:** [4.6](04-06-political-budget-cycles.md) turns from interest groups to incumbents' own manipulation of policy. [`conflict-and-bargaining`](../../conflict-and-bargaining/syllabus.md) [5.4](../../conflict-and-bargaining/lessons/05-04-arming-under-the-shadow-of-a-bargain.md) reuses the contest success function for arming, where "effort" is weapons and the prize is territory or a share of output.
 - **Sideways:** as $r \to \infty$ the contest becomes the all-pay auction of [`grad-game-theory` 4.3](../../grad-game-theory/lessons/04-03-revenue-equivalence-theorem.md); the same structure models patent races and sports tournaments. Whether the waste matters for the legitimacy of the state that created the rent is a question for [`political-philosophy`](../../political-philosophy/syllabus.md).

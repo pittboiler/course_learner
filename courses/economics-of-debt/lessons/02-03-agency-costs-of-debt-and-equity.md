@@ -86,7 +86,7 @@ Firm value is 100 in both rows. The swap moves 15.7 from creditors to shareholde
 - **You might think risk shifting takes bad faith, but actually** it is what maximizing equity value prescribes under limited liability, and loyal managers do it. "Moral hazard" here is a prediction about behavior. Whether it is blameworthy is a separate question, the split [`philosophy-of-debt` 5.2](../../philosophy-of-debt/lessons/05-02-moral-hazard-and-fairness-to-those-who-paid.md) draws.
 - **You might think creditors are the victims, but actually** anticipated risk shifting is priced when the debt is issued, so the owners bear the value it destroys (Example 1). Creditors lose only on debt already outstanding when an unforeseen chance to gamble arrives.
 - **You might think the transfer is the agency cost, but actually** the cost is the value destroyed. In Example 2's first swap, 15.7 changes hands and firm value stays at 100.
-- **You might think the pull is strongest in healthy firms that can afford risk, but actually** it grows with leverage and is largest near and past the default boundary, where equity is almost pure option value. That is gambling for resurrection.
+- **You might think the pull is strongest in healthy firms that can afford risk, but actually** it grows with leverage and is largest near and past the default boundary, where equity is almost pure option value. That is gambling for resurrection; a leader losing a war can face the same pull ([`conflict-and-bargaining` 3.5](../../conflict-and-bargaining/lessons/03-05-the-leaders-gamble.md)).
 
 ## One-liner
 

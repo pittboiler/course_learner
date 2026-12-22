@@ -2774,7 +2774,7 @@ Not disputed on either reading: legitimate defence under strict conditions (**at
 
 - **Trap:** blaming a religion or people for terrorists' acts. Responsibility is personal (*Compendium* 514).
 - **Trap:** "a just cause licenses terror". Terrorism kills indiscriminately, against [non-combatant immunity](#non-combatant-immunity); armed resistance has its own conditions and never licenses terrorism ([armed resistance](#armed-resistance)).
-- **Modelled, not judged:** [`conflict-and-bargaining`](../conflict-and-bargaining/syllabus.md) 4.3 models terrorism and leaves its morality here.
+- **Modelled, not judged:** [`conflict-and-bargaining`](../conflict-and-bargaining/syllabus.md) [4.4](../conflict-and-bargaining/lessons/04-04-terrorism-as-costly-signalling.md) and [4.5](../conflict-and-bargaining/lessons/04-05-provocation-recruits-and-extremism.md) model terrorism and leave its morality here.
 
 *Lessons:* [5.3](lessons/05-03-war-and-peace.md)
 
@@ -2859,7 +2859,7 @@ Not disputed on either reading: legitimate defence under strict conditions (**at
 
 - **Trap:** "the Church reversed itself" and "that's just this pope". Both skip the condition the 1982 judgment hung on.
 - **Not in any act:** "the arms race is in itself a grave injustice". The acts that judge the arms race are GS 81 and PT 112.
-- **Ceded:** deterrence as strategy (second strike, mutual assured destruction, counterforce against countervalue) is [`international-relations`](../international-relations/syllabus.md) [2.5](../international-relations/lessons/02-05-nuclear-deterrence.md)'s, formalized in [`conflict-and-bargaining`](../conflict-and-bargaining/syllabus.md) 2.3–2.4; the credible threat is [`grad-game-theory` 3.2](../grad-game-theory/lessons/03-02-backward-induction-subgame-perfection.md)'s. The parallel development case is the death penalty ([`moral-theology` 5.4](../moral-theology/lessons/05-04-the-death-penalty-and-ccc-2267.md)): a rung-3 text, a disputed reading.
+- **Ceded:** deterrence as strategy (second strike, mutual assured destruction, counterforce against countervalue) is [`international-relations`](../international-relations/syllabus.md) [2.5](../international-relations/lessons/02-05-nuclear-deterrence.md)'s, formalized in [`conflict-and-bargaining`](../conflict-and-bargaining/syllabus.md) [2.3](../conflict-and-bargaining/lessons/02-03-brinkmanship-and-the-threat-that-leaves-something-to-chance.md)–[2.4](../conflict-and-bargaining/lessons/02-04-deterrence-and-selection-effects.md); the credible threat is [`grad-game-theory` 3.2](../grad-game-theory/lessons/03-02-backward-induction-subgame-perfection.md)'s. The parallel development case is the death penalty ([`moral-theology` 5.4](../moral-theology/lessons/05-04-the-death-penalty-and-ccc-2267.md)): a rung-3 text, a disputed reading.
 
 *Lessons:* [5.4](lessons/05-04-deterrence-and-the-challenge-to-just-war.md)
 
@@ -2896,7 +2896,7 @@ Not disputed on either reading: legitimate defence under strict conditions (**at
 
 - **Not the encyclicals.** *Fratelli Tutti* 262 rejects deterrence through fear and makes elimination the goal; it does not call possession immoral. *Magnifica Humanitas* never uses possession language: MH 194 calls the belief in deterrence's necessity erroneous, a judgment that fits either reading below.
 - **Level.** Addresses: **rung 3 at its lightest**, at most. Defined: nothing.
-- **The two readings** (**rung 5**, freely disputed among theologians): (a) *development of principle*: a deterrent works only if its threat is credible; credibility seems to need a conditional intention to do what GS 80 forbids; intending the forbidden is already wrong (*The Challenge of Peace* §178); so possession for deterrence is wrong whatever the conditions. (b) *The 1982 principle on new facts*: the toleration depended on progress toward disarmament that never came, so the condition failed and the toleration lapsed. Game theory bears on one premise of (a): if a threat that leaves something to chance can deter without a settled intention to strike, that premise weakens ([`grad-game-theory` 3.2](../grad-game-theory/lessons/03-02-backward-induction-subgame-perfection.md)).
+- **The two readings** (**rung 5**, freely disputed among theologians): (a) *development of principle*: a deterrent works only if its threat is credible; credibility seems to need a conditional intention to do what GS 80 forbids; intending the forbidden is already wrong (*The Challenge of Peace* §178); so possession for deterrence is wrong whatever the conditions. (b) *The 1982 principle on new facts*: the toleration depended on progress toward disarmament that never came, so the condition failed and the toleration lapsed. Game theory bears on one premise of (a): if a threat that leaves something to chance can deter without a settled intention to strike, that premise weakens ([`conflict-and-bargaining` 2.3](../conflict-and-bargaining/lessons/02-03-brinkmanship-and-the-threat-that-leaves-something-to-chance.md)).
 
 **Principle or application:** principle on reading (a), application on reading (b). Either way it is owed at least serious, respectful weighing. 5.4's Example 2 (invented: Edda Rennick, Altmark's defence minister) shows what binds on either reading: no plan, directive or intention to strike population centres, even as a threat; the arsenal treated as a stage, with verified, balanced reductions pursued and superiority refused. How fast, alone or in step, inside which alliance, is her judgment; if she could serve only by intending what GS 80 forbids, she must resign.
 
@@ -4366,7 +4366,7 @@ Every ceded topic and where it is taught. The course uses these without deriving
 | Credible threats and backward induction | [`grad-game-theory` 3.2](../grad-game-theory/lessons/03-02-backward-induction-subgame-perfection.md) |
 | Whether aid works | [`institutions-and-development`](../institutions-and-development/syllabus.md) [5.6](../institutions-and-development/lessons/05-06-the-aid-effectiveness-dispute.md) |
 | Realism and the Melian Dialogue; deterrence theory; the law on force; humanitarian intervention; the UN and the economic institutions | [`international-relations` 2.1, 2.5, 4.2, 4.4, 5.1, 5.4, 5.5](../international-relations/syllabus.md) |
-| Deterrence and terrorism as formal models | [`conflict-and-bargaining` 2.3-2.4, 4.3](../conflict-and-bargaining/syllabus.md) |
+| Deterrence and terrorism as formal models | [`conflict-and-bargaining` 2.3-2.4, 4.4-4.5](../conflict-and-bargaining/syllabus.md) |
 | Climate physics: detection and attribution; extremes | [`climate-science` 3.5](../climate-science/lessons/03-05-detection-attribution.md), [`climate-science` 5.2](../climate-science/lessons/05-02-extremes-event-attribution.md) |
 
 ## Pitfalls

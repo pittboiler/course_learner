@@ -99,7 +99,7 @@ So $\nu^k\to 0$, matching the assessment: the $\nu=0$ PBE *is* a sequential equi
 
 **P2 (🟡)** Change the prior to $\Pr(F)=\tfrac25$ (so Enemies are now more likely), keeping all payoffs. Is pooling on $G$ (receiver accepts after $G$) still a PBE? Explain using the on-path belief, and state what the receiver does after $G$.
 
-**P3 (🔴, optional)** Consider the assessment "pooling on $G$, receiver rejects after $G$." Show it is *not* a PBE, identifying exactly which condition fails and why no choice of off-path belief can rescue it. Relate the failure to the fact that this profile is nonetheless (trivially) subgame perfect.
+**P3 (🔴, optional)** Consider the assessment "pooling on $G$, receiver rejects after $G$." Show it is *not* a PBE, identifying exactly which condition fails and why no choice of off-path belief can rescue it. Is the profile a Nash equilibrium? Is it subgame perfect?
 
 <details>
 <summary>Solutions</summary>
@@ -110,7 +110,7 @@ so accepting yields $2(\tfrac23)-1=\tfrac13>0$: the receiver accepts after $N$. 
 
 **P2.** On path both types send $G$, so the belief equals the prior: $\mu(F\mid G)=\tfrac25$. Now $2\mu-1=2(\tfrac25)-1=-\tfrac15<0$, so the receiver's best response after $G$ is to **reject**, not accept. With rejection on the path, each sender type earns $(G,R)=-1$, and deviating to $N$ can only help (it yields at least $0>-1$). So the conjectured assessment fails sequential rationality *on the path*: pooling on $G$ **with acceptance is not a PBE** at this prior — the receiver would reject, because seeing a gift no longer makes a Friend more likely than not.
 
-**P3.** The information set after $G$ is on the equilibrium path (both types send $G$), so belief consistency *forces* $\mu(F\mid G)=\tfrac23$ by Bayes — this is not a free parameter. Given $\mu=\tfrac23$, accepting yields $\tfrac13>0$, so **rejecting is not sequentially rational**: condition (1) fails at a *reached* information set. Because the belief is pinned by Bayes on the path, no choice of off-path belief is even available to rescue it — the failure is on-path. The instructive part: this profile *is* trivially subgame perfect, since the only proper subgame is the whole game, so subgame perfection flags nothing. PBE catches it precisely because it forces the on-path belief and then demands optimality against it. (Equivalently: on the path, PBE and Nash already coincide, and this profile is not even Nash — the receiver strictly prefers to accept given the on-path type distribution.)
+**P3.** The information set after $G$ is on the equilibrium path (both types send $G$), so belief consistency *forces* $\mu(F\mid G)=\tfrac23$ by Bayes — this is not a free parameter. Given $\mu=\tfrac23$, accepting yields $\tfrac13>0$, so **rejecting is not sequentially rational**: condition (1) fails at a *reached* information set. Because the belief is pinned by Bayes on the path, no choice of off-path belief is even available to rescue it — the failure is on-path. The profile is not a Nash equilibrium either: given the on-path type distribution the receiver strictly prefers to accept, and each sender type would rather deviate to $N$ (at least $0>-1$). Since the only subgame is the whole game, subgame perfect means Nash here, so it is not subgame perfect. On the path, PBE and Nash agree; PBE adds something only off the path, as in the pooling-on-$G$ equilibrium of Example 1, which rests on the belief $\nu\le\tfrac12$.
 
 </details>
 

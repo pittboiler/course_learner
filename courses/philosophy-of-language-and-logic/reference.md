@@ -2796,7 +2796,7 @@ George Wilson calls C1 the *basic* and C2 the *radical* sceptical conclusion.
 **Make your contribution what the accepted purpose of the exchange requires at the stage at which it occurs.** Grice, "Logic and Conversation" (1967 lectures; published 1975), paraphrased. Under it fall the four [maxims](#maxims-of-conversation); *in words,* rules any rational joint project follows.
 
 - **Presumed in every conversational implicature:** clause (a) of the definition ([conversational implicature](#conversational-implicature)). Where the presumption fails, Grice's definition yields no conversational implicature (4.4's flowchart).
-- **Aligned aims.** The principle assumes them; [`political-economy` 1.4](../political-economy/lessons/01-04-persuasion-and-the-media.md) shows what happens to costless talk when interests diverge: cheap talk collapses to babbling.
+- **Aligned aims.** The principle assumes them; [`political-economy` 1.4](../political-economy/lessons/01-04-persuasion-and-the-media.md) shows what happens to costless talk when they are not: if the speaker wants the same response whatever the facts, it collapses to babbling. (When interests only partly diverge, some information can survive: Crawford and Sobel, 1982.)
 - **4.4 P3** tests the principle on a partisan campaign letter; the card leaves the crux to the problem.
 
 *Lessons:* [4.4](lessons/04-04-speaker-meaning-and-implicature.md)
@@ -5004,7 +5004,7 @@ The lessons use these without deriving them, or hand them to the course that own
 | Words that make a sacramental act what it is, and an actor's non-serious use (4.4) | [sacraments-and-liturgy 1.2](../sacraments-and-liturgy/lessons/01-02-matter-form-minister-intention.md) |
 | What makes a promise bind (practice, assurance, authority); the promise as a move a practice defines (4.2, 4.4) | [philosophy-of-debt 1.2](../philosophy-of-debt/lessons/01-02-hume-promises-as-artificial-obligation.md), [1.3](../philosophy-of-debt/lessons/01-03-promising-after-hume.md) |
 | Winch: understanding an action is grasping the rules that make it what it is (4.2) | [social-theory 1.3](../social-theory/lessons/01-03-understanding-webers-interpretive-method.md) |
-| Cheap talk collapses to babbling when interests diverge (4.4) | [political-economy 1.4](../political-economy/lessons/01-04-persuasion-and-the-media.md) |
+| Cheap talk collapses to babbling when the speaker wants the same thing whatever the facts (4.4) | [political-economy 1.4](../political-economy/lessons/01-04-persuasion-and-the-media.md) |
 | Original public meaning against original intent: speaker meaning against sentence meaning, one level up (1.4, 4.4) | [constitutional-law](../constitutional-law/syllabus.md) [8.1](../constitutional-law/lessons/08-01-originalism-and-textualism-heller.md) |
 | Vague statutes and Hart's open texture; communicative content against legal effect (4.4, 5.4, 5.5) | [philosophy-of-law](../philosophy-of-law/syllabus.md) [3.1](../philosophy-of-law/lessons/03-01-hard-cases-discretion-or-principles.md), [3.4](../philosophy-of-law/lessons/03-04-interpretation-in-general.md) |
 

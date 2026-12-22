@@ -1523,8 +1523,8 @@ most democracies, so implicit). A political Ramsey rule (inverse elasticity, as 
 
 ### Informational lobbying
 
-The lobby knows the state; the government does not. Cheap talk carries nothing when interests conflict
-([`grad-game-theory` 4.5](../grad-game-theory/lessons/04-05-signaling-games-refinements.md)); **costly** lobbying can
+The lobby knows the state; the government does not. Cheap talk carries nothing when the lobby wants adoption in both states
+([1.4](lessons/01-04-persuasion-and-the-media.md) Lemma 2); **costly** lobbying can
 separate if the lobby's stake is larger in the good state. 4.3's stripped version after Potters and van Winden (Public
 Choice 1992): stakes $b_H$ (good state), $b_L$ (bad), cost $c$, government adopts iff it believes the state is good.
 Separation (lobby only in the good state) iff
@@ -1649,7 +1649,7 @@ an unobserved technology turning spending into favour.
 
 *In words:* your odds are your share of the field's weighted effort.
 
-*Lessons:* [4.5](lessons/04-05-rent-seeking-contests.md); reused for arming in `conflict-and-bargaining`
+*Lessons:* [4.5](lessons/04-05-rent-seeking-contests.md); reused for arming in [`conflict-and-bargaining` 5.4](../conflict-and-bargaining/lessons/05-04-arming-under-the-shadow-of-a-bargain.md)
 
 ### Tullock contest
 
@@ -2378,7 +2378,7 @@ for 5.3). The static commons game is [`game-theory-refresher` 1.4](../game-theor
 | Class interest to class action (3.2); norms and sanctioning as public goods (3.1, 3.3) | [`social-theory` 2.2](../social-theory/lessons/02-02-class-class-consciousness-and-ideology.md), [6.2](../social-theory/lessons/06-02-rational-choice-sociology.md) |
 | Evidence and identification: turnout and closeness, strategic voting, polarization, media, rules and spending, protection, revolving doors, budget cycles, Gamson vs formateur, inequality and redistribution (1.2-1.4, 2.1, 2.5, 2.6, 4.3, 4.4, 4.6, 5.2-5.4) | `empirical-political-economy` ([syllabus](../empirical-political-economy/syllabus.md)) |
 | Agency and commitment under autocracy; democratization (4.1, 4.4, 5.4) | [`institutions-and-development`](../institutions-and-development/syllabus.md) [2.1](../institutions-and-development/lessons/02-01-the-elite-the-citizens-and-the-revolution-constraint.md), [2.2](../institutions-and-development/lessons/02-02-why-promises-fail-and-the-franchise-does-not.md), [2.4](../institutions-and-development/lessons/02-04-de-jure-and-de-facto-power.md) and [3.1](../institutions-and-development/lessons/03-01-selectorate-theory.md) |
-| Contests for arming, alliances, trade agreements, two-level games (3.2, 3.5, 4.3, 4.5) | `conflict-and-bargaining` ([syllabus](../conflict-and-bargaining/syllabus.md)) |
+| Contests for arming, alliances, trade agreements, two-level games (3.2, 3.5, 4.3, 4.5) | [`conflict-and-bargaining`](../conflict-and-bargaining/syllabus.md) [5.4](../conflict-and-bargaining/lessons/05-04-arming-under-the-shadow-of-a-bargain.md), [5.5](../conflict-and-bargaining/lessons/05-05-alliances-credibility-entrapment-and-abandonment.md), [6.4](../conflict-and-bargaining/lessons/06-04-trade-agreements-as-repeated-games.md), [6.3](../conflict-and-bargaining/lessons/06-03-two-level-games.md) |
 | Collective action of revolt and cascades (3.1) | [`comparative-politics` 6.2](../comparative-politics/lessons/06-02-why-revolutions-surprise-grievance-expectation-and-cascades.md) |
 | Hegemonic stability (3.2) | [`international-relations`](../international-relations/syllabus.md) [5.3](../international-relations/lessons/05-03-hegemonic-stability-and-the-liberal-economic-order.md) |
 | Article V's supermajorities as the route around a constitutional ruling (3.4) | [`constitutional-law` 1.3](../constitutional-law/lessons/01-03-the-last-word-and-its-limits.md) |
