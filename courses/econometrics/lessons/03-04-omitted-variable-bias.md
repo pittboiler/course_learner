@@ -84,7 +84,7 @@ The naive regression reports that better hospitals **increase** mortality. Here 
 
 This is the case that makes the formula more than an accounting identity. Whenever you can argue that a confounder's influence plausibly exceeds the effect you are looking for, no amount of precision saves you — and *the more precisely you estimate $\gamma_1$, the more confidently you report the wrong sign*. This is why Module 3 exists, and why the response to a confounding worry is a change of design ([3.6](03-06-instrumental-variables.md), Module 4), not a bigger sample.
 
-Note also what a partial fix buys. If you observe a severity proxy capturing 70 percent of the variation in $s$, controlling for it removes 70 percent of the bias, leaving $-2 + 0.3(3) = -1.1$ — the right sign, still 45 percent understated in magnitude. Proxies move you toward the truth without getting there, and knowing *which direction* you are still wrong in is often the most useful thing the formula gives you.
+Note also what a partial fix buys. If you observe a noisy severity score — true severity plus unrelated noise, with 70 percent of its variation real — controlling for it removes **at most** 70 percent of the bias (the exact share is in [3.5](03-05-measurement-error-and-simultaneity.md)), leaving at best $-2 + 0.3(3) = -1.1$ — the right sign, still 45 percent understated in magnitude. Proxies move you toward the truth without getting there, and knowing *which direction* you are still wrong in is often the most useful thing the formula gives you.
 
 ## Watch out
 

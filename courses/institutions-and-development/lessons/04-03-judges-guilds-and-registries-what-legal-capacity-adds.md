@@ -77,7 +77,7 @@ Three other courses lean on P2. [Collateral](../../economics-of-debt/reference.m
 
 **The crux.** P4: whether a manager's belief in the courts *causes* trust in new partners, or *marks* surroundings that produce both.
 
-**What would move it.** Court quality that changes for reasons unrelated to the firm, such as a reform that reaches some regions before others. If trust in new partners rose first where the courts improved first, the rival would be embarrassed; if it did not, P3 would lose its causal reading. Meanwhile, a defender can point to the pattern: general optimism should raise trust in old and new partners alike, not mainly in new ones. The rival can answer that a well-run region also helps most with strangers. The designs themselves belong to [`empirical-political-economy`](../../empirical-political-economy/syllabus.md).
+**What would move it.** Court quality that changes for reasons unrelated to the firm, such as a reform that reaches some regions before others. If trust in new partners rose first where the courts improved first, the rival would be embarrassed; if it did not, P3 would lose its causal reading. Meanwhile, a defender can point to the pattern: general optimism should raise trust in old and new partners alike, not mainly in new ones. The rival can answer that a well-run region also helps most with strangers. Reforms that arrive place by place are the design of [`empirical-political-economy` 3.3](../../empirical-political-economy/lessons/03-03-staggered-adoption-and-the-political-reform-literature.md), there for other laws.
 
 ## Picture
 

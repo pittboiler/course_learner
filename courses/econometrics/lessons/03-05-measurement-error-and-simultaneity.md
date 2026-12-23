@@ -46,11 +46,15 @@ The composite error contains $v$, and so does the regressor — so $\operatornam
 
 *Error in $y$ is harmless.* If $y = y^* + w$ with classical $w$, then $y = \beta_0+\beta_1x^*+(\varepsilon+w)$ — the noise joins the error term, is still uncorrelated with the regressor, and OLS remains unbiased and consistent. Only the standard errors grow.
 
-*Error in a control contaminates the treatment coefficient.* If $W$ is a confounder measured with error, controlling for the noisy version removes only $\lambda_W$ of the confounding, leaving $(1-\lambda_W)$ of the OVB from [3.4](03-04-omitted-variable-bias.md) on the treatment coefficient. This is why "we control for income" is weaker than it sounds when income is self-reported.
+*Error in a control contaminates the treatment coefficient.* If $W$ is a confounder measured with classical error and reliability $\lambda_W$, controlling for the noisy version leaves a share
+$$\frac{1-\lambda_W}{1-\lambda_W\,\rho^2}$$
+of the OVB from [3.4](03-04-omitted-variable-bias.md) on the treatment coefficient, where $\rho$ is the correlation between the true $W$ and the treatment. That is **at least** $1-\lambda_W$, and more the more tightly $W$ and the treatment move together: with $\lambda_W=0.7$ and $\rho^2=0.5$, 46 percent of the bias survives, not 30. This is why "we control for income" is weaker than it sounds when income is self-reported.
 
-*Non-classical error breaks the sign.* If the error correlates with the truth — as it does for a binary mismeasured variable, where someone truly at $x^*=1$ can only be misreported downward — attenuation is not guaranteed and the bias can go either way. Binary misclassification is the common case and it is *not* covered by the theorem.
+*Non-classical error breaks the formula.* If the error correlates with the truth or with the outcome, attenuation is not guaranteed and the bias can go either way. A misclassified *binary* variable is the common special case: someone truly at $x^*=1$ can only be misreported downward, so the error is correlated with the truth and the theorem does not apply. If the errors are unrelated to the outcome, though, the coefficient still shrinks, by the factor
+$$(1-a_0-a_1)\,\frac{\operatorname{Var}(x^*)}{\operatorname{Var}(x)} ,$$
+where $a_0$ is the share of true zeros recorded as ones and $a_1$ the share of true ones recorded as zeros. It changes sign only if $a_0+a_1>1$.
 
-**Fixes.** An instrument for the mismeasured regressor works ([3.6](03-06-instrumental-variables.md)) — a *second independent measurement* of the same quantity is the classic choice, since it is correlated with the truth and its error is unrelated. If $\lambda$ is known from a validation study, divide by it.
+**Fixes.** An instrument for the mismeasured regressor works ([3.6](03-06-instrumental-variables.md)) — a *second independent measurement* of the same quantity is the classic choice, since it is correlated with the truth and its error is unrelated. (That cure needs classical error: for a misclassified binary regressor, IV overshoots by $1/(1-a_0-a_1)$.) If $\lambda$ is known from a validation study, divide by it.
 
 ### Simultaneity
 
@@ -93,7 +97,7 @@ The methodological lesson is broader than schooling: **when you sign a bias, sig
 
 ## Watch out
 
-- **You might think** measurement error always attenuates — **but actually** that is the *classical* case: additive noise uncorrelated with the truth, in the regressor of interest. Mismeasured binary variables, errors correlated with the truth, and mismeasured *controls* all break the guarantee, and the last of those biases a *different* coefficient than the one measured badly.
+- **You might think** measurement error always attenuates — **but actually** that is the *classical* case: additive noise uncorrelated with the truth, in the regressor of interest. Errors correlated with the truth or the outcome, and mismeasured *controls*, break the guarantee, and the last of those biases a *different* coefficient than the one measured badly. A misclassified binary regressor sits in between: it still shrinks if the errors are unrelated to the outcome, but not by the reliability ratio.
 - **You might think** more measurements always help — **but actually** averaging repeated noisy measures raises $\lambda$ (with $m$ independent measures, $\operatorname{Var}(\bar v)=\operatorname{Var}(v)/m$), but using a second measurement as an *instrument* for the first is usually better, because it fixes the bias rather than shrinking it. Averaging never reaches $\lambda=1$; a valid instrument is consistent.
 - **You might think** simultaneity requires a formal system of equations to matter — **but actually** it appears whenever the outcome feeds back into the regressor: police and crime, class size and parental sorting, aid and growth, advertising and sales. The tell is always the same question — *could $y$ have caused $x$?* — and if the answer is yes, the OLS coefficient is a mixture of two structural parameters.
 

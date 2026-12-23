@@ -13,24 +13,24 @@
   <circle cx="163.3" cy="232.3" r="4.5" fill="#4a90d9"/>
   <line x1="163.3" y1="265.0" x2="163.3" y2="232.3" stroke="#4a90d9" stroke-width="1" stroke-dasharray="3 3"/>
   <text x="169.3" y="224.3" fill="#4a90d9" font-size="11">F=10: 10%</text>
-  <circle cx="222.9" cy="245.0" r="4.5" fill="#4a90d9"/>
-  <line x1="222.9" y1="265.0" x2="222.9" y2="245.0" stroke="#4a90d9" stroke-width="1" stroke-dasharray="3 3"/>
-  <text x="228.9" y="237.0" fill="#4a90d9" font-size="11">F=16.4: 6%</text>
+  <circle cx="256.7" cy="248.6" r="4.5" fill="#4a90d9"/>
+  <line x1="256.7" y1="265.0" x2="256.7" y2="248.6" stroke="#4a90d9" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="262.7" y="240.6" fill="#4a90d9" font-size="11">F=20: 5%</text>
   <text x="212.0" y="310.0" fill="#8a8a8a" font-size="11.5" text-anchor="middle">F &gt; 10 is a BIAS rule of thumb, not an inference rule.</text>
   <text x="212.0" y="328.0" fill="#8a8a8a" font-size="11.5" text-anchor="middle">Valid t-tests need far more; see the lesson.</text>
   <line x1="390.0" y1="80.0" x2="390.0" y2="322.0" stroke="#8a8a8a" stroke-width="1.2"/>
   <text x="414.0" y="110.0" fill="#8a8a8a" font-size="12.5">Who the instrument moves:</text>
   <text x="414.0" y="146.0" fill="#8a8a8a" font-size="12">always-takers</text>
   <text x="414.0" y="162.0" fill="#8a8a8a" font-size="10.5">treated either way; never move</text>
-  <rect x="646.0" y="136.0" width="41.3" height="13.0" fill="#8a8a8a" stroke="None" stroke-width="1.5" opacity="0.55"/>
+  <rect x="630.0" y="136.0" width="41.3" height="13.0" fill="#8a8a8a" stroke="None" stroke-width="1.5" opacity="0.55"/>
   <text x="722.0" y="146.0" fill="#8a8a8a" font-size="10.5" text-anchor="end">30%</text>
   <text x="414.0" y="188.0" fill="#8a8a8a" font-size="12">never-takers</text>
   <text x="414.0" y="204.0" fill="#8a8a8a" font-size="10.5">untreated either way; never move</text>
-  <rect x="646.0" y="178.0" width="62.0" height="13.0" fill="#8a8a8a" stroke="None" stroke-width="1.5" opacity="0.55"/>
+  <rect x="630.0" y="178.0" width="62.0" height="13.0" fill="#8a8a8a" stroke="None" stroke-width="1.5" opacity="0.55"/>
   <text x="722.0" y="188.0" fill="#8a8a8a" font-size="10.5" text-anchor="end">45%</text>
   <text x="414.0" y="230.0" fill="#e0645c" font-size="12">COMPLIERS</text>
   <text x="414.0" y="246.0" fill="#8a8a8a" font-size="10.5">treated only when Z = 1</text>
-  <rect x="646.0" y="220.0" width="34.4" height="13.0" fill="#e0645c" stroke="None" stroke-width="1.5" opacity="0.55"/>
+  <rect x="630.0" y="220.0" width="34.4" height="13.0" fill="#e0645c" stroke="None" stroke-width="1.5" opacity="0.55"/>
   <text x="722.0" y="230.0" fill="#8a8a8a" font-size="10.5" text-anchor="end">25%</text>
   <text x="414.0" y="272.0" fill="#4a90d9" font-size="12">defiers</text>
   <text x="414.0" y="288.0" fill="#8a8a8a" font-size="10.5">ruled out by monotonicity</text>

@@ -18,16 +18,16 @@ Some are fine: an early adopter compared against a unit that has *not yet* adopt
 
 One is not. A late adopter compared against a unit that adopted **earlier** uses an already-treated unit as the control. If that earlier unit's effect is still evolving, its change over the comparison window contains *its own treatment effect*, which then gets subtracted from the late adopter's. You are differencing out a treatment effect and calling the remainder a treatment effect.
 
-Goodman-Bacon showed that TWFE is a weighted average of all these 2x2 comparisons, and that the forbidden ones can receive **negative weights**. A weighted average with negative weights need not lie between the smallest and largest thing being averaged — which is exactly how a coefficient escapes the range of every true effect.
+Goodman-Bacon showed that TWFE is a weighted average of all these 2x2 comparisons. The weights on the comparisons are harmless — non-negative, summing to one — but the forbidden comparisons feed in contaminated *estimates*. Rewrite the same coefficient in terms of the underlying treatment effects, one per treated unit and period, and the contamination shows up as **negative weights**: some of the early adopters' later effects are subtracted. A weighted sum with negative weights need not lie between the smallest and largest thing being averaged — which is exactly how a coefficient escapes the range of every true effect.
 
 ## The formal version
 
 Let $G_i$ be unit $i$'s adoption period ($G_i=\infty$ for never-treated). The static specification is
 $$Y_{it} = \alpha_i+\lambda_t + \beta\,D_{it}+u_{it}, \qquad D_{it}=\mathbf 1\{t\ge G_i\} .$$
 
-> **Goodman-Bacon decomposition.** $\hat\beta_{TWFE}$ is a weighted average of all pairwise 2x2 DiD estimates, with weights proportional to each pair's group sizes and the variance of treatment within the pair. The comparisons are of three kinds:
-> 1. **early-adopter vs never-treated** — clean;
-> 2. **later-adopter vs not-yet-treated** — clean;
+> **Goodman-Bacon decomposition.** $\hat\beta_{TWFE}$ is a weighted average of all pairwise 2x2 DiD estimates, with non-negative weights proportional to each pair's group sizes and the variance of treatment within the pair. The comparisons are of three kinds:
+> 1. **any adopter vs never-treated** — clean;
+> 2. **earlier-adopter vs not-yet-treated later adopter** — clean;
 > 3. **later-adopter vs already-treated** — **contaminated**.
 
 > **Theorem (de Chaisemartin–D'Haultfœuille; Borusyak–Jaravel–Spiess).** Under staggered adoption with heterogeneous or dynamic treatment effects, $\hat\beta_{TWFE}$ is a weighted sum of unit-period treatment effects in which **some weights are negative**. Consequently $\hat\beta_{TWFE}$ can lie outside the convex hull of all individual treatment effects, including having the opposite sign.
@@ -38,11 +38,11 @@ $$Y_{it} = \alpha_i+\lambda_t + \beta\,D_{it}+u_{it}, \qquad D_{it}=\mathbf 1\{t
 $$\bigl[Y_A(4) - \overline{Y_A(2,3)}\bigr] = \text{common trend} + \bigl[\tau_A(2) - \overline{\tau_A(0),\tau_A(1)}\bigr] ,$$
 where $\tau_A(k)$ is $A$'s effect $k$ periods after its own treatment. If $A$'s effect is **growing**, that second bracket is positive, and subtracting it drags the estimate down. Only if treatment effects are constant over time does the bracket vanish and the comparison become legitimate.
 
-> **The homogeneity condition.** TWFE recovers the ATT under staggered adoption if and only if treatment effects are **constant across units and across time since treatment**. Any dynamics — a phase-in, a fade-out, a build-up — breaks it.
+> **The homogeneity condition.** TWFE is sure to recover the ATT under staggered adoption only if treatment effects are **constant across units and across time since treatment**. Any dynamics — a phase-in, a fade-out, a build-up — removes the guarantee.
 
 That condition is almost never plausible. Policies take time to bite; [4.4](04-04-event-studies-dynamic-did.md)'s Example 1 had two-thirds of the effect arriving after year one, which is typical.
 
-**Diagnosis.** Run the Goodman-Bacon decomposition (available in standard packages): it reports the weight and estimate for each comparison type. If the "already-treated" comparisons carry substantial weight, the TWFE estimate is suspect. Also report the share of negative weights.
+**Diagnosis.** Run the Goodman-Bacon decomposition (available in standard packages): it reports the weight and estimate for each comparison type. If the "already-treated" comparisons carry substantial weight, the TWFE estimate is suspect. Also report the share of unit-period effects that receive negative weights, a separate calculation based on the theorem above.
 
 **Fixes.** All the modern estimators share one principle — **never use an already-treated unit as a control.**
 
@@ -96,7 +96,7 @@ Three things are now known to be wrong with it:
 2. **The event study may be contaminated too.** The event-time coefficients mix cohorts at different points in their own response paths. A flat pre-period is not reassurance, and a *sloping* pre-period may be an artefact rather than a real violation.
 3. **The bias direction is not general.** It depends on the adoption timing distribution and the shape of the dynamic response. You cannot argue "the bias is toward zero so my estimate is conservative" without doing the decomposition — sometimes it is, sometimes it is not.
 
-When these estimators were applied to existing literatures, results moved substantially. Re-examinations of minimum-wage, family-leave, and gun-law studies found headline effects changing in magnitude and occasionally in sign.
+When these estimators were applied to existing literatures, results moved substantially. Re-examinations of minimum-wage, family-leave, and gun-law studies found headline effects changing in magnitude and occasionally in sign. In political science, a re-estimation of 49 published panel studies kept every sign under its main alternative estimator and mostly cost precision: 12 results, not 1, fell short of 5 percent significance ([`empirical-political-economy` 3.3](../../empirical-political-economy/lessons/03-03-staggered-adoption-and-the-political-reform-literature.md)).
 
 **What to do with any staggered design.** Report (a) the Goodman-Bacon weights, so a reader sees how much rests on forbidden comparisons; (b) a Callaway–Sant'Anna or Sun–Abraham estimate as the headline; (c) the cohort-specific event study; and (d) TWFE alongside, for comparability with the older literature. When (b) and (d) agree, say so — that is genuine evidence of robustness, and it happens often when adoption is concentrated in a short window or when effects really are flat.
 
@@ -108,7 +108,7 @@ When these estimators were applied to existing literatures, results moved substa
 
 ## One-liner
 
-> With staggered adoption, two-way fixed effects quietly uses already-treated units as controls and subtracts their own evolving effects — producing a weighted sum with negative weights that can fall outside the range of every true effect, which is why the modern estimators all share the rule: never use an already-treated unit as a control.
+> With staggered adoption, two-way fixed effects quietly uses already-treated units as controls and subtracts their own evolving effects — producing a weighted sum of treatment effects, some with negative weights, that can fall outside the range of every true effect, which is why the modern estimators all share the rule: never use an already-treated unit as a control.
 
 ## Problems
 
@@ -116,7 +116,7 @@ When these estimators were applied to existing literatures, results moved substa
 
 **P2 (🟡)** Suppose treatment effects are constant — $\tau(k)=\tau$ for all $k$ and all units. Show that the contaminated comparison (ii) then returns $\tau$ correctly, and explain what this implies about when TWFE is safe.
 
-**P3 (🔴, optional)** Construct a numerical example with three cohorts in which the TWFE estimate has the **opposite sign** to every unit's true treatment effect. Verify your construction, and explain which comparison carries the negative weight.
+**P3 (🔴, optional)** Construct a numerical example with three cohorts in which the TWFE estimate has the **opposite sign** to every unit's true treatment effect. Verify your construction, and explain which comparisons turn the estimate negative and which unit-period effects carry the negative weights.
 
 <details>
 <summary>Solutions</summary>
@@ -151,7 +151,7 @@ Hence
 $$\mathrm{DiD}_{(ii)} = \tau - 0 = \tau ,$$
 the correct effect. $\checkmark$ The comparison is legitimate after all: an already-treated unit is a perfectly good control *provided its treatment effect is not moving*, because then its treatment status contributes the same constant to both periods and differences out exactly like a fixed effect.
 
-*What this implies about when TWFE is safe.* Since the clean comparisons also return $\tau$, every 2x2 piece returns $\tau$, and any weighted average of them — negative weights included, since the weights sum to one — returns $\tau$. So **TWFE is consistent for the ATT under staggered adoption if and only if treatment effects are constant across units and across time since treatment.**
+*What this implies about when TWFE is safe.* Since the clean comparisons also return $\tau$, every 2x2 piece returns $\tau$, and any weighted average of them returns $\tau$, since the weights sum to one. So **TWFE is consistent for the ATT under staggered adoption if treatment effects are constant across units and across time since treatment**; if they are not, it equals the ATT only by coincidence of the weights.
 
 Two practical readings. First, this identifies exactly what to worry about: not staggered timing *per se*, but staggered timing **combined with dynamic or heterogeneous effects**. A staggered design where a cohort-specific event study shows flat, identical effect paths across cohorts is one where TWFE is fine, and showing that plot is the cleanest possible defence of a TWFE estimate.
 
@@ -177,15 +177,17 @@ $$\hat\beta_{TWFE} = -\frac{27}{11} = -2.4545 .$$
 
 **Negative, while every true effect lies between $+1$ and $+17$.** The estimate is not merely outside the range of the individual effects — it is on the wrong side of zero, so a researcher would report that the policy *reduced* the outcome.
 
-*Which comparison carries the negative weight.* The forbidden comparisons — later cohorts evaluated against already-treated earlier ones — are the culprits, and the steep $+4$-per-period ramp makes them badly negative. Take $C$, which switches at $t=5$, using already-treated $A$ as its control over $t=4$ versus $t\in\{5,6\}$:
+*Which comparisons turn it negative.* The forbidden comparisons — later cohorts evaluated against already-treated earlier ones — are the culprits, and the steep $+4$-per-period ramp makes their estimates badly negative. Take $C$, which switches at $t=5$, using already-treated $A$ as its control over $t\in\{2,3,4\}$ versus $t\in\{5,6\}$:
 
 - $C$'s change: $\overline{(1,5)} - 0 = 3 - 0 = +3$.
-- $A$'s change: $\overline{(13,17)} - 9 = 15-9 = +6$.
-- DiD: $3 - 6 = \mathbf{-3}$.
+- $A$'s change: $\overline{(13,17)} - \overline{(1,5,9)} = 15-5 = +10$.
+- DiD: $3 - 10 = \mathbf{-7}$.
 
-$A$'s own effect grew by $6$ over a window in which $C$'s fresh effect only reached $3$, so the subtraction produces a negative number for a strictly positive treatment. The same arithmetic applies to $B$ against $A$, and to $C$ against $B$. With three cohorts there are many such pairs and they dominate the two clean comparisons available, dragging the weighted sum below zero.
+$A$'s own effect grew by $10$ over a window in which $C$'s fresh effect only reached $3$, so the subtraction produces a negative number for a strictly positive treatment. The same arithmetic gives $-5$ for $B$ against $A$ and $-3$ for $C$ against $B$. The three clean comparisons return positive numbers ($3$, $5$ and $1$), but the three forbidden ones hold $7/11$ of the weight, and that drags the average below zero.
 
-*The general lesson.* Nothing here is contrived except the sample size. A linear ramp is what a phase-in looks like, and three cohorts spread over six periods is a mild degree of staggering compared with a fifty-state panel adopting over fifteen years — where the middle years offer enormous numbers of already-treated comparisons, which is precisely where TWFE draws most of its weight. Running Callaway–Sant'Anna on this panel, using only not-yet-treated controls, recovers the cohort-specific effects exactly and aggregates to $6.6$.
+*Where the negative weights fall.* Not on the comparisons, whose weights are all positive, but on unit-period effects. Written as a weighted sum of the ten treated cells, $\hat\beta_{TWFE}$ gives $A$'s effects at $t=5$ and $t=6$ a weight of $-5/22$ each and every other cell a positive weight. Those two cells hold the largest effects in the panel, $13$ and $17$, and they enter with a minus sign because $A$ is serving as the control for $B$ and $C$.
+
+*The general lesson.* Nothing here is contrived except the sample size. A linear ramp is what a phase-in looks like, and three cohorts spread over six periods is a mild degree of staggering compared with a fifty-state panel adopting over fifteen years — where the middle years offer enormous numbers of already-treated comparisons, which is precisely where TWFE draws most of its weight. Callaway–Sant'Anna avoids the damage, but it cannot conjure controls that do not exist: here no unit is untreated in periods 5 and 6, so not-yet-treated controls identify only $A$'s effects at $t=2,3,4$ and $B$'s at $t=4$ — the values $1, 5, 9$ and $1$, averaging $4$. Add a never-treated unit and it recovers every cohort's path, and with it the $6.6$.
 
 </details>
 

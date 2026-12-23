@@ -2469,7 +2469,7 @@ The live disagreement, stated from both sides. [econometrics 2.7](../econometric
 - **Reply:** selection is a physical feature of how the numbers came to be reported, it can be observed or pre-registered, and a standard that ignores it lets a hunted result count in full.
 - **What each concedes:** the error statistician, that where the paths cannot be reconstructed she has no number; the likelihoodist or Bayesian, that the fix then falls on the prior, which must be low enough to do what the correction would have done.
 
-Tools for reading a literature's credibility, registered reports among them: [empirical-political-economy](../empirical-political-economy/syllabus.md) 6.3.
+Tools for reading a literature's credibility, registered reports among them: [empirical-political-economy](../empirical-political-economy/syllabus.md) [6.4](../empirical-political-economy/lessons/06-04-what-filtering-does-to-a-literature.md) and [6.5](../empirical-political-economy/lessons/06-05-the-replication-and-pre-registration-turn.md).
 
 *Lessons:* [3.3](lessons/03-03-replication-error-statistics-and-severe-testing.md)
 
@@ -5227,7 +5227,7 @@ The lessons use these without deriving them, or hand them to the course that own
 | The compensated law of demand as a theorem; Giffen goods | [grad-micro 2.4](../grad-micro/lessons/02-04-slutsky-equation-comparative-statics.md) |
 | The Phillips curve and expectations | [grad-macro 4.5](../grad-macro/lessons/04-05-nk-phillips-curve.md) |
 | Doob's optional stopping theorem | [probability-theory 5.4](../probability-theory/lessons/05-04-stopping-times-optional-stopping.md) |
-| Reading a literature's credibility (funnel plots, $p$-curves, registered reports) | [empirical-political-economy](../empirical-political-economy/syllabus.md) |
+| Reading a literature's credibility (funnel plots, $p$-curves, registered reports) | [empirical-political-economy 6.4](../empirical-political-economy/lessons/06-04-what-filtering-does-to-a-literature.md) (funnel plots, $p$-curves), [6.5](../empirical-political-economy/lessons/06-05-the-replication-and-pre-registration-turn.md) (registered reports) |
 | Repeatability and reproducibility of a method | [analytical-chemistry 4.5](../analytical-chemistry/lessons/04-05-sampling-method-validation.md) |
 | Mercury's perihelion and light bending, the calculation | [relativity 6.2](../relativity/lessons/06-02-orbits-precession-light-bending.md) |
 | Michelson and Morley | [relativity 1.1](../relativity/lessons/01-01-postulates-simultaneity.md) |

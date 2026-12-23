@@ -26,20 +26,20 @@ That is not a defect to apologise for; it is a precise statement of what was lea
 
 With one endogenous regressor and $m$ instruments, the first-stage $F$-statistic tests $\pi = 0$. The key results:
 
-> **Bias.** The approximate relative bias of 2SLS toward OLS is $\dfrac{1}{F}$ (more precisely $\dfrac{m}{\text{concentration parameter}}$, with $E[F]\approx 1 + \mu^2/m$).
+> **Bias (rule of thumb, several instruments).** The approximate relative bias of 2SLS toward OLS is $\dfrac{1}{F}$ (more precisely $\dfrac{m}{\text{concentration parameter}}$, with $E[F]\approx 1 + \mu^2/m$). With a single instrument 2SLS has no finite mean, so its bias is not even defined; a weak one still pulls the *median* estimate toward OLS.
 
 | first-stage $F$ | approximate relative bias |
 |---|---|
 | $2$ | $50\%$ of the OLS bias |
 | $5$ | $20\%$ |
 | $10$ | $10\%$ |
-| $16.38$ | $6\%$ |
+| $20$ | $5\%$ |
 
-> **Stock–Yogo.** For one endogenous regressor and one instrument, $F > 16.38$ guarantees the bias is at most 10 percent of OLS's; $F>10$ is the looser, and more commonly quoted, threshold.
+> **Stock–Yogo.** For one endogenous regressor and one instrument, the benchmark is $F > 16.38$, and it is about *tests*, not bias: above it you can conclude that a nominal 5 percent $t$-test rejects a true null at most 10 percent of the time ("10 percent maximal size"). Their separate *bias* benchmarks start at three instruments; with four, $F > 10.27$ caps the bias at 10 percent of OLS's, close to the commonly quoted $F>10$.
 
-> **Lee, McCrary, Moreira and Porter (2022).** For a conventional $t$-test at nominal 5 percent to have true size 5 percent, you need roughly $F > 104.7$. Below that, use the $\mathrm{tF}$ adjustment (which inflates the standard error by a factor read off the first-stage $F$) or a weak-instrument-robust method.
+> **Lee, McCrary, Moreira and Porter (2022).** With one instrument, for a conventional $t$-test at nominal 5 percent to have true size 5 percent, you need roughly $F > 104.7$. Below that, use the $\mathrm{tF}$ adjustment (which inflates the standard error by a factor read off the first-stage $F$) or a weak-instrument-robust method.
 
-That last number deserves a moment. **The gap between $F>10$ and $F>104.7$ is the gap between "the point estimate is not too biased" and "the confidence interval means what it says".** An enormous share of published IV work sits between those two thresholds.
+That last number deserves a moment. **The gap between $F>10$ and $F>104.7$ is the gap between "the point estimate is not too biased" and "the confidence interval means what it says".** An enormous share of published IV work sits between those two thresholds. ($16.38$ falls in between because it tolerates rejecting a true null 10 percent of the time rather than 5.)
 
 **Weak-instrument-robust inference.** The **Anderson–Rubin** test is the standard fix: test $H_0:\beta = \beta_0$ by regressing $y - \beta_0 D$ on the instruments and testing their joint significance. It is exact under homoskedasticity and **valid regardless of instrument strength**, because it never divides by the first stage. Inverting it — collecting all $\beta_0$ not rejected — gives a confidence set that is honest, and which can legitimately be unbounded or empty. An unbounded AR set is not a failure of the method; it is the correct report that the data do not pin the parameter down.
 
@@ -71,7 +71,7 @@ Let $D_i(z)$ be potential treatment under instrument value $z$, with $Z$ binary.
 
 ## Picture
 
-![On the left, a curve of relative bias against the first-stage F statistic with points marked at F equal to 5, 10 and 16.4; on the right, a list of the four instrument-response types with bars showing complier, always-taker and never-taker shares](assets/03-08-fig1.svg)
+![On the left, a curve of relative bias against the first-stage F statistic with points marked at F equal to 5, 10 and 20; on the right, a list of the four instrument-response types with bars showing complier, always-taker and never-taker shares](assets/03-08-fig1.svg)
 
 The left panel shows the $1/F$ decay and how flat it becomes past $F\approx 15$ — which is why the "$F>10$" rule felt adequate for bias. The right panel is the interpretive half: only compliers, here 25 percent of the population, contribute anything at all. Three quarters of the sample is invisible to the estimator despite being in the data.
 
@@ -122,11 +122,11 @@ The practical discipline this imposes: **describe your compliers.** You can esti
 
 ## One-liner
 
-> A weak instrument biases 2SLS toward OLS by about $1/F$ and breaks the confidence interval long before it breaks the point estimate, while even a strong valid instrument recovers only the compliers' effect — so report the first-stage $F$, an Anderson–Rubin set when it is small, and a description of who your compliers are.
+> Weak instruments pull 2SLS toward OLS (by roughly $1/F$ of the OLS bias when there are several) and break the confidence interval long before they break the point estimate, while even a strong valid instrument recovers only the compliers' effect — so report the first-stage $F$, an Anderson–Rubin set when it is small, and a description of who your compliers are.
 
 ## Problems
 
-**P1 (🟢)** An IV study reports a first-stage $F$ of $6.2$. Estimate the relative bias toward OLS, state whether conventional $t$-inference is trustworthy, and name what you would report instead. What is the complier share if the first stage is $0.14$?
+**P1 (🟢)** An IV study reports a first-stage $F$ of $6.2$. Estimate the relative bias toward OLS by the $1/F$ rule of thumb and say what the rule assumes, state whether conventional $t$-inference is trustworthy, and name what you would report instead. What is the complier share if the first stage is $0.14$?
 
 **P2 (🟡)** With compliers $0.4$ (effect $+2$), always-takers $0.35$ (effect $+8$) and never-takers $0.25$ (effect $+5$), and potential outcomes $Y(0) = 3, 5, 1$ respectively, compute the first stage, the reduced form, the Wald estimate and the ATE. Verify the Wald estimate equals the complier effect and comment on the direction of the gap.
 
@@ -135,9 +135,9 @@ The practical discipline this imposes: **describe your compliers.** You can esti
 <details>
 <summary>Solutions</summary>
 
-**P1** *Relative bias.* Approximately $1/F = 1/6.2 = 0.161$, so 2SLS carries about **16 percent** of the OLS bias. That is below the $F=5$ level but above the Stock–Yogo 10 percent threshold ($F = 16.38$), so the point estimate is meaningfully contaminated.
+**P1** *Relative bias.* The rule of thumb gives $1/F = 1/6.2 = 0.161$, so 2SLS would carry about **16 percent** of the OLS bias — enough to contaminate the point estimate meaningfully. Read it as an order of magnitude: the rule assumes several instruments. With a single one, 2SLS has no finite mean, and the benchmark that does apply is Stock–Yogo's $16.38$, which concerns the test rather than the bias.
 
-*Is conventional $t$-inference trustworthy?* **No, not remotely.** With $F = 6.2$ against the Lee–McCrary–Moreira–Porter requirement of about $104.7$, the true size of a nominal 5 percent $t$-test is far above 5 percent — the interval is much too narrow and its coverage is well below 95 percent.
+*Is conventional $t$-inference trustworthy?* **No, not remotely.** $F = 6.2$ is well below $16.38$, so you cannot rule out that a nominal 5 percent $t$-test rejects a true null more than 10 percent of the time, and it is nowhere near the Lee–McCrary–Moreira–Porter requirement of about $104.7$. In the worst case the interval is much too narrow and its coverage well below 95 percent, and nothing in the output tells you how close to the worst case you are.
 
 *What to report instead.* An **Anderson–Rubin confidence set**, obtained by inverting the AR test over a grid of candidate $\beta_0$ values. It is valid at any instrument strength, and if it comes back unbounded that is the correct answer: these data do not bound the parameter. Alternatively, the $\mathrm{tF}$ adjustment inflates the standard error by a factor read off the first-stage $F$ (at $F\approx 6$ the factor is large, roughly doubling the standard error or more). Report the reduced form and first stage separately as well — both are ordinary OLS regressions on an exogenous variable and are perfectly well estimated, so the reader can see what the data actually contain before the division.
 
@@ -220,6 +220,6 @@ The strongest version of this design uses variation in grant timing that is genu
 
 ## Connections
 
-- **Backward:** the $1/F$ bias and $1/\operatorname{Corr}(Z,D)^2$ variance inflation are the sharp versions of [3.6](03-06-instrumental-variables.md)'s warnings, and the ambiguity of a rejected $J$-test in [3.7](03-07-two-stage-least-squares.md) is resolved here as possible effect heterogeneity. The LATE is [3.1](03-01-potential-outcomes-identification.md)'s estimand zoo gaining a fourth member, defined by the instrument rather than by the treatment.
+- **Backward:** the $1/F$ rule of thumb for bias and $1/\operatorname{Corr}(Z,D)^2$ variance inflation are the sharp versions of [3.6](03-06-instrumental-variables.md)'s warnings, and the ambiguity of a rejected $J$-test in [3.7](03-07-two-stage-least-squares.md) is resolved here as possible effect heterogeneity. The LATE is [3.1](03-01-potential-outcomes-identification.md)'s estimand zoo gaining a fourth member, defined by the instrument rather than by the treatment.
 - **Forward:** fuzzy regression discontinuity in [4.7](04-07-regression-discontinuity.md) is IV whose compliers are those induced to switch at the threshold — the narrowest and most explicitly local LATE in the course. Difference-in-differences in [4.3](04-03-difference-in-differences.md) has its own version of this problem: it identifies an ATT for the treated group, not a population effect.
 - **Sideways:** the "describe your compliers" discipline is the observational counterpart of external validity in clinical trials, where the analogous complaint is that trial participants differ from the treated population. Both fields converged on the same answer — report the characteristics of the group your estimate actually describes, and let the reader judge transportability.

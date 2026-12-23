@@ -40,7 +40,7 @@ $$P(y=k \mid x) \;=\; \frac{\pi_k\, P(x \mid y=k)}{\sum_{m=1}^{K} \pi_m\, P(x \m
 
 $$\hat y(x) \;=\; \arg\max_{k}\; \pi_k\, P(x \mid y=k).$$
 
-*In words:* pick the class whose prior-times-likelihood is biggest. (**Stated, proof cited:** the rule $\arg\max_k P(y=k\mid x)$ is the *Bayes-optimal* classifier — no function of $x$ achieves lower 0–1 risk, and its risk is the irreducible **Bayes error**. Proved in [`statistical-learning`](../../statistical-learning/syllabus.md) (not yet built; stated here where it is used). Note what this does *not* say: optimality holds for the **true** posterior, and naïve Bayes plugs in an approximate one.)
+*In words:* pick the class whose prior-times-likelihood is biggest. (**Stated, proof cited:** the rule $\arg\max_k P(y=k\mid x)$ is the *Bayes-optimal* classifier — no function of $x$ achieves lower 0–1 risk, and its risk is the irreducible **Bayes error**. Proved for two classes in [`statistical-learning` 1.1](../../statistical-learning/lessons/01-01-what-is-learning-loss-risk-and-erm.md) (its P3); stated here where it is used. Note what this does *not* say: optimality holds for the **true** posterior, and naïve Bayes plugs in an approximate one.)
 
 **The naïve assumption.** The features are conditionally independent given the class, so $P(x\mid y=k) = \prod_j P(x_j \mid y=k)$ and
 

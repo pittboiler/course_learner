@@ -61,8 +61,8 @@ This is exactly [3.6](03-06-instrumental-variables.md)'s Wald estimator with $\m
 
 **Validity checks — and these are unusually informative.**
 
-- **McCrary density test.** If units manipulate the running variable, the *density* of $X$ will jump at the cutoff — bunching just above. Testing for a discontinuity in the density is a direct test of manipulation. It is the closest thing in this course to a testable identifying assumption.
-- **Covariate balance.** Pre-determined characteristics should not jump at the cutoff. Run the same RD on each covariate; a jump indicates sorting.
+- **McCrary density test.** If units push themselves across the line in one direction, the *density* of $X$ will jump at the cutoff — bunching on the favoured side. Testing for a discontinuity in the density is a direct test of that one-directional manipulation. It is the closest thing in this course to a testable identifying assumption, with one blind spot: if some units are pushed up and as many are pushed down, the count stays smooth while the *kind* of unit jumps.
+- **Covariate balance.** Pre-determined characteristics should not jump at the cutoff. Run the same RD on each covariate; a jump indicates sorting, including the two-way sorting that a density test misses.
 - **Placebo cutoffs.** Estimate the same discontinuity at fake thresholds away from $c$. Finding jumps there suggests the method is picking up curvature rather than treatment.
 - **Bandwidth sensitivity.** Plot the estimate against $h$. A result that appears only at one bandwidth is not a result.
 - **Donut hole.** Drop observations immediately at the cutoff, where manipulation and rounding concentrate, and re-estimate.
@@ -98,19 +98,19 @@ The McCrary test finds a large spike in the density just below 50 and a deficit 
 
 Worse, the manipulation is *itself an outcome* of the policy. Firms that would have grown to 55 stayed at 49, so the sample just below the cutoff is contaminated with firms whose entire trajectory the policy altered.
 
-*What can be salvaged.* Sometimes, three things. **A donut-hole design** dropping firms in, say, $[45,55]$ and estimating from further out — valid only if manipulation is local, and it changes the estimand to something no longer at the cutoff. **A different threshold** in the same institution that firms cannot manipulate, such as one based on a lagged headcount recorded before the policy existed. Or **treating the bunching itself as the finding**: the mass just below the cutoff is direct evidence of how much firms value the subsidy, and there is a whole bunching-estimator literature that recovers elasticities from exactly this pattern.
+*What can be salvaged.* Sometimes, three things. **A donut-hole design** dropping firms in, say, $[45,55]$ and estimating from further out — valid only if manipulation is local, and only as good as the extrapolation: it still aims at the effect at the cutoff, but now the fitted lines must hold across a hole with no data in it. **A different threshold** in the same institution that firms cannot manipulate, such as one based on a lagged headcount recorded before the policy existed. Or **treating the bunching itself as the finding**: the mass just below the cutoff is direct evidence of how much firms value the subsidy, and there is a whole bunching-estimator literature that recovers elasticities from exactly this pattern.
 
-The general lesson: **run the McCrary test first.** It costs nothing and it can tell you before you invest in the analysis whether the design exists.
+The general lesson: **run the McCrary test first.** It costs nothing, and a jump tells you before you invest in the analysis that the design is in trouble. A smooth density is weaker news, because sorting in both directions leaves the count unchanged — so check covariate balance next.
 
 ## Watch out
 
 - **You might think** a higher-order polynomial gives a better fit and hence a better estimate — **but actually** global high-order polynomials are known to give poor coverage and unstable estimates, because they let observations far from the cutoff determine the value *at* the cutoff. Local linear within a data-driven bandwidth is the standard, and Gelman and Imbens' recommendation is to go no higher than local quadratic.
-- **You might think** covariate balance at the cutoff validates the design — **but actually** it is evidence against sorting on those covariates, which is genuinely useful, but manipulation can occur on dimensions you did not measure. The McCrary density test is more fundamental, because manipulation of any kind moves the density.
+- **You might think** covariate balance at the cutoff validates the design — **but actually** it is evidence against sorting on those covariates, which is genuinely useful, but manipulation can occur on dimensions you did not measure. The McCrary density test needs no covariates, so it catches one-directional manipulation on any dimension; what it cannot see is sorting in both directions in equal numbers, which only covariates can reveal. Run both, and treat neither as proof.
 - **You might think** the RD estimate generalises to units away from the cutoff — **but actually** it is defined as a limit at a point. A scholarship's effect at the 70-point threshold says nothing about its effect on a student scoring 40, and extrapolating requires assumptions the design was chosen to avoid making.
 
 ## One-liner
 
-> Estimate the two limits of the outcome at an administrative cutoff and take their difference — the jump is the effect for units exactly at the threshold, the bandwidth trades bias falling like $h^2$ against variance rising like $1/(nh)$, and the McCrary density test is the rare case where you can actually check whether the design exists.
+> Estimate the two limits of the outcome at an administrative cutoff and take their difference — the jump is the effect for units exactly at the threshold, the bandwidth trades bias falling like $h^2$ against variance rising like $1/(nh)$, and the McCrary density test, read alongside covariate balance, is the rare case where you can partly check an identifying assumption.
 
 ## Problems
 
@@ -137,9 +137,9 @@ Note the estimand is doubly local: local in the running variable (at the cutoff)
 $$h = 0.8: \quad -0.4(0.64) = -0.256 , \qquad h = 0.4: \quad -0.4(0.16) = -0.064 .$$
 Halving the bandwidth cut the bias by a factor of four, as $h^2$ requires.
 
-*Why equal curvature gives no bias.* The bias arises from fitting a straight line to a curved function over a one-sided window: on $[c, c+h]$ with a uniform design, the local-linear intercept at $c$ is biased by $+c_1h^2/6$ where $c_1$ is the curvature above the cutoff (the sign follows from the boundary-fitting geometry), and symmetrically the left-side intercept is biased by $+c_0h^2/6$. The RD estimate is the **difference** of the two intercepts:
-$$\text{bias}(\hat\tau) = \frac{c_1h^2}{6} - \frac{c_0h^2}{6} = \frac{(c_1-c_0)h^2}{6} ,$$
-up to sign convention. If $c_1 = c_0$, the two biases are identical and **cancel exactly**, leaving zero bias at every bandwidth — even a global fit over the entire support.
+*Why equal curvature gives no bias.* The bias arises from fitting a straight line to a curved function over a one-sided window: on $[c, c+h]$ with a uniform design, the local-linear intercept at $c$ is biased by $-c_1h^2/6$ where $c_1$ is the curvature above the cutoff (fit a line to $x^2$ on $[0,1]$ and it meets the axis at $-1/6$: a chord-like line through a convex curve starts below it), and symmetrically the left-side intercept is biased by $-c_0h^2/6$. The RD estimate is the **difference** of the two intercepts:
+$$\text{bias}(\hat\tau) = -\frac{c_1h^2}{6} - \left(-\frac{c_0h^2}{6}\right) = -\frac{(c_1-c_0)h^2}{6} ,$$
+the lesson's formula. If $c_1 = c_0$, the two biases are identical and **cancel exactly**, leaving zero bias at every bandwidth — even a global fit over the entire support.
 
 (This is worth flagging because it is a trap: a naive simulation with symmetric curvature on both sides will show essentially zero bias at any $h$ and appear to prove that bandwidth does not matter. It does; the simulation was just built on the one case where the biases cancel.)
 

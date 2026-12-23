@@ -24,7 +24,7 @@ This is the concrete ground the rest of Politics & Society stands on: how democr
 | Montesquieu's separation of powers, *Federalist* 10 and 51, Tocqueville on centralization, Mill and Hare's scheme, the mixed constitution | [`history-of-political-thought`](../history-of-political-thought/syllabus.md) (2.1, 3.2, 5.1, 5.2, 6.3, 6.4) | Cited where the institution descends from the text (1.2, 3.1, 4.1, 5.1, 6.4); the thinkers are not re-taught |
 | Central-bank independence as a commitment device (inflation bias, rules vs discretion) | [`grad-macro`](../grad-macro/syllabus.md) (6.2); [`economics-of-debt`](../economics-of-debt/syllabus.md) (8.1) | Independence as a delegation design: the statutory levers and who sets the target (6.2) |
 | Consociationalism and power-sharing in divided societies | [`comparative-politics`](../comparative-politics/syllabus.md) (5.4) | One sentence in 6.4 |
-| Causal identification of institutional effects (close-election RD, diff-in-diff on reforms) | `empirical-political-economy` | Observed effects reported with the strength of the evidence stated in words |
+| Causal identification of institutional effects (close-election RD, diff-in-diff on reforms) | [`empirical-political-economy` 2.1](../empirical-political-economy/lessons/02-01-the-close-election-rd.md), [3.2](../empirical-political-economy/lessons/03-02-electoral-rules-changed-diff-in-diff-on-reforms.md) | Observed effects reported with the strength of the evidence stated in words |
 
 ## How practice works in this course
 

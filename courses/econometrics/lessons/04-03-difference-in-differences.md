@@ -54,7 +54,7 @@ which is [4.1](04-01-panel-data-fixed-effects.md)'s two-way fixed effects. In th
 - **Contemporaneous shocks.** Something else hit one group at the same time. This is the hardest threat, because it is invisible in pre-period data.
 - **Compositional change.** The groups' membership changed between periods (migration, entry, attrition) — so you are comparing different people, not the same ones responding.
 - **Ashenfelter's dip.** Units are selected into treatment *because* of a temporary downturn, so their outcome was unusually low just before treatment and would have rebounded anyway. Common in job-training evaluation, and it makes the pre-period look misleadingly flat or downward-sloping.
-- **Functional form.** Parallel trends in levels and parallel trends in logs are different assumptions, and both cannot hold unless the effect is zero. Choosing the scale is a substantive decision, not a robustness check.
+- **Functional form.** Parallel trends in levels and parallel trends in logs are different assumptions. For group averages, both can hold only if the groups start at the same level or the untreated outcome would not have moved at all; otherwise at most one is true. Choosing the scale is a substantive decision, not a robustness check.
 
 ## Picture
 
@@ -89,7 +89,7 @@ Note that the DiD estimate here is larger than either naive comparison, and of t
 
 **Opposite signs from the same four numbers.** Neither is a computational error. Parallel trends in levels says both groups would have gained the same *number* of jobs; parallel trends in logs says both would have gained the same *percentage*. Those are different assumptions about the world, and the control group grew by 8 percent while the treated group grew by 10 percent — so in proportional terms the treated group did better, and in absolute terms it did worse.
 
-The two can only agree when the groups have the same baseline level, which is why DiD is most credible when treated and control units are similar in scale. **The remedy is not a robustness check but an argument**: state which scale the economics implies before you look. If the policy plausibly affects a *proportion* of jobs, logs is the right specification and you should say so in advance. Reporting whichever gives the cleaner result is [2.7](02-07-multiple-testing-specification-search.md)'s specification search in one of its most consequential forms.
+The two assumptions can both hold only when the groups have the same baseline level or there is no untreated trend, which is why DiD is most credible when treated and control units are similar in scale. **The remedy is not a robustness check but an argument**: state which scale the economics implies before you look. If the policy plausibly affects a *proportion* of jobs, logs is the right specification and you should say so in advance. Reporting whichever gives the cleaner result is [2.7](02-07-multiple-testing-specification-search.md)'s specification search in one of its most consequential forms.
 
 ## Watch out
 
@@ -174,8 +174,8 @@ The honest framing: this design has 2 independent treated observations. It may s
 
 *Reliability of the confidence interval.* Poor. With $F = 7.4$:
 
-- The relative bias toward OLS is roughly $1/F = 1/7.4 = 0.135$, so 2SLS retains about **14 percent** of the OLS bias — below Stock–Yogo's $16.38$ threshold for 10 percent bias.
-- Far more seriously, valid $t$-inference requires roughly $F > 104.7$ (Lee, McCrary, Moreira and Porter). At $F=7.4$ the true size of a nominal 5 percent test is well above 5 percent and the interval's coverage is well below 95 percent. **The reported interval does not mean what it says.**
+- It is well below Stock–Yogo's one-instrument benchmark of $16.38$, so you cannot rule out that a nominal 5 percent test rejects a true null more than 10 percent of the time. (The $1/F$ rule of thumb for bias, here $1/7.4 = 14$ percent of the OLS bias, is meant for several instruments; with one it is only a rough warning.)
+- Fully valid $t$-inference requires far more, roughly $F > 104.7$ (Lee, McCrary, Moreira and Porter). At $F=7.4$ the true size of a nominal 5 percent test can be well above 5 percent and the interval's coverage well below 95 percent. **The reported interval does not mean what it says.**
 
 The right report is an **Anderson–Rubin** confidence set, valid at any instrument strength, together with the reduced form and first stage separately — both of which are ordinary OLS regressions on an exogenous variable and are perfectly well estimated even though their ratio is not.
 

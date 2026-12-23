@@ -80,7 +80,7 @@ Where did the contamination go? Into $v = X_1 - \hat X_1$, the first-stage resid
 
 *Reading it, in order.*
 
-1. **First stage $F = 18.4$.** Above the old rule of thumb of 10 and above Stock–Yogo's 10 percent maximal-bias value of $16.38$, so bias from weakness is modest. It is *far* below what valid $t$-inference requires ([3.8](03-08-weak-instruments-and-late.md)), so treat the confidence interval with caution.
+1. **First stage $F = 18.4$.** Above the old rule of thumb of 10, so bias from weakness should be modest. The *test* is another matter. With two instruments, Stock–Yogo's benchmark is $19.93$: above it, a nominal 5 percent test rejects a true null at most 10 percent of the time. $18.4$ falls just short, and it is *far* below the $104.7$ that [3.8](03-08-weak-instruments-and-late.md) gives for fully valid $t$-inference with one instrument, so treat the confidence interval with caution.
 2. **2SLS above OLS.** $0.102$ against $0.075$. Consistent with attenuation from mismeasured schooling dominating ability bias ([3.5](03-05-measurement-error-and-simultaneity.md)'s Example 2) — or with the LATE differing from the population effect, since compulsory-schooling laws bind on people who would otherwise have left early, and their returns need not be typical.
 3. **Standard error 24 times larger.** From $0.001$ to $0.024$. That is the $1/\operatorname{Corr}(Z,D)$ price. The 2SLS interval is $[0.055, 0.149]$, which comfortably contains the OLS point estimate — so these data cannot actually reject that OLS was fine.
 4. **Hansen $J$ with $p = 0.13$.** One over-identifying restriction ($m=2$, $k_1=1$), not rejected. The two instruments agree. This is mild reassurance and *not* evidence of validity — both instruments are open to the objection that they correlate with family background, and if they do so similarly the test will pass regardless.
@@ -89,7 +89,7 @@ The honest summary sentence: *2SLS gives a somewhat larger return with much less
 
 ## Watch out
 
-- **You might think** running the two stages by hand is equivalent to the IV command — **but actually** the coefficients match and the standard errors do not. Stage two's residuals are $y-\hat X\hat\beta$ rather than the correct $y - X\hat\beta$, which understates the variance. Always use the built-in estimator.
+- **You might think** running the two stages by hand is equivalent to the IV command — **but actually** the coefficients match and the standard errors do not. Stage two's residuals are $y-\hat X\hat\beta$ rather than the correct $y - X\hat\beta$, which gets the variance wrong, in either direction (P3). Always use the built-in estimator.
 - **You might think** more instruments are always better — **but actually** adding weak instruments increases the bias of 2SLS toward OLS, in proportion to $m$. With many weak instruments, $\hat X$ starts fitting noise, $\hat X$ approaches $X$, and 2SLS approaches the OLS estimate it was meant to escape. Limited-information maximum likelihood (LIML) is far more robust in this regime and should be reported alongside whenever $m$ is large.
 - **You might think** passing the $J$-test validates your instruments — **but actually** it tests only whether they agree with one another. Instruments derived from a single institutional mechanism share their weaknesses, so the test's power against the failure mode you should most fear is close to zero.
 
@@ -103,7 +103,7 @@ The honest summary sentence: *2SLS gives a somewhat larger return with much less
 
 **P2 (🟡)** Show algebraically that when $m = k_1$ (just-identified), the 2SLS formula $(X'P_ZX)^{-1}X'P_Zy$ reduces to $(Z'X)^{-1}Z'y$. Then explain why the $J$-statistic is identically zero in that case.
 
-**P3 (🔴, optional)** A 2SLS estimate is obtained by hand: stage one regresses $D$ on $Z$ and saves $\hat D$; stage two regresses $y$ on $\hat D$. Show that the coefficient is correct but the reported standard error is wrong, identify the direction of the error, and derive the correct variance formula.
+**P3 (🔴, optional)** A 2SLS estimate is obtained by hand: stage one regresses $D$ on $Z$ and saves $\hat D$; stage two regresses $y$ on $\hat D$. Show that the coefficient is correct but the reported standard error is wrong, say what decides the direction of the error, and derive the correct variance formula.
 
 <details>
 <summary>Solutions</summary>
@@ -144,10 +144,11 @@ and reports $\tilde\sigma^2(\hat X'\hat X)^{-1}$ with $\tilde\sigma^2 = \tilde u
 $$\hat u = y - X\hat\beta_{2SLS} .$$
 These differ. Decompose:
 $$\tilde u = y - \hat X\hat\beta = (y - X\hat\beta) + (X-\hat X)\hat\beta = \hat u + v\hat\beta ,$$
-where $v = X - \hat X = (I-P_Z)X$ is the first-stage residual. Since $v$ is orthogonal to $\hat X$ and (in large samples) roughly orthogonal to $\hat u$,
-$$\tilde u'\tilde u \ \approx\ \hat u'\hat u + \hat\beta'v'v\hat\beta \ \ge\ \hat u'\hat u .$$
+where $v = X - \hat X = (I-P_Z)X$ is the first-stage residual. With the single endogenous regressor $D$, only its column of $v$ is nonzero, so read $v$ and $\beta$ as that column and its coefficient. In large samples
+$$\tilde\sigma^2 \ \xrightarrow{p}\ \operatorname{Var}(u+\beta v) \;=\; \sigma_u^2 + 2\beta\,\sigma_{uv} + \beta^2\sigma_v^2 , \qquad \sigma_{uv} = \operatorname{Cov}(u,v) .$$
+The cross term does not vanish: $\sigma_{uv}\neq 0$ *is* the endogeneity that sent you to IV in the first place.
 
-*Direction of the error.* The hand-rolled $\tilde\sigma^2$ is **too large**, so the reported standard errors are **too big** and the procedure is conservative. This is the opposite of what most people guess. The intuition: stage two's residuals include the first-stage prediction error $v\hat\beta$, which is genuinely not part of the structural error — it is variation in $X$ that 2SLS deliberately discarded, not noise in $y$.
+*Direction of the error.* **Either way.** The reported standard error is too big when $\beta^2\sigma_v^2 + 2\beta\sigma_{uv} > 0$, which is guaranteed if $\beta$ and $\sigma_{uv}$ share a sign, and too small when they have opposite signs and $|\beta|\,\sigma_v^2 < 2|\sigma_{uv}|$. Take $\beta = \sigma_u = \sigma_v = 1$, so the right answer is $1$: with $\sigma_{uv}=0.6$ stage two reports $1+1.2+1 = 3.2$, and with $\sigma_{uv}=-0.9$ it reports $1-1.8+1 = 0.2$. The intuition: stage two's residuals include the first-stage prediction error $v\hat\beta$, which is genuinely not part of the structural error — it is variation in $X$ that 2SLS deliberately discarded — and because it is correlated with $u$, it can either add to the residual or cancel part of it.
 
 *The correct variance.* Use the actual residuals throughout. Under homoskedasticity,
 $$\widehat{\operatorname{Var}}(\hat\beta_{2SLS}) = \hat\sigma_u^2\,(X'P_ZX)^{-1}, \qquad \hat\sigma_u^2 = \frac{\hat u'\hat u}{n-k}, \qquad \hat u = y - X\hat\beta_{2SLS} ,$$

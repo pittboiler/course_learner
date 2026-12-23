@@ -169,7 +169,7 @@ $$\log(391/340) = \log(1.150000) = 0.139762, \qquad \log(572/520) = \log(1.10000
 $$\mathrm{DiD}_{\log} = 0.139762-0.095310 = 0.044452 \ \text{log points} .$$
 Converting with [1.6](01-06-functional-form-logs-interactions.md)'s exact formula, $100(e^{0.044452}-1) = 4.54$ percent — a clearly **positive** effect.
 
-*Do they agree in sign?* **No.** Levels give $-1$; logs give $+4.5$ percent. This is [4.3](04-03-difference-in-differences.md)'s Example 2 pattern exactly: the treated group grew by 15 percent and the control by 10 percent, so proportionally the treated group did better; but because the control group starts much larger ($520$ against $340$), its 10 percent is 52 units against the treated group's 51, so in absolute terms they moved identically.
+*Do they agree in sign?* **No.** Levels give $-1$; logs give $+4.5$ percent. This is [4.3](04-03-difference-in-differences.md)'s Example 2 pattern exactly: the treated group grew by 15 percent and the control by 10 percent, so proportionally the treated group did better; but because the control group starts much larger ($520$ against $340$), its 10 percent is 52 units against the treated group's 51, so in absolute terms the control group gained slightly more.
 
 The two specifications encode different counterfactuals. Parallel trends in **levels** says the treated group would have gained $+52$ units — but $52$ units on a base of $340$ is a 15.3 percent gain, which is larger in proportional terms than what the control actually experienced. Parallel trends in **logs** says the treated group would have gained 10 percent, or $+34$ units. Both cannot be true, and neither is testable.
 

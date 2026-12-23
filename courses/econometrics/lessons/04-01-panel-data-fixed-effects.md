@@ -177,7 +177,7 @@ This is the central tension of panel methods, and it is a genuine trade rather t
 
 Taking the two pieces in turn:
 
-1. **$F = 3.1$ is catastrophically weak.** By [3.8](03-08-weak-instruments-and-late.md)'s $1/F$ rule, 2SLS retains roughly $1/3.1 = 32$ percent of the OLS bias — so the estimator has removed less than a third of the problem it exists to solve. It is far below Stock–Yogo's $16.38$ and nowhere near the $F > 104.7$ that valid $t$-inference requires. The reported confidence interval's coverage is not 95 percent and is not knowable without a robust method.
+1. **$F = 3.1$ is catastrophically weak.** By [3.8](03-08-weak-instruments-and-late.md)'s $1/F$ rule of thumb, 2SLS retains roughly $1/3.1 = 32$ percent of the OLS bias — so nearly a third of the problem the estimator exists to solve is still there. It is far below both of Stock–Yogo's four-instrument benchmarks ($10.27$ to cap the bias at 10 percent of OLS's, $24.58$ to cap a nominal 5 percent test's false rejections at 10 percent) and nowhere near the $F > 104.7$ that valid $t$-inference requires even with a single instrument. The reported confidence interval's coverage is not 95 percent and is not knowable without a robust method.
 
 2. **Four instruments makes it worse, not better.** [3.7](03-07-two-stage-least-squares.md)'s warning applies directly: with many weak instruments, the first-stage fitted values increasingly fit noise, $\hat X$ drifts toward $X$, and 2SLS drifts toward the OLS estimate it was meant to escape. The bias grows roughly in proportion to $m$. Dropping to the single strongest instrument, or reporting LIML alongside, would both be improvements.
 

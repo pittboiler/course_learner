@@ -72,7 +72,7 @@ Jeffrey Timmons ("The Fiscal Contract", *World Politics*, 2005) compared about n
 
 **The crux.** P4: whether the need to tax itself brings representation and services, or taxes, representation and services all follow from something else, such as development or state capacity.
 
-**What would move it.** A fall in non-tax revenue that a government did not choose, followed within that country by new taxes, and then by change, or none, in representation and services. No change would embarrass the bargain, though its defenders can answer that these taxpayers could neither leave nor organize (P2). Change would embarrass the common-cause view, though its defenders can answer that a fiscal crisis weakens a ruler directly, bargain or no bargain. Designing such a comparison is [`empirical-political-economy`](../../empirical-political-economy/syllabus.md)'s job.
+**What would move it.** A fall in non-tax revenue that a government did not choose, followed within that country by new taxes, and then by change, or none, in representation and services. No change would embarrass the bargain, though its defenders can answer that these taxpayers could neither leave nor organize (P2). Change would embarrass the common-cause view, though its defenders can answer that a fiscal crisis weakens a ruler directly, bargain or no bargain. Comparing a country with its own past is the design of [`empirical-political-economy` 5.4](../../empirical-political-economy/lessons/05-04-does-income-cause-democracy-the-panel-argument.md), there for income and democracy.
 
 ## Picture
 

@@ -495,7 +495,7 @@ News outlets are senders answering to their audience. Demand-driven slant:
   toy: a confirming report raises perceived accuracy from $\tfrac12$ to $\tfrac35$, a contradicting one lowers it to
   $\tfrac13$.)
 - **Evidence:** Gentzkow and Shapiro ("What Drives Media Slant?", Econometrica 2010): US newspaper slant responds
-  strongly to readers' politics, much less to owners'. Identification belongs to `empirical-political-economy`.
+  strongly to readers' politics, much less to owners'. Identification: [`empirical-political-economy` 6.2](../empirical-political-economy/lessons/06-02-scaling-and-topics-measures-nobody-labelled.md).
 
 *Does not show:* biased owners; both models produce slant with profit-maximizing, apolitical owners. Supply-side slant
 (the government buys the outlet) is [media capture](#media-capture).
@@ -940,7 +940,7 @@ $(D-1)/2$ safe for each party, one swing; budget $g+\frac1D\sum_Jf_J=1$; $u_J=f_
 *In words:* when only one district in $D$ decides, a good everyone shares is valued as if only the swing district used it.
 
 *Turns on:* safe districts whose votes do not count at the margin; not selfish tastes. *Evidence:* weak cross-country
-support in PT's own early data, as LP report; identification is `empirical-political-economy`'s.
+support in PT's own early data, as LP report; identification is [`empirical-political-economy` 3.2](../empirical-political-economy/lessons/03-02-electoral-rules-changed-diff-in-diff-on-reforms.md)'s.
 
 *Lessons:* [2.6](lessons/02-06-electoral-rules-compared-formally.md)
 
@@ -1699,7 +1699,7 @@ Common Phillips curve: $x_t=a(\pi_t-\pi_t^e)$.
 
 *Evidence:* mixed by sample; fiscal cycles far more in newer democracies (Brender and Drazen, Journal of Monetary
 Economics 2005); Nordhaus-style output cycles hard to find in rich-country data. Identification is
-`empirical-political-economy`'s.
+[`empirical-political-economy` 3.4](../empirical-political-economy/lessons/03-04-political-budget-cycles-estimated.md)'s.
 
 *Lessons:* [4.6](lessons/04-06-political-budget-cycles.md)
 
@@ -1993,8 +1993,8 @@ Channels that bend the prediction (5.4):
 *In words:* turnout, mobility and swing weights seat someone richer than the median; a second issue or fairness beliefs
 change the question.
 
-*Identification* is hard because taxes move labor supply and hence measured pre-tax inequality; it belongs to
-`empirical-political-economy`.
+*Identification* is hard because taxes move labor supply and hence measured pre-tax inequality; what would
+separate the channels is in [`empirical-political-economy` 3.5](../empirical-political-economy/lessons/03-05-the-franchise-and-redistribution-testing-meltzer-richard.md).
 
 *Lessons:* [5.3](lessons/05-03-the-meltzer-richard-model.md) (pointer), [5.4](lessons/05-04-the-political-economy-of-inequality.md)
 
@@ -2376,7 +2376,7 @@ for 5.3). The static commons game is [`game-theory-refresher` 1.4](../game-theor
 | Veil of ignorance (3.4's constitutional stage); desert and luck (5.4) | [`political-philosophy` 2.2](../political-philosophy/lessons/02-02-rawls-the-original-position.md), [2.3](../political-philosophy/lessons/02-03-rawls-the-two-principles-and-maximin.md) |
 | Locke on enclosure (3.3); Madison's checks (3.5) | [`history-of-political-thought` 4.1](../history-of-political-thought/lessons/04-01-locke-against-filmer-and-property.md), [5.2](../history-of-political-thought/lessons/05-02-the-federalist-faction-and-the-extended-republic.md) |
 | Class interest to class action (3.2); norms and sanctioning as public goods (3.1, 3.3) | [`social-theory` 2.2](../social-theory/lessons/02-02-class-class-consciousness-and-ideology.md), [6.2](../social-theory/lessons/06-02-rational-choice-sociology.md) |
-| Evidence and identification: turnout and closeness, strategic voting, polarization, media, rules and spending, protection, revolving doors, budget cycles, Gamson vs formateur, inequality and redistribution (1.2-1.4, 2.1, 2.5, 2.6, 4.3, 4.4, 4.6, 5.2-5.4) | `empirical-political-economy` ([syllabus](../empirical-political-economy/syllabus.md)) |
+| Evidence and identification: turnout and closeness, strategic voting, polarization, media, rules and spending, protection, revolving doors, budget cycles, Gamson vs formateur, inequality and redistribution (1.2-1.4, 2.1, 2.5, 2.6, 4.3, 4.4, 4.6, 5.2-5.4) | [`empirical-political-economy` 4.1](../empirical-political-economy/lessons/04-01-turnout-field-experiments.md) (closeness); [4.4](../empirical-political-economy/lessons/04-04-information-and-persuasion-experiments.md) (information and turnout); [2.5](../empirical-political-economy/lessons/02-05-thresholds-that-are-not-two-party-elections.md) (strategic voting); [6.3](../empirical-political-economy/lessons/06-03-measuring-polarization.md) (polarization); [6.2](../empirical-political-economy/lessons/06-02-scaling-and-topics-measures-nobody-labelled.md) (slant); [3.2](../empirical-political-economy/lessons/03-02-electoral-rules-changed-diff-in-diff-on-reforms.md) (rules and spending); [1.1](../empirical-political-economy/lessons/01-01-what-an-empirical-political-economy-paper-claims.md) (protection); [4.3](../empirical-political-economy/lessons/04-03-campaign-spending.md) (what a lobbyist's connection is worth); [4.5](../empirical-political-economy/lessons/04-05-media-and-persuasion.md) (media capture); [3.4](../empirical-political-economy/lessons/03-04-political-budget-cycles-estimated.md) (budget cycles); [1.3](../empirical-political-economy/lessons/01-03-measurement-before-identification.md) (Gamson vs formateur, only as a measurement problem); [3.5](../empirical-political-economy/lessons/03-05-the-franchise-and-redistribution-testing-meltzer-richard.md) (inequality and redistribution) |
 | Agency and commitment under autocracy; democratization (4.1, 4.4, 5.4) | [`institutions-and-development`](../institutions-and-development/syllabus.md) [2.1](../institutions-and-development/lessons/02-01-the-elite-the-citizens-and-the-revolution-constraint.md), [2.2](../institutions-and-development/lessons/02-02-why-promises-fail-and-the-franchise-does-not.md), [2.4](../institutions-and-development/lessons/02-04-de-jure-and-de-facto-power.md) and [3.1](../institutions-and-development/lessons/03-01-selectorate-theory.md) |
 | Contests for arming, alliances, trade agreements, two-level games (3.2, 3.5, 4.3, 4.5) | [`conflict-and-bargaining`](../conflict-and-bargaining/syllabus.md) [5.4](../conflict-and-bargaining/lessons/05-04-arming-under-the-shadow-of-a-bargain.md), [5.5](../conflict-and-bargaining/lessons/05-05-alliances-credibility-entrapment-and-abandonment.md), [6.4](../conflict-and-bargaining/lessons/06-04-trade-agreements-as-repeated-games.md), [6.3](../conflict-and-bargaining/lessons/06-03-two-level-games.md) |
 | Collective action of revolt and cascades (3.1) | [`comparative-politics` 6.2](../comparative-politics/lessons/06-02-why-revolutions-surprise-grievance-expectation-and-cascades.md) |

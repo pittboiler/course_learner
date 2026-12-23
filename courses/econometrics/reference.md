@@ -499,7 +499,7 @@ Additive noise in a regressor, uncorrelated with the truth, shrinks its coeffici
 
 $$\hat\beta_1 \xrightarrow{p} \lambda\beta_1, \qquad \lambda = \frac{\operatorname{Var}(x^*)}{\operatorname{Var}(x^*)+\operatorname{Var}(v)} \in (0,1)$$
 
-**Always toward zero** — the one bias with a known direction. Noise in the *outcome* costs only precision. Noise in a *control* leaks bias onto the coefficient of interest. Non-classical error (binary misclassification, error correlated with the truth) breaks the guarantee.
+**Always toward zero** — the one bias with a known direction. Noise in the *outcome* costs only precision. Noise in a *control* leaks bias onto the coefficient of interest: a share $\frac{1-\lambda}{1-\lambda\rho^2}$ of the omitted-variable bias survives, **at least** $1-\lambda$, where $\rho$ is the correlation between the true control and the treatment. Non-classical error (error correlated with the truth or with the outcome) breaks the guarantee. A misclassified **binary** regressor whose errors are unrelated to the outcome still shrinks, by $(1-a_0-a_1)\operatorname{Var}(x^*)/\operatorname{Var}(x)$ with $a_0,a_1$ the two error rates, and flips sign only if $a_0+a_1>1$.
 
 *Introduced:* [3.5](lessons/03-05-measurement-error-and-simultaneity.md)
 
@@ -575,7 +575,7 @@ A first stage small relative to noise, which breaks the point estimate and the i
 
 $$\text{relative bias toward OLS}\approx\frac1F, \qquad \text{bias from an exclusion violation} = \frac{\eta}{\pi_1}$$
 
-$F>10$ is a **bias** rule; valid $t$-inference needs roughly $F>104.7$. Weakness and invalidity compound — a weak instrument multiplies any exclusion violation by $1/\pi_1$.
+The $1/F$ figure is a rule of thumb for **several** instruments; with one, 2SLS has no finite mean. $F>10$ is a **bias** rule; $F>16.38$ (one instrument) is a **test** rule, above which a nominal 5 percent test rejects a true null at most 10 percent of the time; fully valid $t$-inference needs roughly $F>104.7$. Weakness and invalidity compound — a weak instrument multiplies any exclusion violation by $1/\pi_1$.
 
 *Introduced:* [3.8](lessons/03-08-weak-instruments-and-late.md)
 
@@ -678,7 +678,7 @@ Absent treatment, the two groups would have moved in parallel.
 
 $$E[Y_{i1}(0)-Y_{i0}(0)\mid T] = E[Y_{i1}(0)-Y_{i0}(0)\mid C]$$
 
-Untestable, because it concerns the treated group's unobserved counterfactual. Levels are irrelevant — DiD differences them away. Note that parallel trends **in levels** and **in logs** are different assumptions, and both cannot hold unless the effect is zero.
+Untestable, because it concerns the treated group's unobserved counterfactual. Levels are irrelevant — DiD differences them away. Note that parallel trends **in levels** and **in logs** are different assumptions: for group averages, both can hold only with equal baselines or no untreated trend.
 
 *Introduced:* [4.3](lessons/04-03-difference-in-differences.md)
 
@@ -706,19 +706,19 @@ Two-way fixed effects is a weighted average of all pairwise 2x2 comparisons, of 
 
 | Comparison | Status |
 |---|---|
-| early adopter vs never-treated | clean |
-| later adopter vs not-yet-treated | clean |
+| any adopter vs never-treated | clean |
+| earlier adopter vs not-yet-treated later adopter | clean |
 | later adopter vs **already-treated** | **contaminated** |
 
-The third subtracts the control unit's own evolving treatment effect, and can receive a **negative weight**.
+The third subtracts the control unit's own evolving treatment effect, so its *estimate* is contaminated. The weights on the comparisons themselves are non-negative and sum to one; **negative weights** appear only when the same coefficient is rewritten as a sum of unit-period effects (next entry).
 
 *Introduced:* [4.5](lessons/04-05-staggered-adoption-modern-did.md)
 
 ### Negative weights under staggered adoption
 
-With staggered timing and dynamic effects, TWFE is a weighted sum whose weights are set by the timing structure, not by anything you care about.
+With staggered timing and dynamic effects, TWFE is a weighted sum of unit-period treatment effects whose weights, some of them negative, are set by the timing structure, not by anything you care about.
 
-It can therefore fall **outside the range of every individual treatment effect**, including the opposite sign. TWFE recovers the ATT if and only if effects are constant across units **and** across time since treatment — which a phase-in already breaks.
+It can therefore fall **outside the range of every individual treatment effect**, including the opposite sign. TWFE is sure to recover the ATT only if effects are constant across units **and** across time since treatment — a guarantee a phase-in already breaks.
 
 The modern estimators (Callaway and Sant Anna, Sun and Abraham, Borusyak and coauthors, de Chaisemartin and DHaultfoeuille) share one rule: **never use an already-treated unit as a control.**
 
@@ -776,9 +776,9 @@ This is IV with the threshold indicator as the instrument, so it identifies a LA
 
 ### McCrary density test
 
-If units manipulate the running variable, the **density** of $X$ jumps at the cutoff.
+If units manipulate the running variable in one direction, the **density** of $X$ jumps at the cutoff.
 
-The rare case in this course of a genuinely testable identifying assumption. Run it first — it costs nothing and tells you before any analysis whether the design exists.
+The rare case in this course of an identifying assumption you can partly test. Run it first — it costs nothing, and a jump tells you before any analysis that the design is in trouble. A smooth density does **not** clear the design: if as many units are pushed up as down, the count stays smooth while the *kind* of unit jumps, so run balance tests on predetermined covariates as well.
 
 *Introduced:* [4.7](lessons/04-07-regression-discontinuity.md)
 
@@ -1030,10 +1030,11 @@ Expected false positives among $m$ true nulls is $m\alpha$: at $m=20$, exactly o
 
 | First-stage $F$ | Meaning |
 |---|---|
-| $\approx 1/F$ | relative bias of 2SLS toward OLS |
+| any | $1/F$ approximates the relative bias of 2SLS toward OLS — a rule of thumb for several instruments |
 | $10$ | old rule of thumb — a **bias** rule |
-| $16.38$ | Stock-Yogo, 10 percent maximal bias, one instrument |
-| $104.7$ | needed for a conventional 5 percent $t$-test to have true size 5 percent |
+| $10.27$ | Stock-Yogo, 10 percent maximal **bias**, four instruments (their bias values start at three) |
+| $16.38$ | Stock-Yogo, 10 percent maximal **size**, one instrument: a nominal 5 percent test rejects a true null at most 10 percent of the time ($19.93$ with two instruments, $24.58$ with four) |
+| $104.7$ | needed for a conventional 5 percent $t$-test to have true size 5 percent, one instrument |
 
 Between $10$ and $104.7$ the point estimate is tolerable and the confidence interval is not. Report Anderson-Rubin sets, which are valid at any strength and may legitimately be unbounded.
 
@@ -1162,7 +1163,7 @@ Half-life is $\log(0.5)/\log\phi$; variance is $1/(1-\phi^2)$. Finite-sample bia
 - **You might think** OLS with controls estimates the ATE — **but** it returns a $\operatorname{Var}(D\mid X)$-weighted average that overweights cells with treatment near one half. Compute the ATE if you want it. *([3.3](lessons/03-03-regression-anatomy-good-and-bad-controls.md))*
 - **You might think** a stable coefficient across specifications proves robustness — **but** stability is informative only relative to how much the controls moved the $R^2$. Report the Oster-style breakdown value. *([3.4](lessons/03-04-omitted-variable-bias.md))*
 - **You might think** signing one bias settles the direction — **but** ability bias and measurement error run opposite ways in a schooling regression and nearly cancel. **Sign all of them.** *([3.5](lessons/03-05-measurement-error-and-simultaneity.md))*
-- **You might think** measurement error always attenuates — **but** that is the *classical* case in the regressor of interest. Binary misclassification and mismeasured controls both break the guarantee, and the latter biases a *different* coefficient. *([3.5](lessons/03-05-measurement-error-and-simultaneity.md))*
+- **You might think** measurement error always attenuates — **but** that is the *classical* case in the regressor of interest. Errors related to the truth or the outcome, and mismeasured controls, break the guarantee, and the last biases a *different* coefficient. Binary misclassification unrelated to the outcome still attenuates, by its own formula. *([3.5](lessons/03-05-measurement-error-and-simultaneity.md))*
 
 ### Instruments
 
@@ -1185,7 +1186,7 @@ Half-life is $\log(0.5)/\log\phi$; variance is $1/(1-\phi^2)$. Finite-sample bia
 - **You might think** unit-specific time trends fix staggered DiD — **but** they absorb part of a growing treatment effect, biasing toward zero for a different reason. *([4.5](lessons/04-05-staggered-adoption-modern-did.md))*
 - **You might think** a large post-treatment gap is evidence of an effect — **but** it must be judged against the pre-treatment fit; a method that could not match the unit before treatment has no standing afterward. *([4.6](lessons/04-06-synthetic-control.md))*
 - **You might think** a high-order global polynomial fits an RD better — **but** it gives poor coverage and lets far-away observations determine the value at the cutoff. Use local linear within a data-driven bandwidth. *([4.7](lessons/04-07-regression-discontinuity.md))*
-- **You might think** covariate balance validates an RD — **but** the McCrary density test is more fundamental, because manipulation of any kind moves the density. Run it first. *([4.7](lessons/04-07-regression-discontinuity.md))*
+- **You might think** covariate balance validates an RD — **but** it speaks only to the covariates you measured. The McCrary density test needs none, yet sees only one-directional manipulation: equal sorting both ways leaves the density smooth. Run both, density first. *([4.7](lessons/04-07-regression-discontinuity.md))*
 
 ### Likelihood and nonlinear models
 

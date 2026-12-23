@@ -75,7 +75,7 @@ If a concession is feasible the elite make it, since $V(y_e,\tau) > 0$ at every 
 
 The model also has no tomorrow. The crowd that extracts $\hat\tau$ today may be gone next year, and [2.2](02-02-why-promises-fail-and-the-franchise-does-not.md) starts there.
 
-On the evidence, Milan Svolik (*The Politics of Authoritarian Rule*, 2012) calls this [mass-threat view](../reference.md#mass-threat-view) the conventional one and disputes its weight: of 303 non-constitutional exits of dictators whose manner is known (1946–2008), 205 were removals by insiders and 32 were popular uprisings. The other side replies that insiders often move because the street has. [`comparative-politics` 3.6](../../comparative-politics/lessons/03-06-how-dictators-survive-coercion-and-the-palace.md) sets out both. Whether voters then get the redistribution such models predict is tested in [`empirical-political-economy`](../../empirical-political-economy/syllabus.md) 3.4.
+On the evidence, Milan Svolik (*The Politics of Authoritarian Rule*, 2012) calls this [mass-threat view](../reference.md#mass-threat-view) the conventional one and disputes its weight: of 303 non-constitutional exits of dictators whose manner is known (1946–2008), 205 were removals by insiders and 32 were popular uprisings. The other side replies that insiders often move because the street has. [`comparative-politics` 3.6](../../comparative-politics/lessons/03-06-how-dictators-survive-coercion-and-the-palace.md) sets out both. Whether voters then get the redistribution such models predict is tested in [`empirical-political-economy`](../../empirical-political-economy/syllabus.md) [3.5](../../empirical-political-economy/lessons/03-05-the-franchise-and-redistribution-testing-meltzer-richard.md).
 
 ## Picture
 
