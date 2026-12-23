@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="820" height="440" fill="#ffffff"/>
+<line x1="526.0" y1="44" x2="526.0" y2="370" stroke="#111" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="526.0" y="36.0" text-anchor="middle" font-size="13" fill="#111">A wins right of this line</text>
+<line x1="190" y1="72" x2="610" y2="72" stroke="#e4e4e4"/>
+<circle cx="509.2" cy="72" r="7" fill="#ffffff" stroke="#1a6fb5" stroke-width="2.5"/>
+<line x1="517.2" y1="72" x2="543.6" y2="72" stroke="#1a6fb5" stroke-width="2.5"/>
+<polygon points="551.6,72 541.6,67 541.6,77" fill="#1a6fb5"/>
+<circle cx="559.6" cy="72" r="7.5" fill="#1a6fb5"/>
+<line x1="190" y1="106" x2="610" y2="106" stroke="#e4e4e4"/>
+<circle cx="492.4" cy="106" r="7" fill="#ffffff" stroke="#1a6fb5" stroke-width="2.5"/>
+<line x1="500.4" y1="106" x2="526.8" y2="106" stroke="#1a6fb5" stroke-width="2.5"/>
+<polygon points="534.8,106 524.8,101 524.8,111" fill="#1a6fb5"/>
+<circle cx="542.8" cy="106" r="7.5" fill="#1a6fb5"/>
+<line x1="190" y1="140" x2="610" y2="140" stroke="#e4e4e4"/>
+<circle cx="358.0" cy="140" r="7" fill="#ffffff" stroke="#d1495b" stroke-width="2.5"/>
+<line x1="350.0" y1="140" x2="323.6" y2="140" stroke="#d1495b" stroke-width="2.5"/>
+<polygon points="315.6,140 325.6,135 325.6,145" fill="#d1495b"/>
+<circle cx="307.6" cy="140" r="7.5" fill="#d1495b"/>
+<line x1="190" y1="174" x2="610" y2="174" stroke="#e4e4e4"/>
+<circle cx="274.0" cy="174" r="7" fill="#ffffff" stroke="#d1495b" stroke-width="2.5"/>
+<line x1="266.0" y1="174" x2="239.6" y2="174" stroke="#d1495b" stroke-width="2.5"/>
+<polygon points="231.6,174 241.6,169 241.6,179" fill="#d1495b"/>
+<circle cx="223.6" cy="174" r="7.5" fill="#d1495b"/>
+<text x="172.0" y="128.0" text-anchor="end" font-size="15" fill="#111" font-weight="bold">Exposed</text>
+<text x="172.0" y="147.0" text-anchor="end" font-size="13" fill="#333">districts</text>
+<line x1="190" y1="230" x2="610" y2="230" stroke="#e4e4e4"/>
+<circle cx="509.2" cy="230" r="7.5" fill="#8a8a8a"/>
+<line x1="190" y1="264" x2="610" y2="264" stroke="#e4e4e4"/>
+<circle cx="492.4" cy="264" r="7.5" fill="#8a8a8a"/>
+<line x1="190" y1="298" x2="610" y2="298" stroke="#e4e4e4"/>
+<circle cx="358.0" cy="298" r="7.5" fill="#8a8a8a"/>
+<line x1="190" y1="332" x2="610" y2="332" stroke="#e4e4e4"/>
+<circle cx="274.0" cy="332" r="7.5" fill="#8a8a8a"/>
+<text x="172.0" y="286.0" text-anchor="end" font-size="15" fill="#111" font-weight="bold">Unexposed</text>
+<text x="172.0" y="305.0" text-anchor="end" font-size="13" fill="#333">districts</text>
+<line x1="190" y1="370" x2="610" y2="370" stroke="#111" stroke-width="1.5"/>
+<line x1="190.0" y1="370" x2="190.0" y2="376" stroke="#111"/>
+<text x="190.0" y="392.0" text-anchor="middle" font-size="13" fill="#111">30</text>
+<line x1="274.0" y1="370" x2="274.0" y2="376" stroke="#111"/>
+<text x="274.0" y="392.0" text-anchor="middle" font-size="13" fill="#111">35</text>
+<line x1="358.0" y1="370" x2="358.0" y2="376" stroke="#111"/>
+<text x="358.0" y="392.0" text-anchor="middle" font-size="13" fill="#111">40</text>
+<line x1="442.0" y1="370" x2="442.0" y2="376" stroke="#111"/>
+<text x="442.0" y="392.0" text-anchor="middle" font-size="13" fill="#111">45</text>
+<line x1="526.0" y1="370" x2="526.0" y2="376" stroke="#111"/>
+<text x="526.0" y="392.0" text-anchor="middle" font-size="13" fill="#111">50</text>
+<line x1="610.0" y1="370" x2="610.0" y2="376" stroke="#111"/>
+<text x="610.0" y="392.0" text-anchor="middle" font-size="13" fill="#111">55</text>
+<text x="400.0" y="414.0" text-anchor="middle" font-size="14" fill="#111">Party A&#8217;s share of the vote (percent)</text>
+<text x="634.0" y="74.0" text-anchor="start" font-size="13" fill="#333">Average share</text>
+<text x="634.0" y="91.0" text-anchor="start" font-size="15" fill="#111" font-weight="bold">change of 0</text>
+<text x="634.0" y="116.0" text-anchor="start" font-size="13" fill="#333">Seats won by A</text>
+<text x="634.0" y="133.0" text-anchor="start" font-size="15" fill="#111" font-weight="bold">0, then 2</text>
+<text x="634.0" y="158.0" text-anchor="start" font-size="13" fill="#333">Distance, highest to lowest</text>
+<text x="634.0" y="175.0" text-anchor="start" font-size="15" fill="#111" font-weight="bold">14, then 20 points</text>
+<text x="634.0" y="286.0" text-anchor="start" font-size="15" fill="#111" font-weight="bold">nothing changes</text>
+<circle cx="196" cy="430" r="6" fill="#ffffff" stroke="#333" stroke-width="2"/>
+<text x="208.0" y="435.0" text-anchor="start" font-size="13" fill="#111">before</text>
+<circle cx="276" cy="430" r="6.5" fill="#333"/>
+<text x="288.0" y="435.0" text-anchor="start" font-size="13" fill="#111">after</text>
+</svg>

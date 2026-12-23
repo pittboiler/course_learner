@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 412" font-family="Helvetica, Arial, sans-serif">
+<rect width="780" height="412" fill="#ffffff"/>
+<rect x="297.0" y="44" width="212.1" height="316" fill="#2e8b57" fill-opacity="0.10"/>
+<line x1="283.9" y1="360" x2="283.9" y2="365" stroke="#333"/>
+<text x="283.9" y="380.0" font-size="12" text-anchor="middle" fill="#333" >&#8722;0.05</text>
+<line x1="393.2" y1="360" x2="393.2" y2="365" stroke="#333"/>
+<text x="393.2" y="380.0" font-size="12" text-anchor="middle" fill="#333" >0</text>
+<line x1="502.5" y1="360" x2="502.5" y2="365" stroke="#333"/>
+<text x="502.5" y="380.0" font-size="12" text-anchor="middle" fill="#333" >0.05</text>
+<line x1="262" y1="360" x2="590" y2="360" stroke="#333"/>
+<line x1="393.2" y1="44" x2="393.2" y2="360" stroke="#333" stroke-width="1"/>
+<line x1="401.9" y1="44" x2="401.9" y2="360" stroke="#2e8b57" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="20.0" y="28.0" font-size="14" text-anchor="start" fill="#111" font-weight="bold">Effect of winning a seat on being elected next time</text>
+<text x="612.0" y="28.0" font-size="13" text-anchor="start" fill="#111" >Estimate (95% interval)</text>
+<text x="20.0" y="70.0" font-size="13" text-anchor="start" fill="#111" >Lottery at an exact tie</text>
+<line x1="297.0" y1="66" x2="509.1" y2="66" stroke="#2e8b57" stroke-width="2.5"/>
+<line x1="297.0" y1="61" x2="297.0" y2="71" stroke="#2e8b57" stroke-width="2"/>
+<line x1="509.1" y1="61" x2="509.1" y2="71" stroke="#2e8b57" stroke-width="2"/>
+<circle cx="401.9" cy="66" r="5.5" fill="#2e8b57" stroke="#2e8b57" stroke-width="2"/>
+<text x="612.0" y="70.0" font-size="13" text-anchor="start" fill="#111" >0.004 (&#8722;0.044 to 0.053)</text>
+<text x="20.0" y="109.0" font-size="12" text-anchor="start" fill="#333" font-style="italic">First automatic window</text>
+<text x="32.0" y="138.0" font-size="13" text-anchor="start" fill="#111" >Straight lines</text>
+<line x1="417.3" y1="134" x2="541.9" y2="134" stroke="#1a6fb5" stroke-width="2.5"/>
+<line x1="417.3" y1="129" x2="417.3" y2="139" stroke="#1a6fb5" stroke-width="2"/>
+<line x1="541.9" y1="129" x2="541.9" y2="139" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="478.5" cy="134" r="5.5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<text x="612.0" y="138.0" font-size="13" text-anchor="start" fill="#111" >0.039 (0.011 to 0.068)</text>
+<text x="32.0" y="172.0" font-size="13" text-anchor="start" fill="#111" >Same, half the window</text>
+<line x1="316.7" y1="168" x2="502.5" y2="168" stroke="#1a6fb5" stroke-width="2.5"/>
+<line x1="316.7" y1="163" x2="316.7" y2="173" stroke="#1a6fb5" stroke-width="2"/>
+<line x1="502.5" y1="163" x2="502.5" y2="173" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="410.7" cy="168" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="2"/>
+<text x="612.0" y="172.0" font-size="13" text-anchor="start" fill="#111" >0.008 (&#8722;0.035 to 0.050)</text>
+<text x="32.0" y="206.0" font-size="13" text-anchor="start" fill="#111" >Same, bias-corrected</text>
+<line x1="386.6" y1="202" x2="531.0" y2="202" stroke="#d1495b" stroke-width="2.5"/>
+<line x1="386.6" y1="197" x2="386.6" y2="207" stroke="#d1495b" stroke-width="2"/>
+<line x1="531.0" y1="197" x2="531.0" y2="207" stroke="#d1495b" stroke-width="2"/>
+<circle cx="458.8" cy="202" r="5.5" fill="#d1495b" stroke="#d1495b" stroke-width="2"/>
+<text x="612.0" y="206.0" font-size="13" text-anchor="start" fill="#111" >0.030 (&#8722;0.003 to 0.063)</text>
+<text x="20.0" y="245.0" font-size="12" text-anchor="start" fill="#333" font-style="italic">Second automatic window</text>
+<text x="32.0" y="274.0" font-size="13" text-anchor="start" fill="#111" >Straight lines</text>
+<line x1="454.4" y1="270" x2="561.6" y2="270" stroke="#1a6fb5" stroke-width="2.5"/>
+<line x1="454.4" y1="265" x2="454.4" y2="275" stroke="#1a6fb5" stroke-width="2"/>
+<line x1="561.6" y1="265" x2="561.6" y2="275" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="506.9" cy="270" r="5.5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<text x="612.0" y="274.0" font-size="13" text-anchor="start" fill="#111" >0.052 (0.028 to 0.077)</text>
+<text x="32.0" y="308.0" font-size="13" text-anchor="start" fill="#111" >Same, half the window</text>
+<line x1="369.1" y1="304" x2="524.4" y2="304" stroke="#1a6fb5" stroke-width="2.5"/>
+<line x1="369.1" y1="299" x2="369.1" y2="309" stroke="#1a6fb5" stroke-width="2"/>
+<line x1="524.4" y1="299" x2="524.4" y2="309" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="447.9" cy="304" r="5.5" fill="#ffffff" stroke="#1a6fb5" stroke-width="2"/>
+<text x="612.0" y="308.0" font-size="13" text-anchor="start" fill="#111" >0.025 (&#8722;0.011 to 0.060)</text>
+<text x="32.0" y="342.0" font-size="13" text-anchor="start" fill="#111" >Same, bias-corrected</text>
+<line x1="436.9" y1="338" x2="548.5" y2="338" stroke="#d1495b" stroke-width="2.5"/>
+<line x1="436.9" y1="333" x2="436.9" y2="343" stroke="#d1495b" stroke-width="2"/>
+<line x1="548.5" y1="333" x2="548.5" y2="343" stroke="#d1495b" stroke-width="2"/>
+<circle cx="493.8" cy="338" r="5.5" fill="#d1495b" stroke="#d1495b" stroke-width="2"/>
+<text x="612.0" y="342.0" font-size="13" text-anchor="start" fill="#111" >0.046 (0.020 to 0.071)</text>
+<text x="426.0" y="400.0" font-size="12" text-anchor="middle" fill="#333" >change in the chance of being elected (0.01 is one percentage point)</text>
+</svg>

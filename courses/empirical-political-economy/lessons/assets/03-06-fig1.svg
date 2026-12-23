@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 388" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="780" height="388" fill="#ffffff"/>
+<text x="225.0" y="30.0" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Ummerlune: ends a literacy test</text>
+<line x1="70" y1="296" x2="380" y2="296" stroke="#333" stroke-width="1.2"/>
+<line x1="70" y1="56" x2="70" y2="296" stroke="#333" stroke-width="1.2"/>
+<line x1="66" y1="296.0" x2="70" y2="296.0" stroke="#333"/>
+<text x="62.0" y="300.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">90</text>
+<line x1="66" y1="241.5" x2="70" y2="241.5" stroke="#333"/>
+<text x="62.0" y="245.5" font-size="12" fill="#333" text-anchor="end" font-weight="normal">95</text>
+<line x1="66" y1="186.9" x2="70" y2="186.9" stroke="#333"/>
+<text x="62.0" y="190.9" font-size="12" fill="#333" text-anchor="end" font-weight="normal">100</text>
+<line x1="66" y1="132.4" x2="70" y2="132.4" stroke="#333"/>
+<text x="62.0" y="136.4" font-size="12" fill="#333" text-anchor="end" font-weight="normal">105</text>
+<line x1="66" y1="77.8" x2="70" y2="77.8" stroke="#333"/>
+<text x="62.0" y="81.8" font-size="12" fill="#333" text-anchor="end" font-weight="normal">110</text>
+<line x1="108.8" y1="296" x2="108.8" y2="300" stroke="#333"/>
+<text x="108.8" y="314.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">10%</text>
+<line x1="186.2" y1="296" x2="186.2" y2="300" stroke="#333"/>
+<text x="186.2" y="314.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">20%</text>
+<line x1="263.8" y1="296" x2="263.8" y2="300" stroke="#333"/>
+<text x="263.8" y="314.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">30%</text>
+<line x1="341.2" y1="296" x2="341.2" y2="300" stroke="#333"/>
+<text x="341.2" y="314.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">40%</text>
+<text x="225.0" y="334.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">Group's share of the county</text>
+<line x1="70" y1="186.9" x2="380" y2="186.9" stroke="#777" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="78.0" y="179.9" font-size="12" fill="#555" text-anchor="start" font-weight="normal">before: 100 everywhere</text>
+<polyline points="108.8,252.4 186.2,208.7 263.8,165.1 341.2,121.5" fill="none" stroke="#d1495b" stroke-width="2.4"/>
+<circle cx="108.8" cy="252.4" r="4.6" fill="#d1495b"/>
+<circle cx="186.2" cy="208.7" r="4.6" fill="#d1495b"/>
+<circle cx="263.8" cy="165.1" r="4.6" fill="#d1495b"/>
+<circle cx="341.2" cy="121.5" r="4.6" fill="#d1495b"/>
+<text x="374.0" y="267.6" font-size="14" fill="#111" text-anchor="end" font-weight="bold">average change 0</text>
+<text x="374.0" y="285.6" font-size="13" fill="#d1495b" text-anchor="end" font-weight="normal">slope 0.4 per point</text>
+<text x="595.0" y="30.0" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Bilorand: never had one</text>
+<line x1="440" y1="296" x2="750" y2="296" stroke="#333" stroke-width="1.2"/>
+<line x1="440" y1="56" x2="440" y2="296" stroke="#333" stroke-width="1.2"/>
+<line x1="436" y1="296.0" x2="440" y2="296.0" stroke="#333"/>
+<text x="432.0" y="300.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">90</text>
+<line x1="436" y1="241.5" x2="440" y2="241.5" stroke="#333"/>
+<text x="432.0" y="245.5" font-size="12" fill="#333" text-anchor="end" font-weight="normal">95</text>
+<line x1="436" y1="186.9" x2="440" y2="186.9" stroke="#333"/>
+<text x="432.0" y="190.9" font-size="12" fill="#333" text-anchor="end" font-weight="normal">100</text>
+<line x1="436" y1="132.4" x2="440" y2="132.4" stroke="#333"/>
+<text x="432.0" y="136.4" font-size="12" fill="#333" text-anchor="end" font-weight="normal">105</text>
+<line x1="436" y1="77.8" x2="440" y2="77.8" stroke="#333"/>
+<text x="432.0" y="81.8" font-size="12" fill="#333" text-anchor="end" font-weight="normal">110</text>
+<line x1="478.8" y1="296" x2="478.8" y2="300" stroke="#333"/>
+<text x="478.8" y="314.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">10%</text>
+<line x1="556.2" y1="296" x2="556.2" y2="300" stroke="#333"/>
+<text x="556.2" y="314.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">20%</text>
+<line x1="633.8" y1="296" x2="633.8" y2="300" stroke="#333"/>
+<text x="633.8" y="314.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">30%</text>
+<line x1="711.2" y1="296" x2="711.2" y2="300" stroke="#333"/>
+<text x="711.2" y="314.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">40%</text>
+<text x="595.0" y="334.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">Group's share of the county</text>
+<line x1="440" y1="186.9" x2="750" y2="186.9" stroke="#777" stroke-width="1.4" stroke-dasharray="6 4"/>
+<text x="744.0" y="203.9" font-size="12" fill="#555" text-anchor="end" font-weight="normal">before: 100 everywhere</text>
+<polyline points="478.8,116.0 556.2,105.1 633.8,94.2 711.2,83.3" fill="none" stroke="#1a6fb5" stroke-width="2.4"/>
+<circle cx="478.8" cy="116.0" r="4.6" fill="#1a6fb5"/>
+<circle cx="556.2" cy="105.1" r="4.6" fill="#1a6fb5"/>
+<circle cx="633.8" cy="94.2" r="4.6" fill="#1a6fb5"/>
+<circle cx="711.2" cy="83.3" r="4.6" fill="#1a6fb5"/>
+<text x="744.0" y="267.6" font-size="14" fill="#111" text-anchor="end" font-weight="bold">average change +8</text>
+<text x="744.0" y="285.6" font-size="13" fill="#1a6fb5" text-anchor="end" font-weight="normal">slope 0.1 per point</text>
+<text x="22" y="176.0" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 22 176.0)">Transfers per head after the reform</text>
+<rect x="190" y="346" width="400" height="32" rx="6" fill="#f3f6fa" stroke="#99a"/>
+<text x="390.0" y="367.0" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">Invented data. Difference in slopes: 0.4 &#8722; 0.1 = 0.3</text>
+</svg>

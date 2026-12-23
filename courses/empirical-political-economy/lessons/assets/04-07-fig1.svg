@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="800" height="400" fill="#ffffff"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#d1495b"/></marker></defs>
+<rect x="150" y="54" width="346" height="60" rx="10" fill="none" stroke="#bbb"/>
+<text x="136.0" y="81.0" font-size="14" fill="#111" text-anchor="end" font-weight="bold">Untouched</text>
+<text x="136.0" y="98.0" font-size="13" fill="#333" text-anchor="end" font-weight="normal">district</text>
+<circle cx="176" cy="84" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="218" cy="84" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="260" cy="84" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="302" cy="84" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="344" cy="84" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="386" cy="84" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="428" cy="84" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="470" cy="84" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<rect x="150" y="174" width="346" height="60" rx="10" fill="none" stroke="#bbb"/>
+<text x="136.0" y="201.0" font-size="14" fill="#111" text-anchor="end" font-weight="bold">Half-treated</text>
+<text x="136.0" y="218.0" font-size="13" fill="#333" text-anchor="end" font-weight="normal">district</text>
+<circle cx="176" cy="204" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="218" cy="204" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="260" cy="204" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="302" cy="204" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="344" cy="204" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="386" cy="204" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<circle cx="428" cy="204" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="470" cy="204" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<rect x="150" y="308" width="346" height="60" rx="10" fill="none" stroke="#bbb"/>
+<text x="136.0" y="335.0" font-size="14" fill="#111" text-anchor="end" font-weight="bold">Fully treated</text>
+<text x="136.0" y="352.0" font-size="13" fill="#333" text-anchor="end" font-weight="normal">district</text>
+<circle cx="176" cy="338" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="218" cy="338" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="260" cy="338" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="302" cy="338" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="344" cy="338" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="386" cy="338" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="428" cy="338" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<circle cx="470" cy="338" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<path d="M181,190 Q197.0,177 213,189" fill="none" stroke="#d1495b" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M265,190 Q281.0,177 297,189" fill="none" stroke="#d1495b" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M349,190 Q365.0,177 381,189" fill="none" stroke="#d1495b" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M433,190 Q449.0,177 465,189" fill="none" stroke="#d1495b" stroke-width="2" marker-end="url(#ar)"/>
+<text x="150.0" y="132.0" font-size="13" fill="#111" text-anchor="start" font-weight="normal">20 offers per 100 voters</text>
+<text x="150.0" y="252.0" font-size="13" fill="#1a6fb5" text-anchor="start" font-weight="normal">campaign villages: 14</text>
+<text x="496.0" y="252.0" font-size="13" fill="#d1495b" text-anchor="end" font-weight="normal">villages beside them: 26</text>
+<text x="150.0" y="386.0" font-size="13" fill="#333" text-anchor="start" font-weight="normal">no untreated village nearby</text>
+<path d="M500,84 H526 V188 H500" fill="none" stroke="#2e8b57" stroke-width="2.4"/>
+<text x="538.0" y="120.0" font-size="13" fill="#2e8b57" text-anchor="start" font-weight="bold">Against the untouched row</text>
+<text x="538.0" y="139.0" font-size="13" fill="#2e8b57" text-anchor="start" font-weight="normal">campaign villages: 14 &#8722; 20 = &#8722;6</text>
+<text x="538.0" y="157.0" font-size="13" fill="#2e8b57" text-anchor="start" font-weight="normal">villages beside them: 26 &#8722; 20 = +6</text>
+<path d="M500,200 H526 V226 H500" fill="none" stroke="#111" stroke-width="2.4" stroke-dasharray="5 4"/>
+<text x="538.0" y="212.0" font-size="13" fill="#111" text-anchor="start" font-weight="bold">Inside the district</text>
+<text x="538.0" y="231.0" font-size="13" fill="#111" text-anchor="start" font-weight="normal">14 &#8722; 26 = &#8722;12</text>
+<circle cx="162" cy="26" r="12" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="2"/>
+<text x="180.0" y="31.0" font-size="13" fill="#111" text-anchor="start" font-weight="normal">has the campaign</text>
+<circle cx="322" cy="26" r="12" fill="#ffffff" stroke="#555" stroke-width="2"/>
+<text x="340.0" y="31.0" font-size="13" fill="#111" text-anchor="start" font-weight="normal">does not</text>
+<path d="M428,26 H460" stroke="#d1495b" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+<text x="468.0" y="31.0" font-size="13" fill="#111" text-anchor="start" font-weight="normal">offers move next door</text>
+</svg>

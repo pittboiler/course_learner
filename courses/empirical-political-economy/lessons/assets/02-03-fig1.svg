@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="820" height="430" fill="#ffffff"/>
+<text x="230" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Candidates chase the median</text>
+<text x="230" y="52" text-anchor="middle" font-size="14" fill="#333">the member follows the voters</text>
+<line x1="70" y1="350" x2="390" y2="350" stroke="#111" stroke-width="1.5"/>
+<line x1="70" y1="78" x2="70" y2="350" stroke="#111" stroke-width="1.5"/>
+<line x1="65" y1="350.0" x2="70" y2="350.0" stroke="#111"/>
+<text x="61" y="355.0" text-anchor="end" font-size="13" fill="#111">0</text>
+<line x1="65" y1="295.6" x2="70" y2="295.6" stroke="#111"/>
+<text x="61" y="300.6" text-anchor="end" font-size="13" fill="#111">20</text>
+<line x1="65" y1="241.2" x2="70" y2="241.2" stroke="#111"/>
+<text x="61" y="246.2" text-anchor="end" font-size="13" fill="#111">40</text>
+<line x1="65" y1="186.8" x2="70" y2="186.8" stroke="#111"/>
+<text x="61" y="191.8" text-anchor="end" font-size="13" fill="#111">60</text>
+<line x1="65" y1="132.4" x2="70" y2="132.4" stroke="#111"/>
+<text x="61" y="137.4" text-anchor="end" font-size="13" fill="#111">80</text>
+<line x1="65" y1="78.0" x2="70" y2="78.0" stroke="#111"/>
+<text x="61" y="83.0" text-anchor="end" font-size="13" fill="#111">100</text>
+<line x1="70.0" y1="350" x2="70.0" y2="355" stroke="#111"/>
+<text x="70.0" y="370" text-anchor="middle" font-size="13" fill="#111">&#8722;10</text>
+<line x1="150.0" y1="350" x2="150.0" y2="355" stroke="#111"/>
+<text x="150.0" y="370" text-anchor="middle" font-size="13" fill="#111">&#8722;5</text>
+<line x1="230.0" y1="350" x2="230.0" y2="355" stroke="#111"/>
+<text x="230.0" y="370" text-anchor="middle" font-size="13" fill="#111">0</text>
+<line x1="310.0" y1="350" x2="310.0" y2="355" stroke="#111"/>
+<text x="310.0" y="370" text-anchor="middle" font-size="13" fill="#111">5</text>
+<line x1="390.0" y1="350" x2="390.0" y2="355" stroke="#111"/>
+<text x="390.0" y="370" text-anchor="middle" font-size="13" fill="#111">10</text>
+<text x="230" y="392" text-anchor="middle" font-size="14" fill="#111">Hazel&#8217;s margin today (points)</text>
+<line x1="230.0" y1="78" x2="230.0" y2="350" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="78.0" cy="263.9" r="4" fill="#d1495b"/>
+<circle cx="94.0" cy="261.1" r="4" fill="#d1495b"/>
+<circle cx="110.0" cy="254.8" r="4" fill="#d1495b"/>
+<circle cx="126.0" cy="254.3" r="4" fill="#d1495b"/>
+<circle cx="142.0" cy="247.7" r="4" fill="#d1495b"/>
+<circle cx="158.0" cy="244.9" r="4" fill="#d1495b"/>
+<circle cx="174.0" cy="243.0" r="4" fill="#d1495b"/>
+<circle cx="190.0" cy="237.6" r="4" fill="#d1495b"/>
+<circle cx="206.0" cy="232.0" r="4" fill="#d1495b"/>
+<circle cx="222.0" cy="231.0" r="4" fill="#d1495b"/>
+<circle cx="238.0" cy="225.5" r="4" fill="#1a6fb5"/>
+<circle cx="254.0" cy="225.7" r="4" fill="#1a6fb5"/>
+<circle cx="270.0" cy="218.8" r="4" fill="#1a6fb5"/>
+<circle cx="286.0" cy="214.9" r="4" fill="#1a6fb5"/>
+<circle cx="302.0" cy="210.0" r="4" fill="#1a6fb5"/>
+<circle cx="318.0" cy="208.4" r="4" fill="#1a6fb5"/>
+<circle cx="334.0" cy="202.0" r="4" fill="#1a6fb5"/>
+<circle cx="350.0" cy="199.9" r="4" fill="#1a6fb5"/>
+<circle cx="366.0" cy="196.4" r="4" fill="#1a6fb5"/>
+<circle cx="382.0" cy="194.3" r="4" fill="#1a6fb5"/>
+<line x1="70.0" y1="266.0" x2="230.0" y2="228.0" stroke="#d1495b" stroke-width="2.5"/>
+<line x1="230.0" y1="228.3" x2="390.0" y2="190.7" stroke="#1a6fb5" stroke-width="2.5"/>
+<text x="239.6" y="282.0" text-anchor="start" font-size="15" font-weight="bold" fill="#111">no jump</text>
+<text x="640" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#111">Promises do not bind</text>
+<text x="640" y="52" text-anchor="middle" font-size="14" fill="#333">the member follows the party</text>
+<line x1="480" y1="350" x2="800" y2="350" stroke="#111" stroke-width="1.5"/>
+<line x1="480" y1="78" x2="480" y2="350" stroke="#111" stroke-width="1.5"/>
+<line x1="475" y1="350.0" x2="480" y2="350.0" stroke="#111"/>
+<text x="471" y="355.0" text-anchor="end" font-size="13" fill="#111">0</text>
+<line x1="475" y1="295.6" x2="480" y2="295.6" stroke="#111"/>
+<text x="471" y="300.6" text-anchor="end" font-size="13" fill="#111">20</text>
+<line x1="475" y1="241.2" x2="480" y2="241.2" stroke="#111"/>
+<text x="471" y="246.2" text-anchor="end" font-size="13" fill="#111">40</text>
+<line x1="475" y1="186.8" x2="480" y2="186.8" stroke="#111"/>
+<text x="471" y="191.8" text-anchor="end" font-size="13" fill="#111">60</text>
+<line x1="475" y1="132.4" x2="480" y2="132.4" stroke="#111"/>
+<text x="471" y="137.4" text-anchor="end" font-size="13" fill="#111">80</text>
+<line x1="475" y1="78.0" x2="480" y2="78.0" stroke="#111"/>
+<text x="471" y="83.0" text-anchor="end" font-size="13" fill="#111">100</text>
+<line x1="480.0" y1="350" x2="480.0" y2="355" stroke="#111"/>
+<text x="480.0" y="370" text-anchor="middle" font-size="13" fill="#111">&#8722;10</text>
+<line x1="560.0" y1="350" x2="560.0" y2="355" stroke="#111"/>
+<text x="560.0" y="370" text-anchor="middle" font-size="13" fill="#111">&#8722;5</text>
+<line x1="640.0" y1="350" x2="640.0" y2="355" stroke="#111"/>
+<text x="640.0" y="370" text-anchor="middle" font-size="13" fill="#111">0</text>
+<line x1="720.0" y1="350" x2="720.0" y2="355" stroke="#111"/>
+<text x="720.0" y="370" text-anchor="middle" font-size="13" fill="#111">5</text>
+<line x1="800.0" y1="350" x2="800.0" y2="355" stroke="#111"/>
+<text x="800.0" y="370" text-anchor="middle" font-size="13" fill="#111">10</text>
+<text x="640" y="392" text-anchor="middle" font-size="14" fill="#111">Hazel&#8217;s margin today (points)</text>
+<line x1="640.0" y1="78" x2="640.0" y2="350" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<circle cx="488.0" cy="305.6" r="4" fill="#d1495b"/>
+<circle cx="504.0" cy="307.1" r="4" fill="#d1495b"/>
+<circle cx="520.0" cy="304.7" r="4" fill="#d1495b"/>
+<circle cx="536.0" cy="304.9" r="4" fill="#d1495b"/>
+<circle cx="552.0" cy="300.2" r="4" fill="#d1495b"/>
+<circle cx="568.0" cy="299.9" r="4" fill="#d1495b"/>
+<circle cx="584.0" cy="297.9" r="4" fill="#d1495b"/>
+<circle cx="600.0" cy="298.8" r="4" fill="#d1495b"/>
+<circle cx="616.0" cy="298.1" r="4" fill="#d1495b"/>
+<circle cx="632.0" cy="296.0" r="4" fill="#d1495b"/>
+<circle cx="648.0" cy="157.9" r="4" fill="#1a6fb5"/>
+<circle cx="664.0" cy="157.0" r="4" fill="#1a6fb5"/>
+<circle cx="680.0" cy="156.0" r="4" fill="#1a6fb5"/>
+<circle cx="696.0" cy="156.7" r="4" fill="#1a6fb5"/>
+<circle cx="712.0" cy="156.9" r="4" fill="#1a6fb5"/>
+<circle cx="728.0" cy="155.2" r="4" fill="#1a6fb5"/>
+<circle cx="744.0" cy="151.5" r="4" fill="#1a6fb5"/>
+<circle cx="760.0" cy="150.6" r="4" fill="#1a6fb5"/>
+<circle cx="776.0" cy="151.2" r="4" fill="#1a6fb5"/>
+<circle cx="792.0" cy="149.5" r="4" fill="#1a6fb5"/>
+<line x1="480.0" y1="307.3" x2="640.0" y2="295.3" stroke="#d1495b" stroke-width="2.5"/>
+<line x1="640.0" y1="159.0" x2="800.0" y2="149.5" stroke="#1a6fb5" stroke-width="2.5"/>
+<text x="649.6" y="230.3" text-anchor="start" font-size="15" font-weight="bold" fill="#111">jump of 50</text>
+<text x="22" y="214" transform="rotate(-90 22 214)" text-anchor="middle" font-size="14" fill="#111">Voting score of the district&#8217;s member</text>
+<text x="410" y="418" text-anchor="middle" font-size="13" fill="#333">Simulated districts: averages within one-point bins, with a line fitted on each side of zero</text>
+</svg>

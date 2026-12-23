@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="420" fill="#ffffff"/>
+<line x1="78" y1="354.0" x2="726" y2="354.0" stroke="#dddddd" stroke-width="1"/>
+<text x="68" y="358.0" font-size="13" fill="#333" text-anchor="end">&#8722;0.6</text>
+<line x1="78" y1="284.9" x2="726" y2="284.9" stroke="#dddddd" stroke-width="1"/>
+<text x="68" y="288.9" font-size="13" fill="#333" text-anchor="end">&#8722;0.4</text>
+<line x1="78" y1="215.9" x2="726" y2="215.9" stroke="#dddddd" stroke-width="1"/>
+<text x="68" y="219.9" font-size="13" fill="#333" text-anchor="end">&#8722;0.2</text>
+<line x1="78" y1="146.8" x2="726" y2="146.8" stroke="#333" stroke-width="1.4"/>
+<text x="68" y="150.8" font-size="13" fill="#333" text-anchor="end">0</text>
+<line x1="78" y1="77.8" x2="726" y2="77.8" stroke="#dddddd" stroke-width="1"/>
+<text x="68" y="81.8" font-size="13" fill="#333" text-anchor="end">0.2</text>
+<line x1="78.0" y1="354" x2="78.0" y2="359" stroke="#333" stroke-width="1"/>
+<text x="78.0" y="374" font-size="13" fill="#333" text-anchor="middle">0</text>
+<line x1="186.0" y1="354" x2="186.0" y2="359" stroke="#333" stroke-width="1"/>
+<text x="186.0" y="374" font-size="13" fill="#333" text-anchor="middle">0.2</text>
+<line x1="294.0" y1="354" x2="294.0" y2="359" stroke="#333" stroke-width="1"/>
+<text x="294.0" y="374" font-size="13" fill="#333" text-anchor="middle">0.4</text>
+<line x1="402.0" y1="354" x2="402.0" y2="359" stroke="#333" stroke-width="1"/>
+<text x="402.0" y="374" font-size="13" fill="#333" text-anchor="middle">0.6</text>
+<line x1="510.0" y1="354" x2="510.0" y2="359" stroke="#333" stroke-width="1"/>
+<text x="510.0" y="374" font-size="13" fill="#333" text-anchor="middle">0.8</text>
+<line x1="618.0" y1="354" x2="618.0" y2="359" stroke="#333" stroke-width="1"/>
+<text x="618.0" y="374" font-size="13" fill="#333" text-anchor="middle">1</text>
+<line x1="726.0" y1="354" x2="726.0" y2="359" stroke="#333" stroke-width="1"/>
+<text x="726.0" y="374" font-size="13" fill="#333" text-anchor="middle">1.2</text>
+<text x="402.0" y="406" font-size="14" fill="#111" text-anchor="middle">Halo h: how much of business activity leaks into the score</text>
+<text x="22" y="190.0" font-size="14" fill="#111" text-anchor="middle" transform="rotate(-90 22 190.0)">Slope of investment on the index</text>
+<line x1="78.0" y1="319.5" x2="726.0" y2="319.5" stroke="#d1495b" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="726.0" y="310.5" font-size="14" font-weight="bold" fill="#d1495b" text-anchor="end">true effect of corruption, &#8722;0.5</text>
+<text x="726.0" y="164.8" font-size="13" fill="#333" text-anchor="end">zero: no effect to be seen</text>
+<path d="M78.0,273.8 L83.4,271.2 L88.8,268.7 L94.2,266.1 L99.6,263.5 L105.0,260.9 L110.4,258.2 L115.8,255.6 L121.2,253.0 L126.6,250.3 L132.0,247.6 L137.4,245.0 L142.8,242.3 L148.2,239.6 L153.6,236.9 L159.0,234.3 L164.4,231.6 L169.8,228.9 L175.2,226.2 L180.6,223.5 L186.0,220.8 L191.4,218.2 L196.8,215.5 L202.2,212.8 L207.6,210.2 L213.0,207.5 L218.4,204.9 L223.8,202.3 L229.2,199.6 L234.6,197.1 L240.0,194.5 L245.4,191.9 L250.8,189.3 L256.2,186.8 L261.6,184.3 L267.0,181.8 L272.4,179.3 L277.8,176.8 L283.2,174.4 L288.6,172.0 L294.0,169.6 L299.4,167.2 L304.8,164.8 L310.2,162.5 L315.6,160.2 L321.0,157.9 L326.4,155.6 L331.8,153.4 L337.2,151.2 L342.6,149.0 L348.0,146.8 L353.4,144.7 L358.8,142.6 L364.2,140.5 L369.6,138.5 L375.0,136.5 L380.4,134.5 L385.8,132.5 L391.2,130.6 L396.6,128.7 L402.0,126.8 L407.4,124.9 L412.8,123.1 L418.2,121.3 L423.6,119.5 L429.0,117.8 L434.4,116.1 L439.8,114.4 L445.2,112.7 L450.6,111.1 L456.0,109.5 L461.4,107.9 L466.8,106.4 L472.2,104.9 L477.6,103.4 L483.0,101.9 L488.4,100.5 L493.8,99.1 L499.2,97.7 L504.6,96.4 L510.0,95.1 L515.4,93.8 L520.8,92.5 L526.2,91.2 L531.6,90.0 L537.0,88.8 L542.4,87.6 L547.8,86.5 L553.2,85.4 L558.6,84.3 L564.0,83.2 L569.4,82.1 L574.8,81.1 L580.2,80.1 L585.6,79.1 L591.0,78.2 L596.4,77.2 L601.8,76.3 L607.2,75.4 L612.6,74.5 L618.0,73.7 L623.4,72.9 L628.8,72.0 L634.2,71.3 L639.6,70.5 L645.0,69.7 L650.4,69.0 L655.8,68.3 L661.2,67.6 L666.6,66.9 L672.0,66.2 L677.4,65.6 L682.8,65.0 L688.2,64.4 L693.6,63.8 L699.0,63.2 L704.4,62.6 L709.8,62.1 L715.2,61.5 L720.6,61.0 L726.0,60.5" fill="none" stroke="#1a6fb5" stroke-width="2.8"/>
+<circle cx="78.0" cy="273.8" r="6" fill="#111" stroke="#ffffff" stroke-width="2"/>
+<text x="98.0" y="281.8" font-size="13" fill="#111" text-anchor="start">no halo: &#8722;0.37, shrunk</text>
+<circle cx="348.0" cy="146.8" r="6" fill="#111" stroke="#ffffff" stroke-width="2"/>
+<text x="336.0" y="134.8" font-size="13" fill="#111" text-anchor="end">h = 0.5: vanishes</text>
+<circle cx="510.0" cy="95.1" r="6" fill="#111" stroke="#ffffff" stroke-width="2"/>
+<text x="522.0" y="115.1" font-size="13" fill="#111" text-anchor="start">h = 0.8: +0.15, reversed</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Helvetica, Arial, sans-serif">
+<rect width="760" height="430" fill="#ffffff"/>
+<line x1="86" y1="350.0" x2="730" y2="350.0" stroke="#333"/>
+<text x="76.0" y="354.0" font-size="12" text-anchor="end" fill="#333" >0</text>
+<line x1="86" y1="281.1" x2="730" y2="281.1" stroke="#e2e2e2"/>
+<text x="76.0" y="285.1" font-size="12" text-anchor="end" fill="#333" >20</text>
+<line x1="86" y1="212.2" x2="730" y2="212.2" stroke="#e2e2e2"/>
+<text x="76.0" y="216.2" font-size="12" text-anchor="end" fill="#333" >40</text>
+<line x1="86" y1="143.3" x2="730" y2="143.3" stroke="#e2e2e2"/>
+<text x="76.0" y="147.3" font-size="12" text-anchor="end" fill="#333" >60</text>
+<line x1="86" y1="74.4" x2="730" y2="74.4" stroke="#e2e2e2"/>
+<text x="76.0" y="78.4" font-size="12" text-anchor="end" fill="#333" >80</text>
+<line x1="86.0" y1="350" x2="86.0" y2="355" stroke="#333"/>
+<text x="86.0" y="371.0" font-size="12" text-anchor="middle" fill="#333" >1</text>
+<line x1="193.3" y1="350" x2="193.3" y2="355" stroke="#333"/>
+<text x="193.3" y="371.0" font-size="12" text-anchor="middle" fill="#333" >1.5</text>
+<line x1="300.7" y1="350" x2="300.7" y2="355" stroke="#333"/>
+<text x="300.7" y="371.0" font-size="12" text-anchor="middle" fill="#333" >2</text>
+<line x1="408.0" y1="350" x2="408.0" y2="355" stroke="#333"/>
+<text x="408.0" y="371.0" font-size="12" text-anchor="middle" fill="#333" >2.5</text>
+<line x1="515.3" y1="350" x2="515.3" y2="355" stroke="#333"/>
+<text x="515.3" y="371.0" font-size="12" text-anchor="middle" fill="#333" >3</text>
+<line x1="622.7" y1="350" x2="622.7" y2="355" stroke="#333"/>
+<text x="622.7" y="371.0" font-size="12" text-anchor="middle" fill="#333" >3.5</text>
+<line x1="730.0" y1="350" x2="730.0" y2="355" stroke="#333"/>
+<text x="730.0" y="371.0" font-size="12" text-anchor="middle" fill="#333" >4</text>
+<polyline points="86.0,74.6 90.3,80.0 94.6,85.5 98.9,90.9 103.2,96.3 107.5,101.7 111.8,107.0 116.1,112.3 120.3,117.5 124.6,122.6 128.9,127.6 133.2,132.6 137.5,137.4 141.8,142.2 146.1,146.8 150.4,151.3 154.7,155.7 159.0,160.0 163.3,164.2 167.6,168.3 171.9,172.3 176.2,176.2 180.5,179.9 184.7,183.6 189.0,187.1 193.3,190.6 197.6,193.9 201.9,197.2 206.2,200.4 210.5,203.4 214.8,206.4 219.1,209.3 223.4,212.1 227.7,214.9 232.0,217.5 236.3,220.1 240.6,222.6 244.9,225.0 249.1,227.4 253.4,229.7 257.7,231.9 262.0,234.0 266.3,236.1 270.6,238.2 274.9,240.1 279.2,242.1 283.5,243.9 287.8,245.7 292.1,247.5 296.4,249.2 300.7,250.9 305.0,252.5 309.3,254.1 313.5,255.6 317.8,257.1 322.1,258.6 326.4,260.0 330.7,261.4 335.0,262.7 339.3,264.0 343.6,265.3 347.9,266.5 352.2,267.7 356.5,268.9 360.8,270.1 365.1,271.2 369.4,272.3 373.7,273.3 377.9,274.4 382.2,275.4 386.5,276.4 390.8,277.3 395.1,278.3 399.4,279.2 403.7,280.1 408.0,281.0 412.3,281.8 416.6,282.6 420.9,283.5 425.2,284.3 429.5,285.0 433.8,285.8 438.1,286.5 442.3,287.3 446.6,288.0 450.9,288.7 455.2,289.4 459.5,290.0 463.8,290.7 468.1,291.3 472.4,292.0 476.7,292.6 481.0,293.2 485.3,293.8 489.6,294.3 493.9,294.9 498.2,295.4 502.5,296.0 506.7,296.5 511.0,297.0 515.3,297.5 519.6,298.0 523.9,298.5 528.2,299.0 532.5,299.5 536.8,299.9 541.1,300.4 545.4,300.8 549.7,301.3 554.0,301.7 558.3,302.1 562.6,302.5 566.9,303.0 571.1,303.4 575.4,303.7 579.7,304.1 584.0,304.5 588.3,304.9 592.6,305.2 596.9,305.6 601.2,306.0 605.5,306.3 609.8,306.6 614.1,307.0 618.4,307.3 622.7,307.6 627.0,307.9 631.3,308.3 635.5,308.6 639.8,308.9 644.1,309.2 648.4,309.5 652.7,309.7 657.0,310.0 661.3,310.3 665.6,310.6 669.9,310.9 674.2,311.1 678.5,311.4 682.8,311.6 687.1,311.9 691.4,312.1 695.7,312.4 699.9,312.6 704.2,312.9 708.5,313.1 712.8,313.3 717.1,313.6 721.4,313.8 725.7,314.0 730.0,314.2" fill="none" stroke="#1a6fb5" stroke-width="2.6"/>
+<line x1="86" y1="341.4" x2="730" y2="341.4" stroke="#d1495b" stroke-width="1.6" stroke-dasharray="6 4"/>
+<text x="96.0" y="334.4" font-size="12" text-anchor="start" fill="#d1495b" >if there is no effect at all: 2.5</text>
+<circle cx="86.0" cy="74.6" r="5" fill="#1a6fb5"/>
+<text x="97.0" y="65.6" font-size="13" text-anchor="start" fill="#111" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-weight="bold">80</tspan>  published at the true size</text>
+<circle cx="193.3" cy="190.6" r="5" fill="#1a6fb5"/>
+<text x="204.3" y="181.6" font-size="13" text-anchor="start" fill="#111" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-weight="bold">46</tspan>  published 1.5 times too large</text>
+<circle cx="300.7" cy="250.9" r="5" fill="#1a6fb5"/>
+<text x="311.7" y="241.9" font-size="13" text-anchor="start" fill="#111" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-weight="bold">29</tspan>  twice too large: the Orimbal letters</text>
+<circle cx="515.3" cy="297.5" r="5" fill="#1a6fb5"/>
+<text x="526.3" y="288.5" font-size="13" text-anchor="start" fill="#111" stroke="#ffffff" stroke-width="4" paint-order="stroke" stroke-linejoin="round"><tspan font-weight="bold">15</tspan>  three times too large</text>
+<text x="408.0" y="398.0" font-size="13" text-anchor="middle" fill="#111" >Published effect &#247; true effect (m)</text>
+<text x="40.0" y="195.0" font-size="13" text-anchor="middle" fill="#111" transform="rotate(-90 40 195.0)">Chance that the repeat succeeds (percent)</text>
+<text x="730.0" y="24.0" font-size="12" text-anchor="end" fill="#333" font-style="italic">Each repeat is planned for 80 percent power at the published size</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 372" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="800" height="372" fill="#ffffff"/>
+<text x="140.0" y="48.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">Period 1</text>
+<text x="248.0" y="48.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">Period 2</text>
+<text x="356.0" y="48.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">Period 3</text>
+<text x="464.0" y="48.0" font-size="13" fill="#333" text-anchor="middle" font-weight="normal">Period 4</text>
+<text x="74.0" y="101.0" font-size="15" fill="#111" text-anchor="end" font-weight="bold">North</text>
+<rect x="87" y="62" width="106" height="68" fill="#ececec" stroke="#bbb"/>
+<text x="140.0" y="101.0" font-size="13" fill="#666" text-anchor="middle" font-weight="normal">no law</text>
+<rect x="195" y="62" width="106" height="68" fill="#1a6fb5" fill-opacity="0.16" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="248.0" y="89.0" font-size="14" fill="#111" text-anchor="middle" font-weight="normal">effect 2</text>
+<text x="248.0" y="112.0" font-size="15" fill="#1a6fb5" text-anchor="middle" font-weight="bold">weight +3/10</text>
+<rect x="303" y="62" width="106" height="68" fill="#1a6fb5" fill-opacity="0.16" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="356.0" y="89.0" font-size="14" fill="#111" text-anchor="middle" font-weight="normal">effect 3</text>
+<text x="356.0" y="112.0" font-size="15" fill="#1a6fb5" text-anchor="middle" font-weight="bold">weight +3/10</text>
+<rect x="411" y="62" width="106" height="68" fill="#d1495b" fill-opacity="0.22" stroke="#d1495b" stroke-width="2.6"/>
+<text x="464.0" y="89.0" font-size="14" fill="#111" text-anchor="middle" font-weight="normal">effect 4</text>
+<text x="464.0" y="112.0" font-size="15" fill="#d1495b" text-anchor="middle" font-weight="bold">weight &#8722;1/10</text>
+<text x="74.0" y="191.0" font-size="15" fill="#111" text-anchor="end" font-weight="bold">East</text>
+<rect x="87" y="152" width="106" height="68" fill="#ececec" stroke="#bbb"/>
+<text x="140.0" y="191.0" font-size="13" fill="#666" text-anchor="middle" font-weight="normal">no law</text>
+<rect x="195" y="152" width="106" height="68" fill="#ececec" stroke="#bbb"/>
+<text x="248.0" y="191.0" font-size="13" fill="#666" text-anchor="middle" font-weight="normal">no law</text>
+<rect x="303" y="152" width="106" height="68" fill="#ececec" stroke="#bbb"/>
+<text x="356.0" y="191.0" font-size="13" fill="#666" text-anchor="middle" font-weight="normal">no law</text>
+<rect x="411" y="152" width="106" height="68" fill="#1a6fb5" fill-opacity="0.16" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="464.0" y="179.0" font-size="14" fill="#111" text-anchor="middle" font-weight="normal">effect 2</text>
+<text x="464.0" y="202.0" font-size="15" fill="#1a6fb5" text-anchor="middle" font-weight="bold">weight +1/2</text>
+<text x="74.0" y="281.0" font-size="15" fill="#111" text-anchor="end" font-weight="bold">West</text>
+<rect x="87" y="242" width="106" height="68" fill="#ececec" stroke="#bbb"/>
+<text x="140.0" y="281.0" font-size="13" fill="#666" text-anchor="middle" font-weight="normal">no law</text>
+<rect x="195" y="242" width="106" height="68" fill="#ececec" stroke="#bbb"/>
+<text x="248.0" y="281.0" font-size="13" fill="#666" text-anchor="middle" font-weight="normal">no law</text>
+<rect x="303" y="242" width="106" height="68" fill="#ececec" stroke="#bbb"/>
+<text x="356.0" y="281.0" font-size="13" fill="#666" text-anchor="middle" font-weight="normal">no law</text>
+<rect x="411" y="242" width="106" height="68" fill="#ececec" stroke="#bbb"/>
+<text x="464.0" y="281.0" font-size="13" fill="#666" text-anchor="middle" font-weight="normal">no law</text>
+<path d="M528,106.0 h16 V176.0 h-16" fill="none" stroke="#d1495b" stroke-width="2.6" stroke-dasharray="6 4"/>
+<text x="554.0" y="128.0" font-size="14" fill="#d1495b" text-anchor="start" font-weight="bold">Forbidden: East against North</text>
+<text x="554.0" y="146.0" font-size="13" fill="#111" text-anchor="start" font-weight="normal">reads 0.5: East&#8217;s effect of 2 less the</text>
+<text x="554.0" y="164.0" font-size="13" fill="#111" text-anchor="start" font-weight="normal">growth in North&#8217;s own effect, 1.5</text>
+<path d="M528,196.0 h16 V266.0 h-16" fill="none" stroke="#2e8b57" stroke-width="2.6"/>
+<text x="554.0" y="218.0" font-size="14" fill="#2e8b57" text-anchor="start" font-weight="bold">Clean: East against West</text>
+<text x="554.0" y="236.0" font-size="13" fill="#111" text-anchor="start" font-weight="normal">reads 2, which is East&#8217;s effect;</text>
+<text x="554.0" y="254.0" font-size="13" fill="#111" text-anchor="start" font-weight="normal">West never has the law</text>
+<text x="86.0" y="348.0" font-size="15" fill="#111" text-anchor="start" font-weight="bold">Average effect where there is a law: 2.75.  Two-way coefficient: 2.1.</text>
+</svg>

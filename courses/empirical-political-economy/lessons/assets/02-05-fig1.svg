@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 404" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="780" height="404" fill="#ffffff"/>
+<text x="224.0" y="30.0" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Before the borrowing cap</text>
+<line x1="66" y1="304" x2="382" y2="304" stroke="#333" stroke-width="1.2"/>
+<line x1="66" y1="56" x2="66" y2="304" stroke="#333" stroke-width="1.2"/>
+<line x1="62" y1="304.0" x2="66" y2="304.0" stroke="#333"/>
+<text x="58.0" y="308.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">19</text>
+<line x1="62" y1="248.9" x2="66" y2="248.9" stroke="#333"/>
+<text x="58.0" y="252.9" font-size="12" fill="#333" text-anchor="end" font-weight="normal">20</text>
+<line x1="62" y1="193.8" x2="66" y2="193.8" stroke="#333"/>
+<text x="58.0" y="197.8" font-size="12" fill="#333" text-anchor="end" font-weight="normal">21</text>
+<line x1="62" y1="138.7" x2="66" y2="138.7" stroke="#333"/>
+<text x="58.0" y="142.7" font-size="12" fill="#333" text-anchor="end" font-weight="normal">22</text>
+<line x1="62" y1="83.6" x2="66" y2="83.6" stroke="#333"/>
+<text x="58.0" y="87.6" font-size="12" fill="#333" text-anchor="end" font-weight="normal">23</text>
+<line x1="66.0" y1="304" x2="66.0" y2="308" stroke="#333"/>
+<text x="66.0" y="322.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">5,000</text>
+<line x1="145.0" y1="304" x2="145.0" y2="308" stroke="#333"/>
+<text x="145.0" y="322.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">5,500</text>
+<line x1="224.0" y1="304" x2="224.0" y2="308" stroke="#333"/>
+<text x="224.0" y="322.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">6,000</text>
+<line x1="303.0" y1="304" x2="303.0" y2="308" stroke="#333"/>
+<text x="303.0" y="322.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">6,500</text>
+<line x1="382.0" y1="304" x2="382.0" y2="308" stroke="#333"/>
+<text x="382.0" y="322.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">7,000</text>
+<text x="224.0" y="340.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">Residents</text>
+<line x1="224.0" y1="56" x2="224.0" y2="304" stroke="#777" stroke-dasharray="4 4"/>
+<circle cx="216.1" cy="209.5" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="200.3" cy="224.8" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="184.5" cy="228.5" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="168.7" cy="230.7" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="152.9" cy="258.3" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="137.1" cy="254.3" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="121.3" cy="204.8" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="105.5" cy="262.8" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="89.7" cy="236.4" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="73.9" cy="240.9" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<line x1="224.0" y1="221.3" x2="66.0" y2="248.9" stroke="#1a6fb5" stroke-width="2.4"/>
+<circle cx="231.9" cy="152.3" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="247.7" cy="127.1" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="263.5" cy="123.9" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="279.3" cy="126.4" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="295.1" cy="139.9" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="310.9" cy="108.8" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="326.7" cy="122.8" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="342.5" cy="100.9" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="358.3" cy="129.8" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="374.1" cy="117.1" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<line x1="224.0" y1="138.7" x2="382.0" y2="111.1" stroke="#d1495b" stroke-width="2.4"/>
+<line x1="224.0" y1="221.3" x2="224.0" y2="138.7" stroke="#111" stroke-width="3"/>
+<text x="216.0" y="86.3" font-size="14" fill="#111" text-anchor="end" font-weight="bold">jump +1.5</text>
+<text x="216.0" y="103.3" font-size="13" fill="#111" text-anchor="end" font-weight="normal">larger council</text>
+<text x="594.0" y="30.0" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">After the borrowing cap</text>
+<line x1="436" y1="304" x2="752" y2="304" stroke="#333" stroke-width="1.2"/>
+<line x1="436" y1="56" x2="436" y2="304" stroke="#333" stroke-width="1.2"/>
+<line x1="432" y1="304.0" x2="436" y2="304.0" stroke="#333"/>
+<text x="428.0" y="308.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">19</text>
+<line x1="432" y1="248.9" x2="436" y2="248.9" stroke="#333"/>
+<text x="428.0" y="252.9" font-size="12" fill="#333" text-anchor="end" font-weight="normal">20</text>
+<line x1="432" y1="193.8" x2="436" y2="193.8" stroke="#333"/>
+<text x="428.0" y="197.8" font-size="12" fill="#333" text-anchor="end" font-weight="normal">21</text>
+<line x1="432" y1="138.7" x2="436" y2="138.7" stroke="#333"/>
+<text x="428.0" y="142.7" font-size="12" fill="#333" text-anchor="end" font-weight="normal">22</text>
+<line x1="432" y1="83.6" x2="436" y2="83.6" stroke="#333"/>
+<text x="428.0" y="87.6" font-size="12" fill="#333" text-anchor="end" font-weight="normal">23</text>
+<line x1="436.0" y1="304" x2="436.0" y2="308" stroke="#333"/>
+<text x="436.0" y="322.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">5,000</text>
+<line x1="515.0" y1="304" x2="515.0" y2="308" stroke="#333"/>
+<text x="515.0" y="322.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">5,500</text>
+<line x1="594.0" y1="304" x2="594.0" y2="308" stroke="#333"/>
+<text x="594.0" y="322.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">6,000</text>
+<line x1="673.0" y1="304" x2="673.0" y2="308" stroke="#333"/>
+<text x="673.0" y="322.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">6,500</text>
+<line x1="752.0" y1="304" x2="752.0" y2="308" stroke="#333"/>
+<text x="752.0" y="322.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">7,000</text>
+<text x="594.0" y="340.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">Residents</text>
+<line x1="594.0" y1="56" x2="594.0" y2="304" stroke="#777" stroke-dasharray="4 4"/>
+<circle cx="586.1" cy="187.5" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="570.3" cy="198.0" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="554.5" cy="200.8" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="538.7" cy="218.6" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="522.9" cy="239.8" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="507.1" cy="164.2" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="491.3" cy="193.4" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="475.5" cy="233.1" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="459.7" cy="221.5" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<circle cx="443.9" cy="218.6" r="3.4" fill="#1a6fb5" fill-opacity="0.45"/>
+<line x1="594.0" y1="193.8" x2="436.0" y2="221.3" stroke="#1a6fb5" stroke-width="2.4"/>
+<circle cx="601.9" cy="238.7" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="617.7" cy="271.1" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="633.5" cy="234.1" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="649.3" cy="235.4" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="665.1" cy="249.7" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="680.9" cy="226.9" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="696.7" cy="193.5" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="712.5" cy="233.5" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="728.3" cy="235.2" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<circle cx="744.1" cy="233.0" r="3.4" fill="#d1495b" fill-opacity="0.45"/>
+<line x1="594.0" y1="248.9" x2="752.0" y2="221.3" stroke="#d1495b" stroke-width="2.4"/>
+<line x1="594.0" y1="193.8" x2="594.0" y2="248.9" stroke="#111" stroke-width="3"/>
+<text x="602.0" y="113.9" font-size="14" fill="#111" text-anchor="start" font-weight="bold">jump &#8722;1.0</text>
+<text x="602.0" y="130.9" font-size="13" fill="#111" text-anchor="start" font-weight="normal">larger council + cap</text>
+<text x="18" y="180.0" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 18 180.0)">Investment, % of the town budget</text>
+<rect x="196" y="356" width="388" height="34" rx="6" fill="#f3f6fa" stroke="#99a"/>
+<text x="390.0" y="378.0" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Effect of the cap: &#8722;1.0 &#8722; 1.5 = &#8722;2.5 points</text>
+</svg>

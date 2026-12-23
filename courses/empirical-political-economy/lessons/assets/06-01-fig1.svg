@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="760" height="420" fill="#ffffff"/>
+<defs><pattern id="miss" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ffffff"/><rect width="3.2" height="8" fill="#d1495b"/></pattern></defs>
+<line x1="78" y1="358.0" x2="720" y2="358.0" stroke="#333" stroke-width="1"/>
+<text x="68.0" y="362.0" font-size="13" fill="#333" text-anchor="end">0</text>
+<line x1="78" y1="294.9" x2="720" y2="294.9" stroke="#dddddd" stroke-width="1"/>
+<text x="68.0" y="298.9" font-size="13" fill="#333" text-anchor="end">.10</text>
+<line x1="78" y1="231.8" x2="720" y2="231.8" stroke="#dddddd" stroke-width="1"/>
+<text x="68.0" y="235.8" font-size="13" fill="#333" text-anchor="end">.20</text>
+<line x1="78" y1="168.7" x2="720" y2="168.7" stroke="#dddddd" stroke-width="1"/>
+<text x="68.0" y="172.7" font-size="13" fill="#333" text-anchor="end">.30</text>
+<line x1="78" y1="105.6" x2="720" y2="105.6" stroke="#dddddd" stroke-width="1"/>
+<text x="68.0" y="109.6" font-size="13" fill="#333" text-anchor="end">.40</text>
+<text transform="rotate(-90 24 216.0)" x="24.0" y="216.0" font-size="14" fill="#111" text-anchor="middle">Share of leaflets</text>
+<rect x="78" y="18" width="16" height="16" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.2"/>
+<text x="102.0" y="31.0" font-size="13" fill="#333" text-anchor="start">promise, labelled yes</text>
+<rect x="268" y="18" width="16" height="16" fill="url(#miss)" stroke="#d1495b" stroke-width="1.2"/>
+<text x="292.0" y="31.0" font-size="13" fill="#333" text-anchor="start">promise, missed</text>
+<rect x="424" y="18" width="16" height="16" fill="#2e8b57" stroke="#2e8b57" stroke-width="1.2"/>
+<text x="448.0" y="31.0" font-size="13" fill="#333" text-anchor="start">no promise, labelled yes (false alarm)</text>
+<rect x="111.0" y="130.8" width="92" height="227.2" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<rect x="111.0" y="105.6" width="92" height="25.2" fill="url(#miss)" stroke="#d1495b" stroke-width="1.4"/>
+<rect x="227.0" y="130.8" width="92" height="227.2" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<rect x="227.0" y="111.9" width="92" height="18.9" fill="#2e8b57" stroke="#2e8b57" stroke-width="1.4"/>
+<text x="157.0" y="97.6" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">true .40</text>
+<text x="273.0" y="103.9" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">labelled .39</text>
+<text x="157.0" y="249.4" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">.36</text>
+<text x="273.0" y="249.4" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">.36</text>
+<rect x="121.0" y="109.2" width="72" height="18" fill="#ffffff"/>
+<text x="157.0" y="123.2" font-size="13" fill="#d1495b" text-anchor="middle" font-weight="bold">missed .04</text>
+<text x="325.0" y="125.3" font-size="13" fill="#2e8b57" text-anchor="start" font-weight="bold">.03</text>
+<text x="215.0" y="384.0" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Hayloft</text>
+<rect x="411.0" y="206.5" width="92" height="151.5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<rect x="411.0" y="105.6" width="92" height="101.0" fill="url(#miss)" stroke="#d1495b" stroke-width="1.4"/>
+<rect x="527.0" y="206.5" width="92" height="151.5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<rect x="527.0" y="187.6" width="92" height="18.9" fill="#2e8b57" stroke="#2e8b57" stroke-width="1.4"/>
+<text x="457.0" y="97.6" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">true .40</text>
+<text x="573.0" y="179.6" font-size="14" fill="#111" text-anchor="middle" font-weight="bold">labelled .27</text>
+<text x="457.0" y="287.3" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">.24</text>
+<text x="573.0" y="287.3" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">.24</text>
+<rect x="421.0" y="147.0" width="72" height="18" fill="#ffffff"/>
+<text x="457.0" y="161.0" font-size="13" fill="#d1495b" text-anchor="middle" font-weight="bold">missed .16</text>
+<text x="625.0" y="201.1" font-size="13" fill="#2e8b57" text-anchor="start" font-weight="bold">.03</text>
+<text x="515.0" y="384.0" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Cobblestone</text>
+<line x1="656.0" y1="111.9" x2="670.0" y2="111.9" stroke="#111" stroke-width="1.6"/>
+<line x1="656.0" y1="187.6" x2="670.0" y2="187.6" stroke="#111" stroke-width="1.6"/>
+<line x1="663.0" y1="111.9" x2="663.0" y2="187.6" stroke="#111" stroke-width="1.6"/>
+<rect x="672.0" y="132.7" width="62" height="36" fill="#ffffff"/>
+<text x="675.0" y="146.7" font-size="13" fill="#111" text-anchor="start">labelled</text>
+<text x="675.0" y="162.7" font-size="13" fill="#111" text-anchor="start" font-weight="bold">gap .12</text>
+</svg>

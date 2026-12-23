@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 520" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="780" height="520" fill="#ffffff"/>
+<text x="213.0" y="30.0" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Control group: nobody visited</text>
+<rect x="78.0" y="110.8" width="81.0" height="191.2" fill="#1a6fb5" fill-opacity="0.28" stroke="#1a6fb5" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="159.0" y="196.5" width="189.0" height="105.5" fill="#8a94a3" fill-opacity="0.28" stroke="#8a94a3" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="78" y1="302" x2="348" y2="302" stroke="#333" stroke-width="1.2"/><line x1="78" y1="54" x2="78" y2="302" stroke="#333" stroke-width="1.2"/>
+<line x1="74" y1="302.0" x2="78" y2="302.0" stroke="#333"/>
+<text x="70.0" y="306.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">0</text>
+<line x1="74" y1="227.0" x2="78" y2="227.0" stroke="#333"/>
+<text x="70.0" y="231.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">20</text>
+<line x1="74" y1="152.0" x2="78" y2="152.0" stroke="#333"/>
+<text x="70.0" y="156.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">40</text>
+<line x1="74" y1="77.0" x2="78" y2="77.0" stroke="#333"/>
+<text x="70.0" y="81.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">60</text>
+<text x="118.5" y="250.0" font-size="12.5" fill="#123" text-anchor="middle" font-weight="normal">reachable</text>
+<text x="118.5" y="266.0" font-size="12.5" fill="#123" text-anchor="middle" font-weight="normal">30%</text>
+<text x="253.5" y="250.0" font-size="12.5" fill="#333" text-anchor="middle" font-weight="normal">unreachable</text>
+<text x="253.5" y="266.0" font-size="12.5" fill="#333" text-anchor="middle" font-weight="normal">70%</text>
+<text x="166.0" y="115.8" font-size="14" fill="#1a6fb5" text-anchor="start" font-weight="bold">51</text>
+<text x="329.1" y="212.5" font-size="14" fill="#555" text-anchor="end" font-weight="bold">28.1</text>
+<line x1="78.0" y1="170.8" x2="348.0" y2="170.8" stroke="#111" stroke-width="1.8" stroke-dasharray="7 4"/>
+<text x="348.0" y="163.8" font-size="13" fill="#111" text-anchor="end" font-weight="bold">group average 35.0</text>
+<text x="213.0" y="321.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">Share of the people in the group</text>
+<text x="587.0" y="30.0" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">Assigned a visit</text>
+<rect x="452.0" y="110.8" width="81.0" height="191.2" fill="#1a6fb5" fill-opacity="0.28" stroke="#1a6fb5" stroke-width="1.4"/>
+<rect x="533.0" y="196.5" width="189.0" height="105.5" fill="#8a94a3" fill-opacity="0.28" stroke="#8a94a3" stroke-width="1.4"/>
+<rect x="452.0" y="92.0" width="81.0" height="18.8" fill="#d1495b" fill-opacity="0.85" stroke="#d1495b" stroke-width="1.4"/>
+<line x1="452" y1="302" x2="722" y2="302" stroke="#333" stroke-width="1.2"/><line x1="452" y1="54" x2="452" y2="302" stroke="#333" stroke-width="1.2"/>
+<line x1="448" y1="302.0" x2="452" y2="302.0" stroke="#333"/>
+<text x="444.0" y="306.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">0</text>
+<line x1="448" y1="227.0" x2="452" y2="227.0" stroke="#333"/>
+<text x="444.0" y="231.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">20</text>
+<line x1="448" y1="152.0" x2="452" y2="152.0" stroke="#333"/>
+<text x="444.0" y="156.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">40</text>
+<line x1="448" y1="77.0" x2="452" y2="77.0" stroke="#333"/>
+<text x="444.0" y="81.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">60</text>
+<text x="492.5" y="250.0" font-size="12.5" fill="#123" text-anchor="middle" font-weight="normal">reachable</text>
+<text x="492.5" y="266.0" font-size="12.5" fill="#123" text-anchor="middle" font-weight="normal">30%</text>
+<text x="627.5" y="250.0" font-size="12.5" fill="#333" text-anchor="middle" font-weight="normal">unreachable</text>
+<text x="627.5" y="266.0" font-size="12.5" fill="#333" text-anchor="middle" font-weight="normal">70%</text>
+<text x="540.0" y="97.0" font-size="14" fill="#d1495b" text-anchor="start" font-weight="bold">56</text>
+<text x="703.1" y="212.5" font-size="14" fill="#555" text-anchor="end" font-weight="bold">28.1</text>
+<line x1="452.0" y1="165.1" x2="722.0" y2="165.1" stroke="#111" stroke-width="1.8" stroke-dasharray="7 4"/>
+<text x="722.0" y="158.1" font-size="13" fill="#111" text-anchor="end" font-weight="bold">group average 36.5</text>
+<text x="587.0" y="321.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">Share of the people in the group</text>
+<text x="24" y="182" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 24 182)">Turnout, percent</text>
+<text x="390.0" y="358.0" font-size="15" fill="#111" text-anchor="middle" font-weight="bold">The extra votes, enlarged: one area, two shapes</text>
+<rect x="78.0" y="386.0" width="81.0" height="90.0" fill="#d1495b" fill-opacity="0.85" stroke="#d1495b" stroke-width="1.4"/>
+<text x="169.0" y="428.0" font-size="13" fill="#111" text-anchor="start" font-weight="bold">5.0 points tall, 30% wide</text>
+<text x="169.0" y="446.0" font-size="13" fill="#333" text-anchor="start" font-weight="normal">effect on the contacted</text>
+<rect x="452.0" y="449.0" width="270.0" height="27.0" fill="#d1495b" fill-opacity="0.85" stroke="#d1495b" stroke-width="1.4"/>
+<text x="452.0" y="422.0" font-size="13" fill="#111" text-anchor="start" font-weight="bold">1.5 points tall, 100% wide</text>
+<text x="452.0" y="440.0" font-size="13" fill="#333" text-anchor="start" font-weight="normal">effect of being assigned</text>
+<text x="390.0" y="506.0" font-size="13.5" fill="#111" text-anchor="middle" font-weight="normal">0.30 &#215; 5.0 = 1.00 &#215; 1.5</text>
+</svg>

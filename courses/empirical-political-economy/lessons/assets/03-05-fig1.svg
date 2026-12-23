@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 372" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="780" height="372" fill="#ffffff"/>
+<text x="220.0" y="30.0" font-size="16" fill="#111" text-anchor="middle" font-weight="bold">Only the three richest vote</text>
+<line x1="62" y1="62" x2="62" y2="300" stroke="#333" stroke-width="1.2"/>
+<line x1="58" y1="300.0" x2="62" y2="300.0" stroke="#333"/>
+<text x="54.0" y="304.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">0</text>
+<line x1="58" y1="225.6" x2="62" y2="225.6" stroke="#333"/>
+<text x="54.0" y="229.6" font-size="12" fill="#333" text-anchor="end" font-weight="normal">10</text>
+<line x1="58" y1="151.2" x2="62" y2="151.2" stroke="#333"/>
+<text x="54.0" y="155.2" font-size="12" fill="#333" text-anchor="end" font-weight="normal">20</text>
+<line x1="58" y1="76.9" x2="62" y2="76.9" stroke="#333"/>
+<text x="54.0" y="80.9" font-size="12" fill="#333" text-anchor="end" font-weight="normal">30</text>
+<rect x="69.6" y="76.9" width="30" height="223.1" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="84.6" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">30</text>
+<rect x="114.7" y="210.8" width="30" height="89.2" fill="#d1495b" stroke="#d1495b" stroke-width="1.4"/>
+<text x="129.7" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">12</text>
+<rect x="159.9" y="240.5" width="30" height="59.5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="174.9" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">8</text>
+<rect x="205.0" y="255.4" width="30" height="44.6" fill="#ffffff" stroke="#888" stroke-width="1.4" stroke-dasharray="3 3"/>
+<text x="220.0" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">6</text>
+<rect x="250.1" y="270.2" width="30" height="29.8" fill="#ffffff" stroke="#888" stroke-width="1.4" stroke-dasharray="3 3"/>
+<text x="265.1" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">4</text>
+<rect x="295.3" y="285.1" width="30" height="14.9" fill="#ffffff" stroke="#888" stroke-width="1.4" stroke-dasharray="3 3"/>
+<text x="310.3" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">2</text>
+<rect x="340.4" y="292.6" width="30" height="7.4" fill="#ffffff" stroke="#888" stroke-width="1.4" stroke-dasharray="3 3"/>
+<text x="355.4" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">1</text>
+<line x1="62" y1="233.1" x2="378" y2="233.1" stroke="#2e8b57" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="378.0" y="227.1" font-size="13" fill="#2e8b57" text-anchor="end" font-weight="bold">mean 9</text>
+<line x1="62" y1="300" x2="378" y2="300" stroke="#333" stroke-width="1.2"/>
+<path d="M 129.7 202.8 l -8 -13 l 16 0 z" fill="#d1495b"/>
+<text x="143.7" y="176.8" font-size="14" fill="#d1495b" text-anchor="start" font-weight="bold">middle voter earns 12</text>
+<text x="143.7" y="194.8" font-size="14" fill="#d1495b" text-anchor="start" font-weight="bold">tax 0</text>
+<text x="594.0" y="30.0" font-size="16" fill="#111" text-anchor="middle" font-weight="bold">Everyone votes</text>
+<line x1="436" y1="62" x2="436" y2="300" stroke="#333" stroke-width="1.2"/>
+<line x1="432" y1="300.0" x2="436" y2="300.0" stroke="#333"/>
+<text x="428.0" y="304.0" font-size="12" fill="#333" text-anchor="end" font-weight="normal">0</text>
+<line x1="432" y1="225.6" x2="436" y2="225.6" stroke="#333"/>
+<text x="428.0" y="229.6" font-size="12" fill="#333" text-anchor="end" font-weight="normal">10</text>
+<line x1="432" y1="151.2" x2="436" y2="151.2" stroke="#333"/>
+<text x="428.0" y="155.2" font-size="12" fill="#333" text-anchor="end" font-weight="normal">20</text>
+<line x1="432" y1="76.9" x2="436" y2="76.9" stroke="#333"/>
+<text x="428.0" y="80.9" font-size="12" fill="#333" text-anchor="end" font-weight="normal">30</text>
+<rect x="443.6" y="76.9" width="30" height="223.1" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="458.6" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">30</text>
+<rect x="488.7" y="210.8" width="30" height="89.2" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="503.7" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">12</text>
+<rect x="533.9" y="240.5" width="30" height="59.5" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="548.9" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">8</text>
+<rect x="579.0" y="255.4" width="30" height="44.6" fill="#d1495b" stroke="#d1495b" stroke-width="1.4"/>
+<text x="594.0" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="bold">6</text>
+<rect x="624.1" y="270.2" width="30" height="29.8" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="639.1" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">4</text>
+<rect x="669.3" y="285.1" width="30" height="14.9" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="684.3" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">2</text>
+<rect x="714.4" y="292.6" width="30" height="7.4" fill="#1a6fb5" stroke="#1a6fb5" stroke-width="1.4"/>
+<text x="729.4" y="317.0" font-size="13" fill="#111" text-anchor="middle" font-weight="normal">1</text>
+<line x1="436" y1="233.1" x2="752" y2="233.1" stroke="#2e8b57" stroke-width="2" stroke-dasharray="7 4"/>
+<text x="752.0" y="227.1" font-size="13" fill="#2e8b57" text-anchor="end" font-weight="bold">mean 9</text>
+<line x1="436" y1="300" x2="752" y2="300" stroke="#333" stroke-width="1.2"/>
+<path d="M 594.0 209.1 l -8 -13 l 16 0 z" fill="#d1495b"/>
+<text x="608.0" y="183.1" font-size="14" fill="#d1495b" text-anchor="start" font-weight="bold">middle voter earns 6</text>
+<text x="608.0" y="201.1" font-size="14" fill="#d1495b" text-anchor="start" font-weight="bold">tax 1/4</text>
+<line x1="594.0" y1="209.1" x2="594.0" y2="255.4" stroke="#d1495b" stroke-width="1.6"/>
+<text x="220.0" y="337.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">Seven citizens, richest to poorest (untaxed earnings)</text>
+<text x="594.0" y="337.0" font-size="12" fill="#333" text-anchor="middle" font-weight="normal">The same seven citizens</text>
+<rect x="196" y="353" width="13" height="13" fill="#1a6fb5"/>
+<text x="214.0" y="364.0" font-size="12" fill="#333" text-anchor="start" font-weight="normal">votes</text>
+<rect x="276" y="353" width="13" height="13" fill="#d1495b"/>
+<text x="294.0" y="364.0" font-size="12" fill="#333" text-anchor="start" font-weight="normal">votes, and is in the middle</text>
+<rect x="466" y="353" width="13" height="13" fill="#ffffff" stroke="#888" stroke-dasharray="3 3"/>
+<text x="484.0" y="364.0" font-size="12" fill="#333" text-anchor="start" font-weight="normal">may not vote</text>
+</svg>

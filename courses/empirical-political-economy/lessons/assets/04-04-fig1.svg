@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 400" font-family="Helvetica, Arial, sans-serif">
+<rect width="780" height="400" fill="#ffffff"/>
+<rect x="150.0" y="62" width="206.1" height="262" fill="#d1495b" fill-opacity="0.12"/>
+<rect x="424.6" y="62" width="165.4" height="262" fill="#d1495b" fill-opacity="0.12"/>
+<text x="20.0" y="26.0" font-size="14" text-anchor="start" fill="#111" font-weight="bold">Effect of the leaflet on the incumbent&#8217;s vote</text>
+<text x="253.0" y="52.0" font-size="12" text-anchor="middle" fill="#d1495b" >ruled out by the pool</text>
+<text x="507.3" y="52.0" font-size="12" text-anchor="middle" fill="#d1495b" >ruled out by the pool</text>
+<text x="390.3" y="38.0" font-size="12" text-anchor="middle" fill="#1a6fb5" >still</text>
+<text x="390.3" y="52.0" font-size="12" text-anchor="middle" fill="#1a6fb5" >possible</text>
+<text x="612.0" y="52.0" font-size="13" text-anchor="start" fill="#111" >Estimate (95% interval)</text>
+<line x1="370.0" y1="62" x2="370.0" y2="324" stroke="#333" stroke-width="1"/>
+<text x="20.0" y="88.0" font-size="13" text-anchor="start" fill="#111" >Fostrimel</text>
+<line x1="354.4" y1="84" x2="487.1" y2="84" stroke="#111" stroke-width="2"/>
+<rect x="414.3" y="77.5" width="13.0" height="13.0" fill="#111"/>
+<text x="612.0" y="88.0" font-size="13" text-anchor="start" fill="#111" >1.5 (&#8722;0.5 to 3.5)</text>
+<text x="20.0" y="120.0" font-size="13" text-anchor="start" fill="#111" >Town 2</text>
+<line x1="286.7" y1="116" x2="419.4" y2="116" stroke="#111" stroke-width="2"/>
+<rect x="346.6" y="109.5" width="13.0" height="13.0" fill="#111"/>
+<text x="612.0" y="120.0" font-size="13" text-anchor="start" fill="#111" >&#8722;0.5 (&#8722;2.5 to 1.5)</text>
+<text x="20.0" y="152.0" font-size="13" text-anchor="start" fill="#111" >Town 3</text>
+<line x1="337.5" y1="148" x2="470.2" y2="148" stroke="#111" stroke-width="2"/>
+<rect x="397.3" y="141.5" width="13.0" height="13.0" fill="#111"/>
+<text x="612.0" y="152.0" font-size="13" text-anchor="start" fill="#111" >1.0 (&#8722;1.0 to 3.0)</text>
+<text x="20.0" y="184.0" font-size="13" text-anchor="start" fill="#111" >Town 4</text>
+<line x1="305.0" y1="180" x2="570.4" y2="180" stroke="#111" stroke-width="2"/>
+<rect x="434.4" y="176.8" width="6.5" height="6.5" fill="#111"/>
+<text x="612.0" y="184.0" font-size="13" text-anchor="start" fill="#111" >2.0 (&#8722;1.9 to 5.9)</text>
+<text x="20.0" y="216.0" font-size="13" text-anchor="start" fill="#111" >Town 5</text>
+<line x1="169.6" y1="212" x2="435.0" y2="212" stroke="#111" stroke-width="2"/>
+<rect x="299.1" y="208.8" width="6.5" height="6.5" fill="#111"/>
+<text x="612.0" y="216.0" font-size="13" text-anchor="start" fill="#111" >&#8722;2.0 (&#8722;5.9 to 1.9)</text>
+<text x="20.0" y="248.0" font-size="13" text-anchor="start" fill="#111" >Town 6</text>
+<line x1="271.2" y1="244" x2="536.5" y2="244" stroke="#111" stroke-width="2"/>
+<rect x="400.6" y="240.8" width="6.5" height="6.5" fill="#111"/>
+<text x="612.0" y="248.0" font-size="13" text-anchor="start" fill="#111" >1.0 (&#8722;2.9 to 4.9)</text>
+<line x1="20" y1="270" x2="760" y2="270" stroke="#999" stroke-width="1"/>
+<text x="20.0" y="298.0" font-size="13" text-anchor="start" fill="#111" font-weight="bold">All six, pooled</text>
+<polygon points="356.1,294 390.3,285 424.6,294 390.3,303" fill="#1a6fb5"/>
+<text x="612.0" y="298.0" font-size="13" text-anchor="start" fill="#111" font-weight="bold">0.6 (&#8722;0.4 to 1.6)</text>
+<line x1="150" y1="324" x2="590" y2="324" stroke="#333"/>
+<line x1="166.9" y1="324" x2="166.9" y2="329" stroke="#333"/>
+<text x="166.9" y="344.0" font-size="12" text-anchor="middle" fill="#333" >&#8722;6</text>
+<line x1="234.6" y1="324" x2="234.6" y2="329" stroke="#333"/>
+<text x="234.6" y="344.0" font-size="12" text-anchor="middle" fill="#333" >&#8722;4</text>
+<line x1="302.3" y1="324" x2="302.3" y2="329" stroke="#333"/>
+<text x="302.3" y="344.0" font-size="12" text-anchor="middle" fill="#333" >&#8722;2</text>
+<line x1="370.0" y1="324" x2="370.0" y2="329" stroke="#333"/>
+<text x="370.0" y="344.0" font-size="12" text-anchor="middle" fill="#333" >0</text>
+<line x1="437.7" y1="324" x2="437.7" y2="329" stroke="#333"/>
+<text x="437.7" y="344.0" font-size="12" text-anchor="middle" fill="#333" >2</text>
+<line x1="505.4" y1="324" x2="505.4" y2="329" stroke="#333"/>
+<text x="505.4" y="344.0" font-size="12" text-anchor="middle" fill="#333" >4</text>
+<line x1="573.1" y1="324" x2="573.1" y2="329" stroke="#333"/>
+<text x="573.1" y="344.0" font-size="12" text-anchor="middle" fill="#333" >6</text>
+<text x="370.0" y="364.0" font-size="12" text-anchor="middle" fill="#333" >percentage points (invented data; bigger squares carry more weight)</text>
+</svg>
