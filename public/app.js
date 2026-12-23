@@ -498,10 +498,27 @@ function refButtonHTML(courseId) {
 // link inside lesson prose.
 document.addEventListener("click", (e) => {
   const t = e.target.closest("[data-ref]");
-  if (!t) return;
+  if (t) {
+    e.preventDefault();
+    openReference(t.dataset.ref, t.dataset.anchor || "");
+    return;
+  }
+  // A bare #anchor in rendered markdown means "elsewhere on this page". Left to the
+  // browser it changes location.hash, which the router reads as an unknown route:
+  // it closes the card and lands on the Dashboard, mid-problem.
+  const a = e.target.closest('.md a[href^="#"]:not([href^="#/"])');
+  if (!a) return;
   e.preventDefault();
-  openReference(t.dataset.ref, t.dataset.anchor || "");
+  const anchor = decodeURIComponent(a.getAttribute("href").slice(1));
+  const card = a.closest(".ref-body");
+  if (card) openReference(card.dataset.course, anchor);
+  else headingFor(a.closest(".md"), anchor)?.scrollIntoView();
 });
+
+// Lesson headings carry no ids (only the card's do), so match on the slugged text.
+function headingFor(root, anchor) {
+  return [...root.querySelectorAll("h1, h2, h3, h4")].find((h) => slugify(h.textContent) === anchor);
+}
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") closeReference();
 });

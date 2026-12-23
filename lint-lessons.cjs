@@ -10,7 +10,8 @@
                   '$' after marked has run will be paired with the next '$' by
                   KaTeX auto-render, swallowing the prose in between as math.
    2. LINKS     — every relative .md link resolves to a file on disk.
-   3. ANCHORS   — every reference.md#anchor points at a real heading on that card.
+   3. ANCHORS   — every reference.md#anchor points at a real heading on that card, and
+                  every bare #anchor at a real heading in the same file.
    4. COVERAGE  — for a course that has a reference card, every one of its lesson
                   files is cited somewhere on the card. This is what enforces
                   "a card covers every lesson" without lessons declaring terms.
@@ -97,6 +98,10 @@ for (const file of files) {
         problems.anchors.push(`${rel(file)} → ${target}${hash}  (no such heading on that card)`);
     }
   }
+  // Same-page links: the app scrolls to the h2/h3 whose slug matches, on cards and lessons alike.
+  for (const m of src.matchAll(/\]\(#([^\/)\s][^)\s]*)\)/g))
+    if (!cardAnchors(file).has(m[1]))
+      problems.anchors.push(`${rel(file)} → #${m[1]}  (no such heading in this file)`);
 }
 
 /* ---- 4. coverage: a card must cite every lesson in its course ---- */

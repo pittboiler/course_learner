@@ -11,9 +11,9 @@ are worth checking here every single time: **which density** a statement uses
 ([in-situ, potential, or referenced to what pressure](#potential-density)), **which
 sign convention** for $f$ and for depth-versus-$z$ ([half the errors in the subject](#sign-conventions)),
 **whether a quantity is a transport or a velocity** (the units differ by a length,
-and [$\mathrm{m^2\,s^{-1}}$ is a transport per unit width](#sverdrup-unit)), and
+and [$\mathrm{m^2\,s^{-1}}$ is a transport per unit width](#transport-versus-velocity)), and
 **whether you are inverting a small difference** — because [most of the contested
-numbers in this course](#small-differences) come from that.
+numbers in this course](#small-differences-of-large-numbers) come from that.
 
 ## Notation
 
@@ -55,7 +55,7 @@ numbers in this course](#small-differences) come from that.
 | $H$ (transport) | poleward heat transport (PW); total peaks at 5.5 PW near 35° | [4.5](lessons/04-05-meridional-heat-transport-bjerknes.md) |
 | $\theta$ (angle), $\beta$ (angle) | internal-wave wavevector angle from the horizontal, and beam angle | [5.1](lessons/05-01-internal-waves.md) |
 | $H_s$, $m_0$ | significant wave height $4\sqrt{m_0}$ and spectral variance | [5.2](lessons/05-02-swell-and-the-sea-state.md) |
-| M2, S2, K1, O1 | the principal tidal constituents — see [Tidal constituents](#tidal-constituents) | [5.3](lessons/05-03-tides-equilibrium-dynamical.md) |
+| M2, S2, K1, O1 | the principal tidal constituents — see [Tidal constituents](#tidal-constituents-and-the-equilibrium-tide) | [5.3](lessons/05-03-tides-equilibrium-dynamical.md) |
 | $g'$, $L_{\text{eq}}$ | reduced gravity $g\Delta\rho/\rho_0$ and equatorial deformation radius $\sqrt{c/\beta}$ | [5.4](lessons/05-04-equatorial-waves-undercurrent.md) |
 | $a$, $b$, $\tau$ (ENSO) | delayed-oscillator growth rate, delayed-feedback strength, and delay | [5.5](lessons/05-05-walker-bjerknes-enso.md) |
 | $\psi_{\text{res}}$ | residual overturning $= \psi_{\text{Ekman}} + \psi_{\text{eddy}}$; a few Sv from two 25 Sv terms | [6.1](lessons/06-01-southern-ocean-hinge.md) |

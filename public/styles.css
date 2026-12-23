@@ -335,10 +335,12 @@ body.ink-writing [id$="-feedback"] { -webkit-user-select: text; user-select: tex
 .ref-body h2 { font-size: 16px; margin-top: 26px; }
 .ref-body h3 { font-size: 14px; margin-top: 18px; }
 .ref-body table { font-size: 13px; }
-/* The entry a lesson link pointed at, so it's obvious what you were sent to */
+/* Same-page links in a lesson jump to a heading; keep it clear of the sticky header */
+#app .md :is(h1, h2, h3, h4) { scroll-margin-top: calc(80px + env(safe-area-inset-top)); }
+/* The entry a link pointed at, so it's obvious what you were sent to */
 .ref-body .ref-hit { scroll-margin-top: 8px; }
 .ref-body .ref-hit::after {
-  content: "↩ linked from the lesson"; display: block;
+  content: "↩ linked entry"; display: block;
   font-size: 11px; font-weight: 400; color: var(--accent); margin-top: 2px;
 }
 body.ref-open { overflow: hidden; }

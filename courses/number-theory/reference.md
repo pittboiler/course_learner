@@ -10,7 +10,7 @@ unit group $(\mathbb{Z}/n\mathbb{Z})^\times$ gives that arithmetic a shape —
 orders, generators, Fermat, Euler (Module 3) — and multiplicativity plus
 reciprocity turn the shape into fast algorithms (Module 4) that pay off in RSA
 (Module 5). Mid-problem, the two tables you probably want are
-[the congruence toolkit](#the-congruence-toolkit--what-each-theorem-needs) (which
+[the congruence toolkit](#the-congruence-toolkit-what-each-theorem-needs) (which
 theorem is legal right now) and [which theorem cracks this](#which-theorem-cracks-this)
 (which theorem to reach for at all).
 
