@@ -6532,6 +6532,7 @@ Every topic a lesson hands to another course instead of teaching it, with the le
 | **No owner in the library** | |
 | Civil-war data, and with it the identification of the ethnic-diversity and civil-war dispute: 5.3 reports Fearon and Laitin's evidence in words (5.3) | No sibling owns civil-war data (syllabus, 5.3's row); [empirical-political-economy](../empirical-political-economy/syllabus.md) lists it as not covered; omitted variables cited to [econometrics 3.4](../econometrics/lessons/03-04-omitted-variable-bias.md) |
 | Recognition (Taylor, Honneth, Fraser) and the normative case for consociation (5.4) | No owner in the library (syllabus Scope); not argued here |
+| GDP per head, real and nominal, and purchasing-power dollars (2.1, 4.1, 4.2) | [macro-refresher 1.1](../macro-refresher/lessons/01-01-gdp-three-ways.md), [1.2](../macro-refresher/lessons/01-02-real-nominal-and-growth-rates.md), [5.3](../macro-refresher/lessons/05-03-exchange-rates-and-parity.md) |
 
 ## Pitfalls
 

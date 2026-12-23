@@ -870,6 +870,10 @@ This is a Tier 2 course: it uses the following without deriving them. Each row p
 | Geometric series and their sums (Calvo durations, forward-solved NKPC, annuity factors) | [calc-refresher 3.1](../calc-refresher/lessons/03-01-series-convergence-tests.md) |
 | Perpetuities and convergence of infinite-horizon present values | [calc-refresher 2.3](../calc-refresher/lessons/02-03-improper-integrals-and-models.md) |
 | The Hamiltonian and the co-state variable (the current-value Hamiltonian of [2.3](lessons/02-03-ramsey-cass-koopmans.md), [5.3](lessons/05-03-q-theory-investment.md)) | [analytical-mechanics 3.1](../analytical-mechanics/lessons/03-01-legendre-hamiltons-equations.md); the variational setup in [1.1](../analytical-mechanics/lessons/01-01-calculus-of-variations.md) |
+| National-accounts vocabulary: GDP, real and nominal, the deflator, chain-weighting | [macro-refresher 1.1](../macro-refresher/lessons/01-01-gdp-three-ways.md), [1.2](../macro-refresher/lessons/01-02-real-nominal-and-growth-rates.md), [1.3](../macro-refresher/lessons/01-03-inflation-and-the-price-index.md) |
+| The multiplier, the IS curve and IS–LM as undergraduates meet them | [macro-refresher 4.2](../macro-refresher/lessons/04-02-the-keynesian-cross-and-the-multiplier.md), [4.3](../macro-refresher/lessons/04-03-the-is-curve.md), [4.4](../macro-refresher/lessons/04-04-is-lm-and-the-policy-rate.md) |
+| The textbook Phillips curve, the output gap and Okun's law | [macro-refresher 4.1](../macro-refresher/lessons/04-01-business-cycles-the-output-gap-and-okuns-law.md), [4.5](../macro-refresher/lessons/04-05-the-phillips-curve.md) |
+| How a central bank actually sets an interest rate | [macro-refresher 3.3](../macro-refresher/lessons/03-03-how-a-central-bank-sets-the-interest-rate.md) |
 
 ## Pitfalls
 

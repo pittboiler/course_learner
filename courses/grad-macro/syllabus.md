@@ -1,6 +1,6 @@
 # Grad Macroeconomics — Syllabus
 
-> Tier 2 · ~30 lessons · Prereqs: [`grad-micro`](../grad-micro/syllabus.md), [`real-analysis`](../real-analysis/syllabus.md), [`probability-theory`](../probability-theory/syllabus.md) · Roadmap id: `grad-macro`
+> Tier 2 · ~30 lessons · Prereqs: [`macro-refresher`](../macro-refresher/syllabus.md), [`grad-micro`](../grad-micro/syllabus.md), [`real-analysis`](../real-analysis/syllabus.md), [`probability-theory`](../probability-theory/syllabus.md) · Roadmap id: `grad-macro`
 
 ## Goal
 

@@ -5860,6 +5860,7 @@ What the lessons use without deriving it, with the lesson that does. Numbers in 
 | Fact | Where it is taught |
 |---|---|
 | **Growth and macroeconomics** | |
+| GDP per head at purchasing-power parity; development accounting with worked numbers ([1.1](lessons/01-01-what-an-institution-is-and-the-deep-determinants-claim.md)) | [`macro-refresher` 5.3](../macro-refresher/lessons/05-03-exchange-rates-and-parity.md); [`macro-refresher` 2.5](../macro-refresher/lessons/02-05-growth-accounting-and-why-countries-differ.md) |
 | The Solow residual and growth accounting; conditional convergence ([1.1](lessons/01-01-what-an-institution-is-and-the-deep-determinants-claim.md)) | [`grad-macro` 2.6](../grad-macro/lessons/02-06-growth-accounting.md); [`grad-macro` 2.2](../grad-macro/lessons/02-02-convergence-solow-diagram.md) |
 | The time inconsistency of policy, inflation bias ([1.3](lessons/01-03-the-commitment-problem.md)) | [`grad-macro` 6.2](../grad-macro/lessons/06-02-policy-rules-taylor-principle.md); [`grad-macro`: Time inconsistency and inflation bias](../grad-macro/reference.md#time-inconsistency-and-inflation-bias) |
 | The conservative central banker as delegation ([5.5](lessons/05-05-aid-as-unearned-revenue.md)) | [`grad-macro` 6.2](../grad-macro/lessons/06-02-policy-rules-taylor-principle.md) |

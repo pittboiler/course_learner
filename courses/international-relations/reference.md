@@ -6587,6 +6587,8 @@ Every topic a lesson hands to another course instead of teaching it, with the le
 | A general philosophy of human rights (4.3) | no owner |
 | The Banzhaf index (syllabus) | no owner; Shapley–Shubik is [grad-game-theory 6.2](../grad-game-theory/lessons/06-02-shapley-value.md) |
 | Weapons yields and delivery systems (syllabus) | no owner |
+| GDP at market exchange rates and at purchasing-power parity (2.3, 5.3) | [macro-refresher 1.1](../macro-refresher/lessons/01-01-gdp-three-ways.md), [5.3](../macro-refresher/lessons/05-03-exchange-rates-and-parity.md) |
+| The trilemma: fixed rate, free capital, own monetary policy (5.3) | [macro-refresher 5.4](../macro-refresher/lessons/05-04-open-economy-policy-and-the-trilemma.md) |
 
 ## Pitfalls
 

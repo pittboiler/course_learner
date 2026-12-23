@@ -2382,6 +2382,7 @@ for 5.3). The static commons game is [`game-theory-refresher` 1.4](../game-theor
 | Collective action of revolt and cascades (3.1) | [`comparative-politics` 6.2](../comparative-politics/lessons/06-02-why-revolutions-surprise-grievance-expectation-and-cascades.md) |
 | Hegemonic stability (3.2) | [`international-relations`](../international-relations/syllabus.md) [5.3](../international-relations/lessons/05-03-hegemonic-stability-and-the-liberal-economic-order.md) |
 | Article V's supermajorities as the route around a constitutional ruling (3.4) | [`constitutional-law` 1.3](../constitutional-law/lessons/01-03-the-last-word-and-its-limits.md) |
+| The output gap and the textbook Phillips curve (4.6) | [`macro-refresher` 4.1](../macro-refresher/lessons/04-01-business-cycles-the-output-gap-and-okuns-law.md), [4.5](../macro-refresher/lessons/04-05-the-phillips-curve.md) |
 
 ## Pitfalls
 

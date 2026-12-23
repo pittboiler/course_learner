@@ -2923,6 +2923,9 @@ Prerequisite tools the lessons use without deriving, in order of first use, with
 | The capital levy and time inconsistency (8.1) | [`public-economics`](../public-economics/syllabus.md) 6.2 |
 | Correlated equilibrium: a public signal everyone follows (8.4) | [`grad-game-theory` 2.5](../grad-game-theory/lessons/02-05-correlated-equilibrium.md) |
 | Bertrand competition (8.4) | [`game-theory-refresher` 1.4](../game-theory-refresher/lessons/01-04-cournot-bertrand-applications.md) |
+| Real and nominal GDP and the deflator (5.1, 6.2) | [`macro-refresher` 1.2](../macro-refresher/lessons/01-02-real-nominal-and-growth-rates.md) |
+| Money creation, velocity and seigniorage from scratch (3.1, 5.4) | [`macro-refresher` 3.1](../macro-refresher/lessons/03-01-money-and-the-banks-that-make-it.md), [3.2](../macro-refresher/lessons/03-02-the-quantity-theory-and-inflation.md) |
+| The real exchange rate and interest parity (6.1) | [`macro-refresher` 5.3](../macro-refresher/lessons/05-03-exchange-rates-and-parity.md) |
 
 ## Pitfalls
 

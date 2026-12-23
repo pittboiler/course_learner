@@ -1347,6 +1347,8 @@ A refresher may assume; it may not hide. Every ceded topic points at the course 
 | The Jewish legal debate over Deuteronomy 23:19–20 | **No course in the library owns it.** 2.2 notes the debate and covers none of it |
 | Islamic commercial law; Chinese and Indian credit history | **Named as gaps, not covered.** The syllabus declares them out of scope rather than ceded |
 | Monetary history for its own sake, corporate finance, and credit traditions outside the Western and imperial line | **Out of scope by design** (syllabus, Goal); the gold standard appears only where a debt turns on it |
+| Nominal GDP and the debt ratio's arithmetic (3.4, 5.5, 6.2) | [macro-refresher 1.2](../macro-refresher/lessons/01-02-real-nominal-and-growth-rates.md), [5.2](../macro-refresher/lessons/05-02-fiscal-policy-and-the-debt.md) |
+| Pegs, capital controls and the trilemma (5.3, 6.2) | [macro-refresher 5.4](../macro-refresher/lessons/05-04-open-economy-policy-and-the-trilemma.md) |
 
 ## Pitfalls
 

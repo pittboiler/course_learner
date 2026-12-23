@@ -158,7 +158,7 @@ Under an active Taylor rule with $\phi_\pi>1$, the rise in $\pi_t$ (and $x_t$) m
 
 ## Connections
 
-- **Backward:** this is the equation that *closes* the three-equation model of [6.1](06-01-monetary-fiscal-nk.md) — the IS and NKPC blocks are inert until the policy rule specifies how $i_t$ moves. The supply block is the NKPC of [4.5](04-05-nk-phillips-curve.md).
+- **Backward:** this is the equation that *closes* the three-equation model of [6.1](06-01-monetary-fiscal-nk.md) — the IS and NKPC blocks are inert until the policy rule specifies how $i_t$ moves. The supply block is the NKPC of [4.5](04-05-nk-phillips-curve.md). Rules, credibility and the lower bound with actual numbers are [`macro-refresher` 5.1](../../macro-refresher/lessons/05-01-monetary-policy-rules-credibility-and-the-lower-bound.md).
 - **Backward (methods):** determinacy is the Blanchard–Kahn eigenvalue count from [4.2](04-02-calibration-stochastic-growth.md), and the "unique non-explosive path" logic is exactly the saddle-path selection you saw in the Ramsey model, [2.3](02-03-ramsey-cass-koopmans.md) — jump variables must ride the stable/unstable manifold to avoid blowing up.
 - **Forward:** the credibility argument underlies real central-bank practice — inflation targeting, independent central banks, forward guidance — and the frictions theme continues into labor-market search in [6.3](06-03-search-matching-dmp.md).
 - **Sideways (game theory):** time inconsistency, commitment vs. discretion, and the value of tying one's hands are the macro face of subgame perfection and the folk theorem — see the [grad game theory syllabus](../../grad-game-theory/syllabus.md). The commitment-dominates-discretion result is a repeated/dynamic-game equilibrium argument in disguise.

@@ -1972,6 +1972,7 @@ Prerequisite tools the lessons use without deriving, in order of first use, with
 | Instrumental variables (7.1, 8.2) | [`econometrics` 3.6](../econometrics/lessons/03-06-instrumental-variables.md) |
 | Regression discontinuity (7.2, 8.1) | [`econometrics` 4.7](../econometrics/lessons/04-07-regression-discontinuity.md) |
 | Which welfare weights are right (every optimal-tax lesson) | [`philosophy-of-economics`](../philosophy-of-economics/syllabus.md); [`political-philosophy`](../political-philosophy/syllabus.md); [`decision-theory`](../decision-theory/syllabus.md) |
+| Unemployment as a balance of flows into and out of work (7.2) | [`macro-refresher` 1.4](../macro-refresher/lessons/01-04-unemployment-stocks-and-flows.md) |
 
 ## Pitfalls
 
