@@ -39,6 +39,7 @@ graph TD
         em[Electromagnetism]
         game0[Game Theory]
         micro0[Mathematical Micro]
+        macro0[Macroeconomics]
     end
     subgraph T1["Tier 1 — Bridges"]
         ra[Real Analysis]
@@ -90,6 +91,8 @@ graph TD
     pt --> ggt
     ra --> ggt
     micro0 --> gmicro
+    micro0 --> macro0
+    macro0 --> gmacro
     ra --> gmicro
     linalg --> gmicro
     linalg --> qm
@@ -338,9 +341,10 @@ New field (Phase 9 in [EXPANSION.md](EXPANSION.md)).
 |---|---|---|---|---|
 | `game-theory-refresher` | Game Theory | 0 | prob (light) | Normal/extensive form, Nash, mixed strategies, repeated games. |
 | `micro-refresher` | Mathematical Microeconomics | 0 | calc | Consumer/producer theory with calculus, Lagrangians, comparative statics. |
+| `macro-refresher` | Macroeconomics | 0 | calc, micro | GDP, inflation and jobs; growth; money and central banks; IS–LM, the Phillips curve and policy; exchange rates and the trilemma. |
 | `grad-game-theory` | Grad Game Theory | 2 | game-theory, probability-theory, real-analysis | Optimization & fixed-points module, existence proofs, Bayesian games, mechanism design, repeated games/folk theorems. |
 | `grad-micro` | Grad Microeconomics | 2 | micro, real-analysis, linalg | Optimization module (convexity, KKT, duality, DP), choice/preference axioms, GE (Arrow–Debreu), welfare theorems, information economics. |
-| `grad-macro` | Grad Macroeconomics | 2 | grad-micro, real-analysis, probability-theory | Recursive methods, growth, OLG, RBC/DSGE, consumption/investment, asset pricing, policy. The pair to grad-micro. |
+| `grad-macro` | Grad Macroeconomics | 2 | grad-micro, macro, real-analysis, probability-theory | Recursive methods, growth, OLG, RBC/DSGE, consumption/investment, asset pricing, policy. The pair to grad-micro. |
 | `econometrics` | Econometrics | 2 | probability-theory, linalg, prob-stat | OLS geometry, inference, identification, IV, panel & diff-in-diff, staggered DiD, RD, synthetic control, MLE/GMM. |
 | `mathematical-finance` | Mathematical Finance | 2 | stochastic-calculus, probability-theory, grad-micro | No-arbitrage & risk-neutral pricing, Black–Scholes, portfolio theory/SDF, term structure. |
 | `public-economics` | Public Economics | 2 | grad-micro | Public goods, externalities, optimal taxation (Mirrlees), social insurance, and fiscal federalism. |
@@ -433,7 +437,7 @@ Run 2 courses at a time — one math, one applied — so lessons cross-pollinate
 
 1. `calc-refresher` + `mechanics-refresher`
 2. `linalg-refresher` + `game-theory-refresher`
-3. `proofs-primer` + `micro-refresher`, then `prob-stat-refresher` + `em-refresher`, `ode-refresher`
+3. `proofs-primer` + `micro-refresher`, then `prob-stat-refresher` + `em-refresher`, `macro-refresher`, `ode-refresher`
 4. `real-analysis` + `analytical-mechanics`
 5. `probability-theory` + `complex-analysis`, then `topology`
 6. Tier 2 in any order the graph allows; `astrophysics` last.

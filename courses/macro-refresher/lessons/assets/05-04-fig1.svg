@@ -1,0 +1,16 @@
+<svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <polygon points="280,62 110,300 450,300" fill="#4a90d9" fill-opacity="0.08" stroke="#8a8a8a" stroke-width="2.5"/>
+  <circle cx="280" cy="62" r="7" fill="#4a90d9"/>
+  <circle cx="110" cy="300" r="7" fill="#4a90d9"/>
+  <circle cx="450" cy="300" r="7" fill="#4a90d9"/>
+  <text x="280.0" y="28.0" fill="#4a90d9" text-anchor="middle" font-weight="bold">Free movement of capital</text>
+  <text x="280.0" y="46.0" fill="#4a90d9" text-anchor="middle"></text>
+  <text x="100.0" y="326.0" fill="#4a90d9" text-anchor="middle" font-weight="bold">Fixed exchange rate</text>
+  <text x="455.0" y="326.0" fill="#4a90d9" text-anchor="middle" font-weight="bold">Own interest rate</text>
+  <text x="180.0" y="168.0" fill="#e0645c" text-anchor="end" font-size="13">gives up its own rate:</text>
+  <text x="180.0" y="186.0" fill="#8a8a8a" text-anchor="end" font-size="13">Hong Kong, euro members</text>
+  <text x="380.0" y="168.0" fill="#e0645c" font-size="13">lets the currency float:</text>
+  <text x="380.0" y="186.0" fill="#8a8a8a" font-size="13">United States, Japan</text>
+  <text x="280.0" y="282.0" fill="#e0645c" text-anchor="middle" font-size="13">restricts capital: Bretton Woods</text>
+  <text x="280.0" y="372.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Each side joins the two you can have. The opposite corner is what you give up.</text>
+</svg>

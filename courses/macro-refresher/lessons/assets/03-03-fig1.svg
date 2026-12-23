@@ -1,0 +1,20 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="300.0" x2="528.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="300.0" x2="60.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="534,300.0 525,295.5 525,304.5" fill="#8a8a8a"/><polygon points="60,12 55.5,21 64.5,21" fill="#8a8a8a"/>
+  <text x="532.0" y="336.0" fill="#8a8a8a" text-anchor="end">reserves</text>
+  <text x="70.0" y="18.0" fill="#8a8a8a">overnight rate (%)</text>
+  <path d="M 60.0 89.9 L 65.5 89.9 L 71.0 89.9 L 76.6 89.9 L 82.1 89.9 L 87.6 89.9 L 93.1 89.9 L 98.6 89.9 L 104.2 89.9 L 109.7 90.1 L 115.2 90.8 L 120.7 92.1 L 126.2 94.1 L 131.8 96.6 L 137.3 99.8 L 142.8 103.4 L 148.3 107.6 L 153.8 112.3 L 159.4 117.4 L 164.9 122.9 L 170.4 128.8 L 175.9 134.9 L 181.4 141.4 L 187.0 148.0 L 192.5 154.8 L 198.0 161.8 L 203.5 168.7 L 209.0 175.7 L 214.6 182.6 L 220.1 189.3 L 225.6 195.9 L 231.1 202.3 L 236.6 208.4 L 242.2 214.1 L 247.7 219.5 L 253.2 224.5 L 258.7 229.0 L 264.2 233.0 L 269.8 236.5 L 275.3 239.4 L 280.8 241.8 L 286.3 243.5 L 291.8 244.6 L 297.4 245.2 L 302.9 245.2 L 308.4 245.2 L 313.9 245.2 L 319.4 245.2 L 325.0 245.2 L 330.5 245.2 L 336.0 245.2 L 341.5 245.2 L 347.0 245.2 L 352.6 245.2 L 358.1 245.2 L 363.6 245.2 L 369.1 245.2 L 374.6 245.2 L 380.2 245.2 L 385.7 245.2 L 391.2 245.2 L 396.7 245.2 L 402.2 245.2 L 407.8 245.2 L 413.3 245.2 L 418.8 245.2 L 424.3 245.2 L 429.8 245.2 L 435.4 245.2 L 440.9 245.2 L 446.4 245.2 L 451.9 245.2 L 457.4 245.2 L 463.0 245.2 L 468.5 245.2 L 474.0 245.2 L 479.5 245.2 L 485.0 245.2 L 490.6 245.2 L 496.1 245.2 L 501.6 245.2" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="60.0" y1="89.9" x2="501.6" y2="89.9" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="60.0" y1="245.2" x2="501.6" y2="245.2" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="202.6" y1="300.0" x2="202.6" y2="53.4" stroke="#8a8a8a" stroke-width="2.4"/>
+  <line x1="409.6" y1="300.0" x2="409.6" y2="53.4" stroke="#e0645c" stroke-width="2.4"/>
+  <circle cx="202.6" cy="167.6" r="5" fill="#8a8a8a"/>
+  <circle cx="409.6" cy="245.2" r="5" fill="#e0645c"/>
+  <text x="202.6" y="46.6" fill="#8a8a8a" text-anchor="middle" font-weight="bold">scarce</text>
+  <text x="409.6" y="46.6" fill="#e0645c" text-anchor="middle" font-weight="bold">ample</text>
+  <text x="306.1" y="81.9" fill="#8a8a8a" text-anchor="middle" font-size="12.5">ceiling: lending rate</text>
+  <text x="308.4" y="264.2" fill="#8a8a8a" text-anchor="middle" font-size="12.5">floor: interest on reserves</text>
+  <text x="261.8" y="205.3" fill="#4a90d9" font-size="13">banks’ demand</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Scarce: small changes in quantity move the rate. Ample: only the floor does.</text>
+</svg>

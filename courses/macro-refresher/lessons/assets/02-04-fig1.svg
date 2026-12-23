@@ -1,0 +1,29 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="300.0" x2="508.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="300.0" x2="60.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="514,300.0 505,295.5 505,304.5" fill="#8a8a8a"/><polygon points="60,12 55.5,21 64.5,21" fill="#8a8a8a"/>
+  <text x="512.0" y="336.0" fill="#8a8a8a" text-anchor="end">capital per worker k</text>
+  <text x="70.0" y="18.0" fill="#8a8a8a">per worker, per year</text>
+  <path d="M 60.0 300.0 L 65.5 261.5 L 71.0 251.5 L 76.5 244.5 L 82.0 239.0 L 87.5 234.2 L 93.0 230.1 L 98.5 226.4 L 104.0 223.1 L 109.5 220.0 L 115.0 217.1 L 120.5 214.5 L 126.0 212.0 L 131.5 209.6 L 137.0 207.3 L 142.5 205.2 L 148.0 203.1 L 153.5 201.1 L 159.0 199.2 L 164.5 197.4 L 170.0 195.6 L 175.5 193.9 L 181.0 192.2 L 186.5 190.6 L 192.0 189.1 L 197.5 187.6 L 203.0 186.1 L 208.5 184.6 L 214.0 183.2 L 219.5 181.8 L 225.0 180.5 L 230.5 179.2 L 236.0 177.9 L 241.5 176.6 L 247.0 175.4 L 252.5 174.2 L 258.0 173.0 L 263.5 171.9 L 269.0 170.7 L 274.5 169.6 L 280.0 168.5 L 285.5 167.4 L 291.0 166.3 L 296.5 165.3 L 302.0 164.2 L 307.5 163.2 L 313.0 162.2 L 318.5 161.2 L 324.0 160.2 L 329.5 159.3 L 335.0 158.3 L 340.5 157.4 L 346.0 156.5 L 351.5 155.5 L 357.0 154.6 L 362.5 153.8 L 368.0 152.9 L 373.5 152.0 L 379.0 151.1 L 384.5 150.3 L 390.0 149.4 L 395.5 148.6 L 401.0 147.8 L 406.5 147.0 L 412.0 146.2 L 417.5 145.4 L 423.0 144.6 L 428.5 143.8 L 434.0 143.0 L 439.5 142.3 L 445.0 141.5 L 450.5 140.8 L 456.0 140.0 L 461.5 139.3 L 467.0 138.5 L 472.5 137.8 L 478.0 137.1 L 483.5 136.4 L 489.0 135.7 L 494.5 135.0 L 500.0 134.3" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="60.0" y1="300.0" x2="500.0" y2="37.0" stroke="#e0645c" stroke-width="3"/>
+  <circle cx="280.0" cy="168.5" r="5" fill="#8a8a8a"/>
+  <line x1="280.0" y1="168.5" x2="280.0" y2="300.0" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="60.0" y1="168.5" x2="280.0" y2="168.5" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="280.0" y1="300.0" x2="280.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="280.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">k* = 8</text>
+  <line x1="142.5" y1="300.0" x2="142.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="142.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">3</text>
+  <line x1="55.0" y1="168.5" x2="60.0" y2="168.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="173.0" fill="#8a8a8a" text-anchor="end" font-size="13">0.48</text>
+  <line x1="142.5" y1="250.7" x2="142.5" y2="205.2" stroke="#8a8a8a" stroke-width="2.2"/>
+  <text x="148.5" y="226.0" fill="#8a8a8a" font-size="13">gain</text>
+  <line x1="417.5" y1="145.4" x2="417.5" y2="86.3" stroke="#8a8a8a" stroke-width="2.2"/>
+  <text x="423.5" y="118.4" fill="#8a8a8a" font-size="13">loss</text>
+  <text x="336.5" y="193.4" fill="#4a90d9" font-size="13">investment s f(k)</text>
+  <text x="379.0" y="76.8" fill="#e0645c" text-anchor="end" font-size="13">break-even (n+δ)k</text>
+  <line x1="159.0" y1="291.0" x2="241.4" y2="291.0" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="247.0,291.0 239.8,287.5 239.8,294.5" fill="#8a8a8a"/>
+  <line x1="401.0" y1="291.0" x2="318.6" y2="291.0" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="313.0,291.0 320.2,294.5 320.2,287.5" fill="#8a8a8a"/>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Below k* capital builds up, above it wears down. Every path leads to k*.</text>
+</svg>

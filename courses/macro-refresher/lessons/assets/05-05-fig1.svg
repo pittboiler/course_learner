@@ -1,0 +1,58 @@
+<svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="310.0" x2="518.0" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="310.0" x2="60.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="524,310.0 515,305.5 515,314.5" fill="#8a8a8a"/><polygon points="60,12 55.5,21 64.5,21" fill="#8a8a8a"/>
+  <text x="522.0" y="346.0" fill="#8a8a8a" text-anchor="end">unemployment (%)</text>
+  <text x="70.0" y="18.0" fill="#8a8a8a">CPI inflation (%)</text>
+  <line x1="234.1" y1="85.3" x2="295.0" y2="51.7" stroke="#e0645c" stroke-width="2"/>
+  <polygon points="299.9,49.0 291.9,49.4 295.3,55.5" fill="#e0645c"/>
+  <line x1="309.0" y1="51.9" x2="330.6" y2="96.9" stroke="#e0645c" stroke-width="2"/>
+  <polygon points="333.0,101.9 333.0,93.9 326.7,97.0" fill="#e0645c"/>
+  <line x1="341.9" y1="112.1" x2="451.4" y2="183.6" stroke="#e0645c" stroke-width="2"/>
+  <polygon points="456.1,186.7 452.0,179.8 448.2,185.7" fill="#e0645c"/>
+  <line x1="461.3" y1="197.5" x2="457.3" y2="234.8" stroke="#e0645c" stroke-width="2"/>
+  <polygon points="456.7,240.4 461.0,233.6 454.0,232.8" fill="#e0645c"/>
+  <circle cx="228.0" cy="88.7" r="5" fill="#e0645c"/>
+  <circle cx="306.0" cy="45.6" r="5" fill="#e0645c"/>
+  <circle cx="336.0" cy="108.3" r="5" fill="#e0645c"/>
+  <circle cx="462.0" cy="190.5" r="5" fill="#e0645c"/>
+  <circle cx="456.0" cy="247.3" r="5" fill="#e0645c"/>
+  <line x1="192.1" y1="214.2" x2="106.6" y2="160.1" stroke="#4a90d9" stroke-width="2"/>
+  <polygon points="101.9,157.1 106.1,163.9 109.9,158.0" fill="#4a90d9"/>
+  <line x1="96.0" y1="160.3" x2="96.0" y2="217.1" stroke="#4a90d9" stroke-width="2"/>
+  <polygon points="96.0,222.7 99.5,215.5 92.5,215.5" fill="#4a90d9"/>
+  <line x1="101.0" y1="234.6" x2="111.0" y2="244.4" stroke="#4a90d9" stroke-width="2"/>
+  <polygon points="115.0,248.3 112.3,240.8 107.4,245.7" fill="#4a90d9"/>
+  <line x1="126.7" y1="255.4" x2="126.0" y2="255.2" stroke="#4a90d9" stroke-width="2"/>
+  <polygon points="131.3,256.9 125.6,251.4 123.4,258.0" fill="#4a90d9"/>
+  <circle cx="198.0" cy="217.9" r="5" fill="#4a90d9"/>
+  <circle cx="96.0" cy="153.3" r="5" fill="#4a90d9"/>
+  <circle cx="96.0" cy="229.7" r="5" fill="#4a90d9"/>
+  <circle cx="120.0" cy="253.2" r="5" fill="#4a90d9"/>
+  <circle cx="138.0" cy="259.1" r="5" fill="#4a90d9"/>
+  <text x="220.0" y="93.7" fill="#e0645c" text-anchor="end" font-size="13">1979</text>
+  <text x="314.0" y="41.6" fill="#e0645c" font-size="13">1980</text>
+  <text x="345.0" y="112.3" fill="#e0645c" font-size="13">1981</text>
+  <text x="471.0" y="194.5" fill="#e0645c" font-size="13">1982</text>
+  <text x="465.0" y="253.3" fill="#e0645c" font-size="13">1983</text>
+  <text x="206.0" y="222.9" fill="#4a90d9" font-size="13">2021</text>
+  <text x="104.0" y="150.3" fill="#4a90d9" font-size="13">2022</text>
+  <text x="105.0" y="226.7" fill="#4a90d9" font-size="13">2023</text>
+  <text x="111.0" y="261.2" fill="#4a90d9" text-anchor="end" font-size="13">2024</text>
+  <text x="147.0" y="265.1" fill="#4a90d9" font-size="13">2025</text>
+  <line x1="120.0" y1="310.0" x2="120.0" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="120.0" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4</text>
+  <line x1="240.0" y1="310.0" x2="240.0" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="240.0" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">6</text>
+  <line x1="360.0" y1="310.0" x2="360.0" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="360.0" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">8</text>
+  <line x1="480.0" y1="310.0" x2="480.0" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="480.0" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">10</text>
+  <line x1="55.0" y1="231.7" x2="60.0" y2="231.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="236.2" fill="#8a8a8a" text-anchor="end" font-size="13">4</text>
+  <line x1="55.0" y1="153.3" x2="60.0" y2="153.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="157.8" fill="#8a8a8a" text-anchor="end" font-size="13">8</text>
+  <line x1="55.0" y1="75.0" x2="60.0" y2="75.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="79.5" fill="#8a8a8a" text-anchor="end" font-size="13">12</text>
+  <text x="280.0" y="372.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Then, inflation fell through mass unemployment. Recently, it fell almost straight down.</text>
+</svg>

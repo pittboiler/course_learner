@@ -1,0 +1,37 @@
+<svg viewBox="0 0 560 330" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <text x="152.0" y="22.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">Before</text>
+  <text x="408.0" y="22.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">After a loan of 100</text>
+  <text x="152.0" y="52.0" fill="#4a90d9" text-anchor="middle" font-size="14" font-weight="bold">Bank</text>
+  <path d="M24,64 H280 M152.0,64 V124" stroke="#4a90d9" stroke-width="2" fill="none"/>
+  <text x="32.0" y="86.0" fill="#8a8a8a" font-size="12.5">reserves</text>
+  <text x="144.0" y="86.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">300</text>
+  <text x="32.0" y="107.0" fill="#8a8a8a" font-size="12.5">loans</text>
+  <text x="144.0" y="107.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">1,800</text>
+  <text x="160.0" y="86.0" fill="#8a8a8a" font-size="12.5">deposits</text>
+  <text x="272.0" y="86.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">2,000</text>
+  <text x="160.0" y="107.0" fill="#8a8a8a" font-size="12.5">equity</text>
+  <text x="272.0" y="107.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">100</text>
+  <text x="420.0" y="52.0" fill="#4a90d9" text-anchor="middle" font-size="14" font-weight="bold">Bank</text>
+  <path d="M292,64 H548 M420.0,64 V124" stroke="#4a90d9" stroke-width="2" fill="none"/>
+  <text x="300.0" y="86.0" fill="#8a8a8a" font-size="12.5">reserves</text>
+  <text x="412.0" y="86.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">300</text>
+  <text x="300.0" y="107.0" fill="#8a8a8a" font-size="12.5">loans</text>
+  <text x="412.0" y="107.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">1,900</text>
+  <text x="428.0" y="86.0" fill="#8a8a8a" font-size="12.5">deposits</text>
+  <text x="540.0" y="86.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">2,100</text>
+  <text x="428.0" y="107.0" fill="#8a8a8a" font-size="12.5">equity</text>
+  <text x="540.0" y="107.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">100</text>
+  <text x="152.0" y="188.0" fill="#e0645c" text-anchor="middle" font-size="14" font-weight="bold">Borrower</text>
+  <path d="M24,200 H280 M152.0,200 V260" stroke="#e0645c" stroke-width="2" fill="none"/>
+  <text x="32.0" y="222.0" fill="#8a8a8a" font-size="12.5">deposit</text>
+  <text x="144.0" y="222.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">0</text>
+  <text x="160.0" y="222.0" fill="#8a8a8a" font-size="12.5">loan</text>
+  <text x="272.0" y="222.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">0</text>
+  <text x="420.0" y="188.0" fill="#e0645c" text-anchor="middle" font-size="14" font-weight="bold">Borrower</text>
+  <path d="M292,200 H548 M420.0,200 V260" stroke="#e0645c" stroke-width="2" fill="none"/>
+  <text x="300.0" y="222.0" fill="#8a8a8a" font-size="12.5">deposit</text>
+  <text x="412.0" y="222.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">100</text>
+  <text x="428.0" y="222.0" fill="#8a8a8a" font-size="12.5">loan</text>
+  <text x="540.0" y="222.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">100</text>
+  <text x="280.0" y="322.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">The loan creates the deposit. Nobody else’s money was moved.</text>
+</svg>

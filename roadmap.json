@@ -103,6 +103,18 @@
       "blurb": "Consumer/producer theory, Lagrangians, comparative statics."
     },
     {
+      "id": "macro-refresher",
+      "title": "Macroeconomics",
+      "tier": 0,
+      "field": "Economics & Finance",
+      "prereqs": [
+        "calc-refresher",
+        "micro-refresher"
+      ],
+      "lessons_estimate": 24,
+      "blurb": "GDP, inflation and jobs; growth; money and central banks; IS-LM, the Phillips curve and policy; exchange rates and the trilemma."
+    },
+    {
       "id": "real-analysis",
       "title": "Real Analysis",
       "tier": 1,
@@ -377,7 +389,8 @@
       "prereqs": [
         "grad-micro",
         "real-analysis",
-        "probability-theory"
+        "probability-theory",
+        "macro-refresher"
       ],
       "lessons_estimate": 30,
       "blurb": "Recursive methods, growth, OLG, RBC/DSGE, consumption/investment, asset pricing, policy. The pair to grad-micro."

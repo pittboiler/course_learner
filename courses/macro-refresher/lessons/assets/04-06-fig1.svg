@@ -1,0 +1,45 @@
+<svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="310.0" x2="518.0" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="310.0" x2="60.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="524,310.0 515,305.5 515,314.5" fill="#8a8a8a"/><polygon points="60,12 55.5,21 64.5,21" fill="#8a8a8a"/>
+  <text x="522.0" y="346.0" fill="#8a8a8a" text-anchor="end">output gap x (%)</text>
+  <text x="70.0" y="18.0" fill="#8a8a8a">inflation (%)</text>
+  <line x1="133.8" y1="30.4" x2="351.8" y2="305.6" stroke="#8a8a8a" stroke-width="2.6"/>
+  <line x1="60.0" y1="181.3" x2="439.7" y2="61.5" stroke="#e0645c" stroke-width="3"/>
+  <line x1="60.0" y1="292.2" x2="481.9" y2="159.1" stroke="#4a90d9" stroke-width="3"/>
+  <line x1="285.0" y1="310.0" x2="285.0" y2="39.3" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="4 5"/>
+  <circle cx="285.0" cy="221.2" r="5" fill="#4a90d9"/>
+  <circle cx="214.7" cy="132.5" r="6" fill="#e0645c"/>
+  <circle cx="228.8" cy="150.2" r="4" fill="#e0645c"/>
+  <circle cx="240.0" cy="164.5" r="4" fill="#e0645c"/>
+  <circle cx="249.0" cy="175.8" r="4" fill="#e0645c"/>
+  <circle cx="256.2" cy="184.9" r="4" fill="#e0645c"/>
+  <circle cx="262.0" cy="192.2" r="4" fill="#e0645c"/>
+  <line x1="241.4" y1="143.6" x2="268.9" y2="178.3" stroke="#e0645c" stroke-width="1.8"/>
+  <polygon points="272.3,182.6 270.6,174.8 265.1,179.2" fill="#e0645c"/>
+  <line x1="214.7" y1="132.5" x2="214.7" y2="310.0" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="60.0" y1="132.5" x2="214.7" y2="132.5" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="74.1" y1="310.0" x2="74.1" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="74.1" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">−3</text>
+  <line x1="144.4" y1="310.0" x2="144.4" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="144.4" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">−2</text>
+  <line x1="214.7" y1="310.0" x2="214.7" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="214.7" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">−1</text>
+  <line x1="285.0" y1="310.0" x2="285.0" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="285.0" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0</text>
+  <line x1="355.3" y1="310.0" x2="355.3" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="355.3" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1</text>
+  <line x1="425.6" y1="310.0" x2="425.6" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="425.6" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2</text>
+  <line x1="55.0" y1="221.2" x2="60.0" y2="221.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="225.8" fill="#8a8a8a" text-anchor="end" font-size="13">2</text>
+  <line x1="55.0" y1="132.5" x2="60.0" y2="132.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="137.0" fill="#8a8a8a" text-anchor="end" font-size="13">4</text>
+  <line x1="55.0" y1="43.8" x2="60.0" y2="43.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="48.2" fill="#8a8a8a" text-anchor="end" font-size="13">6</text>
+  <text x="487.9" y="149.1" fill="#4a90d9" text-anchor="end" font-size="13" font-weight="bold">Phillips curve</text>
+  <text x="431.7" y="52.5" fill="#e0645c" text-anchor="middle" font-size="13" font-weight="bold">after a supply shock</text>
+  <text x="336.2" y="276.5" fill="#8a8a8a" font-size="13" font-weight="bold">policy + demand</text>
+  <text x="190.7" y="124.5" fill="#e0645c" text-anchor="end" font-size="13">inflation 4, gap −1</text>
+  <text x="280.0" y="372.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">The shock moves the economy up and left. It then slides back as inflation falls.</text>
+</svg>

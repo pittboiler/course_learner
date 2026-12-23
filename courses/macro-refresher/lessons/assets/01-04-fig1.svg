@@ -1,0 +1,30 @@
+<svg viewBox="0 0 560 390" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <rect x="30.0" y="40.0" width="170.0" height="60.0" rx="5" fill="#4a90d9" fill-opacity="0.12" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="115.0" y="65.0" fill="#4a90d9" text-anchor="middle" font-size="15" font-weight="bold">Employed</text>
+  <text x="115.0" y="86.0" fill="#8a8a8a" text-anchor="middle" font-size="14">163.6 million</text>
+  <rect x="360.0" y="40.0" width="170.0" height="60.0" rx="5" fill="#e0645c" fill-opacity="0.12" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="445.0" y="65.0" fill="#e0645c" text-anchor="middle" font-size="15" font-weight="bold">Unemployed</text>
+  <text x="445.0" y="86.0" fill="#8a8a8a" text-anchor="middle" font-size="14">6.9 million</text>
+  <rect x="195.0" y="270.0" width="170.0" height="60.0" rx="5" fill="#8a8a8a" fill-opacity="0.12" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="280.0" y="295.0" fill="#8a8a8a" text-anchor="middle" font-size="15" font-weight="bold">Out of labor force</text>
+  <text x="280.0" y="316.0" fill="#8a8a8a" text-anchor="middle" font-size="14">105.3 million</text>
+  <line x1="205.0" y1="58.0" x2="349.4" y2="58.0" stroke="#e0645c" stroke-width="2"/>
+  <polygon points="355.0,58.0 347.8,54.5 347.8,61.5" fill="#e0645c"/>
+  <text x="280.0" y="50.0" fill="#e0645c" text-anchor="middle" font-size="14" font-weight="bold">1.17</text>
+  <line x1="355.0" y1="84.0" x2="210.6" y2="84.0" stroke="#4a90d9" stroke-width="2"/>
+  <polygon points="205.0,84.0 212.2,87.5 212.2,80.5" fill="#4a90d9"/>
+  <text x="280.0" y="103.0" fill="#4a90d9" text-anchor="middle" font-size="14" font-weight="bold">1.48</text>
+  <line x1="95.0" y1="105.0" x2="211.6" y2="260.5" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="215.0,265.0 213.5,257.1 207.9,261.3" fill="#8a8a8a"/>
+  <text x="140.0" y="200.0" fill="#8a8a8a" text-anchor="end" font-size="14" font-weight="bold">4.64</text>
+  <line x1="245.0" y1="265.0" x2="128.4" y2="109.5" stroke="#4a90d9" stroke-width="2"/>
+  <polygon points="125.0,105.0 126.5,112.9 132.1,108.7" fill="#4a90d9"/>
+  <text x="196.0" y="180.0" fill="#4a90d9" font-size="14" font-weight="bold">4.35</text>
+  <line x1="465.0" y1="105.0" x2="348.4" y2="260.5" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="345.0,265.0 352.1,261.3 346.5,257.1" fill="#8a8a8a"/>
+  <text x="420.0" y="200.0" fill="#8a8a8a" font-size="14" font-weight="bold">1.61</text>
+  <line x1="315.0" y1="265.0" x2="431.6" y2="109.5" stroke="#e0645c" stroke-width="2"/>
+  <polygon points="435.0,105.0 427.9,108.7 433.5,112.9" fill="#e0645c"/>
+  <text x="364.0" y="180.0" fill="#e0645c" text-anchor="end" font-size="14" font-weight="bold">1.70</text>
+  <text x="280.0" y="382.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">US flows from October to November 2026, millions of people (BLS).</text>
+</svg>

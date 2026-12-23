@@ -1,0 +1,28 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="300.0" x2="528.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="300.0" x2="60.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="534,300.0 525,295.5 525,304.5" fill="#8a8a8a"/><polygon points="60,12 55.5,21 64.5,21" fill="#8a8a8a"/>
+  <text x="532.0" y="336.0" fill="#8a8a8a" text-anchor="end">consumption now</text>
+  <text x="70.0" y="18.0" fill="#8a8a8a">consumption later</text>
+  <line x1="60.0" y1="43.1" x2="474.0" y2="300.0" stroke="#8a8a8a" stroke-width="2.5"/>
+  <path d="M 181.9 47.5 L 186.0 57.8 L 190.1 67.3 L 194.2 76.2 L 198.3 84.5 L 202.5 92.2 L 206.6 99.5 L 210.7 106.3 L 214.8 112.7 L 218.9 118.7 L 223.0 124.4 L 227.1 129.8 L 231.2 134.9 L 235.3 139.7 L 239.5 144.3 L 243.6 148.7 L 247.7 152.8 L 251.8 156.7 L 255.9 160.5 L 260.0 164.1 L 264.1 167.5 L 268.2 170.7 L 272.3 173.8 L 276.5 176.8 L 280.6 179.7 L 284.7 182.4 L 288.8 185.1 L 292.9 187.6 L 297.0 190.0 L 301.1 192.4 L 305.2 194.6 L 309.3 196.8 L 313.5 198.9 L 317.6 200.9 L 321.7 202.8 L 325.8 204.7 L 329.9 206.5 L 334.0 208.3 L 338.1 210.0 L 342.2 211.6 L 346.4 213.2 L 350.5 214.7 L 354.6 216.2 L 358.7 217.6 L 362.8 219.0 L 366.9 220.4 L 371.0 221.7 L 375.1 223.0 L 379.2 224.2 L 383.4 225.4 L 387.5 226.6 L 391.6 227.7 L 395.7 228.8 L 399.8 229.9 L 403.9 231.0 L 408.0 232.0 L 412.1 233.0 L 416.2 233.9 L 420.4 234.9 L 424.5 235.8 L 428.6 236.7 L 432.7 237.6 L 436.8 238.4 L 440.9 239.2 L 445.0 240.0 L 449.1 240.8 L 453.2 241.6 L 457.4 242.4 L 461.5 243.1 L 465.6 243.8 L 469.7 244.5 L 473.8 245.2 L 477.9 245.9 L 482.0 246.5 L 486.1 247.2 L 490.2 247.8 L 494.4 248.4 L 498.5 249.0 L 502.6 249.6 L 506.7 250.2 L 510.8 250.8" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="290.0" y1="185.8" x2="290.0" y2="300.0" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="60.0" y1="185.8" x2="290.0" y2="185.8" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <circle cx="290.0" cy="185.8" r="5" fill="#4a90d9"/>
+  <circle cx="382.0" cy="242.9" r="5" fill="#e0645c"/>
+  <line x1="382.0" y1="242.9" x2="382.0" y2="300.0" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="60.0" y1="242.9" x2="382.0" y2="242.9" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="290.0" y1="300.0" x2="290.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="290.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">100</text>
+  <line x1="382.0" y1="300.0" x2="382.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="382.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">140</text>
+  <line x1="55.0" y1="185.8" x2="60.0" y2="185.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="190.3" fill="#8a8a8a" text-anchor="end" font-size="13">100</text>
+  <line x1="55.0" y1="242.9" x2="60.0" y2="242.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="247.4" fill="#8a8a8a" text-anchor="end" font-size="13">50</text>
+  <text x="299.0" y="176.8" fill="#4a90d9" font-weight="bold">chosen</text>
+  <text x="373.0" y="259.9" fill="#e0645c" text-anchor="end" font-weight="bold">income</text>
+  <text x="455.4" y="284.9" fill="#8a8a8a" font-size="13">budget line</text>
+  <text x="514.8" y="216.8" fill="#4a90d9" text-anchor="end" font-size="13">same satisfaction</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Earn early, spend evenly: save 40 now and turn it into 50 later.</text>
+</svg>

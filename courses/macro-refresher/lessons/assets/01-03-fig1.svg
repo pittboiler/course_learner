@@ -1,0 +1,52 @@
+<svg viewBox="0 0 560 390" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="165.0" x2="528.0" y2="165.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="165.0" x2="60.0" y2="20.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="534,165.0 525,160.5 525,169.5" fill="#8a8a8a"/><polygon points="60,14 55.5,23 64.5,23" fill="#8a8a8a"/>
+  <text x="70.0" y="20.0" fill="#8a8a8a">CPI level (1982-84 = 100)</text>
+  <path d="M 87.1 141.1 L 154.7 136.4 L 222.4 117.8 L 290.0 84.8 L 357.6 66.5 L 425.3 52.8 L 492.9 40.3" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="87.1" cy="141.1" r="4" fill="#4a90d9"/>
+  <circle cx="154.7" cy="136.4" r="4" fill="#4a90d9"/>
+  <circle cx="222.4" cy="117.8" r="4" fill="#4a90d9"/>
+  <circle cx="290.0" cy="84.8" r="4" fill="#4a90d9"/>
+  <circle cx="357.6" cy="66.5" r="4" fill="#4a90d9"/>
+  <circle cx="425.3" cy="52.8" r="4" fill="#4a90d9"/>
+  <circle cx="492.9" cy="40.3" r="4" fill="#4a90d9"/>
+  <line x1="55.0" y1="149.8" x2="60.0" y2="149.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="154.3" fill="#8a8a8a" text-anchor="end" font-size="13">250</text>
+  <line x1="55.0" y1="88.9" x2="60.0" y2="88.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="93.4" fill="#8a8a8a" text-anchor="end" font-size="13">290</text>
+  <line x1="55.0" y1="28.0" x2="60.0" y2="28.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="32.5" fill="#8a8a8a" text-anchor="end" font-size="13">330</text>
+  <line x1="60.0" y1="325.0" x2="528.0" y2="325.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="325.0" x2="60.0" y2="200.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="534,325.0 525,320.5 525,329.5" fill="#8a8a8a"/><polygon points="60,194 55.5,203 64.5,203" fill="#8a8a8a"/>
+  <text x="70.0" y="200.0" fill="#8a8a8a">inflation, percent</text>
+  <rect x="70.1" y="301.6" width="34.0" height="23.4" rx="0" fill="#e0645c" fill-opacity="0.3" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="87.1" y="296.6" fill="#e0645c" text-anchor="middle" font-size="13">1.8</text>
+  <text x="87.1" y="344.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2019</text>
+  <rect x="137.7" y="309.4" width="34.0" height="15.6" rx="0" fill="#e0645c" fill-opacity="0.3" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="154.7" y="304.4" fill="#e0645c" text-anchor="middle" font-size="13">1.2</text>
+  <text x="154.7" y="344.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2020</text>
+  <rect x="205.4" y="263.9" width="34.0" height="61.1" rx="0" fill="#e0645c" fill-opacity="0.3" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="222.4" y="258.9" fill="#e0645c" text-anchor="middle" font-size="13">4.7</text>
+  <text x="222.4" y="344.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2021</text>
+  <rect x="273.0" y="221.0" width="34.0" height="104.0" rx="0" fill="#e0645c" fill-opacity="0.3" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="290.0" y="216.0" fill="#e0645c" text-anchor="middle" font-size="13">8.0</text>
+  <text x="290.0" y="344.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2022</text>
+  <rect x="340.6" y="271.7" width="34.0" height="53.3" rx="0" fill="#e0645c" fill-opacity="0.3" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="357.6" y="266.7" fill="#e0645c" text-anchor="middle" font-size="13">4.1</text>
+  <text x="357.6" y="344.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2023</text>
+  <rect x="408.3" y="287.3" width="34.0" height="37.7" rx="0" fill="#e0645c" fill-opacity="0.3" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="425.3" y="282.3" fill="#e0645c" text-anchor="middle" font-size="13">2.9</text>
+  <text x="425.3" y="344.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2024</text>
+  <rect x="475.9" y="291.2" width="34.0" height="33.8" rx="0" fill="#e0645c" fill-opacity="0.3" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="492.9" y="286.2" fill="#e0645c" text-anchor="middle" font-size="13">2.6</text>
+  <text x="492.9" y="344.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2025</text>
+  <line x1="55.0" y1="325.0" x2="60.0" y2="325.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="329.5" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="55.0" y1="273.0" x2="60.0" y2="273.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="277.5" fill="#8a8a8a" text-anchor="end" font-size="13">4</text>
+  <line x1="55.0" y1="221.0" x2="60.0" y2="221.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="225.5" fill="#8a8a8a" text-anchor="end" font-size="13">8</text>
+  <text x="280.0" y="382.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">After 2022 inflation falls by two thirds, and the price level never stops rising.</text>
+</svg>

@@ -227,6 +227,9 @@ Math Tier 2: `measure-theory`, `algebraic-topology`, `algebraic-geometry`,
 `behavioral-economics`, `market-design`. (The humanities/theology track, philosophy of
 science, and ethics & decision theory moved to Phase 11.)
 
+- [x] `macro-refresher` (0, 24) — the missing pair to `micro-refresher`; added 2026-12-23 because
+  `grad-macro` opened with dynamic programming and nothing taught GDP, inflation, IS–LM or central banking.
+
 ---
 
 ### Phase 11 — Philosophy, Politics & Society, Catholic Theology · 47 courses · ~1,181 lessons
