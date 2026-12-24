@@ -1,0 +1,30 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="198.8" x2="538.0" y2="198.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,198.8 535,194.2 535,203.2" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="74.0" y="22.0" fill="#8a8a8a">gain</text>
+  <line x1="64.0" y1="117.8" x2="530.0" y2="279.8" stroke="#4a90d9" stroke-width="3"/>
+  <line x1="64.0" y1="198.8" x2="530.0" y2="36.8" stroke="#e0645c" stroke-width="3"/>
+  <circle cx="297.0" cy="198.8" r="6" fill="#8a8a8a"/>
+  <circle cx="258.2" cy="185.2" r="5" fill="#4a90d9"/>
+  <circle cx="258.2" cy="131.2" r="5" fill="#e0645c"/>
+  <text x="120.6" y="127.9" fill="#4a90d9">buyer</text>
+  <text x="405.5" y="73.2" fill="#e0645c" text-anchor="end">seller</text>
+  <text x="308.8" y="188.8" fill="#8a8a8a">nothing left</text>
+  <text x="250.2" y="125.2" fill="#8a8a8a" text-anchor="end">premium 25%</text>
+  <line x1="258.2" y1="198.8" x2="258.2" y2="131.2" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <line x1="64.0" y1="198.8" x2="64.0" y2="203.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="217.8" fill="#8a8a8a" text-anchor="middle" font-size="13">200</text>
+  <line x1="258.2" y1="198.8" x2="258.2" y2="203.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="258.2" y="217.8" fill="#8a8a8a" text-anchor="middle" font-size="13">250</text>
+  <line x1="452.3" y1="198.8" x2="452.3" y2="203.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="452.3" y="217.8" fill="#8a8a8a" text-anchor="middle" font-size="13">300</text>
+  <text x="538.0" y="236.8" fill="#8a8a8a" text-anchor="end">price paid</text>
+  <line x1="59.0" y1="266.2" x2="64.0" y2="266.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="270.8" fill="#8a8a8a" text-anchor="end" font-size="13">−50</text>
+  <line x1="59.0" y1="131.2" x2="64.0" y2="131.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="135.8" fill="#8a8a8a" text-anchor="end" font-size="13">50</text>
+  <line x1="59.0" y1="63.8" x2="64.0" y2="63.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="68.2" fill="#8a8a8a" text-anchor="end" font-size="13">100</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">A target worth 200, and savings worth 60: who gets them?</text>
+</svg>

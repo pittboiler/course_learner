@@ -1,0 +1,31 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="300.0" x2="538.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,300.0 535,295.5 535,304.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="74.0" y="22.0" fill="#8a8a8a">2013 = 1</text>
+  <path d="M 64.0 260.3 L 99.8 254.9 L 135.7 235.6 L 171.5 241.9 L 207.4 235.6 L 243.2 216.8 L 279.1 216.9 L 314.9 208.4 L 350.8 143.0 L 386.6 129.0 L 422.5 128.5 L 458.3 129.9 L 494.2 91.2 L 530.0 48.9" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 64.0 260.3 L 99.8 257.6 L 135.7 242.8 L 171.5 251.0 L 207.4 248.2 L 243.2 236.2 L 279.1 240.8 L 314.9 238.5 L 350.8 198.5 L 386.6 193.0 L 422.5 196.0 L 458.3 199.5 L 494.2 179.9 L 530.0 158.3" fill="none" stroke="#8a8a8a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 64.0 260.3 L 99.8 262.7 L 135.7 264.7 L 171.5 266.5 L 207.4 268.0 L 243.2 269.6 L 279.1 271.7 L 314.9 273.3 L 350.8 274.3 L 386.6 275.1 L 422.5 275.9 L 458.3 276.5 L 494.2 277.2 L 530.0 277.6" fill="none" stroke="#e0645c" stroke-width="3" stroke-linejoin="round"/>
+  <text x="444.0" y="101.5" fill="#4a90d9" text-anchor="end">profit per share: 6.3 times</text>
+  <text x="530.0" y="216.6" fill="#8a8a8a" text-anchor="end">profit: 3.6 times</text>
+  <text x="530.0" y="260.3" fill="#e0645c" text-anchor="end">number of shares: 0.56 times</text>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2013</text>
+  <line x1="171.5" y1="300.0" x2="171.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="171.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2016</text>
+  <line x1="279.1" y1="300.0" x2="279.1" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="279.1" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2019</text>
+  <line x1="386.6" y1="300.0" x2="386.6" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="386.6" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2022</text>
+  <line x1="530.0" y1="300.0" x2="530.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="530.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2026</text>
+  <line x1="59.0" y1="260.3" x2="64.0" y2="260.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="264.8" fill="#8a8a8a" text-anchor="end" font-size="13">1</text>
+  <line x1="59.0" y1="220.6" x2="64.0" y2="220.6" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="225.1" fill="#8a8a8a" text-anchor="end" font-size="13">2</text>
+  <line x1="59.0" y1="141.2" x2="64.0" y2="141.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="145.7" fill="#8a8a8a" text-anchor="end" font-size="13">4</text>
+  <line x1="59.0" y1="61.8" x2="64.0" y2="61.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="66.3" fill="#8a8a8a" text-anchor="end" font-size="13">6</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Apple, business years 2013 to 2026</text>
+</svg>

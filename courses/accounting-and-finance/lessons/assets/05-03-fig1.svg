@@ -1,0 +1,33 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="290.0" x2="538.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="290.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,290.0 535,285.5 535,294.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="326.0" fill="#8a8a8a" text-anchor="end">sale price of the firm, million</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">gets, million</text>
+  <path d="M 64.0 290.0 L 110.6 255.3 L 219.3 255.3 L 530.0 186.0" fill="none" stroke="#e0645c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 64.0 290.0 L 110.6 290.0 L 219.3 209.1 L 530.0 47.3" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 64.0 290.0 L 530.0 47.3" fill="none" stroke="#4a90d9" stroke-width="1.6" stroke-dasharray="4 5" stroke-linejoin="round"/>
+  <text x="429.0" y="230.5" fill="#e0645c">investors</text>
+  <text x="417.3" y="97.1" fill="#4a90d9" text-anchor="end">founders</text>
+  <circle cx="219.3" cy="255.3" r="5" fill="#8a8a8a"/>
+  <text x="225.3" y="277.3" fill="#8a8a8a">investors convert at 20</text>
+  <line x1="219.3" y1="290.0" x2="219.3" y2="209.1" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <text x="118.4" y="166.4" fill="#4a90d9">dashed: 70% of the price</text>
+  <line x1="110.6" y1="290.0" x2="110.6" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="110.6" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">6</text>
+  <line x1="219.3" y1="290.0" x2="219.3" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="219.3" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">20</text>
+  <line x1="374.7" y1="290.0" x2="374.7" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="374.7" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">40</text>
+  <line x1="530.0" y1="290.0" x2="530.0" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="530.0" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">60</text>
+  <line x1="59.0" y1="232.2" x2="64.0" y2="232.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="236.7" fill="#8a8a8a" text-anchor="end" font-size="13">10</text>
+  <line x1="59.0" y1="174.4" x2="64.0" y2="174.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="178.9" fill="#8a8a8a" text-anchor="end" font-size="13">20</text>
+  <line x1="59.0" y1="116.7" x2="64.0" y2="116.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="121.2" fill="#8a8a8a" text-anchor="end" font-size="13">30</text>
+  <line x1="59.0" y1="58.9" x2="64.0" y2="58.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="63.4" fill="#8a8a8a" text-anchor="end" font-size="13">40</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Six million for 30 percent, with first claim on six million</text>
+</svg>

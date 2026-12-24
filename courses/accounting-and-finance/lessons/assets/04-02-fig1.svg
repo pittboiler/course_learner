@@ -1,0 +1,37 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="300.0" x2="538.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,300.0 535,295.5 535,304.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="336.0" fill="#8a8a8a" text-anchor="end">beta</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">required return, percent</text>
+  <line x1="64.0" y1="206.9" x2="518.3" y2="47.1" stroke="#8a8a8a" stroke-width="2.5"/>
+  <circle cx="64.0" cy="206.9" r="5" fill="#8a8a8a"/>
+  <circle cx="131.6" cy="183.1" r="6" fill="#4a90d9"/>
+  <text x="127.6" y="171.1" fill="#4a90d9" text-anchor="end">food</text>
+  <circle cx="187.5" cy="163.5" r="6" fill="#4a90d9"/>
+  <text x="195.5" y="181.5" fill="#4a90d9">utilities</text>
+  <circle cx="248.1" cy="142.2" r="6" fill="#4a90d9"/>
+  <text x="240.1" y="132.2" fill="#4a90d9" text-anchor="end">restaurants</text>
+  <circle cx="308.6" cy="120.9" r="6" fill="#4a90d9"/>
+  <text x="316.6" y="138.9" fill="#4a90d9">retail</text>
+  <circle cx="397.2" cy="89.7" r="6" fill="#4a90d9"/>
+  <text x="405.2" y="107.7" fill="#4a90d9">chips</text>
+  <circle cx="464.8" cy="66.0" r="6" fill="#4a90d9"/>
+  <text x="456.8" y="56.0" fill="#4a90d9" text-anchor="end">cars</text>
+  <text x="72.0" y="228.9" fill="#8a8a8a">no risk: 5</text>
+  <line x1="297.0" y1="300.0" x2="297.0" y2="125.0" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <text x="303.0" y="277.7" fill="#8a8a8a">the market</text>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0</text>
+  <line x1="180.5" y1="300.0" x2="180.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="180.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0.5</text>
+  <line x1="297.0" y1="300.0" x2="297.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="297.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1</text>
+  <line x1="413.5" y1="300.0" x2="413.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="413.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1.5</text>
+  <line x1="59.0" y1="206.9" x2="64.0" y2="206.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="211.4" fill="#8a8a8a" text-anchor="end" font-size="13">5</text>
+  <line x1="59.0" y1="113.8" x2="64.0" y2="113.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="118.3" fill="#8a8a8a" text-anchor="end" font-size="13">10</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Betas from 60 months to October 2026, safe rate 5%, premium 4.4%</text>
+</svg>

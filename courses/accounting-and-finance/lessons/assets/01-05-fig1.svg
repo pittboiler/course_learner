@@ -1,0 +1,51 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <rect x="10.0" y="30.0" width="165.0" height="130.0" rx="5" fill="#4a90d9" fill-opacity="0.1" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="92.5" y="50.0" fill="#4a90d9" text-anchor="middle" font-size="14" font-weight="bold">Income statement</text>
+  <text x="20.0" y="72.0" fill="#8a8a8a" font-size="13">sales</text>
+  <text x="165.0" y="72.0" fill="#8a8a8a" text-anchor="end" font-size="13">300</text>
+  <text x="20.0" y="90.0" fill="#8a8a8a" font-size="13">costs</text>
+  <text x="165.0" y="90.0" fill="#8a8a8a" text-anchor="end" font-size="13">−267</text>
+  <text x="20.0" y="108.0" fill="#8a8a8a" font-size="13">profit</text>
+  <text x="165.0" y="108.0" fill="#8a8a8a" text-anchor="end" font-size="13">33</text>
+  <rect x="10.0" y="215.0" width="165.0" height="130.0" rx="5" fill="#e0645c" fill-opacity="0.1" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="92.5" y="235.0" fill="#e0645c" text-anchor="middle" font-size="14" font-weight="bold">Cash flow</text>
+  <text x="20.0" y="257.0" fill="#8a8a8a" font-size="13">operations</text>
+  <text x="165.0" y="257.0" fill="#8a8a8a" text-anchor="end" font-size="13">38</text>
+  <text x="20.0" y="275.0" fill="#8a8a8a" font-size="13">new machine</text>
+  <text x="165.0" y="275.0" fill="#8a8a8a" text-anchor="end" font-size="13">−40</text>
+  <text x="20.0" y="293.0" fill="#8a8a8a" font-size="13">loan, dividend</text>
+  <text x="165.0" y="293.0" fill="#8a8a8a" text-anchor="end" font-size="13">−23</text>
+  <text x="20.0" y="311.0" fill="#8a8a8a" font-size="13">change</text>
+  <text x="165.0" y="311.0" fill="#8a8a8a" text-anchor="end" font-size="13">−25</text>
+  <rect x="215.0" y="95.0" width="150.0" height="170.0" rx="5" fill="#8a8a8a" fill-opacity="0.1" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="290.0" y="115.0" fill="#8a8a8a" text-anchor="middle" font-size="14" font-weight="bold">Start of year</text>
+  <text x="225.0" y="137.0" fill="#8a8a8a" font-size="13">cash</text>
+  <text x="355.0" y="137.0" fill="#8a8a8a" text-anchor="end" font-size="13">30</text>
+  <text x="225.0" y="155.0" fill="#8a8a8a" font-size="13">other assets</text>
+  <text x="355.0" y="155.0" fill="#8a8a8a" text-anchor="end" font-size="13">155</text>
+  <text x="225.0" y="173.0" fill="#8a8a8a" font-size="13">debts</text>
+  <text x="355.0" y="173.0" fill="#8a8a8a" text-anchor="end" font-size="13">75</text>
+  <text x="225.0" y="191.0" fill="#8a8a8a" font-size="13">owners</text>
+  <text x="355.0" y="191.0" fill="#8a8a8a" text-anchor="end" font-size="13">110</text>
+  <rect x="400.0" y="95.0" width="150.0" height="170.0" rx="5" fill="#8a8a8a" fill-opacity="0.1" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="475.0" y="115.0" fill="#8a8a8a" text-anchor="middle" font-size="14" font-weight="bold">End of year</text>
+  <text x="410.0" y="137.0" fill="#8a8a8a" font-size="13">cash</text>
+  <text x="540.0" y="137.0" fill="#8a8a8a" text-anchor="end" font-size="13">5</text>
+  <text x="410.0" y="155.0" fill="#8a8a8a" font-size="13">other assets</text>
+  <text x="540.0" y="155.0" fill="#8a8a8a" text-anchor="end" font-size="13">195</text>
+  <text x="410.0" y="173.0" fill="#8a8a8a" font-size="13">debts</text>
+  <text x="540.0" y="173.0" fill="#8a8a8a" text-anchor="end" font-size="13">70</text>
+  <text x="410.0" y="191.0" fill="#8a8a8a" font-size="13">owners</text>
+  <text x="540.0" y="191.0" fill="#8a8a8a" text-anchor="end" font-size="13">130</text>
+  <line x1="365.0" y1="180.0" x2="392.4" y2="180.0" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="398.0,180.0 390.8,176.5 390.8,183.5" fill="#8a8a8a"/>
+  <path d="M 175 60 L 475 60 L 475 85" fill="none" stroke="#4a90d9" stroke-width="2"/>
+  <line x1="475.0" y1="75.0" x2="475.0" y2="87.4" stroke="#4a90d9" stroke-width="2"/>
+  <polygon points="475.0,93.0 478.5,85.8 471.5,85.8" fill="#4a90d9"/>
+  <text x="325.0" y="52.0" fill="#4a90d9" text-anchor="middle" font-size="13">profit 33, less dividend 13: owners +20</text>
+  <path d="M 175 310 L 475 310 L 475 285" fill="none" stroke="#e0645c" stroke-width="2"/>
+  <line x1="475.0" y1="290.0" x2="475.0" y2="272.6" stroke="#e0645c" stroke-width="2"/>
+  <polygon points="475.0,267.0 471.5,274.2 478.5,274.2" fill="#e0645c"/>
+  <text x="325.0" y="328.0" fill="#e0645c" text-anchor="middle" font-size="13">cash −25</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a"></text>
+</svg>

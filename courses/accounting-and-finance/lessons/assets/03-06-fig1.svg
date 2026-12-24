@@ -1,0 +1,17 @@
+<svg viewBox="0 0 560 330" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <text x="28.0" y="42.0" fill="#8a8a8a">leaving out the lost sales</text>
+  <rect x="300.0" y="50.0" width="75.0" height="22.0" rx="2" fill="#4a90d9" fill-opacity="0.3" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="381.0" y="66.0" fill="#4a90d9">+16.3</text>
+  <text x="28.0" y="100.0" fill="#8a8a8a" font-weight="bold">done right</text>
+  <rect x="265.5" y="108.0" width="34.5" height="22.0" rx="2" fill="#e0645c" fill-opacity="0.75" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="259.5" y="124.0" fill="#e0645c" text-anchor="end" font-weight="bold">−7.5</text>
+  <text x="28.0" y="158.0" fill="#8a8a8a">charging the money already spent</text>
+  <rect x="196.5" y="166.0" width="103.5" height="22.0" rx="2" fill="#e0645c" fill-opacity="0.3" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="190.5" y="182.0" fill="#e0645c" text-anchor="end">−22.5</text>
+  <text x="28.0" y="216.0" fill="#8a8a8a">forgetting the tax that wear saves</text>
+  <rect x="156.5" y="224.0" width="143.5" height="22.0" rx="2" fill="#e0645c" fill-opacity="0.3" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="150.5" y="240.0" fill="#e0645c" text-anchor="end">−31.2</text>
+  <line x1="300.0" y1="30.0" x2="300.0" y2="262.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="300.0" y="282.0" fill="#8a8a8a" text-anchor="middle">0</text>
+  <text x="280.0" y="322.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">The same new drink, with one item right or wrong (million dollars)</text>
+</svg>

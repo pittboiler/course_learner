@@ -1,0 +1,30 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="300.0" x2="538.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,300.0 535,295.5 535,304.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="336.0" fill="#8a8a8a" text-anchor="end">beta of the project</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">return, percent</text>
+  <path d="M 64.0 275.5 L 320.3 156.7 L 64.0 156.7 L 64.0 275.5" fill="#4a90d9" opacity="0.18" stroke-linejoin="round"/>
+  <path d="M 320.3 156.7 L 518.3 64.9 L 518.3 156.7 L 320.3 156.7" fill="#e0645c" opacity="0.18" stroke-linejoin="round"/>
+  <line x1="64.0" y1="275.5" x2="518.3" y2="64.9" stroke="#8a8a8a" stroke-width="3"/>
+  <line x1="64.0" y1="156.7" x2="518.3" y2="156.7" stroke="#e0645c" stroke-width="2.5" stroke-dasharray="8 5"/>
+  <text x="147.9" y="187.1" fill="#4a90d9" text-anchor="middle" font-weight="bold">good ones</text>
+  <text x="147.9" y="211.6" fill="#4a90d9" text-anchor="middle" font-weight="bold">turned down</text>
+  <text x="450.8" y="128.2" fill="#e0645c" text-anchor="middle" font-weight="bold">bad ones</text>
+  <text x="450.8" y="149.0" fill="#e0645c" text-anchor="middle" font-weight="bold">accepted</text>
+  <text x="75.0" y="147.7" fill="#e0645c">one rate for the whole firm</text>
+  <text x="403.5" y="103.5" fill="#8a8a8a" text-anchor="end">what each risk must earn</text>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0</text>
+  <line x1="180.5" y1="300.0" x2="180.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="180.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0.5</text>
+  <line x1="297.0" y1="300.0" x2="297.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="297.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1</text>
+  <line x1="413.5" y1="300.0" x2="413.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="413.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1.5</text>
+  <line x1="59.0" y1="275.5" x2="64.0" y2="275.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="280.0" fill="#8a8a8a" text-anchor="end" font-size="13">5</text>
+  <line x1="59.0" y1="152.7" x2="64.0" y2="152.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="157.2" fill="#8a8a8a" text-anchor="end" font-size="13">10</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">A single hurdle rejects safe projects and lets risky ones through</text>
+</svg>

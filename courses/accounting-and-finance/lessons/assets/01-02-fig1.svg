@@ -1,0 +1,25 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="54.0" y1="280.0" x2="530.0" y2="280.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <rect x="72.0" y="49.4" width="50.0" height="230.6" rx="2" fill="#4a90d9" fill-opacity="0.6" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="97.0" y="41.4" fill="#4a90d9" text-anchor="middle" font-size="13">7,500</text>
+  <text x="97.0" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">sales</text>
+  <rect x="138.6" y="49.4" width="50.0" height="52.3" rx="2" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="163.6" y="41.4" fill="#e0645c" text-anchor="middle" font-size="13">−1,700</text>
+  <text x="163.6" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">beans</text>
+  <rect x="205.1" y="101.7" width="50.0" height="73.8" rx="2" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="230.1" y="93.7" fill="#e0645c" text-anchor="middle" font-size="13">−2,400</text>
+  <text x="230.1" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">wages</text>
+  <rect x="271.7" y="175.4" width="50.0" height="18.5" rx="2" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="296.7" y="167.4" fill="#e0645c" text-anchor="middle" font-size="13">−600</text>
+  <text x="296.7" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">rent</text>
+  <rect x="338.3" y="193.9" width="50.0" height="4.6" rx="2" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="363.3" y="185.9" fill="#e0645c" text-anchor="middle" font-size="13">−150</text>
+  <text x="363.3" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">cart</text>
+  <rect x="404.9" y="198.5" width="50.0" height="2.5" rx="2" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="429.9" y="190.5" fill="#e0645c" text-anchor="middle" font-size="13">−40</text>
+  <text x="429.9" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">interest</text>
+  <rect x="471.4" y="199.7" width="50.0" height="80.3" rx="2" fill="#4a90d9" fill-opacity="0.6" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="496.4" y="191.7" fill="#4a90d9" text-anchor="middle" font-size="13">2,610</text>
+  <text x="496.4" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">profit</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">January at the coffee cart: from sales to profit</text>
+</svg>
