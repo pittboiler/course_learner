@@ -1,0 +1,100 @@
+<svg viewBox="0 0 560 390" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="315.0" x2="538.0" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="315.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,315.0 535,310.5 535,319.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="351.0" fill="#8a8a8a" text-anchor="end">income per person in 1870</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">growth a year 1870–1979, percent</text>
+  <circle cx="131.6" cy="166.7" r="3" fill="#8a8a8a"/>
+  <circle cx="212.8" cy="179.2" r="3" fill="#8a8a8a"/>
+  <circle cx="204.2" cy="142.0" r="3" fill="#8a8a8a"/>
+  <circle cx="240.5" cy="138.8" r="3" fill="#8a8a8a"/>
+  <circle cx="180.6" cy="244.1" r="3" fill="#8a8a8a"/>
+  <circle cx="203.2" cy="153.5" r="3" fill="#8a8a8a"/>
+  <circle cx="143.1" cy="128.0" r="3" fill="#8a8a8a"/>
+  <circle cx="221.0" cy="222.8" r="3" fill="#8a8a8a"/>
+  <circle cx="304.2" cy="140.0" r="3" fill="#8a8a8a"/>
+  <circle cx="229.5" cy="96.6" r="3" fill="#8a8a8a"/>
+  <circle cx="285.7" cy="159.5" r="3" fill="#8a8a8a"/>
+  <circle cx="267.2" cy="83.2" r="3" fill="#8a8a8a"/>
+  <circle cx="162.3" cy="256.7" r="3" fill="#8a8a8a"/>
+  <circle cx="154.0" cy="199.2" r="3" fill="#8a8a8a"/>
+  <circle cx="182.6" cy="132.7" r="3" fill="#8a8a8a"/>
+  <circle cx="182.6" cy="105.9" r="3" fill="#8a8a8a"/>
+  <circle cx="161.3" cy="152.0" r="3" fill="#8a8a8a"/>
+  <circle cx="209.2" cy="161.3" r="3" fill="#8a8a8a"/>
+  <circle cx="261.7" cy="210.8" r="3" fill="#8a8a8a"/>
+  <circle cx="266.6" cy="212.9" r="3" fill="#8a8a8a"/>
+  <circle cx="199.5" cy="166.8" r="3" fill="#8a8a8a"/>
+  <circle cx="198.0" cy="124.5" r="3" fill="#8a8a8a"/>
+  <circle cx="171.6" cy="192.6" r="3" fill="#8a8a8a"/>
+  <circle cx="152.5" cy="263.3" r="3" fill="#8a8a8a"/>
+  <circle cx="113.8" cy="254.5" r="3" fill="#8a8a8a"/>
+  <circle cx="223.2" cy="190.7" r="3" fill="#8a8a8a"/>
+  <circle cx="279.1" cy="188.3" r="3" fill="#8a8a8a"/>
+  <circle cx="189.4" cy="193.6" r="3" fill="#8a8a8a"/>
+  <circle cx="268.5" cy="155.6" r="3" fill="#8a8a8a"/>
+  <circle cx="157.8" cy="133.1" r="3" fill="#8a8a8a"/>
+  <circle cx="149.5" cy="82.9" r="3" fill="#8a8a8a"/>
+  <circle cx="158.0" cy="43.7" r="3" fill="#8a8a8a"/>
+  <circle cx="251.0" cy="125.4" r="3" fill="#8a8a8a"/>
+  <circle cx="233.6" cy="166.4" r="3" fill="#8a8a8a"/>
+  <circle cx="156.2" cy="136.6" r="3" fill="#8a8a8a"/>
+  <circle cx="242.7" cy="239.9" r="3" fill="#8a8a8a"/>
+  <circle cx="248.6" cy="145.5" r="3" fill="#8a8a8a"/>
+  <circle cx="184.7" cy="130.7" r="3" fill="#8a8a8a"/>
+  <circle cx="184.9" cy="185.8" r="3" fill="#8a8a8a"/>
+  <circle cx="191.8" cy="179.6" r="3" fill="#8a8a8a"/>
+  <circle cx="216.6" cy="165.2" r="3" fill="#8a8a8a"/>
+  <circle cx="414.4" cy="218.7" r="3" fill="#8a8a8a"/>
+  <circle cx="288.5" cy="117.8" r="3" fill="#8a8a8a"/>
+  <circle cx="153.0" cy="261.8" r="3" fill="#8a8a8a"/>
+  <circle cx="336.6" cy="161.2" r="5" fill="#e0645c"/>
+  <circle cx="297.8" cy="177.9" r="5" fill="#e0645c"/>
+  <circle cx="292.1" cy="137.3" r="5" fill="#e0645c"/>
+  <circle cx="266.2" cy="133.6" r="5" fill="#e0645c"/>
+  <circle cx="369.3" cy="174.9" r="5" fill="#e0645c"/>
+  <circle cx="465.2" cy="188.6" r="5" fill="#e0645c"/>
+  <circle cx="460.3" cy="152.7" r="5" fill="#4a90d9"/>
+  <circle cx="493.7" cy="196.2" r="5" fill="#4a90d9"/>
+  <circle cx="375.3" cy="136.9" r="5" fill="#4a90d9"/>
+  <circle cx="378.8" cy="135.0" r="5" fill="#4a90d9"/>
+  <circle cx="369.1" cy="141.6" r="5" fill="#4a90d9"/>
+  <circle cx="269.0" cy="92.8" r="5" fill="#4a90d9"/>
+  <circle cx="321.5" cy="108.1" r="5" fill="#4a90d9"/>
+  <circle cx="324.2" cy="111.0" r="5" fill="#4a90d9"/>
+  <circle cx="390.1" cy="136.6" r="5" fill="#4a90d9"/>
+  <circle cx="293.1" cy="109.1" r="5" fill="#4a90d9"/>
+  <circle cx="446.1" cy="165.9" r="5" fill="#4a90d9"/>
+  <circle cx="440.9" cy="167.9" r="5" fill="#4a90d9"/>
+  <circle cx="376.7" cy="123.5" r="5" fill="#4a90d9"/>
+  <circle cx="377.6" cy="141.1" r="5" fill="#4a90d9"/>
+  <circle cx="361.3" cy="119.0" r="5" fill="#4a90d9"/>
+  <circle cx="474.6" cy="180.8" r="5" fill="#4a90d9"/>
+  <line x1="260.1" y1="86.2" x2="504.3" y2="189.1" stroke="#4a90d9" stroke-width="2"/>
+  <text x="277.0" y="88.8" fill="#4a90d9" font-size="12.5">Japan</text>
+  <text x="495.7" y="214.2" fill="#4a90d9" text-anchor="middle" font-size="12.5">Britain</text>
+  <text x="340.6" y="152.2" fill="#e0645c" text-anchor="middle" font-size="12.5">Argentina</text>
+  <text x="457.2" y="200.6" fill="#e0645c" text-anchor="end" font-size="12.5">New Zealand</text>
+  <text x="297.8" y="195.9" fill="#e0645c" text-anchor="middle" font-size="12.5">Chile</text>
+  <text x="460.3" y="138.7" fill="#4a90d9" text-anchor="middle" font-size="12.5">United States</text>
+  <text x="74.4" y="43.0" fill="#4a90d9">rich today</text>
+  <text x="74.4" y="60.2" fill="#e0645c">promising in 1870</text>
+  <text x="74.4" y="77.5" fill="#8a8a8a">all others</text>
+  <line x1="71.0" y1="315.0" x2="71.0" y2="320.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="71.0" y="334.0" fill="#8a8a8a" text-anchor="middle" font-size="13">500</text>
+  <line x1="190.3" y1="315.0" x2="190.3" y2="320.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="190.3" y="334.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1,000</text>
+  <line x1="309.6" y1="315.0" x2="309.6" y2="320.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="309.6" y="334.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2,000</text>
+  <line x1="428.9" y1="315.0" x2="428.9" y2="320.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="428.9" y="334.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4,000</text>
+  <line x1="59.0" y1="297.7" x2="64.0" y2="297.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="302.2" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="59.0" y1="211.4" x2="64.0" y2="211.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="215.9" fill="#8a8a8a" text-anchor="end" font-size="13">1</text>
+  <line x1="59.0" y1="125.0" x2="64.0" y2="125.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="129.5" fill="#8a8a8a" text-anchor="end" font-size="13">2</text>
+  <line x1="59.0" y1="38.6" x2="64.0" y2="38.6" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="43.1" fill="#8a8a8a" text-anchor="end" font-size="13">3</text>
+  <text x="280.0" y="382.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Choose the winners, and a law appears</text>
+</svg>

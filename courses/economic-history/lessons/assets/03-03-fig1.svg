@@ -1,0 +1,31 @@
+<svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="305.0" x2="538.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="305.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,305.0 535,300.5 535,309.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="74.0" y="22.0" fill="#8a8a8a">income per person, 2011 dollars</text>
+  <path d="M 64.0 153.5 L 76.9 146.1 L 89.9 158.3 L 102.8 155.8 L 115.8 155.1 L 128.7 154.9 L 141.7 154.3 L 154.6 150.1 L 167.6 152.4 L 180.5 152.4 L 193.4 152.4 L 206.4 145.3 L 219.3 147.4 L 272.4 140.2 L 303.5 145.5 L 309.9 131.9 L 322.9 119.9 L 335.8 132.6 L 348.8 142.1 L 354.0 157.8 L 361.7 150.5 L 374.7 159.2 L 387.6 171.2 L 400.6 176.4 L 408.3 180.6 L 413.5 179.6 L 426.4 182.0 L 439.4 185.7 L 452.3 189.8 L 465.3 193.6 L 478.2 196.6 L 491.2 202.3 L 504.1 201.8 L 517.1 200.3 L 517.1 221.5 L 504.1 222.9 L 491.2 223.4 L 478.2 217.7 L 465.3 214.8 L 452.3 211.0 L 439.4 206.8 L 426.4 203.1 L 413.5 200.8 L 408.3 201.7 L 400.6 197.5 L 387.6 192.3 L 374.7 180.4 L 361.7 171.7 L 354.0 179.0 L 348.8 163.2 L 335.8 153.8 L 322.9 141.0 L 309.9 153.1 L 303.5 166.6 L 272.4 161.4 L 219.3 168.6 L 206.4 166.4 L 193.4 173.5 L 180.5 173.6 L 167.6 173.6 L 154.6 171.2 L 141.7 175.5 L 128.7 176.1 L 115.8 176.3 L 102.8 177.0 L 89.9 179.4 L 76.9 167.3 L 64.0 174.7 L 64.0 153.5" fill="#e0645c" opacity="0.2" stroke-linejoin="round"/>
+  <path d="M 64.0 230.3 L 76.9 222.9 L 89.9 235.0 L 102.8 232.6 L 115.8 231.9 L 128.7 231.7 L 141.7 231.1 L 154.6 226.8 L 167.6 229.2 L 180.5 229.2 L 193.4 229.1 L 206.4 222.0 L 219.3 224.2 L 272.4 217.0 L 303.5 222.2 L 309.9 208.7 L 322.9 196.6 L 335.8 209.4 L 348.8 218.8 L 354.0 234.6 L 361.7 227.3 L 374.7 236.0 L 387.6 247.9 L 400.6 253.1 L 408.3 257.3 L 413.5 256.4 L 426.4 258.7 L 439.4 262.4 L 452.3 266.6 L 465.3 270.4 L 478.2 273.3 L 491.2 279.0 L 504.1 278.5 L 517.1 277.1" fill="none" stroke="#e0645c" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M 64.0 183.6 L 76.9 177.9 L 89.9 179.0 L 102.8 179.0 L 115.8 182.3 L 128.7 187.1 L 141.7 179.1 L 154.6 180.4 L 167.6 182.0 L 180.5 195.3 L 193.4 184.0 L 206.4 166.7 L 219.3 172.3 L 232.3 208.4 L 245.2 184.7 L 258.2 205.5 L 271.1 193.5 L 284.1 165.6 L 297.0 147.4 L 309.9 136.8 L 322.9 135.3 L 335.8 156.6 L 348.8 119.1 L 361.7 128.4 L 374.7 129.0 L 387.6 119.8 L 400.6 109.4 L 413.5 107.6 L 426.4 103.2 L 439.4 102.2 L 452.3 90.6 L 465.3 85.2 L 478.2 92.1 L 491.2 82.3 L 504.1 65.4 L 517.1 55.0" fill="none" stroke="#4a90d9" stroke-width="2.8" stroke-linejoin="round"/>
+  <text x="442.3" y="82.6" fill="#4a90d9" text-anchor="end">Britain</text>
+  <text x="122.2" y="255.4" fill="#e0645c">China</text>
+  <text x="141.7" y="137.9" fill="#e0645c">Yangzi delta, likely range</text>
+  <line x1="64.0" y1="305.0" x2="64.0" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="324.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1500</text>
+  <line x1="193.4" y1="305.0" x2="193.4" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="193.4" y="324.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1600</text>
+  <line x1="322.9" y1="305.0" x2="322.9" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="322.9" y="324.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1700</text>
+  <line x1="387.6" y1="305.0" x2="387.6" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="387.6" y="324.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1750</text>
+  <line x1="452.3" y1="305.0" x2="452.3" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="452.3" y="324.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1800</text>
+  <line x1="517.1" y1="305.0" x2="517.1" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="517.1" y="324.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1850</text>
+  <line x1="59.0" y1="256.1" x2="64.0" y2="256.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="260.6" fill="#8a8a8a" text-anchor="end" font-size="13">1,000</text>
+  <line x1="59.0" y1="161.0" x2="64.0" y2="161.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="165.5" fill="#8a8a8a" text-anchor="end" font-size="13">2,000</text>
+  <line x1="59.0" y1="66.0" x2="64.0" y2="66.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="70.5" fill="#8a8a8a" text-anchor="end" font-size="13">4,000</text>
+  <text x="280.0" y="372.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Level in 1700, far apart by 1750</text>
+</svg>

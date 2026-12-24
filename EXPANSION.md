@@ -239,6 +239,8 @@ science, and ethics & decision theory moved to Phase 11.)
   but none covered mergers, market definition, platforms, network effects, vertical contracts, price regulation or demand estimation.
 - [x] `accounting-and-finance` (1, 34) — built 2026-12-24 (34 lessons + reference card); no course taught how to read a balance sheet,
   present value in practice, capital budgeting, the cost of capital, start-up and IPO finance, or company valuation.
+- [x] `economic-history` (1, 35) — built 2026-12-24 (35 lessons + reference card); no course covered the Malthusian economy, the Industrial Revolution,
+  the Great Divergence, the first globalization or the Great Depression as history.
 
 ---
 
@@ -354,7 +356,7 @@ changes the brief lists) → roots (`ethics`, `fundamental-theology`,
   planned). `political-philosophy` and `political-economy` were rewritten against the new
   owners. Pedagogy is settled in [HUMANITIES-BUILD-BRIEF.md](HUMANITIES-BUILD-BRIEF.md);
   the pilot to build is `philosophical-method`.
-- **Library now holds 184 courses across 12 fields.** Earlier count:
+- **Library now holds 185 courses across 12 fields.** Earlier count:
 - **Library now holds 132 courses across 10 fields** (Foundations 6, Mathematics 29,
   Computer Science 16, Physics 18, Chemistry 9, Engineering 29, Earth & Space 6,
   Life Sciences 9, Economics & Finance 8, Humanities 2). Every course has a syllabus.

@@ -1,0 +1,33 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="285.0" x2="538.0" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="285.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,285.0 535,280.5 535,289.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="74.0" y="22.0" fill="#8a8a8a">percent a year</text>
+  <rect x="98.2" y="252.5" width="77.7" height="32.5" rx="2" fill="#4a90d9" fill-opacity="0.35" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="137.0" y="273.8" fill="#4a90d9" text-anchor="middle" font-size="13" font-weight="bold">labor</text>
+  <rect x="98.2" y="229.4" width="77.7" height="23.2" rx="2" fill="#8a8a8a" fill-opacity="0.35" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="137.0" y="246.0" fill="#8a8a8a" text-anchor="middle" font-size="13" font-weight="bold">capital</text>
+  <text x="137.0" y="221.4" fill="#8a8a8a" text-anchor="middle" font-size="15" font-weight="bold">0.6</text>
+  <text x="137.0" y="305.0" fill="#8a8a8a" text-anchor="middle">1760–1780</text>
+  <rect x="253.5" y="210.8" width="77.7" height="74.2" rx="2" fill="#4a90d9" fill-opacity="0.35" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="292.3" y="252.9" fill="#4a90d9" text-anchor="middle" font-size="13" font-weight="bold">labor</text>
+  <rect x="253.5" y="155.2" width="77.7" height="55.6" rx="2" fill="#8a8a8a" fill-opacity="0.35" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="292.3" y="188.0" fill="#8a8a8a" text-anchor="middle" font-size="13" font-weight="bold">capital</text>
+  <rect x="253.5" y="127.4" width="77.7" height="27.8" rx="2" fill="#e0645c" fill-opacity="0.35" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="292.3" y="146.3" fill="#e0645c" text-anchor="middle" font-size="13" font-weight="bold">TFP</text>
+  <text x="292.3" y="119.4" fill="#8a8a8a" text-anchor="middle" font-size="15" font-weight="bold">1.7</text>
+  <text x="292.3" y="305.0" fill="#8a8a8a" text-anchor="middle">1780–1831</text>
+  <rect x="408.8" y="215.5" width="77.7" height="69.5" rx="2" fill="#4a90d9" fill-opacity="0.35" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="447.7" y="255.2" fill="#4a90d9" text-anchor="middle" font-size="13" font-weight="bold">labor</text>
+  <rect x="408.8" y="132.0" width="77.7" height="83.5" rx="2" fill="#8a8a8a" fill-opacity="0.35" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="447.7" y="178.7" fill="#8a8a8a" text-anchor="middle" font-size="13" font-weight="bold">capital</text>
+  <rect x="408.8" y="62.5" width="77.7" height="69.5" rx="2" fill="#e0645c" fill-opacity="0.35" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="447.7" y="102.2" fill="#e0645c" text-anchor="middle" font-size="13" font-weight="bold">TFP</text>
+  <text x="447.7" y="54.5" fill="#8a8a8a" text-anchor="middle" font-size="15" font-weight="bold">2.4</text>
+  <text x="447.7" y="305.0" fill="#8a8a8a" text-anchor="middle">1831–1873</text>
+  <line x1="59.0" y1="192.3" x2="64.0" y2="192.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="196.8" fill="#8a8a8a" text-anchor="end" font-size="13">1</text>
+  <line x1="59.0" y1="99.5" x2="64.0" y2="99.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="104.0" fill="#8a8a8a" text-anchor="end" font-size="13">2</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Productivity arrives late and small, and stays</text>
+</svg>

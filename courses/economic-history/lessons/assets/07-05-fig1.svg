@@ -1,0 +1,35 @@
+<svg viewBox="0 0 600 380" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="300.0" x2="578.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="300.0" x2="60.0" y2="26.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="584,300.0 575,295.5 575,304.5" fill="#8a8a8a"/><polygon points="60,20 55.5,29 64.5,29" fill="#8a8a8a"/>
+  <text x="70.0" y="26.0" fill="#8a8a8a">kilos of grain per person</text>
+  <rect x="85.5" y="176.3" width="76.5" height="123.7" rx="2" fill="#4a90d9" fill-opacity="0.4" stroke="#4a90d9" stroke-width="1.8"/>
+  <rect x="85.5" y="52.6" width="76.5" height="123.7" rx="2" fill="#8a8a8a" fill-opacity="0.35" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="123.8" y="119.4" fill="#8a8a8a" text-anchor="middle" font-size="13.5">quota 200</text>
+  <text x="123.8" y="196.3" fill="#4a90d9" text-anchor="middle" font-size="14" font-weight="bold">200 left</text>
+  <text x="123.8" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">plan</text>
+  <rect x="213.0" y="213.4" width="76.5" height="86.6" rx="2" fill="#4a90d9" fill-opacity="0.4" stroke="#4a90d9" stroke-width="1.8"/>
+  <rect x="213.0" y="89.7" width="76.5" height="123.7" rx="2" fill="#8a8a8a" fill-opacity="0.35" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="251.2" y="156.5" fill="#8a8a8a" text-anchor="middle" font-size="13.5">quota 200</text>
+  <text x="251.2" y="233.4" fill="#e0645c" text-anchor="middle" font-size="14" font-weight="bold">140 left</text>
+  <text x="251.2" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">harvest</text>
+  <rect x="355.8" y="176.3" width="76.5" height="123.7" rx="2" fill="#4a90d9" fill-opacity="0.4" stroke="#4a90d9" stroke-width="1.8"/>
+  <rect x="355.8" y="145.3" width="76.5" height="30.9" rx="2" fill="#8a8a8a" fill-opacity="0.35" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="394.1" y="165.8" fill="#8a8a8a" text-anchor="middle" font-size="13.5">quota 50</text>
+  <text x="394.1" y="196.3" fill="#4a90d9" text-anchor="middle" font-size="14" font-weight="bold">200 left</text>
+  <text x="394.1" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">plan</text>
+  <rect x="483.3" y="199.5" width="76.5" height="100.5" rx="2" fill="#4a90d9" fill-opacity="0.4" stroke="#4a90d9" stroke-width="1.8"/>
+  <rect x="483.3" y="168.5" width="76.5" height="30.9" rx="2" fill="#8a8a8a" fill-opacity="0.35" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="521.5" y="189.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5">quota 50</text>
+  <text x="521.5" y="219.5" fill="#e0645c" text-anchor="middle" font-size="14" font-weight="bold">162.5 left</text>
+  <text x="521.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">harvest</text>
+  <line x1="60.0" y1="176.3" x2="570.0" y2="176.3" stroke="#e0645c" stroke-width="1.8" stroke-dasharray="6 5"/>
+  <text x="308.6" y="170.3" fill="#e0645c" text-anchor="middle" font-size="12.5">need</text>
+  <text x="187.5" y="338.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">fertile village</text>
+  <text x="455.2" y="338.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">poor village</text>
+  <line x1="55.0" y1="176.3" x2="60.0" y2="176.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="180.8" fill="#8a8a8a" text-anchor="end" font-size="13">200</text>
+  <line x1="55.0" y1="52.6" x2="60.0" y2="52.6" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="57.1" fill="#8a8a8a" text-anchor="end" font-size="13">400</text>
+  <text x="300.0" y="372.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">The same quota on a smaller harvest</text>
+</svg>

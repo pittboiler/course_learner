@@ -1,0 +1,31 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="285.0" x2="538.0" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="285.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,285.0 535,280.5 535,289.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="321.0" fill="#8a8a8a" text-anchor="end">year</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">price of wheat</text>
+  <path d="M 64.0 186.5 L 106.4 180.7 L 148.7 192.3 L 191.1 169.1 L 233.5 174.9 L 275.8 186.5 L 318.2 180.7 L 360.5 163.3 L 402.9 169.1 L 445.3 180.7 L 487.6 186.5 L 530.0 174.9 L 530.0 256.0 L 487.6 267.6 L 445.3 261.8 L 402.9 250.2 L 360.5 244.4 L 318.2 261.8 L 275.8 267.6 L 233.5 256.0 L 191.1 250.2 L 148.7 273.4 L 106.4 261.8 L 64.0 267.6 L 64.0 186.5" fill="#4a90d9" opacity="0.16" stroke-linejoin="round"/>
+  <path d="M 64.0 227.0 L 106.4 221.2 L 148.7 232.8 L 191.1 209.7 L 233.5 215.5 L 275.8 227.0 L 318.2 221.2 L 360.5 203.9 L 402.9 209.7 L 445.3 221.2 L 487.6 227.0 L 530.0 215.5" fill="none" stroke="#4a90d9" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M 64.0 209.7 L 106.4 238.6 L 148.7 209.7 L 191.1 227.0 L 233.5 186.5 L 275.8 209.7 L 318.2 232.8 L 360.5 93.8 L 402.9 172.0 L 445.3 192.3 L 487.6 244.4 L 530.0 198.1" fill="none" stroke="#e0645c" stroke-width="2.6" stroke-linejoin="round"/>
+  <circle cx="360.5" cy="93.8" r="6" fill="#e0645c"/>
+  <text x="360.5" y="81.8" fill="#e0645c" text-anchor="middle">famine in town B</text>
+  <text x="451.3" y="179.6" fill="#e0645c">town B</text>
+  <text x="70.4" y="276.3" fill="#4a90d9">town A, plus or minus the cost of the trip</text>
+  <line x1="64.0" y1="285.0" x2="64.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="304.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1</text>
+  <line x1="191.1" y1="285.0" x2="191.1" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="191.1" y="304.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4</text>
+  <line x1="360.5" y1="285.0" x2="360.5" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="360.5" y="304.0" fill="#8a8a8a" text-anchor="middle" font-size="13">8</text>
+  <line x1="530.0" y1="285.0" x2="530.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="530.0" y="304.0" fill="#8a8a8a" text-anchor="middle" font-size="13">12</text>
+  <line x1="59.0" y1="285.0" x2="64.0" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="289.5" fill="#8a8a8a" text-anchor="end" font-size="13">20</text>
+  <line x1="59.0" y1="227.0" x2="64.0" y2="227.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="231.5" fill="#8a8a8a" text-anchor="end" font-size="13">30</text>
+  <line x1="59.0" y1="169.1" x2="64.0" y2="169.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="173.6" fill="#8a8a8a" text-anchor="end" font-size="13">40</text>
+  <line x1="59.0" y1="111.1" x2="64.0" y2="111.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="115.6" fill="#8a8a8a" text-anchor="end" font-size="13">50</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Inside the band nobody ships. Outside it, somebody will.</text>
+</svg>

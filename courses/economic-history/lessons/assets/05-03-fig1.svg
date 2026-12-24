@@ -1,0 +1,28 @@
+<svg viewBox="0 0 560 390" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="221.2" y1="26.0" x2="221.2" y2="334.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <rect x="77.8" y="32.0" width="143.4" height="26.0" rx="2" fill="#e0645c" fill-opacity="0.4" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="229.2" y="50.0" fill="#8a8a8a">Ireland</text>
+  <text x="85.8" y="50.0" fill="#e0645c" font-size="14" font-weight="bold">−45%</text>
+  <rect x="96.9" y="69.0" width="124.3" height="26.0" rx="2" fill="#e0645c" fill-opacity="0.4" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="229.2" y="87.0" fill="#8a8a8a">Italy</text>
+  <text x="104.9" y="87.0" fill="#e0645c" font-size="14" font-weight="bold">−39%</text>
+  <rect x="144.8" y="106.0" width="76.5" height="26.0" rx="2" fill="#e0645c" fill-opacity="0.4" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="229.2" y="124.0" fill="#8a8a8a">Norway</text>
+  <text x="152.8" y="124.0" fill="#e0645c" font-size="14" font-weight="bold">−24%</text>
+  <rect x="157.5" y="143.0" width="63.8" height="26.0" rx="2" fill="#e0645c" fill-opacity="0.4" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="229.2" y="161.0" fill="#8a8a8a">Sweden</text>
+  <text x="165.5" y="161.0" fill="#e0645c" font-size="14" font-weight="bold">−20%</text>
+  <rect x="221.2" y="180.0" width="76.5" height="26.0" rx="2" fill="#4a90d9" fill-opacity="0.4" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="213.2" y="198.0" fill="#8a8a8a" text-anchor="end">United States</text>
+  <text x="289.8" y="198.0" fill="#4a90d9" text-anchor="end" font-size="14" font-weight="bold">+24%</text>
+  <rect x="221.2" y="217.0" width="133.9" height="26.0" rx="2" fill="#4a90d9" fill-opacity="0.4" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="213.2" y="235.0" fill="#8a8a8a" text-anchor="end">Australia</text>
+  <text x="347.1" y="235.0" fill="#4a90d9" text-anchor="end" font-size="14" font-weight="bold">+42%</text>
+  <rect x="221.2" y="254.0" width="140.2" height="26.0" rx="2" fill="#4a90d9" fill-opacity="0.4" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="213.2" y="272.0" fill="#8a8a8a" text-anchor="end">Canada</text>
+  <text x="353.5" y="272.0" fill="#4a90d9" text-anchor="end" font-size="14" font-weight="bold">+44%</text>
+  <rect x="221.2" y="291.0" width="274.1" height="26.0" rx="2" fill="#4a90d9" fill-opacity="0.4" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="213.2" y="309.0" fill="#8a8a8a" text-anchor="end">Argentina</text>
+  <text x="487.4" y="309.0" fill="#4a90d9" text-anchor="end" font-size="14" font-weight="bold">+86%</text>
+  <text x="280.0" y="382.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Change in the 1910 labor force due to migration since 1870</text>
+</svg>

@@ -57,6 +57,7 @@ graph TD
         intl[International Economics]
         io[Industrial Organization]
         acf[Accounting & Corporate Finance]
+        ehist[Economic History]
     end
     subgraph T2["Tier 2 — Destinations"]
         ggt[Grad Game Theory]
@@ -101,6 +102,8 @@ graph TD
     game0 --> io
     micro0 --> acf
     prob0 --> acf
+    micro0 --> ehist
+    macro0 --> ehist
     macro0 --> gmacro
     ra --> gmicro
     linalg --> gmicro
@@ -355,6 +358,7 @@ New field (Phase 9 in [EXPANSION.md](EXPANSION.md)).
 | `international-economics` | International Economics | 1 | micro, macro | Why countries trade and who gains; tariffs, trade wars and industrial policy; deficits and external wealth; exchange rates, pegs and currency crises. |
 | `industrial-organization` | Industrial Organization | 1 | micro, game-theory | How firms with market power behave: markups and market definition, pricing and bundling, rivalry, cartels and entry, mergers, supply chains, platforms, innovation, regulation, and measuring it all from data. |
 | `accounting-and-finance` | Accounting & Corporate Finance | 1 | micro, prob-stat | Reading a company and putting a price on it: the three statements, returns and break-even, present value, bonds and shares, risk and the cost of capital, debt and equity, start-ups and stock markets, valuation, takeovers and buyouts. |
+| `economic-history` | Economic History | 1 | micro, macro | How some countries became rich, and others did not until later or not at all: living standards since the Middle Ages, the Malthusian trap and the Black Death, slavery and the Atlantic, the Industrial Revolution, the first globalization, the Great Depression, and the growth and inequality of the twentieth century. |
 | `grad-game-theory` | Grad Game Theory | 2 | game-theory, probability-theory, real-analysis | Optimization & fixed-points module, existence proofs, Bayesian games, mechanism design, repeated games/folk theorems. |
 | `grad-micro` | Grad Microeconomics | 2 | micro, real-analysis, linalg | Optimization module (convexity, KKT, duality, DP), choice/preference axioms, GE (Arrow–Debreu), welfare theorems, information economics. |
 | `grad-macro` | Grad Macroeconomics | 2 | grad-micro, macro, real-analysis, probability-theory | Recursive methods, growth, OLG, RBC/DSGE, consumption/investment, asset pricing, policy. The pair to grad-micro. |

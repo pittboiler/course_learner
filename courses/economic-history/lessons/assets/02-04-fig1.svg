@@ -1,0 +1,37 @@
+<svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="305.0" x2="538.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="305.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,305.0 535,300.5 535,309.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="341.0" fill="#8a8a8a" text-anchor="end">what a free worker can earn</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">cost of guarding</text>
+  <path d="M 64.0 305.0 L 530.0 51.7 L 530.0 305.0 L 64.0 305.0" fill="#e0645c" opacity="0.13" stroke-linejoin="round"/>
+  <path d="M 64.0 305.0 L 530.0 51.7 L 530.0 37.2 L 64.0 37.2 L 64.0 305.0" fill="#4a90d9" opacity="0.1" stroke-linejoin="round"/>
+  <line x1="64.0" y1="305.0" x2="530.0" y2="51.7" stroke="#8a8a8a" stroke-width="2"/>
+  <text x="143.9" y="91.5" fill="#4a90d9" font-weight="bold">pay wages</text>
+  <text x="410.2" y="276.1" fill="#e0645c" font-weight="bold">bind workers</text>
+  <circle cx="197.1" cy="232.6" r="6" fill="#8a8a8a"/>
+  <text x="188.1" y="236.6" fill="#8a8a8a" text-anchor="end">before the plague</text>
+  <circle cx="396.9" cy="87.9" r="6" fill="#4a90d9"/>
+  <text x="396.9" y="75.9" fill="#4a90d9" text-anchor="middle">west, after</text>
+  <circle cx="396.9" cy="214.5" r="6" fill="#e0645c"/>
+  <text x="406.9" y="219.5" fill="#e0645c">east, after</text>
+  <line x1="203.1" y1="224.6" x2="384.2" y2="100.1" stroke="#4a90d9" stroke-width="2"/>
+  <polygon points="388.9,96.9 380.9,98.1 384.9,103.8" fill="#4a90d9"/>
+  <line x1="206.1" y1="231.6" x2="382.3" y2="217.0" stroke="#e0645c" stroke-width="2"/>
+  <polygon points="387.9,216.5 380.4,213.7 381.0,220.6" fill="#e0645c"/>
+  <line x1="64.0" y1="305.0" x2="64.0" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="324.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4</text>
+  <line x1="197.1" y1="305.0" x2="197.1" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="197.1" y="324.0" fill="#8a8a8a" text-anchor="middle" font-size="13">6</text>
+  <line x1="330.3" y1="305.0" x2="330.3" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="330.3" y="324.0" fill="#8a8a8a" text-anchor="middle" font-size="13">8</text>
+  <line x1="463.4" y1="305.0" x2="463.4" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="463.4" y="324.0" fill="#8a8a8a" text-anchor="middle" font-size="13">10</text>
+  <line x1="59.0" y1="232.6" x2="64.0" y2="232.6" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="237.1" fill="#8a8a8a" text-anchor="end" font-size="13">2</text>
+  <line x1="59.0" y1="160.3" x2="64.0" y2="160.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="164.8" fill="#8a8a8a" text-anchor="end" font-size="13">4</text>
+  <line x1="59.0" y1="87.9" x2="64.0" y2="87.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="92.4" fill="#8a8a8a" text-anchor="end" font-size="13">6</text>
+  <text x="280.0" y="372.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">One shock, two directions. Survival costs 4.</text>
+</svg>

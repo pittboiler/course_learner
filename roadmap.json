@@ -151,6 +151,18 @@
       "blurb": "Reading a company and putting a price on it: the three statements, returns and break-even, present value, bonds and shares, risk and the cost of capital, debt and equity, start-ups and stock markets, valuation, takeovers and buyouts."
     },
     {
+      "id": "economic-history",
+      "title": "Economic History",
+      "tier": 1,
+      "field": "Economics & Finance",
+      "prereqs": [
+        "micro-refresher",
+        "macro-refresher"
+      ],
+      "lessons_estimate": 35,
+      "blurb": "How some countries became rich, and others did not until later or not at all: living standards since the Middle Ages, the Malthusian trap and the Black Death, slavery and the Atlantic, the Industrial Revolution, the first globalization, the Great Depression, and the growth and inequality of the twentieth century."
+    },
+    {
       "id": "real-analysis",
       "title": "Real Analysis",
       "tier": 1,

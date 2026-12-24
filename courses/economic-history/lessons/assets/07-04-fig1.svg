@@ -1,0 +1,39 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="300.0" x2="538.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,300.0 535,295.5 535,304.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="74.0" y="22.0" fill="#8a8a8a">income per person, United States = 100</text>
+  <path d="M 207.0 214.6 L 238.8 238.3" fill="none" stroke="#e0645c" stroke-width="1.8" stroke-dasharray="4 5" stroke-linejoin="round"/>
+  <path d="M 64.0 233.1 L 69.3 229.0 L 74.6 227.5 L 79.9 242.2 L 85.2 246.9 L 90.5 269.7 L 95.8 273.8 L 101.1 272.9 L 106.4 274.0 L 111.7 270.8 L 117.0 269.6 L 122.2 261.7 L 127.5 252.2 L 132.8 248.6 L 138.1 246.0 L 143.4 242.8 L 148.7 244.6 L 154.0 235.3 L 159.3 229.6 L 164.6 217.9 L 169.9 211.3 L 175.2 210.1 L 180.5 207.9 L 185.8 209.9 L 191.1 208.7 L 196.4 202.3 L 201.7 204.2 L 207.0 214.6" fill="none" stroke="#e0645c" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M 238.8 238.3 L 244.0 229.0 L 249.3 222.0 L 254.6 211.6 L 259.9 210.8 L 265.2 216.8 L 270.5 214.6 L 275.8 214.8 L 281.1 210.0 L 286.4 208.8 L 291.7 202.0 L 297.0 201.8 L 302.3 193.4 L 307.6 202.0 L 312.9 195.5 L 318.2 192.2 L 323.5 195.7 L 328.8 202.3 L 334.1 195.7 L 339.4 196.4 L 344.7 198.0 L 350.0 196.1 L 355.2 195.0 L 360.5 196.7 L 365.8 188.7 L 371.1 188.9 L 376.4 193.8 L 381.7 191.1 L 387.0 187.7 L 392.3 187.0 L 397.6 187.5 L 402.9 189.8 L 408.2 192.9 L 413.5 196.7 L 418.8 196.2 L 424.1 197.7 L 429.4 193.0 L 434.7 194.0 L 440.0 200.0 L 445.3 202.9 L 450.6 202.2 L 455.9 204.3 L 461.2 206.1 L 466.5 207.5 L 471.8 210.9 L 477.0 214.5 L 482.3 227.7 L 487.6 234.9 L 492.9 244.6 L 498.2 247.5 L 503.5 249.6 L 508.8 249.4 L 514.1 251.4 L 519.4 250.1 L 524.7 246.4" fill="none" stroke="#e0645c" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M 64.0 227.9 L 69.3 222.2 L 74.6 217.8 L 79.9 217.0 L 85.2 209.7 L 90.5 214.8 L 95.8 207.6 L 101.1 212.1 L 106.4 199.4 L 111.7 202.8 L 117.0 212.1 L 122.2 210.6 L 127.5 208.1 L 132.8 213.5 L 138.1 212.9 L 143.4 206.9 L 148.7 208.0 L 154.0 206.5 L 159.3 199.7 L 164.6 173.7 L 169.9 158.8 L 175.2 170.0 L 180.5 181.5 L 185.8 186.9 L 191.1 191.8 L 196.4 178.7 L 201.7 171.0 L 207.0 178.0 L 212.3 189.6 L 217.6 200.4 L 222.9 209.8 L 228.2 215.0 L 233.5 233.0 L 238.8 243.9 L 244.0 243.2 L 249.3 241.8 L 254.6 239.4 L 259.9 239.7 L 265.2 236.9 L 270.5 232.1 L 275.8 230.1 L 281.1 225.2 L 286.4 223.7 L 291.7 219.0 L 297.0 213.8 L 302.3 207.2 L 307.6 205.1 L 312.9 194.4 L 318.2 183.5 L 323.5 179.6 L 328.8 174.3 L 334.1 166.9 L 339.4 167.3 L 344.7 161.9 L 350.0 150.3 L 355.2 138.9 L 360.5 124.6 L 365.8 106.1 L 371.1 103.2 L 376.4 98.0 L 381.7 94.5 L 387.0 97.2 L 392.3 91.0 L 397.6 93.8 L 402.9 94.0 L 408.2 94.5 L 413.5 89.8 L 418.8 83.1 L 424.1 81.2 L 429.4 69.5 L 434.7 73.1 L 440.0 79.8 L 445.3 78.0 L 450.6 78.5 L 455.9 76.2 L 461.2 70.9 L 466.5 66.6 L 471.8 57.1 L 477.0 46.3 L 482.3 50.4 L 487.6 54.3 L 492.9 59.3 L 498.2 57.1 L 503.5 56.6 L 508.8 62.4 L 514.1 73.2 L 519.4 82.0 L 524.7 82.9" fill="none" stroke="#4a90d9" stroke-width="2.8" stroke-linejoin="round"/>
+  <circle cx="143.4" cy="242.8" r="5" fill="#e0645c"/>
+  <text x="151.4" y="258.8" fill="#e0645c" font-weight="bold">19</text>
+  <circle cx="392.3" cy="187.0" r="5" fill="#e0645c"/>
+  <text x="392.3" y="207.0" fill="#e0645c" text-anchor="middle" font-weight="bold">38</text>
+  <circle cx="514.1" cy="251.4" r="5" fill="#e0645c"/>
+  <text x="510.1" y="271.4" fill="#e0645c" text-anchor="end" font-weight="bold">16</text>
+  <circle cx="471.8" cy="57.1" r="5" fill="#4a90d9"/>
+  <text x="471.8" y="47.1" fill="#4a90d9" text-anchor="middle" font-weight="bold">81</text>
+  <text x="344.7" y="111.0" fill="#4a90d9" text-anchor="end">Japan</text>
+  <text x="424.1" y="226.0" fill="#e0645c" text-anchor="middle">Soviet Union</text>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1913</text>
+  <line x1="143.4" y1="300.0" x2="143.4" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="143.4" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1928</text>
+  <line x1="259.9" y1="300.0" x2="259.9" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="259.9" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1950</text>
+  <line x1="392.3" y1="300.0" x2="392.3" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="392.3" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1975</text>
+  <line x1="514.1" y1="300.0" x2="514.1" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="514.1" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1998</text>
+  <line x1="59.0" y1="240.0" x2="64.0" y2="240.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="244.5" fill="#8a8a8a" text-anchor="end" font-size="13">20</text>
+  <line x1="59.0" y1="180.0" x2="64.0" y2="180.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="184.5" fill="#8a8a8a" text-anchor="end" font-size="13">40</text>
+  <line x1="59.0" y1="120.0" x2="64.0" y2="120.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="124.5" fill="#8a8a8a" text-anchor="end" font-size="13">60</text>
+  <line x1="59.0" y1="60.0" x2="64.0" y2="60.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="64.5" fill="#8a8a8a" text-anchor="end" font-size="13">80</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Two latecomers. Dotted lines join years without data</text>
+</svg>

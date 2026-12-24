@@ -1,0 +1,29 @@
+<svg viewBox="0 0 600 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="56.0" y1="280.0" x2="288.0" y2="280.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="56.0" y1="280.0" x2="56.0" y2="36.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="294,280.0 285,275.5 285,284.5" fill="#8a8a8a"/><polygon points="56,30 51.5,39 60.5,39" fill="#8a8a8a"/>
+  <text x="66.0" y="36.0" fill="#8a8a8a">wheat, Chicago = 100</text>
+  <rect x="70.3" y="141.2" width="52.0" height="138.8" rx="2" fill="#8a8a8a" fill-opacity="0.3" stroke="#8a8a8a" stroke-width="1.8"/>
+  <rect x="70.3" y="61.2" width="52.0" height="80.0" rx="2" fill="#e0645c" fill-opacity="0.45" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="96.3" y="53.2" fill="#e0645c" text-anchor="middle" font-size="15" font-weight="bold">+57.6%</text>
+  <rect x="191.3" y="141.2" width="52.0" height="138.8" rx="2" fill="#8a8a8a" fill-opacity="0.3" stroke="#8a8a8a" stroke-width="1.8"/>
+  <rect x="191.3" y="119.5" width="52.0" height="21.7" rx="2" fill="#e0645c" fill-opacity="0.45" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="217.3" y="111.5" fill="#e0645c" text-anchor="middle" font-size="15" font-weight="bold">+15.6%</text>
+  <text x="96.3" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1870</text>
+  <text x="217.3" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1913</text>
+  <text x="96.3" y="210.6" fill="#8a8a8a" text-anchor="middle" font-size="12">Chicago</text>
+  <text x="217.3" y="210.6" fill="#8a8a8a" text-anchor="middle" font-size="12">Chicago</text>
+  <text x="156.8" y="96.8" fill="#e0645c" text-anchor="middle" font-size="12.5">gap to</text>
+  <text x="156.8" y="110.6" fill="#e0645c" text-anchor="middle" font-size="12.5">Liverpool</text>
+  <text x="470.0" y="30.0" fill="#8a8a8a" text-anchor="middle">land price, 1870–1910</text>
+  <rect x="380.8" y="70.0" width="20.8" height="30.0" rx="2" fill="#e0645c" fill-opacity="0.4" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="409.7" y="90.0" fill="#e0645c" font-size="13">Britain, more than −50%</text>
+  <rect x="401.7" y="138.0" width="104.2" height="30.0" rx="2" fill="#4a90d9" fill-opacity="0.4" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="407.7" y="131.0" fill="#8a8a8a" font-size="13">United States</text>
+  <text x="497.8" y="158.0" fill="#4a90d9" text-anchor="end" font-size="14" font-weight="bold">+250%</text>
+  <rect x="401.7" y="206.0" width="166.7" height="30.0" rx="2" fill="#4a90d9" fill-opacity="0.4" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="407.7" y="199.0" fill="#8a8a8a" font-size="13">Australia</text>
+  <text x="560.3" y="226.0" fill="#4a90d9" text-anchor="end" font-size="14" font-weight="bold">+400%</text>
+  <line x1="401.7" y1="56.0" x2="401.7" y2="250.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="300.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">The gap closed, and land scarcity moved</text>
+</svg>

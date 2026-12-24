@@ -1,0 +1,35 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="300.0" x2="538.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,300.0 535,295.5 535,304.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="74.0" y="22.0" fill="#8a8a8a">1760 = 100</text>
+  <path d="M 203.8 300.0 L 203.8 36.9 L 390.2 36.9 L 390.2 300.0 L 203.8 300.0" fill="#8a8a8a" opacity="0.11" stroke-linejoin="round"/>
+  <text x="297.0" y="51.3" fill="#8a8a8a" text-anchor="middle">output runs ahead</text>
+  <path d="M 79.5 281.9 L 203.8 259.4 L 297.0 218.5 L 390.2 145.7 L 514.5 56.5" fill="none" stroke="#4a90d9" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M 79.5 281.9 L 203.8 248.1 L 297.0 248.1 L 390.2 192.3 L 514.5 52.8" fill="none" stroke="#e0645c" stroke-width="2.8" stroke-linejoin="round"/>
+  <text x="339.6" y="165.6" fill="#4a90d9" text-anchor="end">output per worker</text>
+  <text x="358.9" y="232.5" fill="#e0645c">real wage</text>
+  <circle cx="390.2" cy="145.7" r="5" fill="#4a90d9"/>
+  <text x="385.2" y="138.7" fill="#4a90d9" text-anchor="end">188</text>
+  <circle cx="390.2" cy="192.3" r="5" fill="#e0645c"/>
+  <text x="398.2" y="204.3" fill="#e0645c">151</text>
+  <line x1="79.5" y1="300.0" x2="79.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="79.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1760</text>
+  <line x1="203.8" y1="300.0" x2="203.8" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="203.8" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1800</text>
+  <line x1="297.0" y1="300.0" x2="297.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="297.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1830</text>
+  <line x1="390.2" y1="300.0" x2="390.2" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="390.2" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1860</text>
+  <line x1="514.5" y1="300.0" x2="514.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="514.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1900</text>
+  <line x1="59.0" y1="281.9" x2="64.0" y2="281.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="286.4" fill="#8a8a8a" text-anchor="end" font-size="13">100</text>
+  <line x1="59.0" y1="194.1" x2="64.0" y2="194.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="198.6" fill="#8a8a8a" text-anchor="end" font-size="13">150</text>
+  <line x1="59.0" y1="131.8" x2="64.0" y2="131.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="136.3" fill="#8a8a8a" text-anchor="end" font-size="13">200</text>
+  <line x1="59.0" y1="44.0" x2="64.0" y2="44.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="48.5" fill="#8a8a8a" text-anchor="end" font-size="13">300</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Average yearly growth in each period, drawn as straight lines</text>
+</svg>

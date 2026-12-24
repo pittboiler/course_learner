@@ -1,0 +1,43 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="300.0" x2="538.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,300.0 535,295.5 535,304.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="74.0" y="22.0" fill="#8a8a8a">output per person, 1929 = 100</text>
+  <path d="M 64.0 165.0 L 127.8 161.8 L 191.7 183.4 L 255.5 180.3 L 319.3 145.0 L 383.2 106.1 L 447.0 90.1 L 510.8 63.6" fill="none" stroke="#4a90d9" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M 64.0 165.0 L 127.8 189.8 L 191.7 223.0 L 255.5 257.0 L 319.3 245.3 L 383.2 255.1 L 447.0 246.2 L 510.8 241.1" fill="none" stroke="#e0645c" stroke-width="2.8" stroke-linejoin="round"/>
+  <line x1="191.7" y1="300.0" x2="191.7" y2="48.0" stroke="#8a8a8a" stroke-width="1.3" stroke-dasharray="4 5"/>
+  <text x="202.1" y="50.0" fill="#8a8a8a">seven countries leave gold</text>
+  <circle cx="191.7" cy="183.4" r="5" fill="#4a90d9"/>
+  <text x="198.7" y="173.4" fill="#4a90d9" font-weight="bold">98.0</text>
+  <circle cx="447.0" cy="90.1" r="5" fill="#4a90d9"/>
+  <text x="447.0" y="110.1" fill="#4a90d9" text-anchor="middle" font-weight="bold">108.3</text>
+  <circle cx="191.7" cy="223.0" r="5" fill="#e0645c"/>
+  <text x="198.7" y="227.0" fill="#e0645c" font-weight="bold">93.6</text>
+  <circle cx="447.0" cy="246.2" r="5" fill="#e0645c"/>
+  <text x="447.0" y="266.2" fill="#e0645c" text-anchor="middle" font-weight="bold">91.0</text>
+  <text x="338.5" y="102.0" fill="#4a90d9" text-anchor="middle">left in 1931</text>
+  <text x="357.6" y="224.4" fill="#e0645c" text-anchor="middle">stayed until 1935–36</text>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1929</text>
+  <line x1="127.8" y1="300.0" x2="127.8" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="127.8" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1930</text>
+  <line x1="191.7" y1="300.0" x2="191.7" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="191.7" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1931</text>
+  <line x1="255.5" y1="300.0" x2="255.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="255.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1932</text>
+  <line x1="319.3" y1="300.0" x2="319.3" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="319.3" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1933</text>
+  <line x1="383.2" y1="300.0" x2="383.2" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="383.2" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1934</text>
+  <line x1="447.0" y1="300.0" x2="447.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="447.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1935</text>
+  <line x1="510.8" y1="300.0" x2="510.8" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="510.8" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1936</text>
+  <line x1="59.0" y1="255.0" x2="64.0" y2="255.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="259.5" fill="#8a8a8a" text-anchor="end" font-size="13">90</text>
+  <line x1="59.0" y1="165.0" x2="64.0" y2="165.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="169.5" fill="#8a8a8a" text-anchor="end" font-size="13">100</text>
+  <line x1="59.0" y1="75.0" x2="64.0" y2="75.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="79.5" fill="#8a8a8a" text-anchor="end" font-size="13">110</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Averages of seven and of five countries</text>
+</svg>
