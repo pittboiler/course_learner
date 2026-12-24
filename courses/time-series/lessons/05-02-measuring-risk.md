@@ -109,4 +109,4 @@ $0.05/0.02 = 2.5$, so $1.58$. $0.05 + 0.72 + 0.90 = 1.67$, so $1.29$.
 
 - **Backward:** VaR is a quantile forecast ([2.6](02-06-ranges-combinations-and-machine-learning.md)), so pinball loss with $\tau = 0.01$ scores it. The backtest is a check of calibration.
 - **Forward:** Rare events are where a normal model fails in every field. [6.5](06-05-reading-a-series-from-start-to-finish.md) checks the tails of its own errors.
-- **Sideways:** How risk limits and capital shape banks is in [macroeconomics](../../macro-refresher/reference.md#bank-capital). The oddity in P3 is called a failure of *subadditivity* in the theory of risk measures.
+- **Sideways:** How risk limits and capital shape banks is in [macroeconomics](../../macro-refresher/reference.md#bank-capital). The oddity in P3 is called a failure of *subadditivity* in the theory of risk measures. What this risk is paid, and which part of it is not paid at all, is [`accounting-and-finance` 4.2](../../accounting-and-finance/lessons/04-02-the-price-of-risk.md).

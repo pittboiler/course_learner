@@ -96,4 +96,4 @@ $\frac{2}{1.08}\times\frac{1.08}{0.08 + 0.10} = \frac{2}{0.18} = 11.1$ million, 
 
 - **Backward:** [1.4](01-04-counting-firms.md) has the screen, [1.2](01-02-selling-several-products.md) the price effect and [4.1](04-01-when-a-cartel-holds.md) the coordinated effect.
 - **Forward:** [5.2](05-02-predicting-the-price-rise.md) turns "half of them went to shop B" into a number for the price rise. [7.5](07-05-a-merger-from-start-to-finish.md) follows one merger from the forecast to the outcome.
-- **Sideways:** Whether a transfer counts as a harm is a question about welfare that [`philosophy-of-economics` 3.2](../../philosophy-of-economics/lessons/03-02-the-limits-of-pareto-and-the-compensation-tests.md) takes apart.
+- **Sideways:** Whether a transfer counts as a harm is a question about welfare that [`philosophy-of-economics` 3.2](../../philosophy-of-economics/lessons/03-02-the-limits-of-pareto-and-the-compensation-tests.md) takes apart. Whether a merger pays for the *buyer* is [`accounting-and-finance` 6.3](../../accounting-and-finance/lessons/06-03-buying-a-company.md).

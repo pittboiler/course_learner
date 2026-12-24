@@ -99,4 +99,4 @@ $-1 + \frac13\times60 = 19$. If the lunch brings the guests, it is a loss leader
 
 - **Backward:** Printer and ink are complements, priced as in [1.2](01-02-selling-several-products.md), with the twist that ink reveals who values printing most.
 - **Forward:** The fee returns in [5.3](05-03-makers-and-sellers.md), where a maker charges its retailers to end the double markup. Locks on supplies come back in [5.5](05-05-shutting-rivals-out.md).
-- **Sideways:** A tax plus a grant is a two-part tariff run backward. [`public-economics` 5.1](../../public-economics/lessons/05-01-the-linear-income-tax.md) sets one for a whole country.
+- **Sideways:** A tax plus a grant is a two-part tariff run backward. [`public-economics` 5.1](../../public-economics/lessons/05-01-the-linear-income-tax.md) sets one for a whole country. A warehouse club that adds little to its cost, and gets half of its operating profit from its fee, is valued in [`accounting-and-finance` 6.6](../../accounting-and-finance/lessons/06-06-one-company-from-start-to-finish.md).
