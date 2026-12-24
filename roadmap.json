@@ -408,6 +408,18 @@
       "blurb": "Recursive methods, growth, OLG, RBC/DSGE, consumption/investment, asset pricing, policy. The pair to grad-micro."
     },
     {
+      "id": "time-series",
+      "title": "Time Series",
+      "tier": 1,
+      "field": "Economics & Finance",
+      "prereqs": [
+        "prob-stat-refresher",
+        "linalg-refresher"
+      ],
+      "lessons_estimate": 28,
+      "blurb": "Data that arrive in order: autocorrelation and ARMA, honest forecasting, unit roots and cointegration, the Kalman filter, volatility and risk, vector autoregressions and causal claims."
+    },
+    {
       "id": "econometrics",
       "title": "Econometrics",
       "tier": 2,

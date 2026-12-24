@@ -1,0 +1,32 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="300.0" x2="528.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="300.0" x2="60.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="534,300.0 525,295.5 525,304.5" fill="#8a8a8a"/><polygon points="60,12 55.5,21 64.5,21" fill="#8a8a8a"/>
+  <text x="70.0" y="18.0" fill="#8a8a8a">GDP growth, % a quarter</text>
+  <path d="M 60.0 170.6 L 76.8 161.6 L 93.6 178.1 L 110.4 145.5 L 127.2 157.8 L 143.9 188.2 L 160.7 158.5 L 177.5 164.4 L 194.3 174.8 L 211.1 206.6 L 227.9 152.4 L 244.7 154.3 L 261.5 205.7 L 278.2 173.5 L 295.0 177.3 L 311.8 149.3" fill="none" stroke="#8a8a8a" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M 311.8 149.3 L 328.6 61.7 L 345.4 59.0 L 362.2 59.5 L 379.0 59.8 L 395.8 60.0 L 412.6 60.0 L 429.3 60.0 L 446.1 60.1 L 462.9 60.1 L 479.7 60.1 L 496.5 60.1 L 513.3 60.1 L 513.3 267.8 L 496.5 267.8 L 479.7 267.8 L 462.9 267.8 L 446.1 267.8 L 429.3 267.8 L 412.6 267.8 L 395.8 267.7 L 379.0 267.6 L 362.2 267.0 L 345.4 265.1 L 328.6 255.7 L 311.8 149.3 L 311.8 149.3" fill="#4a90d9" opacity="0.18" stroke-linejoin="round"/>
+  <path d="M 311.8 149.3 L 328.6 125.3 L 345.4 126.6 L 362.2 127.6 L 379.0 128.0 L 395.8 128.1 L 412.6 128.2 L 429.3 128.2 L 446.1 128.2 L 462.9 128.2 L 479.7 128.2 L 496.5 128.2 L 513.3 128.2 L 513.3 199.7 L 496.5 199.7 L 479.7 199.7 L 462.9 199.7 L 446.1 199.7 L 429.3 199.7 L 412.6 199.6 L 395.8 199.6 L 379.0 199.4 L 362.2 199.0 L 345.4 197.5 L 328.6 192.0 L 311.8 149.3 L 311.8 149.3" fill="#4a90d9" opacity="0.28" stroke-linejoin="round"/>
+  <path d="M 311.8 149.3 L 328.6 158.7 L 345.4 162.1 L 362.2 163.3 L 379.0 163.7 L 395.8 163.9 L 412.6 163.9 L 429.3 163.9 L 446.1 163.9 L 462.9 163.9 L 479.7 163.9 L 496.5 163.9 L 513.3 163.9" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="311.8" cy="149.3" r="5" fill="#8a8a8a"/>
+  <line x1="60.0" y1="163.9" x2="520.0" y2="163.9" stroke="#e0645c" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="68.0" y="240.1" fill="#e0645c" font-size="13">dashed: long-run mean, 0.78</text>
+  <text x="412.6" y="53.4" fill="#4a90d9" text-anchor="middle" font-weight="bold">95%</text>
+  <text x="412.6" y="141.3" fill="#4a90d9" text-anchor="middle" font-weight="bold">50%</text>
+  <line x1="127.2" y1="300.0" x2="127.2" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="127.2" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2023 Q4</text>
+  <line x1="261.5" y1="300.0" x2="261.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="261.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2025 Q4</text>
+  <line x1="395.8" y1="300.0" x2="395.8" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="395.8" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2027 Q4</text>
+  <line x1="55.0" y1="265.8" x2="60.0" y2="265.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="270.2" fill="#8a8a8a" text-anchor="end" font-size="13">−1</text>
+  <line x1="55.0" y1="208.7" x2="60.0" y2="208.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="213.2" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="55.0" y1="151.6" x2="60.0" y2="151.6" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="156.1" fill="#8a8a8a" text-anchor="end" font-size="13">1</text>
+  <line x1="55.0" y1="94.5" x2="60.0" y2="94.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="99.0" fill="#8a8a8a" text-anchor="end" font-size="13">2</text>
+  <line x1="55.0" y1="37.4" x2="60.0" y2="37.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="41.9" fill="#8a8a8a" text-anchor="end" font-size="13">3</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Forecast from 2026 Q3: a quick return to the mean, inside a range that stops widening.</text>
+</svg>

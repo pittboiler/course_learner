@@ -1,0 +1,50 @@
+<svg viewBox="0 0 560 300" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <circle cx="70" cy="95" r="30" fill="#4a90d9" fill-opacity="0.18" stroke="#4a90d9" stroke-width="2.2"/>
+  <text x="70.0" y="100.0" fill="#4a90d9" text-anchor="middle" font-size="18" font-weight="bold">μ</text>
+  <text x="77.0" y="106.0" fill="#4a90d9" font-size="10">t−1</text>
+  <rect x="42.0" y="196.0" width="56.0" height="44.0" rx="5" fill="#e0645c" fill-opacity="0.15" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="66.0" y="222.0" fill="#e0645c" text-anchor="middle" font-size="18" font-weight="bold">y</text>
+  <text x="73.0" y="228.0" fill="#e0645c" font-size="10">t−1</text>
+  <line x1="70.0" y1="128.0" x2="70.0" y2="186.4" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="70.0,192.0 73.5,184.8 66.5,184.8" fill="#8a8a8a"/>
+  <text x="78.0" y="166.0" fill="#8a8a8a" font-size="12">+ noise ε</text>
+  <line x1="103.0" y1="95.0" x2="165.4" y2="95.0" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="171.0,95.0 163.8,91.5 163.8,98.5" fill="#8a8a8a"/>
+  <text x="137.5" y="84.0" fill="#8a8a8a" text-anchor="middle" font-size="12">+ η</text>
+  <circle cx="205" cy="95" r="30" fill="#4a90d9" fill-opacity="0.18" stroke="#4a90d9" stroke-width="2.2"/>
+  <text x="205.0" y="100.0" fill="#4a90d9" text-anchor="middle" font-size="18" font-weight="bold">μ</text>
+  <text x="212.0" y="106.0" fill="#4a90d9" font-size="10">t</text>
+  <rect x="177.0" y="196.0" width="56.0" height="44.0" rx="5" fill="#e0645c" fill-opacity="0.15" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="201.0" y="222.0" fill="#e0645c" text-anchor="middle" font-size="18" font-weight="bold">y</text>
+  <text x="208.0" y="228.0" fill="#e0645c" font-size="10">t</text>
+  <line x1="205.0" y1="128.0" x2="205.0" y2="186.4" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="205.0,192.0 208.5,184.8 201.5,184.8" fill="#8a8a8a"/>
+  <text x="213.0" y="166.0" fill="#8a8a8a" font-size="12">+ noise ε</text>
+  <line x1="238.0" y1="95.0" x2="300.4" y2="95.0" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="306.0,95.0 298.8,91.5 298.8,98.5" fill="#8a8a8a"/>
+  <text x="272.5" y="84.0" fill="#8a8a8a" text-anchor="middle" font-size="12">+ η</text>
+  <circle cx="340" cy="95" r="30" fill="#4a90d9" fill-opacity="0.18" stroke="#4a90d9" stroke-width="2.2"/>
+  <text x="340.0" y="100.0" fill="#4a90d9" text-anchor="middle" font-size="18" font-weight="bold">μ</text>
+  <text x="347.0" y="106.0" fill="#4a90d9" font-size="10">t+1</text>
+  <rect x="312.0" y="196.0" width="56.0" height="44.0" rx="5" fill="#e0645c" fill-opacity="0.15" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="336.0" y="222.0" fill="#e0645c" text-anchor="middle" font-size="18" font-weight="bold">y</text>
+  <text x="343.0" y="228.0" fill="#e0645c" font-size="10">t+1</text>
+  <line x1="340.0" y1="128.0" x2="340.0" y2="186.4" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="340.0,192.0 343.5,184.8 336.5,184.8" fill="#8a8a8a"/>
+  <text x="348.0" y="166.0" fill="#8a8a8a" font-size="12">+ noise ε</text>
+  <line x1="373.0" y1="95.0" x2="435.4" y2="95.0" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="441.0,95.0 433.8,91.5 433.8,98.5" fill="#8a8a8a"/>
+  <text x="407.5" y="84.0" fill="#8a8a8a" text-anchor="middle" font-size="12">+ η</text>
+  <circle cx="475" cy="95" r="30" fill="#4a90d9" fill-opacity="0.18" stroke="#4a90d9" stroke-width="2.2"/>
+  <text x="475.0" y="100.0" fill="#4a90d9" text-anchor="middle" font-size="18" font-weight="bold">μ</text>
+  <text x="482.0" y="106.0" fill="#4a90d9" font-size="10">t+2</text>
+  <rect x="447.0" y="196.0" width="56.0" height="44.0" rx="5" fill="#e0645c" fill-opacity="0.15" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="471.0" y="222.0" fill="#e0645c" text-anchor="middle" font-size="18" font-weight="bold">y</text>
+  <text x="478.0" y="228.0" fill="#e0645c" font-size="10">t+2</text>
+  <line x1="475.0" y1="128.0" x2="475.0" y2="186.4" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="475.0,192.0 478.5,184.8 471.5,184.8" fill="#8a8a8a"/>
+  <text x="483.0" y="166.0" fill="#8a8a8a" font-size="12">+ noise ε</text>
+  <text x="30.0" y="40.0" fill="#4a90d9" font-weight="bold">hidden: the true level</text>
+  <text x="30.0" y="266.0" fill="#e0645c" font-weight="bold">seen: the reading</text>
+  <text x="280.0" y="292.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">The level moves by its own shocks. Each reading adds an error that is not passed on.</text>
+</svg>

@@ -231,6 +231,8 @@ science, and ethics & decision theory moved to Phase 11.)
   `grad-macro` opened with dynamic programming and nothing taught GDP, inflation, IS–LM or central banking.
 - [x] `international-economics` (1, 29) — built 2026-12-23; closes the trade-theory gap that
   `international-relations` and `conflict-and-bargaining` both recorded. The economics of migration still has no owner.
+- [x] `time-series` (1, 28) — built 2026-12-24 (28 lessons + reference card); no course owned forecasting, state space
+  and the Kalman filter, volatility models or vector autoregressions.
 
 ---
 
@@ -346,7 +348,7 @@ changes the brief lists) → roots (`ethics`, `fundamental-theology`,
   planned). `political-philosophy` and `political-economy` were rewritten against the new
   owners. Pedagogy is settled in [HUMANITIES-BUILD-BRIEF.md](HUMANITIES-BUILD-BRIEF.md);
   the pilot to build is `philosophical-method`.
-- **Library now holds 180 courses across 12 fields.** Earlier count:
+- **Library now holds 181 courses across 12 fields.** Earlier count:
 - **Library now holds 132 courses across 10 fields** (Foundations 6, Mathematics 29,
   Computer Science 16, Physics 18, Chemistry 9, Engineering 29, Earth & Space 6,
   Life Sciences 9, Economics & Finance 8, Humanities 2). Every course has a syllabus.
@@ -354,7 +356,7 @@ changes the brief lists) → roots (`ethics`, `fundamental-theology`,
   fields are finished — Foundations, Mathematics, Physics, and Engineering (Phase 6 closed 2026-08-25). Chemistry is finished too.
   Remaining: Computer Science 16, Life Sciences 9, Earth & Space 6, Economics 2,
   Humanities 2 (deferred) — about 709 lessons.
-- **Still deferred** (Phase-10 non-STEM): econ extras (time-series, IO, behavioral,
+- **Still deferred** (Phase-10 non-STEM): econ extras (IO, behavioral,
   market-design), humanities/theology, philosophy of science, ethics & decision theory.
 - **Next (2026-08-25):** the priority fields are done, so the queue moves to
   "most of the rest." Two coherent blocks, each with a single root that unblocks

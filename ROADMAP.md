@@ -349,6 +349,7 @@ New field (Phase 9 in [EXPANSION.md](EXPANSION.md)).
 | `grad-game-theory` | Grad Game Theory | 2 | game-theory, probability-theory, real-analysis | Optimization & fixed-points module, existence proofs, Bayesian games, mechanism design, repeated games/folk theorems. |
 | `grad-micro` | Grad Microeconomics | 2 | micro, real-analysis, linalg | Optimization module (convexity, KKT, duality, DP), choice/preference axioms, GE (Arrow–Debreu), welfare theorems, information economics. |
 | `grad-macro` | Grad Macroeconomics | 2 | grad-micro, macro, real-analysis, probability-theory | Recursive methods, growth, OLG, RBC/DSGE, consumption/investment, asset pricing, policy. The pair to grad-micro. |
+| `time-series` | Time Series | 1 | prob-stat, linalg | Data that arrive in order: autocorrelation and ARMA, honest forecasting, unit roots and cointegration, the Kalman filter, volatility and risk, vector autoregressions and causal claims. |
 | `econometrics` | Econometrics | 2 | probability-theory, linalg, prob-stat | OLS geometry, inference, identification, IV, panel & diff-in-diff, staggered DiD, RD, synthetic control, MLE/GMM. |
 | `mathematical-finance` | Mathematical Finance | 2 | stochastic-calculus, probability-theory, grad-micro | No-arbitrage & risk-neutral pricing, Black–Scholes, portfolio theory/SDF, term structure. |
 | `public-economics` | Public Economics | 2 | grad-micro | Public goods, externalities, optimal taxation (Mirrlees), social insurance, and fiscal federalism. |

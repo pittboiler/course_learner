@@ -1,0 +1,32 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="56.0" y1="300.0" x2="538.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="56.0" y1="300.0" x2="56.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,300.0 535,295.5 535,304.5" fill="#8a8a8a"/><polygon points="56,12 51.5,21 60.5,21" fill="#8a8a8a"/>
+  <text x="66.0" y="18.0" fill="#8a8a8a">estimated cycle in US GDP, %</text>
+  <line x1="56.0" y1="149.3" x2="530.0" y2="149.3" stroke="#8a8a8a" stroke-width="1.2"/>
+  <path d="M 56.0 85.7 L 61.9 102.1 L 67.7 68.2 L 73.6 91.6 L 79.4 97.2 L 85.3 133.6 L 91.1 136.8 L 97.0 174.6 L 102.8 188.9 L 108.7 183.8 L 114.5 186.3 L 120.4 195.7 L 126.2 214.9 L 132.1 220.4 L 137.9 213.8 L 143.8 180.9 L 149.6 165.0 L 155.5 169.1 L 161.3 165.9 L 167.2 156.3 L 173.0 143.9 L 178.9 127.7 L 184.7 131.7 L 190.6 124.9 L 196.4 124.8 L 202.3 96.7 L 208.1 104.3 L 214.0 114.4 L 219.9 99.0 L 225.7 101.3 L 231.6 91.8 L 237.4 82.2 L 243.3 69.8 L 249.1 92.5 L 255.0 79.4 L 260.8 104.1 L 266.7 186.3 L 272.5 231.7 L 278.4 244.5 L 284.2 239.6 L 290.1 210.5 L 295.9 202.5 L 301.8 178.9 L 307.6 162.8 L 313.5 155.9 L 319.3 176.0 L 325.2 165.7 L 331.0 180.2 L 336.9 156.4 L 342.7 143.2 L 348.6 144.0 L 354.4 155.8 L 360.3 169.3 L 366.1 153.7 L 372.0 163.1 L 377.9 153.2 L 383.7 143.0 L 389.6 174.7 L 395.4 150.9 L 401.3 129.9 L 407.1 133.1 L 413.0 122.9 L 418.8 122.3 L 424.7 129.0 L 430.5 143.1 L 436.4 143.6 L 442.2 152.7 L 448.1 148.5 L 453.9 149.5 L 459.8 152.5 L 465.6 153.0 L 471.5 145.5 L 477.3 126.3 L 483.2 117.5 L 489.0 118.2 L 494.9 115.6 L 500.7 129.2 L 506.6 126.3 L 512.4 116.3 L 518.3 95.0 L 524.1 90.4" fill="none" stroke="#4a90d9" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M 56.0 116.4 L 61.9 142.8 L 67.7 124.5 L 73.6 157.0 L 79.4 169.4 L 85.3 204.1 L 91.1 204.6 L 97.0 231.8 L 102.8 233.2 L 108.7 217.1 L 114.5 208.8 L 120.4 206.5 L 126.2 211.1 L 132.1 202.4 L 137.9 184.5 L 143.8 148.3 L 149.6 133.0 L 155.5 137.3 L 161.3 135.3 L 167.2 129.3 L 173.0 123.0 L 178.9 116.2 L 184.7 128.2 L 190.6 130.4 L 196.4 138.7 L 202.3 124.2 L 208.1 142.7 L 214.0 160.6 L 219.9 155.3 L 225.7 166.2 L 231.6 166.0 L 237.4 166.4 L 243.3 165.0 L 249.1 192.4 L 255.0 185.3 L 260.8 209.5 L 266.7 273.7 L 272.5 292.9 L 278.4 278.7 L 284.2 250.0 L 290.1 204.9 L 295.9 183.8 L 301.8 153.1 L 307.6 133.7 L 313.5 125.3 L 319.3 140.0 L 325.2 126.9 L 331.0 136.1 L 336.9 112.5 L 342.7 102.2 L 348.6 105.6 L 354.4 117.6 L 360.3 128.7 L 366.1 114.3 L 372.0 123.2 L 377.9 114.9 L 383.7 108.5 L 389.6 137.6 L 395.4 116.5 L 401.3 102.4 L 407.1 111.4 L 413.0 108.8 L 418.8 115.2 L 424.7 127.1 L 430.5 142.9 L 436.4 145.0 L 442.2 153.8 L 448.1 150.1 L 453.9 151.4 L 459.8 154.2 L 465.6 154.4 L 471.5 148.2 L 477.3 134.0 L 483.2 131.6 L 489.0 137.7 L 494.9 140.4 L 500.7 155.8 L 506.6 154.8 L 512.4 148.2 L 518.3 133.9 L 524.1 136.0" fill="none" stroke="#e0645c" stroke-width="2.4" stroke-dasharray="7 5" stroke-linejoin="round"/>
+  <circle cx="243.3" cy="165.0" r="5" fill="#e0645c"/>
+  <circle cx="243.3" cy="69.8" r="5" fill="#4a90d9"/>
+  <text x="256.1" y="55.1" fill="#4a90d9" font-weight="bold">with later data</text>
+  <text x="295.9" y="262.3" fill="#e0645c" font-weight="bold">as it looked then</text>
+  <line x1="61.9" y1="300.0" x2="61.9" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="61.9" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2000</text>
+  <line x1="178.9" y1="300.0" x2="178.9" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="178.9" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2005</text>
+  <line x1="295.9" y1="300.0" x2="295.9" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="295.9" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2010</text>
+  <line x1="413.0" y1="300.0" x2="413.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="413.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2015</text>
+  <line x1="530.0" y1="300.0" x2="530.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="530.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2020</text>
+  <line x1="51.0" y1="286.3" x2="56.0" y2="286.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="48.0" y="290.8" fill="#8a8a8a" text-anchor="end" font-size="13">−4</text>
+  <line x1="51.0" y1="217.8" x2="56.0" y2="217.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="48.0" y="222.3" fill="#8a8a8a" text-anchor="end" font-size="13">−2</text>
+  <line x1="51.0" y1="149.3" x2="56.0" y2="149.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="48.0" y="153.8" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="51.0" y1="80.8" x2="56.0" y2="80.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="48.0" y="85.3" fill="#8a8a8a" text-anchor="end" font-size="13">2</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">At the end of 2007 the filter saw no boom. Later data made one appear.</text>
+</svg>
