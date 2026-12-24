@@ -1668,7 +1668,7 @@ Dates of thinkers and works as the lessons confirmed them; a blank date means th
 
 ## Assumed, not taught here
 
-This course reads the texts historically and descriptively. Wherever a lesson uses a fact, doctrine or live verdict it does not derive, the owner is below. "Syllabus" means the owner course is planned but not yet built. What the Church teaches with Wojtyła's anthropology, and with what authority, is always the theology courses' question, not this one's.
+This course reads the texts historically and descriptively. Wherever a lesson uses a fact, doctrine or live verdict it does not derive, the owner is below. A link to a syllabus points at the course as a whole. What the Church teaches with Wojtyła's anthropology, and with what authority, is always the theology courses' question, not this one's.
 
 | Fact or topic | Where it's taught |
 |---|---|

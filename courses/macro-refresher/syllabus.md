@@ -6,7 +6,7 @@
 
 Undergraduate macroeconomics at the intermediate level, taught fast: how an economy is measured, what sets its income in the long run, what money and central banks do, why output and jobs fluctuate, and what policy can and cannot fix. By the end you can read a GDP, inflation, jobs or central-bank release and say which model it speaks to, and you hold the ideas that [`grad-macro`](../grad-macro/syllabus.md) starts by assuming.
 
-The models here are the static or one-step versions, solved by hand with algebra and one derivative. Deliberately skipped: dynamic programming, rational-expectations systems and micro-founded cycles ([`grad-macro`](../grad-macro/syllabus.md)); the theory of credit, bank runs, default and debt sustainability ([`economics-of-debt`](../economics-of-debt/syllabus.md)); tax design ([`public-economics`](../public-economics/syllabus.md)); trade theory; and estimation ([`econometrics`](../econometrics/syllabus.md)).
+The models here are the static or one-step versions, solved by hand with algebra and one derivative. Deliberately skipped: dynamic programming, rational-expectations systems and micro-founded cycles ([`grad-macro`](../grad-macro/syllabus.md)); the theory of credit, bank runs, default and debt sustainability ([`economics-of-debt`](../economics-of-debt/syllabus.md)); tax design ([`public-economics`](../public-economics/syllabus.md)); trade theory and the finer points of exchange rates and currency crises ([`international-economics`](../international-economics/syllabus.md)); and estimation ([`econometrics`](../econometrics/syllabus.md)).
 
 US data are used throughout and dated wherever they appear. The statistics were checked at the source in December 2026 and will be revised.
 

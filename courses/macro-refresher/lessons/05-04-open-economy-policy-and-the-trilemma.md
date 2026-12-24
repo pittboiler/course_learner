@@ -125,5 +125,5 @@ Long run: $d^* = 2(1.05)/0.01 = 210$ percent. Because $i<g$ the ratio does conve
 ## Connections
 
 - **Backward:** this is [4.4](04-04-is-lm-and-the-policy-rate.md) with one more equation, $i = i^*$, and one more unknown, $q$. The fiscal multiplier again depends on what monetary policy is doing, and under a peg monetary policy is forced to help.
-- **Forward:** [5.5](05-05-reading-two-episodes-2008-and-2021-23.md) uses the whole toolkit on two episodes.
+- **Forward:** [5.5](05-05-reading-two-episodes-2008-and-2021-23.md) uses the whole toolkit on two episodes. How pegs end is [`international-economics` 5.2](../../international-economics/lessons/05-02-the-crisis-you-can-date.md) and [5.3](../../international-economics/lessons/05-03-the-crisis-that-causes-itself.md), and currency unions are [5.5](../../international-economics/lessons/05-05-currency-unions.md).
 - **Sideways:** [`international-relations` 5.3](../../international-relations/lessons/05-03-hegemonic-stability-and-the-liberal-economic-order.md) treats the trilemma as a question of who has power over whom, and [`history-of-debt` 5.3](../../history-of-debt/lessons/05-03-bretton-woods-and-the-lending-boom.md) covers the system that chose to restrict capital.

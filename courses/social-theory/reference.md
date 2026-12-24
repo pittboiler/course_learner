@@ -1593,7 +1593,7 @@ Modern works the lessons paraphrase, with years as the lessons give them.
 
 ## Assumed, not taught here
 
-Prerequisites the lessons use without deriving, and questions the course flags but leaves to their owners. Syllabus links mark courses not yet built.
+Prerequisites the lessons use without deriving, and questions the course flags but leaves to their owners. A link to a syllabus points at the course as a whole.
 
 | Fact | Where it's taught |
 |---|---|

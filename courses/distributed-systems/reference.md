@@ -994,7 +994,7 @@ Orphan rate $\approx \Delta/\tau$ (propagation time over block interval); a high
 | Pigeonhole and intersecting set families | [`discrete-mathematics` 3.3](../discrete-mathematics/lessons/03-03-inclusion-exclusion-and-pigeonhole.md), [`combinatorics` 4.2](../combinatorics/lessons/04-02-pigeonhole.md) |
 | Binomial and Poisson distributions, the law of large numbers | [`prob-stat-refresher` 2.2](../prob-stat-refresher/lessons/02-02-discrete-distributions.md), [3.2](../prob-stat-refresher/lessons/03-02-sums-and-law-of-large-numbers.md) |
 | Random walks, gambler's ruin, first-passage times | [`probability-theory` 5.3](../probability-theory/lessons/05-03-martingales.md) |
-| **Cryptographic hash functions: collision and preimage resistance; digital signatures** | `cryptography` (**unbuilt**). [4.5](lessons/04-05-byzantine-fault-tolerance.md) and [4.6](lessons/04-06-nakamoto-consensus-and-blockchains.md) use these as black boxes: a hash cannot be inverted or collided, and a signature cannot be forged. Nothing here depends on how either is built. |
+| **Cryptographic hash functions: collision and preimage resistance; digital signatures** | [`cryptography` 2.1](../cryptography/lessons/02-01-cryptographic-hash-functions.md), [4.1](../cryptography/lessons/04-01-digital-signatures.md). [4.5](lessons/04-05-byzantine-fault-tolerance.md) and [4.6](lessons/04-06-nakamoto-consensus-and-blockchains.md) use these as black boxes: a hash cannot be inverted or collided, and a signature cannot be forged. Nothing here depends on how either is built. |
 
 ## Pitfalls
 

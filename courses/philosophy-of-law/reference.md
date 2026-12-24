@@ -4269,7 +4269,7 @@ Alphabetical by surname (joint authors under the first named; judges by their na
 
 ## Assumed, not taught here
 
-The lessons use these without deriving them, or hand them to the course that owns them (the syllabus's Scope table, and each lesson's citations). Each row states the fact as this course uses it, with the lessons that use it in parentheses, and links the owning lesson; an unbuilt course links its syllabus. Rows run by owning course: philosophy first, then law and institutions, then the social sciences and economics, then theology. Where a sibling owns a dispute, this course states one position in it or only the bridge.
+The lessons use these without deriving them, or hand them to the course that owns them (the syllabus's Scope table, and each lesson's citations). Each row states the fact as this course uses it, with the lessons that use it in parentheses, and links the owning lesson, or the syllabus where no single lesson owns the point. Rows run by owning course: philosophy first, then law and institutions, then the social sciences and economics, then theology. Where a sibling owns a dispute, this course states one position in it or only the bridge.
 
 | Fact | Where it's taught |
 |---|---|

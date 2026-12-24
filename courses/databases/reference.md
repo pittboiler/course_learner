@@ -18,7 +18,7 @@ This course is about describing data declaratively and letting a machine decide 
 | In-memory sorting; the comparison lower bound | [`algorithms` 1.4](../algorithms/lessons/01-04-sorting-and-the-comparison-lower-bound.md) | [3.4](lessons/03-04-external-sorting.md) owns **external** merge sort and the pass-count formula |
 | Dynamic programming over subsets | [`algorithms` 2.5](../algorithms/lessons/02-05-dynamic-programming-and-knapsack.md) | [3.7](lessons/03-07-query-optimization-and-join-ordering.md) owns the Selinger formulation and interesting orders |
 | Set operations, relations, closure of a relation | [`discrete-mathematics` 2.1](../discrete-mathematics/lessons/02-01-sets-and-set-operations.md), [2.2](../discrete-mathematics/lessons/02-02-relations-equivalence-and-order.md) | [2.3](lessons/02-03-functional-dependencies-closure-and-keys.md) owns FD closure and Armstrong's axioms |
-| Consensus (Paxos, Raft), the CAP proof, FLP, distributed commit | `distributed-systems` (unbuilt) | [4.6](lessons/04-06-nosql-and-distributed-data.md) owns the practitioner's CAP, quorum arithmetic, sharding and replication trade-offs |
+| Consensus (Paxos, Raft), the CAP proof, FLP, distributed commit | [`distributed-systems` 3.1](../distributed-systems/lessons/03-01-the-consensus-problem-and-flp.md), [3.3](../distributed-systems/lessons/03-03-paxos.md)–[3.5](../distributed-systems/lessons/03-05-the-cap-theorem-and-pacelc.md), [4.1](../distributed-systems/lessons/04-01-distributed-transactions-and-2pc.md)–[4.2](../distributed-systems/lessons/04-02-three-phase-commit-and-consensus-backed-commit.md) | [4.6](lessons/04-06-nosql-and-distributed-data.md) owns the practitioner's CAP, quorum arithmetic, sharding and replication trade-offs |
 | The relational model, SQL, ER modeling, normalization, indexing, query processing, transactions | **this course** | |
 
 **Convention warnings.** Two conflicts are worth flagging because you may have both cards open.
@@ -742,7 +742,7 @@ Note $R + W = N$ is **not** sufficient — two sets summing to exactly $N$ can b
 | Storage device characteristics and the memory hierarchy | [`computer-architecture` 4.4](../computer-architecture/lessons/04-04-storage-and-io.md) |
 | Continuous distributions and why a skewed density resists equal-width binning | [`prob-stat-refresher` 2.3](../prob-stat-refresher/lessons/02-03-continuous-distributions.md) |
 | Agreeing on state each node observes only locally | [`computer-networks` 3.3](../computer-networks/lessons/03-03-routing-algorithms-link-state-and-distance-vector.md) |
-| Consensus, Paxos and Raft, the CAP proof, FLP, distributed commit | `distributed-systems` (unbuilt) |
+| Consensus, Paxos and Raft, the CAP proof, FLP, distributed commit | [`distributed-systems` 3.1](../distributed-systems/lessons/03-01-the-consensus-problem-and-flp.md), [3.3](../distributed-systems/lessons/03-03-paxos.md)–[3.5](../distributed-systems/lessons/03-05-the-cap-theorem-and-pacelc.md), [4.1](../distributed-systems/lessons/04-01-distributed-transactions-and-2pc.md)–[4.2](../distributed-systems/lessons/04-02-three-phase-commit-and-consensus-backed-commit.md) |
 
 ## Pitfalls
 

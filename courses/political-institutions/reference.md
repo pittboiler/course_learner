@@ -3017,7 +3017,7 @@ lessons are linked directly, syllabus-only courses through their syllabus.
 | Rules versus discretion; Sargent and Wallace's unpleasant arithmetic | [6.2](lessons/06-02-delegation-and-oversight.md) | [`economics-of-debt` 8.1](../economics-of-debt/lessons/08-01-forgiveness-commitment-and-the-fresh-start.md), [5.4](../economics-of-debt/lessons/05-04-fiscal-limits-and-unpleasant-arithmetic.md) |
 | Signed measures and the Jordan decomposition (LH as half the total variation of the gaps) | [2.1](lessons/02-01-measuring-outcomes.md) | [`measure-theory` 4.3](../measure-theory/lessons/04-03-signed-measures-decomposition.md) |
 
-### Assumed from courses not yet built
+### Assumed from other courses in the field
 
 | Fact or tool | Used in | Where it's taught |
 |---|---|---|

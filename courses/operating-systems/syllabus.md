@@ -139,8 +139,7 @@ Verified numerically before the lesson was written. Treat part (c) as two
 questions: the anomaly on the witness string, and LRU's immunity by the stack
 property.
 
-**5. Forward cessions.** `databases` and `distributed-systems` are not yet built.
+**5. Forward cessions.** What [`databases`](../databases/syllabus.md) and [`distributed-systems`](../distributed-systems/syllabus.md) own.
 This course owns the **file-system** journal; transactions, serializability and
 ARIES belong to `databases`, and consensus, replication and CAP to
-`distributed-systems`. Both cessions are stated in the reference card so that the
-later courses can be built against them.
+`distributed-systems`. Both cessions are stated in the reference card.

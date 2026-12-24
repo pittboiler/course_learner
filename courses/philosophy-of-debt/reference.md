@@ -3741,9 +3741,8 @@ Paraphrased and cited, never quoted at length.
 
 ## Assumed, not taught here
 
-Every prerequisite the lessons use without deriving, with the course that teaches it. Built
-lessons are linked directly; courses not yet built are linked to their syllabus, with the lesson
-number the syllabus gives.
+Every prerequisite the lessons use without deriving, with the course that teaches it. A link
+to a syllabus points at the course as a whole, with lesson numbers where they help.
 
 **Method and ethics**
 

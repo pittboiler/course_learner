@@ -2275,9 +2275,8 @@ no year, none is given here.
 
 ## Assumed, not taught here
 
-Every prerequisite the lessons use without deriving, with the course that teaches it. Built lessons
-are linked directly; courses not yet built link to their syllabus, with the lesson number the
-syllabus gives.
+Every prerequisite the lessons use without deriving, with the course that teaches it. A link to a
+syllabus points at the course as a whole, with lesson numbers where they help.
 
 **Probability, expected utility and game theory**
 
@@ -2325,7 +2324,7 @@ syllabus gives.
 | Steelmanning and the burden of proof | [`philosophical-method` 4.2](../philosophical-method/lessons/04-02-steelmanning-and-the-burden-of-proof.md) |
 | Finding the crux | [`philosophical-method` 4.3](../philosophical-method/lessons/04-03-finding-the-crux.md) |
 
-**Courses not yet built**
+**Topics that run through a whole course**
 
 | Fact | Where it's taught |
 |---|---|

@@ -110,8 +110,8 @@ itself in 2.4), which is a page of the reference card rather than a fifteen-less
 dependency. What it genuinely needs is induction, summations, counting and graph
 vocabulary — all of which are `discrete-mathematics`, and all of which are built.
 
-Practical consequence: **`algorithms` no longer waits on the unbuilt Tier 0 root**,
-which matters because it is the most-cited unbuilt course in the library and the
+Practical consequence: **`algorithms` did not have to wait for the Tier 0 root**,
+which mattered because it was then the most-cited unbuilt course in the library and the
 gate on `cryptography`, `programming-languages` and `computational-biology`.
 Module and lesson structure are unchanged at 20; `roadmap.json`'s `prereqs` should
 be updated to match.

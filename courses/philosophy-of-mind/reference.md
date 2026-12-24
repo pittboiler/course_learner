@@ -4546,7 +4546,7 @@ Alphabetical. The thesis column is the lessons' one-line version, not a verdict.
 
 ## Assumed, not taught here
 
-The lessons use these without deriving them, or hand them to the course that owns them. Each row points at the owner. A syllabus link means the owning course is not yet built, or (for `philosophy-of-religion`, `ethics` and `thomistic-synthesis`) that no single lesson owns the point.
+The lessons use these without deriving them, or hand them to the course that owns them. Each row points at the owner. A syllabus link means that no single lesson owns the point.
 
 | Fact | Where it's taught |
 |---|---|

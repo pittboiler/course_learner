@@ -5138,7 +5138,7 @@ Alphabetical. The thesis column is the lessons' one-line version, not a verdict.
 
 ## Assumed, not taught here
 
-The lessons use these without deriving them, or hand them to the course that owns them. Each row points at the owner; "card" links go to the owner's reference card. A syllabus link means the owning course is not yet built.
+The lessons use these without deriving them, or hand them to the course that owns them. Each row points at the owner; "card" links go to the owner's reference card. A syllabus link points at the course as a whole.
 
 | Fact | Where it's taught |
 |---|---|

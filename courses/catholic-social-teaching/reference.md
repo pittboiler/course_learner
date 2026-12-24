@@ -4252,7 +4252,7 @@ Everyone the lessons name, grouped by role. Theses are given as the lessons give
 
 ## Assumed, not taught here
 
-Every ceded topic and where it is taught. The course uses these without deriving them; if a lesson leans on one, this is where to look it up. Unbuilt courses point to their syllabi, and a lesson number there is the planned one.
+Every ceded topic and where it is taught. The course uses these without deriving them; if a lesson leans on one, this is where to look it up. A link to a syllabus points at the course as a whole.
 
 | Fact | Where it's taught |
 |---|---|

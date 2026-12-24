@@ -217,7 +217,7 @@ The gap — 6 crashes against 4 liars on the same hardware — exists because **
 
 - **Backward:** the Merkle root in each block is [2.3](02-03-eventual-consistency-and-anti-entropy.md)'s tree used for inclusion proofs rather than difference-finding; the Sybil problem is what [4.5](04-05-byzantine-fault-tolerance.md)'s counted quorums cannot survive; and the longest-chain rule is an availability-first choice in the sense of [3.5](03-05-the-cap-theorem-and-pacelc.md) — both sides of a partition keep mining, and the chains reconcile afterwards with the shorter one's transactions discarded.
 - **Sideways:** the double-spend bound is a gambler's-ruin calculation over a random walk with drift, the same machinery as first-passage problems in [`probability-theory` 5.3](../../probability-theory/lessons/05-03-martingales.md) — and the reason the security collapses at exactly one half is that the drift vanishes there and the walk becomes recurrent.
-- **Sideways:** the cryptographic assumptions this lesson leans on — collision resistance, preimage resistance, digital signatures — are stated and not derived here, and are recorded under "Assumed, not taught here" on the reference card, pointing at `cryptography` when it is built.
+- **Sideways:** the cryptographic assumptions this lesson leans on — collision resistance, preimage resistance, digital signatures — are stated and not derived here, and are recorded under "Assumed, not taught here" on the reference card, and taught in [`cryptography` 2.1](../../cryptography/lessons/02-01-cryptographic-hash-functions.md) and [4.1](../../cryptography/lessons/04-01-digital-signatures.md).
 
 ## Closing the course
 

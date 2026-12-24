@@ -1848,7 +1848,7 @@ Dates of works as the lessons give them. "Quoted in" names the public-domain tra
 
 ## Assumed, not taught here
 
-This course reads the arguments historically. Wherever a lesson uses a fact, method or live verdict it does not derive, the owner is below. "Syllabus" means the course is planned but not yet built.
+This course reads the arguments historically. Wherever a lesson uses a fact, method or live verdict it does not derive, the owner is below. A link to a syllabus points at the course as a whole.
 
 | Fact or topic | Where it's taught |
 |---|---|

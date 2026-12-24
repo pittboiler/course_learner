@@ -2636,9 +2636,8 @@ Paraphrased and cited, never quoted at length. Grouped by lesson of first use.
 
 ## Assumed, not taught here
 
-Every prerequisite the lessons use without deriving, with the course that teaches it. Built
-lessons are linked directly; courses not yet built link to their syllabus, with the lesson number
-the syllabus gives.
+Every prerequisite the lessons use without deriving, with the course that teaches it. A link
+to a syllabus points at the course as a whole, with lesson numbers where they help.
 
 **Ethics and method**
 
@@ -2693,7 +2692,7 @@ the syllabus gives.
 | The Solow model (6.2's problem) | [`grad-macro` 2.1](../grad-macro/lessons/02-01-solow-model.md) |
 | Identification and potential outcomes | [`econometrics` 3.1](../econometrics/lessons/03-01-potential-outcomes-identification.md) |
 
-**Courses not yet built**
+**Topics that run through a whole course**
 
 | Fact | Where it's taught |
 |---|---|

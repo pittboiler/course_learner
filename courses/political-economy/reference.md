@@ -2278,8 +2278,8 @@ the lessons give them (verified against sources during the build); "—" means t
 
 ## Assumed, not taught here
 
-Every prerequisite the lessons use without deriving, with the course that teaches it. Built lessons are linked directly;
-courses not yet built link to their syllabus. **Required by the syllabus Notes:** principal-agent contracts
+Every prerequisite the lessons use without deriving, with the course that teaches it. A link to a syllabus
+points at the course as a whole. **Required by the syllabus Notes:** principal-agent contracts
 ([`grad-micro` 5.4](../grad-micro/lessons/05-04-moral-hazard-principal-agent.md), for 4.1), the Samuelson condition and
 the contributor set ([`public-economics` 1.1](../public-economics/lessons/01-01-the-samuelson-rule-beyond-quasilinearity.md)-[1.2](../public-economics/lessons/01-02-voluntary-provision-and-crowding-out.md),
 for 3.1-3.2; Bowen in [1.3](../public-economics/lessons/01-03-revealing-demand-for-public-goods.md)), and a quasilinear
