@@ -95,4 +95,4 @@ $n_R = \frac{90 + 30}{3} = 40$ and $p_R = \frac{45 - 30}{3} = 5$.
 
 - **Backward:** The replacement effect is the cannibalization of [1.2](01-02-selling-several-products.md) applied to ideas, and the threat is that of [4.5](04-05-moves-that-keep-rivals-out.md).
 - **Forward:** [6.4](06-04-patents.md) asks what reward would make firms want an invention as much as society does.
-- **Sideways:** In [`grad-macro` 2.5](../../grad-macro/lessons/02-05-endogenous-growth-ak-ideas.md) ideas drive the growth of whole economies, and the same gap between private and social value decides how fast.
+- **Sideways:** In [`grad-macro` 2.5](../../grad-macro/lessons/02-05-endogenous-growth-ak-ideas.md) ideas drive the growth of whole economies, and the same gap between private and social value decides how fast. What skill and a patent each add to an inventor's reason to try, with Watt's engine as the case, is [`economic-history` 4.3](../../economic-history/lessons/04-03-tinkerers-patents-and-ideas.md).

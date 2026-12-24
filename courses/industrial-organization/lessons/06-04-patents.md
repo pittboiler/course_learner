@@ -100,4 +100,4 @@ The monopolist would pay $150 - 60 = 90$ and the newcomer 70. With no threat the
 
 - **Backward:** The game in [1.1](01-01-the-markup.md) with a high markup and no profit was a small case of this. [6.3](06-03-who-innovates.md) showed why the reward matters.
 - **Forward:** [6.5](06-05-when-one-firm-is-cheapest.md) has the same conflict between a low price and a covered cost, for pipes and not for ideas.
-- **Sideways:** An idea that is not used up is the public good of [`public-economics` 1.1](../../public-economics/lessons/01-01-the-samuelson-rule-beyond-quasilinearity.md).
+- **Sideways:** An idea that is not used up is the public good of [`public-economics` 1.1](../../public-economics/lessons/01-01-the-samuelson-rule-beyond-quasilinearity.md). Watt's patent and the Cornish engineers who shared everything are in [`economic-history` 4.3](../../economic-history/lessons/04-03-tinkerers-patents-and-ideas.md).
