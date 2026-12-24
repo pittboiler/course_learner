@@ -1,0 +1,36 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="290.0" x2="538.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="290.0" x2="64.0" y2="16.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,290.0 535,285.5 535,294.5" fill="#8a8a8a"/><polygon points="64,10 59.5,19 68.5,19" fill="#8a8a8a"/>
+  <text x="542.0" y="326.0" fill="#8a8a8a" text-anchor="end">successes in the next five</text>
+  <text x="74.0" y="16.0" fill="#8a8a8a">probability</text>
+  <path d="M 81.7 290.0 L 81.7 149.7 L 108.0 149.7 L 108.0 290.0" fill="#8a8a8a" opacity="0.85" stroke-linejoin="round"/>
+  <path d="M 110.2 290.0 L 110.2 115.9 L 136.5 115.9 L 136.5 290.0" fill="#4a90d9" opacity="0.85" stroke-linejoin="round"/>
+  <text x="109.1" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0</text>
+  <path d="M 156.8 290.0 L 156.8 56.2 L 183.1 56.2 L 183.1 290.0" fill="#8a8a8a" opacity="0.85" stroke-linejoin="round"/>
+  <path d="M 185.4 290.0 L 185.4 89.0 L 211.7 89.0 L 211.7 290.0" fill="#4a90d9" opacity="0.85" stroke-linejoin="round"/>
+  <text x="184.3" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1</text>
+  <path d="M 232.0 290.0 L 232.0 134.1 L 258.3 134.1 L 258.3 290.0" fill="#8a8a8a" opacity="0.85" stroke-linejoin="round"/>
+  <path d="M 260.6 290.0 L 260.6 156.1 L 286.8 156.1 L 286.8 290.0" fill="#4a90d9" opacity="0.85" stroke-linejoin="round"/>
+  <text x="259.4" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2</text>
+  <path d="M 307.2 290.0 L 307.2 238.0 L 333.4 238.0 L 333.4 290.0" fill="#8a8a8a" opacity="0.85" stroke-linejoin="round"/>
+  <path d="M 335.7 290.0 L 335.7 229.1 L 362.0 229.1 L 362.0 290.0" fill="#4a90d9" opacity="0.85" stroke-linejoin="round"/>
+  <text x="334.6" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">3</text>
+  <path d="M 382.3 290.0 L 382.3 281.4 L 408.6 281.4 L 408.6 290.0" fill="#8a8a8a" opacity="0.85" stroke-linejoin="round"/>
+  <path d="M 410.9 290.0 L 410.9 271.7 L 437.2 271.7 L 437.2 290.0" fill="#4a90d9" opacity="0.85" stroke-linejoin="round"/>
+  <text x="409.7" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4</text>
+  <path d="M 457.5 290.0 L 457.5 289.4 L 483.8 289.4 L 483.8 290.0" fill="#8a8a8a" opacity="0.85" stroke-linejoin="round"/>
+  <path d="M 486.0 290.0 L 486.0 287.2 L 512.3 287.2 L 512.3 290.0" fill="#4a90d9" opacity="0.85" stroke-linejoin="round"/>
+  <text x="484.9" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">5</text>
+  <line x1="59.0" y1="230.9" x2="64.0" y2="230.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="235.4" fill="#8a8a8a" text-anchor="end" font-size="13">0.1</text>
+  <line x1="59.0" y1="171.8" x2="64.0" y2="171.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="176.3" fill="#8a8a8a" text-anchor="end" font-size="13">0.2</text>
+  <line x1="59.0" y1="112.7" x2="64.0" y2="112.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="117.2" fill="#8a8a8a" text-anchor="end" font-size="13">0.3</text>
+  <line x1="59.0" y1="53.6" x2="64.0" y2="53.6" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="58.1" fill="#8a8a8a" text-anchor="end" font-size="13">0.4</text>
+  <text x="530.0" y="60.0" fill="#8a8a8a" text-anchor="end" font-weight="bold">rate taken as exactly 0.25</text>
+  <text x="530.0" y="80.0" fill="#4a90d9" text-anchor="end" font-weight="bold">averaged over the posterior</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Not knowing the rate puts more weight on none and on many.</text>
+</svg>

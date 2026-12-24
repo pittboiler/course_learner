@@ -194,6 +194,7 @@ Below college level — the on-ramp for genuinely-from-scratch or very rusty fun
 | `differential-geometry` | Differential Geometry | 1 | calc, linalg, topology | Manifolds, tensors, forms, connections, curvature. The honest foundation for GR & gauge theory. |
 | `abstract-algebra` | Abstract Algebra | 1 | proofs, linalg | Groups, rings, fields, quotients, homomorphisms. Foundation for representation theory & coding. |
 | `dynamical-systems` | Dynamical Systems & Chaos | 1 | ode, linalg, real-analysis | Flows, stability, bifurcations, chaos, strange attractors, routes to chaos. |
+| `bayesian-statistics` | Bayesian Statistics | 1 | prob-stat, linalg | Priors, posteriors and predictions: estimating rates and averages, pooling many groups, Markov chain Monte Carlo, multilevel regression, model checking, and turning beliefs into decisions. |
 | `stochastic-calculus` | Stochastic Calculus | 1 | probability-theory, real-analysis | Brownian motion, Itô calculus, SDEs, Girsanov, Feynman–Kac. The engine for mathematical finance. |
 | `information-theory` | Information Theory | 1 | probability-theory, linalg | Entropy, mutual information, source & channel coding, max-entropy. Bridges stat-mech ↔ ML ↔ econ. |
 | `discrete-mathematics` | Discrete Mathematics | 0 | discrete-intro | Logic, sets, combinatorics, recurrences, graphs — the mathematics of the discrete, and the backbone of CS. |

@@ -1,0 +1,27 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="290.0" x2="538.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="290.0" x2="64.0" y2="16.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,290.0 535,285.5 535,294.5" fill="#8a8a8a"/><polygon points="64,10 59.5,19 68.5,19" fill="#8a8a8a"/>
+  <text x="542.0" y="326.0" fill="#8a8a8a" text-anchor="end">change in death rate, percentage points</text>
+  <text x="74.0" y="16.0" fill="#8a8a8a">density</text>
+  <path d="M 67.6 290.0 L 74.8 289.9 L 81.9 289.9 L 89.1 289.8 L 96.3 289.7 L 103.4 289.5 L 110.6 289.2 L 117.8 288.7 L 124.9 288.1 L 132.1 287.2 L 139.3 285.6 L 146.4 283.8 L 153.6 281.2 L 160.8 277.7 L 168.0 273.0 L 175.1 267.0 L 182.3 260.2 L 189.5 250.2 L 196.6 239.9 L 203.8 227.0 L 211.0 211.4 L 218.1 195.0 L 225.3 177.1 L 232.5 157.6 L 239.6 137.1 L 246.8 118.1 L 254.0 98.1 L 261.2 83.4 L 268.3 69.8 L 275.5 59.4 L 282.7 52.5 L 289.8 51.1 L 297.0 54.4 L 304.2 63.2 L 311.3 77.0 L 318.5 90.6 L 325.7 110.0 L 332.8 130.1 L 340.0 152.4 L 347.2 172.5 L 354.4 193.0 L 361.5 210.7 L 368.7 227.1 L 375.9 241.3 L 383.0 252.6 L 390.2 262.3 L 397.4 269.5 L 404.5 275.3 L 411.7 279.6 L 418.9 282.7 L 426.0 285.0 L 433.2 286.7 L 440.4 287.7 L 447.6 288.6 L 454.7 289.1 L 461.9 289.4 L 469.1 289.6 L 476.2 289.8 L 483.4 289.8 L 490.6 289.9 L 497.7 289.9 L 504.9 290.0 L 512.1 290.0 L 519.2 290.0 L 526.4 290.0" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 189.5 290.0 L 189.5 250.2 L 196.6 239.9 L 203.8 227.0 L 211.0 211.4 L 218.1 195.0 L 225.3 177.1 L 232.5 157.6 L 239.6 137.1 L 246.8 118.1 L 254.0 98.1 L 261.2 83.4 L 268.3 69.8 L 275.5 59.4 L 282.7 52.5 L 289.8 51.1 L 297.0 54.4 L 304.2 63.2 L 311.3 77.0 L 318.5 90.6 L 325.7 110.0 L 332.8 130.1 L 340.0 152.4 L 347.2 172.5 L 354.4 193.0 L 361.5 210.7 L 368.7 227.1 L 375.9 241.3 L 383.0 252.6 L 383.0 290.0 L 189.5 290.0" fill="#4a90d9" opacity="0.2" stroke-linejoin="round"/>
+  <path d="M 422.5 290.0 L 422.5 285.0 L 426.0 285.0 L 433.2 286.7 L 440.4 287.7 L 447.6 288.6 L 454.7 289.1 L 461.9 289.4 L 469.1 289.6 L 476.2 289.8 L 483.4 289.8 L 490.6 289.9 L 497.7 289.9 L 504.9 290.0 L 512.1 290.0 L 519.2 290.0 L 526.4 290.0 L 526.4 290.0 L 422.5 290.0" fill="#e0645c" opacity="0.9" stroke-linejoin="round"/>
+  <line x1="135.7" y1="290.0" x2="135.7" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="135.7" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">−40</text>
+  <line x1="207.4" y1="290.0" x2="207.4" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="207.4" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">−30</text>
+  <line x1="279.1" y1="290.0" x2="279.1" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="279.1" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">−20</text>
+  <line x1="350.8" y1="290.0" x2="350.8" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="350.8" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">−10</text>
+  <line x1="422.5" y1="290.0" x2="422.5" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="422.5" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0</text>
+  <line x1="494.2" y1="290.0" x2="494.2" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="494.2" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">10</text>
+  <line x1="422.5" y1="290.0" x2="422.5" y2="60.0" stroke="#e0645c" stroke-width="1.4" stroke-dasharray="4 4"/>
+  <text x="428.5" y="72.0" fill="#e0645c" font-weight="bold">no</text>
+  <text x="428.5" y="90.0" fill="#e0645c" font-weight="bold">effect</text>
+  <text x="286.2" y="214.0" fill="#4a90d9" text-anchor="middle" font-weight="bold">95 percent</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Only 0.3 percent of the curve is on the wrong side of zero.</text>
+</svg>

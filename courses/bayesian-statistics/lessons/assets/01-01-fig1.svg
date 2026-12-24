@@ -1,0 +1,30 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="290.0" x2="538.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="290.0" x2="64.0" y2="16.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,290.0 535,285.5 535,294.5" fill="#8a8a8a"/><polygon points="64,10 59.5,19 68.5,19" fill="#8a8a8a"/>
+  <text x="74.0" y="16.0" fill="#8a8a8a">probability</text>
+  <path d="M 103.8 290.0 L 103.8 75.5 L 149.4 75.5 L 149.4 290.0" fill="#8a8a8a" opacity="0.85" stroke-linejoin="round"/>
+  <text x="126.6" y="69.5" fill="#8a8a8a" text-anchor="middle" font-size="13">0.50</text>
+  <path d="M 153.4 290.0 L 153.4 251.0 L 198.9 251.0 L 198.9 290.0" fill="#4a90d9" opacity="0.85" stroke-linejoin="round"/>
+  <text x="176.1" y="245.0" fill="#4a90d9" text-anchor="middle" font-size="13">0.09</text>
+  <text x="151.4" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">zone A</text>
+  <path d="M 249.5 290.0 L 249.5 161.3 L 295.0 161.3 L 295.0 290.0" fill="#8a8a8a" opacity="0.85" stroke-linejoin="round"/>
+  <text x="272.2" y="155.3" fill="#8a8a8a" text-anchor="middle" font-size="13">0.30</text>
+  <path d="M 299.0 290.0 L 299.0 56.0 L 344.5 56.0 L 344.5 290.0" fill="#4a90d9" opacity="0.85" stroke-linejoin="round"/>
+  <text x="321.8" y="50.0" fill="#4a90d9" text-anchor="middle" font-size="13">0.55</text>
+  <text x="297.0" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">zone B</text>
+  <path d="M 395.1 290.0 L 395.1 204.2 L 440.6 204.2 L 440.6 290.0" fill="#8a8a8a" opacity="0.85" stroke-linejoin="round"/>
+  <text x="417.9" y="198.2" fill="#8a8a8a" text-anchor="middle" font-size="13">0.20</text>
+  <path d="M 444.6 290.0 L 444.6 134.0 L 490.2 134.0 L 490.2 290.0" fill="#4a90d9" opacity="0.85" stroke-linejoin="round"/>
+  <text x="467.4" y="128.0" fill="#4a90d9" text-anchor="middle" font-size="13">0.36</text>
+  <text x="442.6" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">zone C</text>
+  <line x1="59.0" y1="204.2" x2="64.0" y2="204.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="208.7" fill="#8a8a8a" text-anchor="end" font-size="13">0.2</text>
+  <line x1="59.0" y1="118.4" x2="64.0" y2="118.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="122.9" fill="#8a8a8a" text-anchor="end" font-size="13">0.4</text>
+  <line x1="59.0" y1="32.6" x2="64.0" y2="32.6" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="37.1" fill="#8a8a8a" text-anchor="end" font-size="13">0.6</text>
+  <text x="530.0" y="40.0" fill="#8a8a8a" text-anchor="end" font-weight="bold">before the search</text>
+  <text x="530.0" y="60.0" fill="#4a90d9" text-anchor="end" font-weight="bold">after finding nothing in A</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">A failed search in A makes the zones nobody searched more likely.</text>
+</svg>

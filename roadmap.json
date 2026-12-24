@@ -331,6 +331,18 @@
       "blurb": "Flows, stability, bifurcations, chaos, strange attractors, routes to chaos via maps."
     },
     {
+      "id": "bayesian-statistics",
+      "title": "Bayesian Statistics",
+      "tier": 1,
+      "field": "Mathematics",
+      "prereqs": [
+        "prob-stat-refresher",
+        "linalg-refresher"
+      ],
+      "lessons_estimate": 31,
+      "blurb": "Priors, posteriors and predictions: estimating rates and averages, pooling many groups, Markov chain Monte Carlo, multilevel regression, model checking, and turning beliefs into decisions."
+    },
+    {
       "id": "stochastic-calculus",
       "title": "Stochastic Calculus",
       "tier": 1,

@@ -1,0 +1,38 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="290.0" x2="538.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="290.0" x2="64.0" y2="16.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,290.0 535,285.5 535,294.5" fill="#8a8a8a"/><polygon points="64,10 59.5,19 68.5,19" fill="#8a8a8a"/>
+  <text x="542.0" y="326.0" fill="#8a8a8a" text-anchor="end">typical level in the county, pCi/L</text>
+  <text x="74.0" y="16.0" fill="#8a8a8a">expected cost, thousand dollars</text>
+  <path d="M 70.7 265.4 L 75.4 262.5 L 80.1 259.6 L 84.9 256.7 L 89.6 253.7 L 94.4 250.8 L 99.1 247.9 L 103.9 245.0 L 108.6 242.1 L 113.3 239.1 L 118.1 236.2 L 122.8 233.3 L 127.6 230.4 L 132.3 227.5 L 137.1 224.5 L 141.8 221.6 L 146.5 218.7 L 151.3 215.8 L 156.0 212.9 L 160.8 209.9 L 165.5 207.0 L 170.3 204.1 L 175.0 201.2 L 179.8 198.3 L 184.5 195.3 L 189.2 192.4 L 194.0 189.5 L 198.7 186.6 L 203.5 183.7 L 208.2 180.7 L 213.0 177.8 L 217.7 174.9 L 222.4 172.0 L 227.2 169.1 L 231.9 166.2 L 236.7 163.2 L 241.4 160.3 L 246.2 157.4 L 250.9 154.5 L 255.6 151.6 L 260.4 148.6 L 265.1 145.7 L 269.9 142.8 L 274.6 139.9 L 279.4 137.0 L 284.1 134.0 L 288.8 131.1 L 293.6 128.2 L 298.3 125.3 L 303.1 122.4 L 307.8 119.4 L 312.6 116.5 L 317.3 113.6 L 322.0 110.7 L 326.8 107.8 L 331.5 104.8 L 336.3 101.9 L 341.0 99.0 L 345.8 96.1 L 350.5 93.2 L 355.2 90.2 L 360.0 87.3 L 364.7 84.4 L 369.5 81.5 L 374.2 78.6 L 379.0 75.6 L 383.7 72.7 L 388.5 69.8 L 393.2 66.9 L 397.9 64.0 L 402.7 61.0 L 407.4 58.1 L 412.2 55.2 L 416.9 52.3 L 421.7 49.4 L 426.4 46.4 L 431.1 43.5 L 435.9 40.6 L 440.6 37.7 L 445.4 34.8 L 450.1 31.9" fill="none" stroke="#8a8a8a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 70.7 205.0 L 76.2 202.4 L 81.8 199.9 L 87.4 197.5 L 93.0 195.4 L 98.5 193.4 L 104.1 191.5 L 109.7 189.8 L 115.3 188.3 L 120.8 186.8 L 126.4 185.4 L 132.0 184.2 L 137.6 183.0 L 143.1 182.0 L 148.7 181.0 L 154.3 180.1 L 159.9 179.2 L 165.4 178.4 L 171.0 177.7 L 176.6 177.0 L 182.2 176.4 L 187.7 175.8 L 193.3 175.2 L 198.9 174.7 L 204.5 174.2 L 210.0 173.8 L 215.6 173.4 L 221.2 173.0 L 226.8 172.6 L 232.3 172.3 L 237.9 172.0 L 243.5 171.7 L 249.1 171.4 L 254.6 171.1 L 260.2 170.9 L 265.8 170.6 L 271.4 170.4 L 276.9 170.2 L 282.5 170.0 L 288.1 169.8 L 293.7 169.7 L 299.2 169.5 L 304.8 169.3 L 310.4 169.2 L 316.0 169.1 L 321.5 168.9 L 327.1 168.8 L 332.7 168.7 L 338.3 168.6 L 343.8 168.5 L 349.4 168.4 L 355.0 168.3 L 360.6 168.2 L 366.2 168.1 L 371.7 168.0 L 377.3 168.0 L 382.9 167.9 L 388.5 167.8 L 394.0 167.8 L 399.6 167.7 L 405.2 167.6 L 410.8 167.6 L 416.3 167.5 L 421.9 167.5 L 427.5 167.4 L 433.1 167.4 L 438.6 167.3 L 444.2 167.3 L 449.8 167.3 L 455.4 167.2 L 460.9 167.2 L 466.5 167.2 L 472.1 167.1 L 477.7 167.1 L 483.2 167.1 L 488.8 167.0 L 494.4 167.0 L 500.0 167.0 L 505.5 166.9 L 511.1 166.9 L 516.7 166.9" fill="none" stroke="#e0645c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 70.7 264.0 L 79.8 258.7 L 88.9 253.6 L 98.0 248.6 L 107.1 243.9 L 116.2 239.4 L 125.3 235.2 L 134.4 231.2 L 143.5 227.4 L 152.6 223.9 L 161.7 220.5 L 170.8 217.4 L 179.9 214.5 L 189.0 211.7 L 198.1 209.1 L 207.2 206.7 L 216.3 204.4 L 225.4 202.3 L 234.5 200.3 L 243.6 198.4 L 252.7 196.6 L 261.8 195.0 L 270.9 193.4 L 280.0 191.9 L 289.1 190.6 L 298.2 189.3 L 307.3 188.1 L 316.4 186.9 L 325.5 185.8 L 334.6 184.8 L 343.7 183.8 L 352.8 182.9 L 361.9 182.1 L 371.0 181.3 L 380.1 180.5 L 389.2 179.8 L 398.4 179.1 L 407.5 178.5 L 416.6 177.8 L 425.7 177.3 L 434.8 176.7 L 443.9 176.2 L 453.0 175.7 L 462.1 175.2 L 471.2 174.8 L 480.3 174.4 L 489.4 174.0 L 498.5 173.6 L 507.6 173.2 L 516.7 172.9" fill="none" stroke="#4a90d9" stroke-width="3.4" stroke-linejoin="round"/>
+  <text x="356.9" y="61.1" fill="#8a8a8a" text-anchor="end" font-weight="bold">do nothing</text>
+  <text x="97.3" y="161.6" fill="#e0645c" font-weight="bold">fix at once</text>
+  <text x="323.6" y="200.3" fill="#4a90d9" font-weight="bold">test first</text>
+  <line x1="97.3" y1="290.0" x2="97.3" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="97.3" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1</text>
+  <line x1="163.9" y1="290.0" x2="163.9" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="163.9" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2</text>
+  <line x1="230.4" y1="290.0" x2="230.4" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="230.4" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">3</text>
+  <line x1="297.0" y1="290.0" x2="297.0" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="297.0" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4</text>
+  <line x1="363.6" y1="290.0" x2="363.6" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="363.6" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">5</text>
+  <line x1="430.1" y1="290.0" x2="430.1" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="430.1" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">6</text>
+  <line x1="496.7" y1="290.0" x2="496.7" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="496.7" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">7</text>
+  <line x1="59.0" y1="290.0" x2="64.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="294.5" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="59.0" y1="228.1" x2="64.0" y2="228.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="232.6" fill="#8a8a8a" text-anchor="end" font-size="13">2</text>
+  <line x1="59.0" y1="166.3" x2="64.0" y2="166.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="170.8" fill="#8a8a8a" text-anchor="end" font-size="13">4</text>
+  <line x1="59.0" y1="104.4" x2="64.0" y2="104.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="108.9" fill="#8a8a8a" text-anchor="end" font-size="13">6</text>
+  <line x1="59.0" y1="42.6" x2="64.0" y2="42.6" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="47.1" fill="#8a8a8a" text-anchor="end" font-size="13">8</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Testing gains most where the other two plans cross.</text>
+</svg>
