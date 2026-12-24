@@ -1,0 +1,41 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="66.0" y1="229.5" x2="518.0" y2="229.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="66.0" y1="296.0" x2="66.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="524,229.5 515,225.0 515,234.0" fill="#8a8a8a"/><polygon points="66,16 61.5,25 70.5,25" fill="#8a8a8a"/>
+  <text x="76.0" y="22.0" fill="#8a8a8a">percent of GDP</text>
+  <rect x="80.8" y="110.6" width="51.8" height="118.9" rx="0" fill="#4a90d9" fill-opacity="0.28" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="106.7" y="103.6" fill="#4a90d9" text-anchor="middle" font-weight="bold">143</text>
+  <rect x="147.4" y="52.4" width="51.8" height="177.1" rx="0" fill="#e0645c" fill-opacity="0.28" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="173.3" y="45.4" fill="#e0645c" text-anchor="middle" font-weight="bold">213</text>
+  <rect x="214.0" y="229.5" width="51.8" height="58.2" rx="0" fill="#8a8a8a" fill-opacity="0.28" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="239.9" y="305.7" fill="#8a8a8a" text-anchor="middle" font-weight="bold">−70</text>
+  <rect x="317.6" y="110.6" width="51.8" height="118.9" rx="0" fill="#4a90d9" fill-opacity="0.28" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="343.5" y="103.6" fill="#4a90d9" text-anchor="middle" font-weight="bold"></text>
+  <rect x="317.6" y="102.3" width="51.8" height="8.3" rx="0" fill="#4a90d9" fill-opacity="0.7" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="343.5" y="95.3" fill="#4a90d9" text-anchor="middle" font-weight="bold">153</text>
+  <rect x="384.2" y="52.4" width="51.8" height="177.1" rx="0" fill="#e0645c" fill-opacity="0.28" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="410.1" y="45.4" fill="#e0645c" text-anchor="middle" font-weight="bold">213</text>
+  <rect x="450.8" y="229.5" width="51.8" height="49.9" rx="0" fill="#8a8a8a" fill-opacity="0.28" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="476.7" y="297.4" fill="#8a8a8a" text-anchor="middle" font-weight="bold">−60</text>
+  <text x="106.7" y="246.5" fill="#8a8a8a" text-anchor="middle" font-size="13">owned</text>
+  <text x="173.3" y="246.5" fill="#8a8a8a" text-anchor="middle" font-size="13">owed</text>
+  <text x="343.5" y="246.5" fill="#8a8a8a" text-anchor="middle" font-size="13">owned</text>
+  <text x="410.1" y="246.5" fill="#8a8a8a" text-anchor="middle" font-size="13">owed</text>
+  <text x="239.9" y="222.5" fill="#8a8a8a" text-anchor="middle" font-size="13">net</text>
+  <text x="476.7" y="222.5" fill="#8a8a8a" text-anchor="middle" font-size="13">net</text>
+  <text x="173.3" y="326.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">September 2026</text>
+  <text x="410.1" y="326.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">after the dollar falls 10%</text>
+  <line x1="61.0" y1="271.1" x2="66.0" y2="271.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="58.0" y="275.6" fill="#8a8a8a" text-anchor="end" font-size="13">−50</text>
+  <line x1="61.0" y1="229.5" x2="66.0" y2="229.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="58.0" y="234.0" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="61.0" y1="187.9" x2="66.0" y2="187.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="58.0" y="192.4" fill="#8a8a8a" text-anchor="end" font-size="13">50</text>
+  <line x1="61.0" y1="146.4" x2="66.0" y2="146.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="58.0" y="150.9" fill="#8a8a8a" text-anchor="end" font-size="13">100</text>
+  <line x1="61.0" y1="104.8" x2="66.0" y2="104.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="58.0" y="109.3" fill="#8a8a8a" text-anchor="end" font-size="13">150</text>
+  <line x1="61.0" y1="63.2" x2="66.0" y2="63.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="58.0" y="67.8" fill="#8a8a8a" text-anchor="end" font-size="13">200</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Debts are in dollars, two-thirds of the assets are not. A weaker dollar lifts only one side.</text>
+</svg>

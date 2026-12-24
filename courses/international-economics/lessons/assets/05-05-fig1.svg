@@ -1,0 +1,24 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="56.0" y1="300.0" x2="508.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="56.0" y1="300.0" x2="56.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="514,300.0 505,295.5 505,304.5" fill="#8a8a8a"/><polygon points="56,12 51.5,21 60.5,21" fill="#8a8a8a"/>
+  <text x="66.0" y="18.0" fill="#8a8a8a">unemployment, percent</text>
+  <path d="M 56.0 153.8 L 78.2 169.8 L 100.4 202.2 L 122.6 194.7 L 144.8 193.4 L 167.0 195.2 L 189.2 213.6 L 211.4 220.1 L 233.6 222.2 L 255.8 193.7 L 278.0 131.3 L 300.2 112.4 L 322.4 97.9 L 344.6 65.8 L 366.8 53.5 L 389.0 69.1 L 411.2 91.6 L 433.4 114.5 L 455.6 137.3 L 477.8 155.9 L 500.0 166.7" fill="none" stroke="#e0645c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 56.0 216.3 L 78.2 225.2 L 100.4 226.6 L 122.6 219.9 L 144.8 207.6 L 167.0 198.6 L 189.2 194.2 L 211.4 202.9 L 233.6 217.5 L 255.8 229.1 L 278.0 225.5 L 300.2 233.5 L 322.4 243.6 L 344.6 249.2 L 366.8 249.8 L 389.0 253.0 L 411.2 256.4 L 433.4 261.2 L 455.6 264.3 L 477.8 268.0 L 500.0 270.1" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <text x="380.8" y="53.5" fill="#e0645c" font-weight="bold">Spain</text>
+  <text x="366.8" y="237.8" fill="#4a90d9" font-weight="bold">Germany</text>
+  <line x1="255.8" y1="300.0" x2="255.8" y2="54.3" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="78.2" y1="300.0" x2="78.2" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="78.2" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2000</text>
+  <line x1="189.2" y1="300.0" x2="189.2" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="189.2" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2005</text>
+  <line x1="300.2" y1="300.0" x2="300.2" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="300.2" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2010</text>
+  <line x1="411.2" y1="300.0" x2="411.2" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="411.2" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2015</text>
+  <line x1="51.0" y1="205.5" x2="56.0" y2="205.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="48.0" y="210.0" fill="#8a8a8a" text-anchor="end" font-size="13">10</text>
+  <line x1="51.0" y1="111.0" x2="56.0" y2="111.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="48.0" y="115.5" fill="#8a8a8a" text-anchor="end" font-size="13">20</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">One currency and one interest rate, two economies (World Bank).</text>
+</svg>

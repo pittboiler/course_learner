@@ -1,0 +1,35 @@
+<svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="310.0" x2="508.0" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="310.0" x2="60.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="514,310.0 505,305.5 505,314.5" fill="#8a8a8a"/><polygon points="60,12 55.5,21 64.5,21" fill="#8a8a8a"/>
+  <text x="512.0" y="346.0" fill="#8a8a8a" text-anchor="end">imports</text>
+  <text x="70.0" y="18.0" fill="#8a8a8a">price</text>
+  <path d="M 60.0 212.1 L 285.6 212.1 L 285.6 163.1 L 60.0 163.1 L 60.0 212.1" fill="#4a90d9" opacity="0.25" stroke-linejoin="round"/>
+  <path d="M 60.0 163.1 L 285.6 163.1 L 285.6 114.1 L 60.0 114.1 L 60.0 163.1" fill="#8a8a8a" opacity="0.2" stroke-linejoin="round"/>
+  <path d="M 285.6 163.1 L 398.5 163.1 L 285.6 114.1 L 285.6 163.1" fill="#e0645c" opacity="0.35" stroke-linejoin="round"/>
+  <path d="M 285.6 212.1 L 398.5 163.1 L 285.6 163.1 L 285.6 212.1" fill="#e0645c" opacity="0.18" stroke-linejoin="round"/>
+  <line x1="82.6" y1="26.0" x2="488.7" y2="202.3" stroke="#4a90d9" stroke-width="3"/>
+  <line x1="60.0" y1="310.0" x2="488.7" y2="123.9" stroke="#8a8a8a" stroke-width="3"/>
+  <line x1="285.6" y1="212.1" x2="285.6" y2="114.1" stroke="#e0645c" stroke-width="3"/>
+  <circle cx="398.5" cy="163.1" r="5" fill="#8a8a8a"/>
+  <circle cx="285.6" cy="114.1" r="5" fill="#e0645c"/>
+  <circle cx="285.6" cy="212.1" r="5" fill="#e0645c"/>
+  <text x="124.4" y="38.7" fill="#4a90d9" font-weight="bold">Home import demand</text>
+  <text x="494.7" y="111.9" fill="#8a8a8a" text-anchor="end" font-weight="bold">Foreign export supply</text>
+  <text x="172.8" y="192.6" fill="#4a90d9" text-anchor="middle" font-weight="bold">gain: 400</text>
+  <text x="172.8" y="143.6" fill="#8a8a8a" text-anchor="middle" font-size="13">paid by Home buyers</text>
+  <text x="309.3" y="151.4" fill="#e0645c" font-size="13">100</text>
+  <line x1="55.0" y1="212.1" x2="60.0" y2="212.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="216.6" fill="#8a8a8a" text-anchor="end" font-size="13">20</text>
+  <line x1="55.0" y1="163.1" x2="60.0" y2="163.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="167.6" fill="#8a8a8a" text-anchor="end" font-size="13">30</text>
+  <line x1="55.0" y1="114.1" x2="60.0" y2="114.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="118.6" fill="#8a8a8a" text-anchor="end" font-size="13">40</text>
+  <line x1="285.6" y1="310.0" x2="285.6" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="285.6" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">40</text>
+  <line x1="398.5" y1="310.0" x2="398.5" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="398.5" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">60</text>
+  <line x1="285.6" y1="310.0" x2="285.6" y2="212.1" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="398.5" y1="310.0" x2="398.5" y2="163.1" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="280.0" y="372.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">A tariff of 20 raises the Home price by 10 and lowers what Foreign gets by 10.</text>
+</svg>

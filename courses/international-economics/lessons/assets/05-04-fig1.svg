@@ -1,0 +1,40 @@
+<svg viewBox="0 0 560 350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="180.3" x2="513.0" y2="180.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="292.0" x2="60.0" y2="20.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="519,180.3 510,175.8 510,184.8" fill="#8a8a8a"/><polygon points="60,14 55.5,23 64.5,23" fill="#8a8a8a"/>
+  <text x="70.0" y="20.0" fill="#8a8a8a">current account, percent of GDP</text>
+  <rect x="68.4" y="180.3" width="32.6" height="50.1" rx="0" fill="#e0645c" fill-opacity="0.28" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="84.7" y="248.4" fill="#e0645c" text-anchor="middle" font-size="13" font-weight="bold">−4.9</text>
+  <text x="84.7" y="173.3" fill="#8a8a8a" text-anchor="middle" font-size="12.5">1993</text>
+  <rect x="117.8" y="180.3" width="32.6" height="55.8" rx="0" fill="#e0645c" fill-opacity="0.28" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="134.2" y="254.1" fill="#e0645c" text-anchor="middle" font-size="13" font-weight="bold">−5.5</text>
+  <text x="134.2" y="173.3" fill="#8a8a8a" text-anchor="middle" font-size="12.5">1994</text>
+  <rect x="167.3" y="180.3" width="32.6" height="81.5" rx="0" fill="#e0645c" fill-opacity="0.28" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="183.6" y="279.8" fill="#e0645c" text-anchor="middle" font-size="13" font-weight="bold">−8.0</text>
+  <text x="183.6" y="173.3" fill="#8a8a8a" text-anchor="middle" font-size="12.5">1995</text>
+  <rect x="216.7" y="180.3" width="32.6" height="81.5" rx="0" fill="#e0645c" fill-opacity="0.28" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="233.1" y="279.8" fill="#e0645c" text-anchor="middle" font-size="13" font-weight="bold">−8.0</text>
+  <text x="233.1" y="173.3" fill="#8a8a8a" text-anchor="middle" font-size="12.5">1996</text>
+  <rect x="266.2" y="180.3" width="32.6" height="20.4" rx="0" fill="#e0645c" fill-opacity="0.28" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="282.5" y="218.7" fill="#e0645c" text-anchor="middle" font-size="13" font-weight="bold">−2.0</text>
+  <text x="282.5" y="173.3" fill="#8a8a8a" text-anchor="middle" font-size="12.5">1997</text>
+  <rect x="315.6" y="53.1" width="32.6" height="127.2" rx="0" fill="#4a90d9" fill-opacity="0.28" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="331.9" y="46.1" fill="#4a90d9" text-anchor="middle" font-size="13" font-weight="bold">12.5</text>
+  <text x="331.9" y="197.3" fill="#8a8a8a" text-anchor="middle" font-size="12.5">1998</text>
+  <rect x="365.1" y="80.7" width="32.6" height="99.6" rx="0" fill="#4a90d9" fill-opacity="0.28" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="381.4" y="73.7" fill="#4a90d9" text-anchor="middle" font-size="13" font-weight="bold">9.8</text>
+  <text x="381.4" y="197.3" fill="#8a8a8a" text-anchor="middle" font-size="12.5">1999</text>
+  <rect x="414.5" y="105.5" width="32.6" height="74.8" rx="0" fill="#4a90d9" fill-opacity="0.28" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="430.8" y="98.5" fill="#4a90d9" text-anchor="middle" font-size="13" font-weight="bold">7.4</text>
+  <text x="430.8" y="197.3" fill="#8a8a8a" text-anchor="middle" font-size="12.5">2000</text>
+  <rect x="464.0" y="137.3" width="32.6" height="43.1" rx="0" fill="#4a90d9" fill-opacity="0.28" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="480.3" y="130.3" fill="#4a90d9" text-anchor="middle" font-size="13" font-weight="bold">4.2</text>
+  <text x="480.3" y="197.3" fill="#8a8a8a" text-anchor="middle" font-size="12.5">2001</text>
+  <line x1="55.0" y1="281.8" x2="60.0" y2="281.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="286.3" fill="#8a8a8a" text-anchor="end" font-size="13">−10</text>
+  <line x1="55.0" y1="180.3" x2="60.0" y2="180.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="184.8" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="55.0" y1="78.8" x2="60.0" y2="78.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="83.3" fill="#8a8a8a" text-anchor="end" font-size="13">10</text>
+  <text x="280.0" y="342.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Thailand: from −8 to +12.5 percent of GDP in two years (World Bank).</text>
+</svg>

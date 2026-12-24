@@ -1,0 +1,50 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="62.0" y1="300.0" x2="270.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="62.0" y1="300.0" x2="62.0" y2="32.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="276,300.0 267,295.5 267,304.5" fill="#8a8a8a"/><polygon points="62,26 57.5,35 66.5,35" fill="#8a8a8a"/>
+  <line x1="62.0" y1="137.5" x2="252.5" y2="300.0" stroke="#8a8a8a" stroke-width="2.6"/>
+  <line x1="62.0" y1="56.2" x2="252.5" y2="300.0" stroke="#4a90d9" stroke-width="2.6"/>
+  <circle cx="157.2" cy="218.8" r="5" fill="#8a8a8a"/>
+  <circle cx="157.2" cy="178.1" r="5" fill="#4a90d9"/>
+  <circle cx="252.5" cy="300.0" r="5" fill="#e0645c"/>
+  <text x="162.0" y="24.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">Home</text>
+  <text x="149.2" y="232.8" fill="#8a8a8a" text-anchor="end" font-size="13">alone</text>
+  <text x="165.2" y="172.1" fill="#4a90d9" font-size="13" font-weight="bold">trading</text>
+  <text x="218.5" y="292.0" fill="#e0645c" text-anchor="end" font-size="13">makes</text>
+  <line x1="157.2" y1="300.0" x2="157.2" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="157.2" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">200</text>
+  <line x1="252.5" y1="300.0" x2="252.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="252.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">400</text>
+  <line x1="57.0" y1="218.8" x2="62.0" y2="218.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="54.0" y="223.2" fill="#8a8a8a" text-anchor="end" font-size="13">400</text>
+  <line x1="57.0" y1="178.1" x2="62.0" y2="178.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="54.0" y="182.6" fill="#8a8a8a" text-anchor="end" font-size="13">600</text>
+  <line x1="57.0" y1="137.5" x2="62.0" y2="137.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="54.0" y="142.0" fill="#8a8a8a" text-anchor="end" font-size="13">800</text>
+  <line x1="57.0" y1="56.2" x2="62.0" y2="56.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="54.0" y="60.8" fill="#8a8a8a" text-anchor="end" font-size="13">1,200</text>
+  <line x1="338.0" y1="300.0" x2="546.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="338.0" y1="300.0" x2="338.0" y2="32.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="552,300.0 543,295.5 543,304.5" fill="#8a8a8a"/><polygon points="338,26 333.5,35 342.5,35" fill="#8a8a8a"/>
+  <line x1="338.0" y1="56.2" x2="480.9" y2="300.0" stroke="#8a8a8a" stroke-width="2.6"/>
+  <line x1="338.0" y1="56.2" x2="528.5" y2="300.0" stroke="#4a90d9" stroke-width="2.6"/>
+  <circle cx="409.4" cy="178.1" r="5" fill="#8a8a8a"/>
+  <circle cx="433.2" cy="178.1" r="5" fill="#4a90d9"/>
+  <circle cx="338.0" cy="56.2" r="5" fill="#e0645c"/>
+  <text x="438.0" y="24.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">Foreign</text>
+  <text x="402.4" y="194.1" fill="#8a8a8a" text-anchor="end" font-size="13">alone</text>
+  <text x="441.2" y="172.1" fill="#4a90d9" font-size="13" font-weight="bold">trading</text>
+  <text x="347.0" y="58.2" fill="#e0645c" font-size="13">makes</text>
+  <line x1="409.4" y1="300.0" x2="409.4" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="409.4" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">150</text>
+  <line x1="480.9" y1="300.0" x2="480.9" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="480.9" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">300</text>
+  <line x1="528.5" y1="300.0" x2="528.5" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="528.5" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">400</text>
+  <line x1="333.0" y1="178.1" x2="338.0" y2="178.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="330.0" y="182.6" fill="#8a8a8a" text-anchor="end" font-size="13">600</text>
+  <line x1="333.0" y1="56.2" x2="338.0" y2="56.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="330.0" y="60.8" fill="#8a8a8a" text-anchor="end" font-size="13">1,200</text>
+  <text x="300.0" y="337.0" fill="#8a8a8a" text-anchor="middle" font-size="13">medicine across, shirts up</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Grey: what each can make. Blue: what each can have at 3 shirts a box.</text>
+</svg>

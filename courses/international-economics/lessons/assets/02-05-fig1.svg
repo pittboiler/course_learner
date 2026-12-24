@@ -1,0 +1,23 @@
+<svg viewBox="0 0 560 330" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <rect x="24.0" y="96.0" width="120.0" height="72.0" rx="5" fill="#4a90d9" fill-opacity="0.15" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="84.0" y="126.0" fill="#4a90d9" text-anchor="middle" font-weight="bold">Asta</text>
+  <text x="84.0" y="150.0" fill="#4a90d9" text-anchor="middle" font-size="13">makes parts</text>
+  <rect x="220.0" y="96.0" width="120.0" height="72.0" rx="5" fill="#e0645c" fill-opacity="0.15" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="280.0" y="126.0" fill="#e0645c" text-anchor="middle" font-weight="bold">Brel</text>
+  <text x="280.0" y="150.0" fill="#e0645c" text-anchor="middle" font-size="13">assembles: +30</text>
+  <rect x="416.0" y="96.0" width="120.0" height="72.0" rx="5" fill="#8a8a8a" fill-opacity="0.15" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="476.0" y="126.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">Coria</text>
+  <text x="476.0" y="150.0" fill="#8a8a8a" text-anchor="middle" font-size="13">buys phones</text>
+  <line x1="146.0" y1="132.0" x2="210.4" y2="132.0" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="216.0,132.0 208.8,128.5 208.8,135.5" fill="#8a8a8a"/>
+  <line x1="342.0" y1="132.0" x2="406.4" y2="132.0" stroke="#8a8a8a" stroke-width="2"/>
+  <polygon points="412.0,132.0 404.8,128.5 404.8,135.5" fill="#8a8a8a"/>
+  <text x="181.0" y="120.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">100</text>
+  <text x="377.0" y="120.0" fill="#8a8a8a" text-anchor="middle" font-weight="bold">130</text>
+  <text x="280.0" y="50.0" fill="#8a8a8a" text-anchor="middle">What customs records: 230 of exports</text>
+  <path d="M 84 176 C 84 236, 476 236, 476 180" fill="none" stroke="#4a90d9" stroke-width="2" stroke-dasharray="6 5"/><path d="M 280 176 C 280 206, 446 206, 452 180" fill="none" stroke="#e0645c" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="180.0" y="236.0" fill="#4a90d9" text-anchor="middle" font-size="13">100 of value</text>
+  <text x="330.0" y="192.0" fill="#e0645c" text-anchor="middle" font-size="13">30</text>
+  <text x="280.0" y="270.0" fill="#8a8a8a" text-anchor="middle">What people earned: 130</text>
+  <text x="280.0" y="322.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">The parts cross two borders and are counted twice.</text>
+</svg>

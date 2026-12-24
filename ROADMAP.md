@@ -54,6 +54,7 @@ graph TD
         dyn[Dynamical Systems]
         sc[Stochastic Calculus]
         it[Information Theory]
+        intl[International Economics]
     end
     subgraph T2["Tier 2 — Destinations"]
         ggt[Grad Game Theory]
@@ -92,6 +93,8 @@ graph TD
     ra --> ggt
     micro0 --> gmicro
     micro0 --> macro0
+    micro0 --> intl
+    macro0 --> intl
     macro0 --> gmacro
     ra --> gmicro
     linalg --> gmicro
@@ -342,6 +345,7 @@ New field (Phase 9 in [EXPANSION.md](EXPANSION.md)).
 | `game-theory-refresher` | Game Theory | 0 | prob (light) | Normal/extensive form, Nash, mixed strategies, repeated games. |
 | `micro-refresher` | Mathematical Microeconomics | 0 | calc | Consumer/producer theory with calculus, Lagrangians, comparative statics. |
 | `macro-refresher` | Macroeconomics | 0 | calc, micro | GDP, inflation and jobs; growth; money and central banks; IS–LM, the Phillips curve and policy; exchange rates and the trilemma. |
+| `international-economics` | International Economics | 1 | micro, macro | Why countries trade and who gains; tariffs, trade wars and industrial policy; deficits and external wealth; exchange rates, pegs and currency crises. |
 | `grad-game-theory` | Grad Game Theory | 2 | game-theory, probability-theory, real-analysis | Optimization & fixed-points module, existence proofs, Bayesian games, mechanism design, repeated games/folk theorems. |
 | `grad-micro` | Grad Microeconomics | 2 | micro, real-analysis, linalg | Optimization module (convexity, KKT, duality, DP), choice/preference axioms, GE (Arrow–Debreu), welfare theorems, information economics. |
 | `grad-macro` | Grad Macroeconomics | 2 | grad-micro, macro, real-analysis, probability-theory | Recursive methods, growth, OLG, RBC/DSGE, consumption/investment, asset pricing, policy. The pair to grad-micro. |

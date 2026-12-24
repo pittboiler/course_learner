@@ -1,0 +1,29 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="62.0" y1="300.0" x2="478.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="62.0" y1="300.0" x2="62.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="484,300.0 475,295.5 475,304.5" fill="#8a8a8a"/><polygon points="62,12 57.5,21 66.5,21" fill="#8a8a8a"/>
+  <text x="482.0" y="336.0" fill="#8a8a8a" text-anchor="end">spending now</text>
+  <text x="72.0" y="18.0" fill="#8a8a8a">spending later</text>
+  <line x1="100.4" y1="42.1" x2="407.6" y2="300.0" stroke="#4a90d9" stroke-width="3"/>
+  <path d="M 143.6 35.0 L 146.9 40.9 L 150.2 46.6 L 153.5 52.1 L 156.8 57.5 L 160.1 62.8 L 163.4 67.9 L 166.7 73.0 L 170.0 77.8 L 173.3 82.6 L 176.6 87.3 L 179.9 91.8 L 183.2 96.2 L 186.5 100.6 L 189.8 104.8 L 193.1 108.9 L 196.4 113.0 L 199.7 116.9 L 203.0 120.8 L 206.3 124.6 L 209.6 128.2 L 212.9 131.9 L 216.2 135.4 L 219.5 138.9 L 222.8 142.2 L 226.1 145.6 L 229.4 148.8 L 232.7 152.0 L 236.0 155.1 L 239.3 158.2 L 242.6 161.2 L 245.9 164.1 L 249.2 167.0 L 252.5 169.8 L 255.8 172.6 L 259.1 175.3 L 262.4 177.9 L 265.7 180.6 L 269.0 183.1 L 272.3 185.6 L 275.6 188.1 L 278.9 190.5 L 282.2 192.9 L 285.5 195.3 L 288.8 197.6 L 292.1 199.8 L 295.4 202.0 L 298.7 204.2 L 302.0 206.4 L 305.3 208.5 L 308.6 210.5 L 311.9 212.6 L 315.2 214.6 L 318.5 216.6 L 321.8 218.5 L 325.1 220.4 L 328.4 222.3 L 331.7 224.1 L 335.0 225.9 L 338.3 227.7 L 341.6 229.5 L 344.9 231.2 L 348.2 232.9 L 351.5 234.6 L 354.8 236.2 L 358.1 237.9 L 361.4 239.5 L 364.7 241.0 L 368.0 242.6 L 371.3 244.1 L 374.6 245.6 L 377.9 247.1 L 381.2 248.6 L 384.5 250.0 L 387.8 251.5 L 391.1 252.9 L 394.4 254.3 L 397.7 255.6 L 401.0 257.0 L 404.3 258.3 L 407.6 259.6" fill="none" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="3 4" stroke-linejoin="round"/>
+  <path d="M 134.0 22.7 L 137.0 28.4 L 140.0 34.0 L 143.0 39.4 L 146.0 44.7 L 149.0 49.8 L 152.0 54.8 L 155.0 59.8 L 158.0 64.6 L 161.0 69.3 L 164.0 73.8 L 167.0 78.3 L 170.0 82.7 L 173.0 87.0 L 176.0 91.2 L 179.0 95.3 L 182.0 99.3 L 185.0 103.2 L 188.0 107.0 L 191.0 110.8 L 194.0 114.4 L 197.0 118.1 L 200.0 121.6 L 203.0 125.0 L 206.0 128.4 L 209.0 131.7 L 212.0 135.0 L 215.0 138.2 L 218.0 141.3 L 221.0 144.4 L 224.0 147.4 L 227.0 150.4 L 230.0 153.3 L 233.0 156.1 L 236.0 158.9 L 239.0 161.6 L 242.0 164.3 L 245.0 167.0 L 248.0 169.6 L 251.0 172.1 L 254.0 174.6 L 257.0 177.1 L 260.0 179.5 L 263.0 181.9 L 266.0 184.2 L 269.0 186.5 L 272.0 188.8 L 275.0 191.0 L 278.0 193.2 L 281.0 195.3 L 284.0 197.4 L 287.0 199.5 L 290.0 201.6 L 293.0 203.6 L 296.0 205.6 L 299.0 207.5 L 302.0 209.4 L 305.0 211.3 L 308.0 213.2 L 311.0 215.0 L 314.0 216.8 L 317.0 218.6 L 320.0 220.4 L 323.0 222.1 L 326.0 223.8 L 329.0 225.5 L 332.0 227.1 L 335.0 228.7 L 338.0 230.3 L 341.0 231.9 L 344.0 233.5 L 347.0 235.0 L 350.0 236.5 L 353.0 238.0 L 356.0 239.5 L 359.0 240.9 L 362.0 242.4 L 365.0 243.8 L 368.0 245.2 L 371.0 246.6 L 374.0 247.9" fill="none" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="1 4" stroke-linejoin="round"/>
+  <circle cx="215.6" cy="138.8" r="5" fill="#e0645c"/>
+  <circle cx="254.0" cy="171.1" r="5" fill="#4a90d9"/>
+  <line x1="215.6" y1="138.8" x2="215.6" y2="300.0" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="62.0" y1="138.8" x2="215.6" y2="138.8" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="254.0" y1="171.1" x2="254.0" y2="300.0" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="62.0" y1="171.1" x2="254.0" y2="171.1" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="215.6" y1="300.0" x2="215.6" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="215.6" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">72</text>
+  <line x1="254.0" y1="300.0" x2="254.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="254.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">80</text>
+  <line x1="57.0" y1="171.1" x2="62.0" y2="171.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="54.0" y="175.6" fill="#8a8a8a" text-anchor="end" font-size="13">80</text>
+  <line x1="57.0" y1="138.8" x2="62.0" y2="138.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="54.0" y="143.3" fill="#8a8a8a" text-anchor="end" font-size="13">90</text>
+  <text x="206.6" y="154.8" fill="#e0645c" text-anchor="end" font-weight="bold">income</text>
+  <text x="264.0" y="165.1" fill="#4a90d9" font-weight="bold">spending</text>
+  <text x="406.0" y="283.6" fill="#4a90d9" font-size="13">world lending line</text>
+  <text x="234.8" y="292.0" fill="#e0645c" text-anchor="middle" font-weight="bold">8</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Income dips to 72. Borrowing 8 now and repaying 10 later keeps spending at 80.</text>
+</svg>

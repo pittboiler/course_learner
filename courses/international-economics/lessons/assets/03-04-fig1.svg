@@ -1,0 +1,37 @@
+<svg viewBox="0 0 560 380" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="310.0" x2="508.0" y2="310.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="310.0" x2="60.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="514,310.0 505,305.5 505,314.5" fill="#8a8a8a"/><polygon points="60,12 55.5,21 64.5,21" fill="#8a8a8a"/>
+  <text x="512.0" y="346.0" fill="#8a8a8a" text-anchor="end">quantity</text>
+  <text x="70.0" y="18.0" fill="#8a8a8a">price</text>
+  <path d="M 161.5 155.1 L 186.9 155.1 L 186.9 116.4 L 161.5 155.1" fill="#4a90d9" opacity="0.35" stroke-linejoin="round"/>
+  <path d="M 356.2 155.1 L 381.5 155.1 L 356.2 116.4 L 356.2 155.1" fill="#4a90d9" opacity="0.35" stroke-linejoin="round"/>
+  <path d="M 186.9 180.9 L 356.2 180.9 L 356.2 155.1 L 186.9 155.1 L 186.9 180.9" fill="#e0645c" opacity="0.3" stroke-linejoin="round"/>
+  <line x1="305.4" y1="38.9" x2="466.2" y2="284.2" stroke="#4a90d9" stroke-width="3"/>
+  <line x1="76.9" y1="284.2" x2="237.7" y2="38.9" stroke="#8a8a8a" stroke-width="3"/>
+  <line x1="60.0" y1="180.9" x2="483.1" y2="180.9" stroke="#8a8a8a" stroke-width="2"/>
+  <line x1="60.0" y1="116.4" x2="483.1" y2="116.4" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <line x1="60.0" y1="155.1" x2="483.1" y2="155.1" stroke="#e0645c" stroke-width="2.2"/>
+  <text x="483.1" y="197.9" fill="#8a8a8a" text-anchor="end" font-size="13">world 20</text>
+  <text x="483.1" y="150.1" fill="#e0645c" text-anchor="end" font-size="13" font-weight="bold">partner 24</text>
+  <text x="483.1" y="109.4" fill="#8a8a8a" text-anchor="end" font-size="13">world + tariff 30</text>
+  <text x="271.5" y="173.0" fill="#e0645c" text-anchor="middle" font-weight="bold">diversion 160</text>
+  <text x="271.5" y="142.3" fill="#4a90d9" text-anchor="middle" font-size="13">creation 18 + 18</text>
+  <text x="303.8" y="51.8" fill="#4a90d9" text-anchor="end" font-weight="bold">demand</text>
+  <text x="210.8" y="64.7" fill="#8a8a8a" text-anchor="end" font-weight="bold">home supply</text>
+  <line x1="161.5" y1="310.0" x2="161.5" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="161.5" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">24</text>
+  <line x1="186.9" y1="310.0" x2="186.9" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="186.9" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">30</text>
+  <line x1="356.2" y1="310.0" x2="356.2" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="356.2" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">70</text>
+  <line x1="381.5" y1="310.0" x2="381.5" y2="315.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="381.5" y="329.0" fill="#8a8a8a" text-anchor="middle" font-size="13">76</text>
+  <line x1="55.0" y1="180.9" x2="60.0" y2="180.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="185.4" fill="#8a8a8a" text-anchor="end" font-size="13">20</text>
+  <line x1="55.0" y1="155.1" x2="60.0" y2="155.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="159.6" fill="#8a8a8a" text-anchor="end" font-size="13">24</text>
+  <line x1="55.0" y1="116.4" x2="60.0" y2="116.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="120.9" fill="#8a8a8a" text-anchor="end" font-size="13">30</text>
+  <text x="280.0" y="372.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Cheaper for buyers than before, dearer for the country: the 40 old units now cost 4 more.</text>
+</svg>

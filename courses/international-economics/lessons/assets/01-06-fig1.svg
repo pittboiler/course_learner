@@ -1,0 +1,32 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="300.0" x2="518.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="300.0" x2="60.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="524,300.0 515,295.5 515,304.5" fill="#8a8a8a"/><polygon points="60,12 55.5,21 64.5,21" fill="#8a8a8a"/>
+  <text x="522.0" y="336.0" fill="#8a8a8a" text-anchor="end">cloth output</text>
+  <text x="70.0" y="18.0" fill="#8a8a8a">chemicals output</text>
+  <line x1="200.6" y1="26.0" x2="341.2" y2="300.0" stroke="#4a90d9" stroke-width="3"/>
+  <line x1="60.0" y1="94.5" x2="510.0" y2="240.6" stroke="#e0645c" stroke-width="2.2" stroke-dasharray="7 5"/>
+  <line x1="60.0" y1="74.0" x2="510.0" y2="220.1" stroke="#e0645c" stroke-width="3"/>
+  <circle cx="270.9" cy="163.0" r="5" fill="#8a8a8a"/>
+  <circle cx="258.3" cy="138.3" r="5" fill="#e0645c"/>
+  <line x1="270.9" y1="163.0" x2="270.9" y2="300.0" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <line x1="60.0" y1="163.0" x2="270.9" y2="163.0" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="260.9" y="183.0" fill="#8a8a8a" text-anchor="end" font-size="13">(150, 100)</text>
+  <text x="267.3" y="131.3" fill="#e0645c" font-weight="bold">(141, 118)</text>
+  <text x="215.2" y="39.7" fill="#4a90d9" font-weight="bold">all workers busy</text>
+  <text x="498.8" y="158.1" fill="#e0645c" text-anchor="end" font-weight="bold">all capital busy: 990</text>
+  <text x="498.8" y="261.7" fill="#e0645c" text-anchor="end" font-size="13">before: 900</text>
+  <line x1="200.6" y1="300.0" x2="200.6" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="200.6" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">100</text>
+  <line x1="341.2" y1="300.0" x2="341.2" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="341.2" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">200</text>
+  <line x1="481.9" y1="300.0" x2="481.9" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="481.9" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">300</text>
+  <line x1="55.0" y1="231.5" x2="60.0" y2="231.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="236.0" fill="#8a8a8a" text-anchor="end" font-size="13">50</text>
+  <line x1="55.0" y1="163.0" x2="60.0" y2="163.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="167.5" fill="#8a8a8a" text-anchor="end" font-size="13">100</text>
+  <line x1="55.0" y1="94.5" x2="60.0" y2="94.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="99.0" fill="#8a8a8a" text-anchor="end" font-size="13">150</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Ten percent more capital: chemicals up 18 percent, cloth down 6.</text>
+</svg>

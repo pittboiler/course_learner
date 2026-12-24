@@ -1,0 +1,36 @@
+<svg viewBox="0 0 560 350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="60.0" y1="286.0" x2="528.0" y2="286.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="60.0" y1="286.0" x2="60.0" y2="20.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="534,286.0 525,281.5 525,290.5" fill="#8a8a8a"/><polygon points="60,14 55.5,23 64.5,23" fill="#8a8a8a"/>
+  <text x="70.0" y="20.0" fill="#8a8a8a">Foreign hours ÷ Home hours</text>
+  <rect x="78.4" y="56.7" width="55.2" height="229.3" rx="0" fill="#4a90d9" fill-opacity="0.25" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="106.0" y="49.7" fill="#4a90d9" text-anchor="middle" font-weight="bold">8</text>
+  <text x="106.0" y="306.0" fill="#8a8a8a" text-anchor="middle">chips</text>
+  <rect x="170.4" y="142.7" width="55.2" height="143.3" rx="0" fill="#4a90d9" fill-opacity="0.25" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="198.0" y="135.7" fill="#4a90d9" text-anchor="middle" font-weight="bold">5</text>
+  <text x="198.0" y="306.0" fill="#8a8a8a" text-anchor="middle">machinery</text>
+  <rect x="262.4" y="200.0" width="55.2" height="86.0" rx="0" fill="#4a90d9" fill-opacity="0.25" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="290.0" y="193.0" fill="#4a90d9" text-anchor="middle" font-weight="bold">3</text>
+  <text x="290.0" y="306.0" fill="#8a8a8a" text-anchor="middle">cars</text>
+  <rect x="354.4" y="228.7" width="55.2" height="57.3" rx="0" fill="#e0645c" fill-opacity="0.25" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="382.0" y="248.7" fill="#e0645c" text-anchor="middle" font-weight="bold">2</text>
+  <text x="382.0" y="306.0" fill="#8a8a8a" text-anchor="middle">furniture</text>
+  <rect x="446.4" y="257.3" width="55.2" height="28.7" rx="0" fill="#e0645c" fill-opacity="0.25" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="474.0" y="250.3" fill="#e0645c" text-anchor="middle" font-weight="bold">1</text>
+  <text x="474.0" y="306.0" fill="#8a8a8a" text-anchor="middle">shirts</text>
+  <line x1="60.0" y1="214.3" x2="520.0" y2="214.3" stroke="#8a8a8a" stroke-width="2.4" stroke-dasharray="7 5"/>
+  <text x="520.0" y="205.3" fill="#8a8a8a" text-anchor="end" font-weight="bold">relative wage 2.5</text>
+  <text x="207.2" y="79.6" fill="#4a90d9">Home makes these</text>
+  <text x="368.2" y="171.3" fill="#e0645c">Foreign makes these</text>
+  <line x1="55.0" y1="286.0" x2="60.0" y2="286.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="290.5" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="55.0" y1="228.7" x2="60.0" y2="228.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="233.2" fill="#8a8a8a" text-anchor="end" font-size="13">2</text>
+  <line x1="55.0" y1="171.3" x2="60.0" y2="171.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="175.8" fill="#8a8a8a" text-anchor="end" font-size="13">4</text>
+  <line x1="55.0" y1="114.0" x2="60.0" y2="114.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="118.5" fill="#8a8a8a" text-anchor="end" font-size="13">6</text>
+  <line x1="55.0" y1="56.7" x2="60.0" y2="56.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="52.0" y="61.2" fill="#8a8a8a" text-anchor="end" font-size="13">8</text>
+  <text x="280.0" y="342.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Home makes a good when its productivity edge is bigger than its wage edge.</text>
+</svg>

@@ -115,6 +115,18 @@
       "blurb": "GDP, inflation and jobs; growth; money and central banks; IS-LM, the Phillips curve and policy; exchange rates and the trilemma."
     },
     {
+      "id": "international-economics",
+      "title": "International Economics",
+      "tier": 1,
+      "field": "Economics & Finance",
+      "prereqs": [
+        "micro-refresher",
+        "macro-refresher"
+      ],
+      "lessons_estimate": 29,
+      "blurb": "Why countries trade and who gains; tariffs, trade wars and industrial policy; deficits and external wealth; exchange rates, pegs and currency crises."
+    },
+    {
       "id": "real-analysis",
       "title": "Real Analysis",
       "tier": 1,

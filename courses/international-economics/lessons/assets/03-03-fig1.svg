@@ -1,0 +1,32 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="66.0" y1="137.2" x2="508.0" y2="137.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="66.0" y1="304.0" x2="66.0" y2="18.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="514,137.2 505,132.7 505,141.7" fill="#8a8a8a"/><polygon points="66,12 61.5,21 70.5,21" fill="#8a8a8a"/>
+  <text x="512.0" y="340.0" fill="#8a8a8a" text-anchor="end">Home's tariff</text>
+  <text x="76.0" y="18.0" fill="#8a8a8a">Home's gain or loss</text>
+  <path d="M 66.0 137.2 L 71.4 133.1 L 76.8 129.1 L 82.3 125.2 L 87.7 121.4 L 93.1 117.7 L 98.5 114.1 L 104.0 110.6 L 109.4 107.2 L 114.8 103.9 L 120.2 100.7 L 125.7 97.6 L 131.1 94.7 L 136.5 91.8 L 141.9 89.0 L 147.4 86.4 L 152.8 83.8 L 158.2 81.4 L 163.7 79.0 L 169.1 76.8 L 174.5 74.7 L 179.9 72.6 L 185.4 70.7 L 190.8 68.9 L 196.2 67.1 L 201.6 65.5 L 207.1 64.0 L 212.5 62.6 L 217.9 61.3 L 223.3 60.1 L 228.8 59.0 L 234.2 58.0 L 239.6 57.1 L 245.0 56.4 L 250.4 55.7 L 255.9 55.1 L 261.3 54.6 L 266.7 54.3 L 272.1 54.0 L 277.6 53.9 L 283.0 53.8 L 288.4 53.9 L 293.9 54.0 L 299.3 54.3 L 304.7 54.6 L 310.1 55.1 L 315.5 55.7 L 321.0 56.4 L 326.4 57.1 L 331.8 58.0 L 337.2 59.0 L 342.7 60.1 L 348.1 61.3 L 353.5 62.6 L 359.0 64.0 L 364.4 65.5 L 369.8 67.1 L 375.2 68.9 L 380.6 70.7 L 386.1 72.6 L 391.5 74.7 L 396.9 76.8 L 402.4 79.0 L 407.8 81.4 L 413.2 83.8 L 418.6 86.4 L 424.0 89.0 L 429.5 91.8 L 434.9 94.7 L 440.3 97.6 L 445.8 100.7 L 451.2 103.9 L 456.6 107.2 L 462.0 110.6 L 467.5 114.1 L 472.9 117.7 L 478.3 121.4 L 483.7 125.2 L 489.1 129.1 L 494.6 133.1 L 500.0 137.2" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 66.0 276.2 L 71.4 272.1 L 76.8 268.1 L 82.3 264.2 L 87.7 260.4 L 93.1 256.7 L 98.5 253.1 L 104.0 249.6 L 109.4 246.2 L 114.8 242.9 L 120.2 239.7 L 125.7 236.6 L 131.1 233.7 L 136.5 230.8 L 141.9 228.0 L 147.4 225.4 L 152.8 222.8 L 158.2 220.4 L 163.7 218.0 L 169.1 215.8 L 174.5 213.6 L 179.9 211.6 L 185.4 209.7 L 190.8 207.9 L 196.2 206.1 L 201.6 204.5 L 207.1 203.0 L 212.5 201.6 L 217.9 200.3 L 223.3 199.1 L 228.8 198.0 L 234.2 197.0 L 239.6 196.1 L 245.0 195.4 L 250.4 194.7 L 255.9 194.1 L 261.3 193.6 L 266.7 193.3 L 272.1 193.0 L 277.6 192.9 L 283.0 192.8 L 288.4 192.9 L 293.9 193.0 L 299.3 193.3 L 304.7 193.6 L 310.1 194.1 L 315.5 194.7 L 321.0 195.4 L 326.4 196.1 L 331.8 197.0 L 337.2 198.0 L 342.7 199.1 L 348.1 200.3 L 353.5 201.6 L 359.0 203.0 L 364.4 204.5 L 369.8 206.1 L 375.2 207.9 L 380.6 209.7 L 386.1 211.6 L 391.5 213.6 L 396.9 215.8 L 402.4 218.0 L 407.8 220.4 L 413.2 222.8 L 418.6 225.4 L 424.0 228.0 L 429.5 230.8 L 434.9 233.7 L 440.3 236.6 L 445.8 239.7 L 451.2 242.9 L 456.6 246.2 L 462.0 249.6 L 467.5 253.1 L 472.9 256.7 L 478.3 260.4 L 483.7 264.2 L 489.1 268.1 L 494.6 272.1 L 500.0 276.2" fill="none" stroke="#e0645c" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="66.0" cy="137.2" r="5" fill="#8a8a8a"/>
+  <circle cx="283.0" cy="53.8" r="5" fill="#4a90d9"/>
+  <circle cx="66.0" cy="276.2" r="5" fill="#e0645c"/>
+  <circle cx="283.0" cy="192.8" r="5" fill="#e0645c"/>
+  <line x1="283.0" y1="192.8" x2="283.0" y2="53.8" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="283.0" y="43.8" fill="#4a90d9" text-anchor="middle" font-weight="bold">+300</text>
+  <text x="307.0" y="182.8" fill="#e0645c" text-anchor="middle" font-weight="bold">−200</text>
+  <text x="76.0" y="290.2" fill="#e0645c" font-weight="bold">−500</text>
+  <text x="500.0" y="48.2" fill="#4a90d9" text-anchor="end" font-weight="bold">Foreign does nothing</text>
+  <text x="500.0" y="178.9" fill="#e0645c" text-anchor="end" font-weight="bold">Foreign charges 20</text>
+  <text x="174.5" y="155.2" fill="#8a8a8a" text-anchor="middle" font-size="13">10</text>
+  <text x="391.5" y="155.2" fill="#8a8a8a" text-anchor="middle" font-size="13">30</text>
+  <text x="500.0" y="155.2" fill="#8a8a8a" text-anchor="middle" font-size="13">40</text>
+  <text x="271.0" y="155.2" fill="#8a8a8a" text-anchor="middle" font-size="13">20</text>
+  <line x1="61.0" y1="248.4" x2="66.0" y2="248.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="58.0" y="252.9" fill="#8a8a8a" text-anchor="end" font-size="13">−400</text>
+  <line x1="61.0" y1="192.8" x2="66.0" y2="192.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="58.0" y="197.3" fill="#8a8a8a" text-anchor="end" font-size="13">−200</text>
+  <line x1="61.0" y1="137.2" x2="66.0" y2="137.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="58.0" y="141.7" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="61.0" y1="81.6" x2="66.0" y2="81.6" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="58.0" y="86.1" fill="#8a8a8a" text-anchor="end" font-size="13">200</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Whatever Foreign does, 20 is best. Both reason that way, and both lose 200.</text>
+</svg>
