@@ -94,4 +94,4 @@ At $x = 0.5$ the log odds are 0, so $0.5$. The odds fall to $0.45$ of what they 
 
 - **Backward:** The soil line takes the place of the common average in [3.2](03-02-partial-pooling.md) and [3.4](03-04-rankings-and-small-groups.md).
 - **Forward:** [5.4](05-04-from-an-odd-sample-to-a-population.md) uses such a model with states and age groups in place of counties.
-- **Sideways:** [`econometrics` 2.5](../../econometrics/lessons/02-05-clustered-standard-errors.md) handles the shared part of errors within a group by widening standard errors. Here the shared part is modeled and used.
+- **Sideways:** [`econometrics` 2.5](../../econometrics/lessons/02-05-clustered-standard-errors.md) handles the shared part of errors within a group by widening standard errors. Here the shared part is modeled and used. Coefficients that vary from person to person are also what makes demand models for cars believable: [`industrial-organization` 7.2](../../industrial-organization/lessons/07-02-demand-for-many-products.md).
