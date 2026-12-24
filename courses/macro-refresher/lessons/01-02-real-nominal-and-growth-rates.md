@@ -103,5 +103,5 @@ Output is exactly where it started: $0.98 \times (1/0.98) = 1$. The two annualiz
 ## Connections
 
 - **Backward:** the shortcut is the first-order Taylor expansion of $\ln(1+g)$ from [`calc-refresher` 1.3](../../calc-refresher/lessons/01-03-linearization-and-taylor.md), and the neglected piece $g_Pg_Y$ is the second-order term.
-- **Forward:** [1.3](01-03-inflation-and-the-price-index.md) runs the same old-basket, new-basket comparison on prices instead of quantities. [2.5](02-05-growth-accounting-and-why-countries-differ.md) uses the product rule to split growth by source, and [3.2](03-02-the-quantity-theory-and-inflation.md) uses it to turn money growth into inflation.
+- **Forward:** [1.3](01-03-inflation-and-the-price-index.md) runs the same old-basket, new-basket comparison on prices instead of quantities. [2.5](02-05-growth-accounting-and-why-countries-differ.md) uses the product rule to split growth by source, and [3.2](03-02-the-quantity-theory-and-inflation.md) uses it to turn money growth into inflation. Month-on-month, annualized and year-on-year rates of the same series are compared in [`time-series` 1.1](../../time-series/lessons/01-01-whats-in-a-series.md).
 - **Sideways:** in continuous time a constant growth rate is the equation $\dot Y = gY$ of [`ode-refresher`](../../ode-refresher/syllabus.md), with solution $Y_0e^{gt}$.

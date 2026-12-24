@@ -924,7 +924,7 @@ An AR(1) with $\phi=1$: shocks are permanent and the variance grows without boun
 
 $$y_t = y_{t-1}+\varepsilon_t, \qquad \operatorname{Var}(y_t)=t\sigma^2_\varepsilon\to\infty$$
 
-Dickey-Fuller tests it, with the unit root as the **null** — so failing to reject is not evidence of stationarity, and these tests have poor power against $\phi$ near one.
+Dickey-Fuller tests it, with the unit root as the **null** — so failing to reject is not evidence of stationarity, and these tests have poor power against $\phi$ near one. Critical values and power are in [`time-series` 3.2](../time-series/lessons/03-02-testing-for-a-unit-root.md).
 
 *Introduced:* [5.5](lessons/05-05-a-taste-of-time-series.md)
 
@@ -942,7 +942,7 @@ Two nonstationary series tied together by a stationary linear combination.
 
 $$y_t,\ x_t \sim I(1) \quad\text{but}\quad u_t = y_t-\beta x_t \sim I(0)$$
 
-Then the levels regression is **not** spurious and $\hat\beta$ is **superconsistent**, converging at rate $T$ rather than $\sqrt T$. Test with Engle-Granger (unit root in the residuals, using cointegration critical values, not standard ones). Differencing a cointegrated pair discards the long-run relationship, which is what the error-correction model exists to retain.
+Then the levels regression is **not** spurious and $\hat\beta$ is **superconsistent**, converging at rate $T$ rather than $\sqrt T$. Test with Engle-Granger (unit root in the residuals, using cointegration critical values, not standard ones). Differencing a cointegrated pair discards the long-run relationship, which is what the error-correction model exists to retain. Both are taught in [`time-series` 3.3](../time-series/lessons/03-03-spurious-regression-and-cointegration.md) and [3.4](../time-series/lessons/03-04-error-correction.md).
 
 *Introduced:* [5.5](lessons/05-05-a-taste-of-time-series.md)
 

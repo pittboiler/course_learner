@@ -102,4 +102,4 @@ With ample reserves the demand curve is flat there, so the overnight rate stays 
 
 - **Backward:** $Y^n$ is the output of [2.1](02-01-production-and-who-gets-what.md) and [2.4](02-04-the-solow-model.md) with labor at its natural rate, $u^n$ being the steady state of [1.4](01-04-unemployment-stocks-and-flows.md).
 - **Forward:** the rest of this module explains the gap. [4.2](04-02-the-keynesian-cross-and-the-multiplier.md) and [4.3](04-03-the-is-curve.md) say what sets $x$; [4.5](04-05-the-phillips-curve.md) says what $x$ does to inflation.
-- **Sideways:** [`grad-macro` 4.1](../../grad-macro/lessons/04-01-real-business-cycle.md) takes the opposite starting point, that fluctuations are movements *in* $Y^n$, and asks how far that goes.
+- **Sideways:** [`grad-macro` 4.1](../../grad-macro/lessons/04-01-real-business-cycle.md) takes the opposite starting point, that fluctuations are movements *in* $Y^n$, and asks how far that goes. How badly the gap is measured at the time, before later data arrive, is in [`time-series` 4.3](../../time-series/lessons/04-03-filling-gaps-and-splitting-trend-from-cycle.md).

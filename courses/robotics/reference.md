@@ -229,7 +229,7 @@ $$\dot x\sin\phi-\dot y\cos\phi = 0$$
 
 ### Kalman filter
 
-The Bayes filter for linear-Gaussian systems: predict with the motion model, then correct with a measurement weighted by the ratio of precisions.
+The Bayes filter for linear-Gaussian systems: predict with the motion model, then correct with a measurement weighted by the ratio of precisions. Derived for one hidden state in [`time-series` 4.2](../time-series/lessons/04-02-the-kalman-filter.md).
 
 $$K = \frac{\sigma_-^2}{\sigma_-^2+\sigma_z^2}, \qquad \frac{1}{\sigma_+^2} = \frac{1}{\sigma_-^2}+\frac{1}{\sigma_z^2}$$
 
