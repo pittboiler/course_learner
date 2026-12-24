@@ -1,0 +1,41 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="290.0" x2="538.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="290.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,290.0 535,285.5 535,294.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="326.0" fill="#8a8a8a" text-anchor="end">number of firms after entry</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">customers per firm, ratio to before</text>
+  <path d="M 100.8 54.0 L 223.4 230.0 L 346.1 250.0 L 468.7 260.0" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="100.8" cy="54.0" r="5" fill="#4a90d9"/>
+  <circle cx="223.4" cy="230.0" r="5" fill="#4a90d9"/>
+  <circle cx="346.1" cy="250.0" r="5" fill="#4a90d9"/>
+  <circle cx="468.7" cy="260.0" r="5" fill="#4a90d9"/>
+  <path d="M 100.8 86.0 L 223.4 194.0 L 346.1 242.0 L 468.7 244.0" fill="none" stroke="#e0645c" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="100.8" cy="86.0" r="5" fill="#e0645c"/>
+  <circle cx="223.4" cy="194.0" r="5" fill="#e0645c"/>
+  <circle cx="346.1" cy="242.0" r="5" fill="#e0645c"/>
+  <circle cx="468.7" cy="244.0" r="5" fill="#e0645c"/>
+  <path d="M 100.8 238.0 L 223.4 250.0 L 346.1 244.0 L 468.7 258.0" fill="none" stroke="#8a8a8a" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="100.8" cy="238.0" r="5" fill="#8a8a8a"/>
+  <circle cx="223.4" cy="250.0" r="5" fill="#8a8a8a"/>
+  <circle cx="346.1" cy="244.0" r="5" fill="#8a8a8a"/>
+  <circle cx="468.7" cy="258.0" r="5" fill="#8a8a8a"/>
+  <text x="114.8" y="54.0" fill="#4a90d9">doctors</text>
+  <text x="231.4" y="184.0" fill="#e0645c">tire dealers</text>
+  <text x="100.8" y="278.0" fill="#8a8a8a" text-anchor="middle">plumbers</text>
+  <line x1="64.0" y1="250.0" x2="530.0" y2="250.0" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="4 5"/>
+  <line x1="59.0" y1="250.0" x2="64.0" y2="250.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="254.5" fill="#8a8a8a" text-anchor="end" font-size="13">1.0</text>
+  <line x1="59.0" y1="150.0" x2="64.0" y2="150.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="154.5" fill="#8a8a8a" text-anchor="end" font-size="13">1.5</text>
+  <line x1="59.0" y1="50.0" x2="64.0" y2="50.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="54.5" fill="#8a8a8a" text-anchor="end" font-size="13">2.0</text>
+  <line x1="100.8" y1="290.0" x2="100.8" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="100.8" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2</text>
+  <line x1="223.4" y1="290.0" x2="223.4" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="223.4" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">3</text>
+  <line x1="346.1" y1="290.0" x2="346.1" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="346.1" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4</text>
+  <line x1="468.7" y1="290.0" x2="468.7" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="468.7" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">5</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Once there are three or four, one more changes little</text>
+</svg>

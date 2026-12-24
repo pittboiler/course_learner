@@ -235,6 +235,8 @@ science, and ethics & decision theory moved to Phase 11.)
   and the Kalman filter, volatility models or vector autoregressions.
 - [x] `bayesian-statistics` (1, 31) — built 2026-12-24 (31 lessons + reference card); Bayes' rule appears in 30+ courses, but none taught priors in practice,
   hierarchical models, Markov chain Monte Carlo or model checking.
+- [x] `industrial-organization` (1, 36) — built 2026-12-24 (36 lessons + reference card); monopoly and Cournot were taught in three courses,
+  but none covered mergers, market definition, platforms, network effects, vertical contracts, price regulation or demand estimation.
 
 ---
 
@@ -350,7 +352,7 @@ changes the brief lists) → roots (`ethics`, `fundamental-theology`,
   planned). `political-philosophy` and `political-economy` were rewritten against the new
   owners. Pedagogy is settled in [HUMANITIES-BUILD-BRIEF.md](HUMANITIES-BUILD-BRIEF.md);
   the pilot to build is `philosophical-method`.
-- **Library now holds 182 courses across 12 fields.** Earlier count:
+- **Library now holds 183 courses across 12 fields.** Earlier count:
 - **Library now holds 132 courses across 10 fields** (Foundations 6, Mathematics 29,
   Computer Science 16, Physics 18, Chemistry 9, Engineering 29, Earth & Space 6,
   Life Sciences 9, Economics & Finance 8, Humanities 2). Every course has a syllabus.

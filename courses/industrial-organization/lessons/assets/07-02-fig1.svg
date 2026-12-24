@@ -1,0 +1,34 @@
+<svg viewBox="0 0 560 350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="190.0" y1="280.0" x2="520.0" y2="280.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="190.0" y1="280.0" x2="190.0" y2="24.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="180.0" y="72.0" fill="#8a8a8a" text-anchor="end" font-size="14">buys no new car</text>
+  <rect x="190.0" y="38.0" width="300.3" height="24.0" rx="0" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <rect x="190.0" y="66.0" width="18.2" height="24.0" rx="0" fill="#4a90d9" fill-opacity="0.7" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="482.3" y="55.0" fill="#8a8a8a" text-anchor="end" font-size="13">91</text>
+  <text x="216.2" y="83.0" fill="#8a8a8a" font-size="13">5.5</text>
+  <text x="180.0" y="152.0" fill="#8a8a8a" text-anchor="end" font-size="14">Cadillac DeVille</text>
+  <rect x="190.0" y="118.0" width="1.5" height="24.0" rx="0" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <rect x="190.0" y="146.0" width="20.8" height="24.0" rx="0" fill="#4a90d9" fill-opacity="0.7" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="198.6" y="135.0" fill="#8a8a8a" font-size="13">0.18</text>
+  <text x="218.8" y="163.0" fill="#8a8a8a" font-size="13">6.3</text>
+  <text x="180.0" y="232.0" fill="#8a8a8a" text-anchor="end" font-size="14">Honda Accord</text>
+  <rect x="190.0" y="198.0" width="1.5" height="24.0" rx="0" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <rect x="190.0" y="226.0" width="6.3" height="24.0" rx="0" fill="#4a90d9" fill-opacity="0.7" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="199.5" y="215.0" fill="#8a8a8a" font-size="13">0.44</text>
+  <text x="204.3" y="243.0" fill="#8a8a8a" font-size="13">1.9</text>
+  <rect x="340.0" y="134.0" width="14.0" height="14.0" rx="0" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="360.0" y="146.0" fill="#8a8a8a" font-size="13">plain logit</text>
+  <rect x="340.0" y="156.0" width="14.0" height="14.0" rx="0" fill="#4a90d9" fill-opacity="0.7" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="360.0" y="168.0" fill="#8a8a8a" font-size="13">people who differ</text>
+  <line x1="190.0" y1="280.0" x2="190.0" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="190.0" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0</text>
+  <line x1="272.5" y1="280.0" x2="272.5" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="272.5" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">25</text>
+  <line x1="355.0" y1="280.0" x2="355.0" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="355.0" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">50</text>
+  <line x1="437.5" y1="280.0" x2="437.5" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="437.5" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">75</text>
+  <line x1="520.0" y1="280.0" x2="520.0" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="520.0" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">100</text>
+  <text x="280.0" y="342.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Where buyers of a Lincoln Town Car go if its price rises (percent)</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="290.0" x2="538.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="290.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,290.0 535,285.5 535,294.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="326.0" fill="#8a8a8a" text-anchor="end">number of firms</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">patience</text>
+  <path d="M 89.9 246.7 L 141.7 174.4 L 193.4 138.3 L 245.2 116.7 L 297.0 102.2 L 348.8 91.9 L 400.6 84.2 L 452.3 78.1 L 504.1 73.3" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="89.9" cy="246.7" r="5" fill="#4a90d9"/>
+  <circle cx="141.7" cy="174.4" r="5" fill="#4a90d9"/>
+  <circle cx="193.4" cy="138.3" r="5" fill="#4a90d9"/>
+  <circle cx="245.2" cy="116.7" r="5" fill="#4a90d9"/>
+  <circle cx="297.0" cy="102.2" r="5" fill="#4a90d9"/>
+  <circle cx="348.8" cy="91.9" r="5" fill="#4a90d9"/>
+  <circle cx="400.6" cy="84.2" r="5" fill="#4a90d9"/>
+  <circle cx="452.3" cy="78.1" r="5" fill="#4a90d9"/>
+  <circle cx="504.1" cy="73.3" r="5" fill="#4a90d9"/>
+  <line x1="64.0" y1="69.4" x2="530.0" y2="69.4" stroke="#e0645c" stroke-width="2" stroke-dasharray="6 5"/>
+  <line x1="64.0" y1="137.9" x2="530.0" y2="137.9" stroke="#e0645c" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="74.4" y="61.4" fill="#e0645c" font-size="13">a cheat is found after 1 year: 0.91</text>
+  <text x="524.8" y="155.9" fill="#e0645c" text-anchor="end" font-size="13">found after 3 years: 0.75</text>
+  <text x="155.7" y="190.3" fill="#4a90d9">needed: 1 − 1/n</text>
+  <line x1="59.0" y1="290.0" x2="64.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="294.5" fill="#8a8a8a" text-anchor="end" font-size="13">0.4</text>
+  <line x1="59.0" y1="246.7" x2="64.0" y2="246.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="251.2" fill="#8a8a8a" text-anchor="end" font-size="13">0.5</text>
+  <line x1="59.0" y1="203.3" x2="64.0" y2="203.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="207.8" fill="#8a8a8a" text-anchor="end" font-size="13">0.6</text>
+  <line x1="59.0" y1="160.0" x2="64.0" y2="160.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="164.5" fill="#8a8a8a" text-anchor="end" font-size="13">0.7</text>
+  <line x1="59.0" y1="116.7" x2="64.0" y2="116.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="121.2" fill="#8a8a8a" text-anchor="end" font-size="13">0.8</text>
+  <line x1="59.0" y1="73.3" x2="64.0" y2="73.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="77.8" fill="#8a8a8a" text-anchor="end" font-size="13">0.9</text>
+  <line x1="59.0" y1="30.0" x2="64.0" y2="30.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="34.5" fill="#8a8a8a" text-anchor="end" font-size="13">1.0</text>
+  <line x1="89.9" y1="290.0" x2="89.9" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="89.9" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2</text>
+  <line x1="141.7" y1="290.0" x2="141.7" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="141.7" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">3</text>
+  <line x1="193.4" y1="290.0" x2="193.4" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="193.4" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4</text>
+  <line x1="245.2" y1="290.0" x2="245.2" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="245.2" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">5</text>
+  <line x1="297.0" y1="290.0" x2="297.0" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="297.0" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">6</text>
+  <line x1="348.8" y1="290.0" x2="348.8" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="348.8" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">7</text>
+  <line x1="400.6" y1="290.0" x2="400.6" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="400.6" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">8</text>
+  <line x1="452.3" y1="290.0" x2="452.3" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="452.3" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">9</text>
+  <line x1="504.1" y1="290.0" x2="504.1" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="504.1" y="309.0" fill="#8a8a8a" text-anchor="middle" font-size="13">10</text>
+  <text x="280.0" y="352.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Many firms and slow detection each break the deal</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg viewBox="0 0 560 340" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="262.0" x2="530.0" y2="262.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="34.0" x2="530.0" y2="34.0" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <text x="530.0" y="26.0" fill="#8a8a8a" text-anchor="end" font-size="13">brand price before generics = 100</text>
+  <rect x="84.2" y="122.9" width="76.0" height="139.1" rx="5" fill="#4a90d9" fill-opacity="0.75" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="122.2" y="114.9" fill="#4a90d9" text-anchor="middle" font-size="15" font-weight="bold">61</text>
+  <text x="122.2" y="282.0" fill="#8a8a8a" text-anchor="middle" font-size="14">1</text>
+  <rect x="200.8" y="157.1" width="76.0" height="104.9" rx="5" fill="#4a90d9" fill-opacity="0.75" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="238.8" y="149.1" fill="#4a90d9" text-anchor="middle" font-size="15" font-weight="bold">46</text>
+  <text x="238.8" y="282.0" fill="#8a8a8a" text-anchor="middle" font-size="14">2</text>
+  <rect x="317.2" y="214.1" width="76.0" height="47.9" rx="5" fill="#4a90d9" fill-opacity="0.75" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="355.2" y="206.1" fill="#4a90d9" text-anchor="middle" font-size="15" font-weight="bold">21</text>
+  <text x="355.2" y="282.0" fill="#8a8a8a" text-anchor="middle" font-size="14">4</text>
+  <rect x="433.8" y="251.7" width="76.0" height="10.3" rx="5" fill="#4a90d9" fill-opacity="0.75" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="471.8" y="243.7" fill="#4a90d9" text-anchor="middle" font-size="15" font-weight="bold">under 5</text>
+  <text x="471.8" y="282.0" fill="#8a8a8a" text-anchor="middle" font-size="14">6 or more</text>
+  <text x="297.0" y="304.0" fill="#8a8a8a" text-anchor="middle">number of generic makers</text>
+  <text x="280.0" y="332.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Price of a generic drug, as a share of the brand price</text>
+</svg>

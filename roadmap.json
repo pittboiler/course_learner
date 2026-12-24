@@ -127,6 +127,18 @@
       "blurb": "Why countries trade and who gains; tariffs, trade wars and industrial policy; deficits and external wealth; exchange rates, pegs and currency crises."
     },
     {
+      "id": "industrial-organization",
+      "title": "Industrial Organization",
+      "tier": 1,
+      "field": "Economics & Finance",
+      "prereqs": [
+        "micro-refresher",
+        "game-theory-refresher"
+      ],
+      "lessons_estimate": 36,
+      "blurb": "How firms with market power behave: markups and market definition, pricing and bundling, rivalry, cartels and entry, mergers, supply chains, platforms, innovation, regulation, and measuring it all from data."
+    },
+    {
       "id": "real-analysis",
       "title": "Real Analysis",
       "tier": 1,

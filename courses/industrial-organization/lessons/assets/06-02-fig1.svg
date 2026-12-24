@@ -1,0 +1,35 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="257.1" x2="538.0" y2="257.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="295.0" x2="64.0" y2="24.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="74.0" y="24.0" fill="#8a8a8a">price</text>
+  <text x="540.0" y="329.0" fill="#8a8a8a" text-anchor="end">how much advertisers want space</text>
+  <line x1="64.0" y1="206.7" x2="505.5" y2="282.4" stroke="#4a90d9" stroke-width="3"/>
+  <line x1="64.0" y1="206.7" x2="505.5" y2="55.2" stroke="#e0645c" stroke-width="3"/>
+  <circle cx="211.2" cy="231.9" r="5" fill="#4a90d9"/>
+  <circle cx="211.2" cy="156.2" r="5" fill="#e0645c"/>
+  <circle cx="358.3" cy="257.1" r="6" fill="#4a90d9"/>
+  <circle cx="358.3" cy="105.7" r="6" fill="#e0645c"/>
+  <text x="495.5" y="47.2" fill="#e0645c" text-anchor="end">advertisers pay</text>
+  <text x="211.2" y="221.9" fill="#4a90d9">readers pay 10</text>
+  <text x="362.3" y="247.1" fill="#4a90d9">readers pay nothing</text>
+  <text x="487.5" y="298.4" fill="#4a90d9" text-anchor="end" font-size="13">readers are paid</text>
+  <line x1="59.0" y1="257.1" x2="64.0" y2="257.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="261.6" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="59.0" y1="206.7" x2="64.0" y2="206.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="211.2" fill="#8a8a8a" text-anchor="end" font-size="13">20</text>
+  <line x1="59.0" y1="156.2" x2="64.0" y2="156.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="160.7" fill="#8a8a8a" text-anchor="end" font-size="13">40</text>
+  <line x1="59.0" y1="105.7" x2="64.0" y2="105.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="110.2" fill="#8a8a8a" text-anchor="end" font-size="13">60</text>
+  <line x1="59.0" y1="55.2" x2="64.0" y2="55.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="59.7" fill="#8a8a8a" text-anchor="end" font-size="13">80</text>
+  <line x1="64.0" y1="295.0" x2="64.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0</text>
+  <line x1="211.2" y1="295.0" x2="211.2" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="211.2" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">30</text>
+  <line x1="358.3" y1="295.0" x2="358.3" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="358.3" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">60</text>
+  <line x1="505.5" y1="295.0" x2="505.5" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="505.5" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">90</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">The more one side is worth to the other, the less it pays</text>
+</svg>

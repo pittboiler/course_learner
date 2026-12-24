@@ -1,0 +1,52 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="290.0" x2="538.0" y2="290.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="290.0" x2="64.0" y2="32.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,290.0 535,285.5 535,294.5" fill="#8a8a8a"/><polygon points="64,26 59.5,35 68.5,35" fill="#8a8a8a"/>
+  <text x="74.0" y="32.0" fill="#8a8a8a">dollars for a pack of 12</text>
+  <line x1="97.7" y1="134.4" x2="97.7" y2="134.4" stroke="#8a8a8a" stroke-width="2"/>
+  <circle cx="97.7" cy="134.4" r="6" fill="#8a8a8a"/>
+  <text x="97.7" y="122.4" fill="#8a8a8a" text-anchor="middle" font-size="13">9.43</text>
+  <line x1="141.7" y1="134.4" x2="141.7" y2="138.4" stroke="#4a90d9" stroke-width="2"/>
+  <circle cx="141.7" cy="138.4" r="6" fill="#4a90d9"/>
+  <text x="141.7" y="160.4" fill="#8a8a8a" text-anchor="middle" font-size="13">9.38</text>
+  <line x1="185.7" y1="134.4" x2="185.7" y2="86.0" stroke="#e0645c" stroke-width="2"/>
+  <circle cx="185.7" cy="86.0" r="6" fill="#e0645c"/>
+  <text x="185.7" y="74.0" fill="#8a8a8a" text-anchor="middle" font-size="13">10.03</text>
+  <line x1="81.7" y1="134.4" x2="201.7" y2="134.4" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4 5"/>
+  <text x="141.7" y="308.0" fill="#8a8a8a" text-anchor="middle" font-size="14">Anheuser-Busch</text>
+  <line x1="253.0" y1="234.4" x2="253.0" y2="234.4" stroke="#8a8a8a" stroke-width="2"/>
+  <circle cx="253.0" cy="234.4" r="6" fill="#8a8a8a"/>
+  <text x="253.0" y="222.4" fill="#8a8a8a" text-anchor="middle" font-size="13">8.19</text>
+  <line x1="297.0" y1="234.4" x2="297.0" y2="227.1" stroke="#4a90d9" stroke-width="2"/>
+  <circle cx="297.0" cy="227.1" r="6" fill="#4a90d9"/>
+  <text x="297.0" y="215.1" fill="#8a8a8a" text-anchor="middle" font-size="13">8.28</text>
+  <line x1="341.0" y1="234.4" x2="341.0" y2="173.9" stroke="#e0645c" stroke-width="2"/>
+  <circle cx="341.0" cy="173.9" r="6" fill="#e0645c"/>
+  <text x="341.0" y="161.9" fill="#8a8a8a" text-anchor="middle" font-size="13">8.94</text>
+  <line x1="237.0" y1="234.4" x2="357.0" y2="234.4" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4 5"/>
+  <text x="297.0" y="308.0" fill="#8a8a8a" text-anchor="middle" font-size="14">Miller</text>
+  <line x1="408.3" y1="148.1" x2="408.3" y2="148.1" stroke="#8a8a8a" stroke-width="2"/>
+  <circle cx="408.3" cy="148.1" r="6" fill="#8a8a8a"/>
+  <text x="408.3" y="136.1" fill="#8a8a8a" text-anchor="middle" font-size="13">9.26</text>
+  <line x1="452.3" y1="148.1" x2="452.3" y2="123.9" stroke="#4a90d9" stroke-width="2"/>
+  <circle cx="452.3" cy="123.9" r="6" fill="#4a90d9"/>
+  <text x="452.3" y="111.9" fill="#8a8a8a" text-anchor="middle" font-size="13">9.56</text>
+  <line x1="496.3" y1="148.1" x2="496.3" y2="73.9" stroke="#e0645c" stroke-width="2"/>
+  <circle cx="496.3" cy="73.9" r="6" fill="#e0645c"/>
+  <text x="496.3" y="61.9" fill="#8a8a8a" text-anchor="middle" font-size="13">10.18</text>
+  <line x1="392.3" y1="148.1" x2="512.3" y2="148.1" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="4 5"/>
+  <text x="452.3" y="308.0" fill="#8a8a8a" text-anchor="middle" font-size="14">Coors</text>
+  <line x1="59.0" y1="249.7" x2="64.0" y2="249.7" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="254.2" fill="#8a8a8a" text-anchor="end" font-size="13">8</text>
+  <line x1="59.0" y1="169.0" x2="64.0" y2="169.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="173.5" fill="#8a8a8a" text-anchor="end" font-size="13">9</text>
+  <line x1="59.0" y1="88.4" x2="64.0" y2="88.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="92.9" fill="#8a8a8a" text-anchor="end" font-size="13">10</text>
+  <rect x="84.0" y="322.0" width="12.0" height="12.0" rx="0" fill="#8a8a8a" fill-opacity="0.6" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="102.0" y="333.0" fill="#8a8a8a" font-size="13">no merger</text>
+  <rect x="234.0" y="322.0" width="12.0" height="12.0" rx="0" fill="#4a90d9" fill-opacity="0.6" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="252.0" y="333.0" fill="#8a8a8a" font-size="13">merger, no truce</text>
+  <rect x="384.0" y="322.0" width="12.0" height="12.0" rx="0" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="402.0" y="333.0" fill="#8a8a8a" font-size="13">what happened</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Prices in the model of Miller and Weinberg, 2011</text>
+</svg>

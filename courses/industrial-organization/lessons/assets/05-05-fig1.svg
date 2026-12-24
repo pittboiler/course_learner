@@ -1,0 +1,24 @@
+<svg viewBox="0 0 560 350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="172.8" x2="530.0" y2="172.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="285.0" x2="64.0" y2="24.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="74.0" y="24.0" fill="#8a8a8a">entrant's profit</text>
+  <rect x="88.2" y="172.8" width="68.0" height="81.6" rx="0" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="122.2" y="272.4" fill="#8a8a8a" text-anchor="middle" font-size="14" font-weight="bold">−40</text>
+  <text x="122.2" y="303.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0 free</text>
+  <rect x="204.8" y="172.8" width="68.0" height="20.4" rx="0" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="238.8" y="211.2" fill="#8a8a8a" text-anchor="middle" font-size="14" font-weight="bold">−10</text>
+  <text x="238.8" y="303.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1 free</text>
+  <rect x="321.2" y="132.0" width="68.0" height="40.8" rx="0" fill="#4a90d9" fill-opacity="0.6" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="355.2" y="124.0" fill="#8a8a8a" text-anchor="middle" font-size="14" font-weight="bold">20</text>
+  <text x="355.2" y="303.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2 free</text>
+  <rect x="437.8" y="70.8" width="68.0" height="102.0" rx="0" fill="#4a90d9" fill-opacity="0.6" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="471.8" y="62.8" fill="#8a8a8a" text-anchor="middle" font-size="14" font-weight="bold">50</text>
+  <text x="471.8" y="303.0" fill="#8a8a8a" text-anchor="middle" font-size="13">3 free</text>
+  <line x1="59.0" y1="254.4" x2="64.0" y2="254.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="258.9" fill="#8a8a8a" text-anchor="end" font-size="13">−40</text>
+  <line x1="59.0" y1="172.8" x2="64.0" y2="172.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="177.3" fill="#8a8a8a" text-anchor="end" font-size="13">0</text>
+  <line x1="59.0" y1="91.2" x2="64.0" y2="91.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="95.7" fill="#8a8a8a" text-anchor="end" font-size="13">40</text>
+  <text x="280.0" y="342.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Sign up two of three buyers and no rival can come</text>
+</svg>

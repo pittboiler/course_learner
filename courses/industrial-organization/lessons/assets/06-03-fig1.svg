@@ -1,0 +1,19 @@
+<svg viewBox="0 0 560 350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="280.0" x2="530.0" y2="280.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <rect x="86.2" y="171.3" width="72.0" height="108.7" rx="0" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="122.2" y="163.3" fill="#8a8a8a" text-anchor="middle" font-size="14" font-weight="bold">500</text>
+  <text x="122.2" y="298.0" fill="#8a8a8a" text-anchor="middle" font-size="13">monopolist</text>
+  <text x="122.2" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">no threat</text>
+  <rect x="202.8" y="106.1" width="72.0" height="173.9" rx="0" fill="#4a90d9" fill-opacity="0.6" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="238.8" y="98.1" fill="#8a8a8a" text-anchor="middle" font-size="14" font-weight="bold">800</text>
+  <text x="238.8" y="298.0" fill="#8a8a8a" text-anchor="middle" font-size="13">firm</text>
+  <text x="238.8" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">in competition</text>
+  <rect x="319.2" y="93.9" width="72.0" height="186.1" rx="0" fill="#e0645c" fill-opacity="0.6" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="355.2" y="85.9" fill="#8a8a8a" text-anchor="middle" font-size="14" font-weight="bold">856</text>
+  <text x="355.2" y="298.0" fill="#8a8a8a" text-anchor="middle" font-size="13">monopolist</text>
+  <text x="355.2" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">threatened</text>
+  <rect x="435.8" y="62.6" width="72.0" height="217.4" rx="0" fill="#8a8a8a" fill-opacity="0.6" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="471.8" y="54.6" fill="#8a8a8a" text-anchor="middle" font-size="14" font-weight="bold">1,000</text>
+  <text x="471.8" y="298.0" fill="#8a8a8a" text-anchor="middle" font-size="13">society</text>
+  <text x="280.0" y="342.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Yearly gain from cutting the cost from 60 to 40</text>
+</svg>

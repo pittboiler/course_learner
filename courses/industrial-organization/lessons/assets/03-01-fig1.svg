@@ -1,0 +1,38 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="295.0" x2="538.0" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="295.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,295.0 535,290.5 535,299.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="331.0" fill="#8a8a8a" text-anchor="end">price of brand 1</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">price of brand 2</text>
+  <line x1="122.2" y1="187.3" x2="530.0" y2="129.4" stroke="#8a8a8a" stroke-width="2.5"/>
+  <line x1="238.8" y1="295.0" x2="355.2" y2="30.0" stroke="#4a90d9" stroke-width="3"/>
+  <line x1="282.4" y1="295.0" x2="398.9" y2="30.0" stroke="#e0645c" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <circle cx="297.0" cy="162.5" r="6" fill="#4a90d9"/>
+  <circle cx="343.6" cy="155.9" r="6" fill="#e0645c"/>
+  <text x="287.0" y="154.5" fill="#4a90d9" text-anchor="end">48, 48</text>
+  <text x="357.6" y="177.9" fill="#e0645c">49.60, 48.40</text>
+  <text x="334.5" y="46.6" fill="#4a90d9" text-anchor="end" font-size="13">brand 1's best price</text>
+  <text x="403.1" y="46.6" fill="#e0645c" font-size="13">after its cost rises by 3</text>
+  <text x="128.1" y="209.3" fill="#8a8a8a" font-size="13">brand 2's best price</text>
+  <line x1="64.0" y1="295.0" x2="64.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="64.0" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">40</text>
+  <line x1="59.0" y1="295.0" x2="64.0" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="299.5" fill="#8a8a8a" text-anchor="end" font-size="13">40</text>
+  <line x1="180.5" y1="295.0" x2="180.5" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="180.5" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">44</text>
+  <line x1="59.0" y1="228.8" x2="64.0" y2="228.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="233.2" fill="#8a8a8a" text-anchor="end" font-size="13">44</text>
+  <line x1="297.0" y1="295.0" x2="297.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="297.0" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">48</text>
+  <line x1="59.0" y1="162.5" x2="64.0" y2="162.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="167.0" fill="#8a8a8a" text-anchor="end" font-size="13">48</text>
+  <line x1="413.5" y1="295.0" x2="413.5" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="413.5" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">52</text>
+  <line x1="59.0" y1="96.2" x2="64.0" y2="96.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="100.8" fill="#8a8a8a" text-anchor="end" font-size="13">52</text>
+  <line x1="530.0" y1="295.0" x2="530.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="530.0" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">56</text>
+  <line x1="59.0" y1="30.0" x2="64.0" y2="30.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="34.5" fill="#8a8a8a" text-anchor="end" font-size="13">56</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">One brand is taxed and both prices rise</text>
+</svg>

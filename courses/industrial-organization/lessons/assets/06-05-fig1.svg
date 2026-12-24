@@ -1,0 +1,31 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="295.0" x2="538.0" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="295.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,295.0 535,290.5 535,299.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="331.0" fill="#8a8a8a" text-anchor="end">customers served</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">price</text>
+  <line x1="64.0" y1="42.6" x2="507.8" y2="295.0" stroke="#8a8a8a" stroke-width="2.5"/>
+  <path d="M 127.0 31.2 L 131.8 46.2 L 136.5 59.2 L 141.3 70.6 L 146.1 80.7 L 150.8 89.7 L 155.6 97.8 L 160.3 105.0 L 165.1 111.6 L 169.9 117.6 L 174.6 123.0 L 179.4 128.0 L 184.1 132.6 L 188.9 136.9 L 193.7 140.9 L 198.4 144.5 L 203.2 147.9 L 207.9 151.1 L 212.7 154.1 L 217.5 156.9 L 222.2 159.6 L 227.0 162.1 L 231.7 164.4 L 236.5 166.6 L 241.3 168.7 L 246.0 170.7 L 250.8 172.6 L 255.5 174.3 L 260.3 176.1 L 265.1 177.7 L 269.8 179.2 L 274.6 180.7 L 279.3 182.1 L 284.1 183.5 L 288.9 184.7 L 293.6 186.0 L 298.4 187.2 L 303.1 188.3 L 307.9 189.4 L 312.7 190.5 L 317.4 191.5 L 322.2 192.5 L 326.9 193.4 L 331.7 194.3 L 336.5 195.2 L 341.2 196.0 L 346.0 196.9 L 350.7 197.6 L 355.5 198.4 L 360.3 199.2 L 365.0 199.9 L 369.8 200.6 L 374.5 201.2 L 379.3 201.9 L 384.1 202.5 L 388.8 203.1 L 393.6 203.7 L 398.3 204.3 L 403.1 204.9 L 407.9 205.4 L 412.6 206.0 L 417.4 206.5 L 422.1 207.0 L 426.9 207.5 L 431.7 208.0 L 436.4 208.4 L 441.2 208.9 L 445.9 209.3 L 450.7 209.8 L 455.5 210.2 L 460.2 210.6 L 465.0 211.0 L 469.7 211.4 L 474.5 211.8 L 479.3 212.2 L 484.0 212.5 L 488.8 212.9 L 493.5 213.2 L 498.3 213.6 L 503.0 213.9 L 507.8 214.2" fill="none" stroke="#e0645c" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="64.0" y1="244.5" x2="507.8" y2="244.5" stroke="#4a90d9" stroke-width="2" stroke-dasharray="6 5"/>
+  <circle cx="241.5" cy="143.6" r="6" fill="#8a8a8a"/>
+  <circle cx="330.3" cy="194.0" r="6" fill="#e0645c"/>
+  <circle cx="419.0" cy="244.5" r="6" fill="#4a90d9"/>
+  <text x="253.5" y="139.6" fill="#8a8a8a">left alone: 60</text>
+  <text x="342.3" y="192.0" fill="#e0645c">covers its cost: 40</text>
+  <text x="439.0" y="270.5" fill="#4a90d9" text-anchor="end">best price: 20, a loss of 1,200</text>
+  <text x="147.0" y="55.2" fill="#e0645c" font-size="13">average cost</text>
+  <text x="77.3" y="236.5" fill="#4a90d9" font-size="13">cost of one more</text>
+  <line x1="59.0" y1="244.5" x2="64.0" y2="244.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="249.0" fill="#8a8a8a" text-anchor="end" font-size="13">20</text>
+  <line x1="59.0" y1="194.0" x2="64.0" y2="194.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="198.5" fill="#8a8a8a" text-anchor="end" font-size="13">40</text>
+  <line x1="59.0" y1="143.6" x2="64.0" y2="143.6" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="148.1" fill="#8a8a8a" text-anchor="end" font-size="13">60</text>
+  <line x1="241.5" y1="295.0" x2="241.5" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="241.5" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">40</text>
+  <line x1="330.3" y1="295.0" x2="330.3" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="330.3" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">60</text>
+  <line x1="419.0" y1="295.0" x2="419.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="419.0" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">80</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">The right price for buyers bankrupts the seller</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="295.0" x2="538.0" y2="295.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="295.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,295.0 535,290.5 535,299.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="331.0" fill="#8a8a8a" text-anchor="end">number of shops</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">cost to society</text>
+  <line x1="64.0" y1="295.0" x2="530.0" y2="63.1" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M 100.6 54.1 L 106.0 84.9 L 111.3 108.7 L 116.7 127.7 L 122.1 143.1 L 127.5 156.0 L 132.8 166.8 L 138.2 176.1 L 143.6 184.1 L 148.9 191.1 L 154.3 197.3 L 159.7 202.8 L 165.0 207.7 L 170.4 212.1 L 175.8 216.1 L 181.1 219.7 L 186.5 223.0 L 191.9 226.0 L 197.2 228.8 L 202.6 231.4 L 208.0 233.7 L 213.3 235.9 L 218.7 238.0 L 224.1 239.9 L 229.4 241.7 L 234.8 243.4 L 240.2 244.9 L 245.5 246.4 L 250.9 247.8 L 256.3 249.1 L 261.6 250.4 L 267.0 251.5 L 272.4 252.7 L 277.7 253.7 L 283.1 254.7 L 288.5 255.7 L 293.8 256.6 L 299.2 257.5 L 304.6 258.3 L 309.9 259.1 L 315.3 259.9 L 320.7 260.6 L 326.0 261.3 L 331.4 262.0 L 336.8 262.7 L 342.1 263.3 L 347.5 263.9 L 352.9 264.5 L 358.2 265.0 L 363.6 265.6 L 369.0 266.1 L 374.3 266.6 L 379.7 267.1 L 385.1 267.5 L 390.4 268.0 L 395.8 268.4 L 401.2 268.8 L 406.6 269.2 L 411.9 269.6 L 417.3 270.0 L 422.7 270.4 L 428.0 270.8 L 433.4 271.1 L 438.8 271.5 L 444.1 271.8 L 449.5 272.1 L 454.9 272.4 L 460.2 272.7 L 465.6 273.0 L 471.0 273.3 L 476.3 273.6 L 481.7 273.9 L 487.1 274.2 L 492.4 274.4 L 497.8 274.7 L 503.2 274.9 L 508.5 275.2 L 513.9 275.4 L 519.3 275.6 L 524.6 275.9 L 530.0 276.1" fill="none" stroke="#e0645c" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M 110.6 82.5 L 115.8 99.1 L 121.1 112.1 L 126.3 122.5 L 131.6 130.8 L 136.8 137.6 L 142.1 143.2 L 147.3 147.7 L 152.5 151.3 L 157.8 154.3 L 163.0 156.7 L 168.3 158.5 L 173.5 160.0 L 178.8 161.0 L 184.0 161.8 L 189.2 162.3 L 194.5 162.5 L 199.7 162.5 L 205.0 162.3 L 210.2 161.9 L 215.5 161.4 L 220.7 160.7 L 225.9 160.0 L 231.2 159.1 L 236.4 158.0 L 241.7 156.9 L 246.9 155.8 L 252.1 154.5 L 257.4 153.2 L 262.6 151.8 L 267.9 150.3 L 273.1 148.8 L 278.4 147.2 L 283.6 145.6 L 288.8 143.9 L 294.1 142.2 L 299.3 140.4 L 304.6 138.6 L 309.8 136.8 L 315.1 134.9 L 320.3 133.1 L 325.5 131.1 L 330.8 129.2 L 336.0 127.2 L 341.3 125.2 L 346.5 123.2 L 351.8 121.2 L 357.0 119.1 L 362.2 117.0 L 367.5 114.9 L 372.7 112.8 L 378.0 110.7 L 383.2 108.5 L 388.5 106.4 L 393.7 104.2 L 398.9 102.0 L 404.2 99.8 L 409.4 97.6 L 414.7 95.4 L 419.9 93.1 L 425.2 90.9 L 430.4 88.6 L 435.6 86.3 L 440.9 84.1 L 446.1 81.8 L 451.4 79.5 L 456.6 77.2 L 461.8 74.9 L 467.1 72.5 L 472.3 70.2 L 477.6 67.9 L 482.8 65.5 L 488.1 63.2 L 493.3 60.8 L 498.5 58.5 L 503.8 56.1 L 509.0 53.7 L 514.3 51.4 L 519.5 49.0 L 524.8 46.6 L 530.0 44.2" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="197.1" cy="162.5" r="6" fill="#4a90d9"/>
+  <circle cx="330.3" cy="129.4" r="6" fill="#e0645c"/>
+  <text x="197.1" y="150.5" fill="#4a90d9" text-anchor="middle">best: 2</text>
+  <text x="326.3" y="115.4" fill="#e0645c" text-anchor="middle">free entry: 4</text>
+  <text x="523.3" y="141.3" fill="#8a8a8a" text-anchor="end" font-size="13">running the shops</text>
+  <text x="523.3" y="268.4" fill="#e0645c" text-anchor="end" font-size="13">walking</text>
+  <text x="455.4" y="63.7" fill="#4a90d9" text-anchor="end">total</text>
+  <line x1="59.0" y1="228.8" x2="64.0" y2="228.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="233.2" fill="#8a8a8a" text-anchor="end" font-size="13">5,000</text>
+  <line x1="59.0" y1="162.5" x2="64.0" y2="162.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="167.0" fill="#8a8a8a" text-anchor="end" font-size="13">10,000</text>
+  <line x1="59.0" y1="96.2" x2="64.0" y2="96.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="100.8" fill="#8a8a8a" text-anchor="end" font-size="13">15,000</text>
+  <line x1="130.6" y1="295.0" x2="130.6" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="130.6" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1</text>
+  <line x1="197.1" y1="295.0" x2="197.1" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="197.1" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2</text>
+  <line x1="263.7" y1="295.0" x2="263.7" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="263.7" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">3</text>
+  <line x1="330.3" y1="295.0" x2="330.3" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="330.3" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4</text>
+  <line x1="396.9" y1="295.0" x2="396.9" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="396.9" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">5</text>
+  <line x1="463.4" y1="295.0" x2="463.4" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="463.4" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">6</text>
+  <line x1="530.0" y1="295.0" x2="530.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="530.0" y="314.0" fill="#8a8a8a" text-anchor="middle" font-size="13">7</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Entry goes on until profit is gone, which is past the best point</text>
+</svg>

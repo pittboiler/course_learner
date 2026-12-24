@@ -55,6 +55,7 @@ graph TD
         sc[Stochastic Calculus]
         it[Information Theory]
         intl[International Economics]
+        io[Industrial Organization]
     end
     subgraph T2["Tier 2 — Destinations"]
         ggt[Grad Game Theory]
@@ -95,6 +96,8 @@ graph TD
     micro0 --> macro0
     micro0 --> intl
     macro0 --> intl
+    micro0 --> io
+    game0 --> io
     macro0 --> gmacro
     ra --> gmicro
     linalg --> gmicro
@@ -347,6 +350,7 @@ New field (Phase 9 in [EXPANSION.md](EXPANSION.md)).
 | `micro-refresher` | Mathematical Microeconomics | 0 | calc | Consumer/producer theory with calculus, Lagrangians, comparative statics. |
 | `macro-refresher` | Macroeconomics | 0 | calc, micro | GDP, inflation and jobs; growth; money and central banks; IS–LM, the Phillips curve and policy; exchange rates and the trilemma. |
 | `international-economics` | International Economics | 1 | micro, macro | Why countries trade and who gains; tariffs, trade wars and industrial policy; deficits and external wealth; exchange rates, pegs and currency crises. |
+| `industrial-organization` | Industrial Organization | 1 | micro, game-theory | How firms with market power behave: markups and market definition, pricing and bundling, rivalry, cartels and entry, mergers, supply chains, platforms, innovation, regulation, and measuring it all from data. |
 | `grad-game-theory` | Grad Game Theory | 2 | game-theory, probability-theory, real-analysis | Optimization & fixed-points module, existence proofs, Bayesian games, mechanism design, repeated games/folk theorems. |
 | `grad-micro` | Grad Microeconomics | 2 | micro, real-analysis, linalg | Optimization module (convexity, KKT, duality, DP), choice/preference axioms, GE (Arrow–Debreu), welfare theorems, information economics. |
 | `grad-macro` | Grad Macroeconomics | 2 | grad-micro, macro, real-analysis, probability-theory | Recursive methods, growth, OLG, RBC/DSGE, consumption/investment, asset pricing, policy. The pair to grad-micro. |
@@ -435,7 +439,7 @@ Four courses on debt, one in each new field plus one in Economics & Finance, as 
 
 ## Future shelf (not yet in the graph)
 
-Planned fields and courses are enumerated phase-by-phase in [EXPANSION.md](EXPANSION.md): **Foundations** (seeded above), **Mathematics** expansion (discrete math, number theory, graph theory, combinatorics, numerical analysis, convex optimization, Fourier/harmonic analysis, logic & set theory; later measure theory, algebraic topology, algebraic geometry, category theory), **Physics** breadth (waves & optics, thermodynamics, mathematical methods, computational physics, nuclear & particle, condensed matter, plasma, biophysics, quantum optics), **Engineering** (core mechanics/thermal/controls shelf, the **nuclear engineering** flagship, EE, aero/mech/chem/civil/materials), **Computer Science**, **Chemistry**, **Earth & Space**, and **Life Sciences**. Also on the shelf: macroeconometrics/time series, industrial organization, behavioral economics, market design. Philosophy, Politics & Society and Catholic Theology are now enumerated in the field tables above.
+Planned fields and courses are enumerated phase-by-phase in [EXPANSION.md](EXPANSION.md): **Foundations** (seeded above), **Mathematics** expansion (discrete math, number theory, graph theory, combinatorics, numerical analysis, convex optimization, Fourier/harmonic analysis, logic & set theory; later measure theory, algebraic topology, algebraic geometry, category theory), **Physics** breadth (waves & optics, thermodynamics, mathematical methods, computational physics, nuclear & particle, condensed matter, plasma, biophysics, quantum optics), **Engineering** (core mechanics/thermal/controls shelf, the **nuclear engineering** flagship, EE, aero/mech/chem/civil/materials), **Computer Science**, **Chemistry**, **Earth & Space**, and **Life Sciences**. Also on the shelf: behavioral economics, market design. Philosophy, Politics & Society and Catholic Theology are now enumerated in the field tables above.
 
 ## Suggested default path
 
