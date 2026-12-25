@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 370" width="560" height="370" font-family="Helvetica, Arial, sans-serif"><title>Silver content of the main Roman silver coin, 27 BC to AD 274</title><rect width="560" height="370" fill="#fff"/>
+<text x="16.0" y="24.0" font-size="16" text-anchor="start" fill="#111" font-weight="bold">Silver in the main silver coin, percent of its weight</text>
+<line x1="52" y1="296.0" x2="542" y2="296.0" stroke="#e2e2e2"/>
+<text x="44.0" y="301.0" font-size="13" text-anchor="end" fill="#555" font-weight="normal">0</text>
+<line x1="52" y1="237.5" x2="542" y2="237.5" stroke="#e2e2e2"/>
+<text x="44.0" y="242.5" font-size="13" text-anchor="end" fill="#555" font-weight="normal">25</text>
+<line x1="52" y1="179.0" x2="542" y2="179.0" stroke="#e2e2e2"/>
+<text x="44.0" y="184.0" font-size="13" text-anchor="end" fill="#555" font-weight="normal">50</text>
+<line x1="52" y1="120.5" x2="542" y2="120.5" stroke="#e2e2e2"/>
+<text x="44.0" y="125.5" font-size="13" text-anchor="end" fill="#555" font-weight="normal">75</text>
+<line x1="52" y1="62.0" x2="542" y2="62.0" stroke="#e2e2e2"/>
+<text x="44.0" y="67.0" font-size="13" text-anchor="end" fill="#555" font-weight="normal">100</text>
+<line x1="56.6" y1="296" x2="56.6" y2="301" stroke="#777"/>
+<text x="56.6" y="316.0" font-size="13" text-anchor="middle" fill="#555" font-weight="normal">27 BC</text>
+<line x1="174.5" y1="296" x2="174.5" y2="301" stroke="#777"/>
+<text x="174.5" y="316.0" font-size="13" text-anchor="middle" fill="#555" font-weight="normal">50</text>
+<line x1="251.1" y1="296" x2="251.1" y2="301" stroke="#777"/>
+<text x="251.1" y="316.0" font-size="13" text-anchor="middle" fill="#555" font-weight="normal">100</text>
+<line x1="327.6" y1="296" x2="327.6" y2="301" stroke="#777"/>
+<text x="327.6" y="316.0" font-size="13" text-anchor="middle" fill="#555" font-weight="normal">150</text>
+<line x1="404.2" y1="296" x2="404.2" y2="301" stroke="#777"/>
+<text x="404.2" y="316.0" font-size="13" text-anchor="middle" fill="#555" font-weight="normal">200</text>
+<line x1="480.8" y1="296" x2="480.8" y2="301" stroke="#777"/>
+<text x="480.8" y="316.0" font-size="13" text-anchor="middle" fill="#555" font-weight="normal">250</text>
+<polyline points="67.3,66.7 199.0,77.2 212.8,85.4 226.6,66.7 244.9,77.2 292.4,87.7 333.8,100.6 350.6,111.1 365.9,111.1 387.3,122.8" fill="none" stroke="#1b6fb5" stroke-width="2.5" stroke-dasharray="6 5"/><polyline points="387.3,122.8 396.5,145.1 408.8,163.8 425.6,175.5 442.5,195.4 467.0,191.9 477.7,186.0 480.8,200.1 485.3,244.5 491.5,251.5 499.1,259.7 505.2,274.9 508.3,282.0 511.4,289.0 517.5,284.3" fill="none" stroke="#1b6fb5" stroke-width="3"/>
+<circle cx="67.3" cy="66.7" r="4" fill="#c0392b"/>
+<text x="75.3" y="86.7" font-size="14" text-anchor="start" fill="#8a2318" font-weight="normal">Augustus 98</text>
+<circle cx="408.8" cy="163.8" r="4" fill="#c0392b"/>
+<text x="399.8" y="169.8" font-size="14" text-anchor="end" fill="#8a2318" font-weight="normal">Severus 56</text>
+<circle cx="425.6" cy="175.5" r="4" fill="#c0392b"/>
+<text x="416.6" y="189.5" font-size="14" text-anchor="end" fill="#8a2318" font-weight="normal">Caracalla 51</text>
+<circle cx="480.8" cy="200.1" r="4" fill="#c0392b"/>
+<text x="471.8" y="214.1" font-size="14" text-anchor="end" fill="#8a2318" font-weight="normal">Decius 41</text>
+<circle cx="511.4" cy="289.0" r="4" fill="#c0392b"/>
+<text x="501.4" y="285.0" font-size="14" text-anchor="end" fill="#8a2318" font-weight="normal">270: 3</text>
+<text x="16.0" y="344.0" font-size="13" text-anchor="start" fill="#555" font-weight="normal">Dashed: older tests, probably too high, since they read the surface of the coin.</text>
+<text x="16.0" y="361.0" font-size="13" text-anchor="start" fill="#555" font-weight="normal">Figures collected by Kenneth Harl.</text>
+</svg>

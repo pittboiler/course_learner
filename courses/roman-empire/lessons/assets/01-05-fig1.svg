@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 578" font-family="Helvetica, Arial, sans-serif">
+<defs><clipPath id="c"><rect x="0" y="0" width="620" height="462"/></clipPath></defs>
+<rect width="620" height="578" fill="#fbf8f1"/>
+<g clip-path="url(#c)">
+<ellipse cx="326" cy="202" rx="24" ry="17" fill="#e6dcc3"/>
+<ellipse cx="369" cy="256" rx="37" ry="29" fill="#e6dcc3"/>
+<ellipse cx="455" cy="292" rx="52" ry="24" fill="#e6dcc3"/>
+<ellipse cx="294" cy="332" rx="33" ry="27" fill="#e6dcc3"/>
+<ellipse cx="479" cy="168" rx="52" ry="34" fill="#e6dcc3"/>
+<ellipse cx="445" cy="121" rx="40" ry="15" fill="#e6dcc3"/>
+<ellipse cx="382" cy="98" rx="46" ry="20" fill="#e6dcc3"/>
+<path d="M216.2,-32.8 C220.9,-19.7 244.2,27.5 244.6,45.9 C244.9,64.2 231.2,70.4 218.1,77.3 C205.1,84.3 179.0,83.5 166.3,87.8 C153.6,92.2 142.0,90.9 141.8,103.6 C141.7,116.2 154.2,146.0 165.3,163.9 C176.4,181.8 195.2,199.1 208.4,211.1 C221.6,223.1 233.1,231.0 244.6,236.0 C256.0,241.0 269.0,236.9 276.8,241.2 C284.7,245.6 290.4,253.7 291.5,262.2 C292.7,270.7 288.7,282.1 283.7,292.3 C278.6,302.6 268.2,308.1 261.2,323.8 C254.2,339.5 245.5,365.3 241.6,386.7 C237.7,408.2 238.4,441.4 237.7,452.3" fill="none" stroke="#7fa9c9" stroke-width="11" stroke-linecap="round"/>
+<line x1="330" y1="270" x2="379" y2="321" stroke="#c0392b" stroke-width="13" stroke-linecap="round"/>
+<text x="326" y="206" font-size="13" text-anchor="middle" fill="#5b4b2b">Capitol</text>
+<text x="369" y="261" font-size="13" text-anchor="middle" fill="#5b4b2b">Palatine</text>
+<text x="467" y="306" font-size="13" text-anchor="middle" fill="#5b4b2b">Caelian</text>
+<text x="294" y="336" font-size="13" text-anchor="middle" fill="#5b4b2b">Aventine</text>
+<text x="493" y="160" font-size="13" text-anchor="middle" fill="#5b4b2b">Esquiline</text>
+<text x="445" y="125" font-size="13" text-anchor="middle" fill="#5b4b2b">Viminal</text>
+<text x="382" y="102" font-size="13" text-anchor="middle" fill="#5b4b2b">Quirinal</text>
+<text x="261" y="164" font-size="13" text-anchor="middle" fill="#5b4b2b">Field of Mars</text>
+<text x="228" y="410" font-size="13" text-anchor="end" font-style="italic" fill="#3f6f93">Tiber</text>
+<circle cx="379" cy="321" r="12" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="379" y="326" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+<circle cx="359" cy="236" r="12" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="359" y="241" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">2</text>
+<circle cx="435" cy="193" r="12" fill="#c0392b" stroke="#ffffff" stroke-width="2"/><text x="435" y="198" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<circle cx="261" cy="138" r="12" fill="#1f6b3a" stroke="#ffffff" stroke-width="2"/><text x="261" y="143" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">4</text>
+<circle cx="64" cy="83" r="12" fill="#1f6b3a" stroke="#ffffff" stroke-width="2"/><text x="64" y="88" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">5</text>
+<circle cx="418" cy="240" r="12" fill="#8a6d00" stroke="#ffffff" stroke-width="2"/><text x="418" y="245" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">6</text>
+<circle cx="452" cy="224" r="12" fill="#8a6d00" stroke="#ffffff" stroke-width="2"/><text x="452" y="229" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+</g>
+<line x1="22" y1="446" x2="81" y2="446" stroke="#333" stroke-width="3"/><text x="22" y="438" font-size="12" fill="#333">500 m</text>
+<path d="M 592 40 L 592 16 M 586 24 L 592 14 L 598 24" fill="none" stroke="#333" stroke-width="2"/><text x="592" y="55" font-size="12" text-anchor="middle" fill="#333">N</text>
+<rect x="0" y="462" width="620" height="116" fill="#ffffff"/>
+<circle cx="24" cy="482" r="10" fill="#c0392b"/><text x="24" y="487" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#fff">1</text><text x="42" y="487" font-size="14" fill="#222">The fire starts among the shops</text>
+<circle cx="24" cy="508" r="10" fill="#c0392b"/><text x="24" y="513" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#fff">2</text><text x="42" y="513" font-size="14" fill="#222">It destroys the palace</text>
+<circle cx="24" cy="534" r="10" fill="#c0392b"/><text x="24" y="539" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#fff">3</text><text x="42" y="539" font-size="14" fill="#222">It is stopped the first time</text>
+<circle cx="300" cy="482" r="10" fill="#1f6b3a"/><text x="300" y="487" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#fff">4</text><text x="318" y="487" font-size="14" fill="#222">Opened to the homeless</text>
+<circle cx="300" cy="508" r="10" fill="#1f6b3a"/><text x="300" y="513" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#fff">5</text><text x="318" y="513" font-size="14" fill="#222">Nero's gardens, opened too (usual guess)</text>
+<circle cx="300" cy="534" r="10" fill="#8a6d00"/><text x="300" y="539" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#fff">6</text><text x="318" y="539" font-size="14" fill="#222">Golden House: the lake, later Colosseum</text>
+<circle cx="300" cy="560" r="10" fill="#8a6d00"/><text x="300" y="565" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#fff">7</text><text x="318" y="565" font-size="14" fill="#222">Golden House: rooms that survive</text>
+</svg>

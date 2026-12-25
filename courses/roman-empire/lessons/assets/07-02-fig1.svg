@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 470" font-family="Helvetica, Arial, sans-serif"><title>The centre of Constantinople in January 532</title><rect width="540" height="470" fill="#fff"/>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#c0392b"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#1a6fb5"/></marker></defs>
+<path d="M430 0C455 90 500 150 505 240C508 330 470 400 380 470L540 470L540 0Z" fill="#dcebf5" stroke="#8a8468"/>
+<path d="M150 150H250V370A50 50 0 0 1 150 370Z" fill="#e9dfc4" stroke="#8a7a55" stroke-width="2"/><path d="M168 168H232V368A32 32 0 0 1 168 368Z" fill="#f8f3e4" stroke="#b9ab84"/><line x1="200" y1="195" x2="200" y2="355" stroke="#8a7a55" stroke-width="4"/>
+<path d="M282 160H400L440 230L425 330L360 400H282Z" fill="#e3d9ee" stroke="#7d3c98"/>
+<text x="358" y="275" font-size="14" text-anchor="middle" fill="#5b2c6f" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">GREAT</text>
+<text x="358" y="290" font-size="14" text-anchor="middle" fill="#5b2c6f" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">PALACE</text>
+<rect x="250" y="228" width="32" height="44" rx="2" fill="#7d3c98" stroke="#5b2c6f"/>
+<line x1="266" y1="272" x2="306" y2="345" stroke="#5b2c6f" stroke-width="1"/>
+<text x="310" y="358" font-size="13" text-anchor="start" fill="#5b2c6f" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">emperor's box</text>
+<rect x="270" y="96" width="96" height="42" rx="2" fill="#f1ecdc" stroke="#8a8468"/>
+<text x="318" y="121" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke">square</text>
+<rect x="300" y="138" width="36" height="22" rx="2" fill="#f6d9d3" stroke="#c0392b"/>
+<text x="345" y="153" font-size="13" text-anchor="start" fill="#7a4f10" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">Bronze Gate</text>
+<rect x="272" y="24" width="92" height="56" rx="2" fill="#f6d9d3" stroke="#c0392b"/>
+<text x="318" y="48" font-size="13" text-anchor="middle" fill="#7b241c" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">Holy</text>
+<text x="318" y="63" font-size="13" text-anchor="middle" fill="#7b241c" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">Wisdom</text>
+<rect x="196" y="100" width="58" height="34" rx="2" fill="#f6d9d3" stroke="#c0392b"/>
+<text x="225" y="90" font-size="13" text-anchor="middle" fill="#7b241c" stroke="#fff" stroke-width="3" paint-order="stroke">baths</text>
+<rect x="376" y="88" width="46" height="34" rx="2" fill="#f6d9d3" stroke="#c0392b"/>
+<text x="400" y="76" font-size="13" text-anchor="middle" fill="#7b241c" stroke="#fff" stroke-width="3" paint-order="stroke">senate</text>
+<path d="M262 116H255" stroke="none"/><rect x="26" y="50" width="244" height="9" fill="#d8d2c0"/>
+<circle cx="48" cy="54" r="19" fill="#f1ecdc" stroke="#8a8468"/>
+<text x="20" y="95" font-size="13" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke">Forum of Constantine,</text>
+<text x="20" y="110" font-size="13" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke">where Hypatius</text>
+<text x="20" y="125" font-size="13" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke">was crowned</text>
+<text x="150" y="44" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke">main street</text>
+<text x="84" y="250" font-size="13" text-anchor="middle" fill="#5b5130" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">THE</text>
+<text x="84" y="265" font-size="13" text-anchor="middle" fill="#5b5130" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">HIPPODROME</text>
+<path d="M318 205V142C318 128 300 145 262 146C240 147 216 150 214 200" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#a)"/>
+<path d="M330 385C310 425 270 430 240 418C222 408 214 396 212 376" fill="none" stroke="#1a6fb5" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#b)"/>
+<text x="318" y="221" font-size="13" text-anchor="middle" fill="#c0392b" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">Belisarius</text>
+<text x="296" y="446" font-size="13" text-anchor="middle" fill="#1a6fb5" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">Mundus (by the</text>
+<text x="296" y="461" font-size="13" text-anchor="middle" fill="#1a6fb5" stroke="#fff" stroke-width="3" paint-order="stroke" font-weight="700">&#8220;Gate of Death&#8221;)</text>
+<text x="500" y="150" font-size="13" text-anchor="middle" fill="#4a7fa5" stroke="#fff" stroke-width="3" paint-order="stroke">SEA</text>
+<rect x="14" y="418" width="12" height="10" fill="#f6d9d3" stroke="#c0392b"/>
+<text x="32" y="427" font-size="13" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke">burned in the riot</text>
+<text x="14" y="448" font-size="13" fill="#444">Schematic, not to scale. The place</text><text x="14" y="463" font-size="13" fill="#444">of the Gate of Death is a guess.</text></svg>

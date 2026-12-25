@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 320" width="540" height="320" font-family="Helvetica, Arial, sans-serif">
+<rect width="540" height="320" fill="#fff"/>
+<text x="20" y="26" font-size="16" text-anchor="start" fill="#111" font-weight="bold">People called Aurelius in dated papyri from Egypt</text>
+<line x1="46" y1="250.0" x2="524" y2="250.0" stroke="#ddd"/>
+<text x="40" y="255.0" font-size="13" text-anchor="end" fill="#555" font-weight="normal">0</text>
+<line x1="46" y1="176.9" x2="524" y2="176.9" stroke="#ddd"/>
+<text x="40" y="181.9230769230769" font-size="13" text-anchor="end" fill="#555" font-weight="normal">5</text>
+<line x1="46" y1="103.8" x2="524" y2="103.8" stroke="#ddd"/>
+<text x="40" y="108.84615384615384" font-size="13" text-anchor="end" fill="#555" font-weight="normal">10</text>
+<rect x="60" y="228.1" width="46" height="21.9" fill="#b9c4cf"/>
+<text x="83" y="270" font-size="14" text-anchor="middle" fill="#222" font-weight="normal">208</text>
+<rect x="126" y="228.1" width="46" height="21.9" fill="#b9c4cf"/>
+<text x="149" y="270" font-size="14" text-anchor="middle" fill="#222" font-weight="normal">209</text>
+<rect x="192" y="228.1" width="46" height="21.9" fill="#b9c4cf"/>
+<text x="215" y="270" font-size="14" text-anchor="middle" fill="#222" font-weight="normal">210</text>
+<rect x="258" y="228.1" width="46" height="21.9" fill="#b9c4cf"/>
+<text x="281" y="270" font-size="14" text-anchor="middle" fill="#222" font-weight="normal">211</text>
+<rect x="324" y="176.9" width="46" height="73.1" fill="#e0a030"/>
+<text x="347" y="270" font-size="14" text-anchor="middle" fill="#222" font-weight="normal">212</text>
+<text x="347" y="168.9230769230769" font-size="15" text-anchor="middle" fill="#111" font-weight="bold">5</text>
+<rect x="390" y="74.6" width="46" height="175.4" fill="#1b6fb5"/>
+<text x="413" y="270" font-size="14" text-anchor="middle" fill="#222" font-weight="normal">213</text>
+<text x="413" y="66.61538461538461" font-size="15" text-anchor="middle" fill="#111" font-weight="bold">12</text>
+<rect x="456" y="103.8" width="46" height="146.2" fill="#1b6fb5"/>
+<text x="479" y="270" font-size="14" text-anchor="middle" fill="#222" font-weight="normal">214</text>
+<text x="479" y="95.84615384615384" font-size="15" text-anchor="middle" fill="#111" font-weight="bold">10</text>
+<text x="182.0" y="218.07692307692307" font-size="14" text-anchor="middle" fill="#444" font-weight="normal">average 1.5 a year</text>
+<line x1="347" y1="148.9" x2="347" y2="130.9" stroke="#a33"/>
+<text x="343" y="122.9230769230769" font-size="14" text-anchor="middle" fill="#a33" font-weight="bold">edict issued</text>
+<text x="20" y="300" font-size="13" text-anchor="start" fill="#555" font-weight="normal">Counts by Arnaud Besson (2020). Small numbers: 33 cases in all.</text>
+</svg>

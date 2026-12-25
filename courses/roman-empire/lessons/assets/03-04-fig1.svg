@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 330" font-family="Helvetica, Arial, sans-serif" role="img"><title>Survivors out of 1,000 girls born</title><rect width="540" height="330" fill="#fff"/>
+<text x="16" y="24" font-size="15" font-weight="700" fill="#222">Of 1,000 girls born, how many are still alive?</text>
+<line x1="48" y1="225.0" x2="526" y2="225.0" stroke="#ddd"/><text x="42" y="229.0" font-size="13" text-anchor="end" fill="#666">250</text>
+<line x1="48" y1="170.0" x2="526" y2="170.0" stroke="#ddd"/><text x="42" y="174.0" font-size="13" text-anchor="end" fill="#666">500</text>
+<line x1="48" y1="115.0" x2="526" y2="115.0" stroke="#ddd"/><text x="42" y="119.0" font-size="13" text-anchor="end" fill="#666">750</text>
+<line x1="48" y1="60.0" x2="526" y2="60.0" stroke="#ddd"/><text x="42" y="64.0" font-size="13" text-anchor="end" fill="#666">1,000</text>
+<rect x="56" y="60.0" width="36" height="220.0" fill="#1b6fb5"/><text x="74.0" y="55.0" font-size="13" text-anchor="middle" fill="#222">1,000</text><text x="74.0" y="297" font-size="13" text-anchor="middle" fill="#222">birth</text>
+<rect x="103" y="127.3" width="36" height="152.7" fill="#c0392b"/><text x="121.0" y="122.3" font-size="13" text-anchor="middle" fill="#222">694</text><text x="121.0" y="297" font-size="13" text-anchor="middle" fill="#222">1</text>
+<rect x="150" y="160.1" width="36" height="119.9" fill="#c0392b"/><text x="168.0" y="155.1" font-size="13" text-anchor="middle" fill="#222">545</text><text x="168.0" y="297" font-size="13" text-anchor="middle" fill="#222">5</text>
+<rect x="197" y="167.4" width="36" height="112.6" fill="#1b6fb5"/><text x="215.0" y="162.4" font-size="13" text-anchor="middle" fill="#222">512</text><text x="215.0" y="297" font-size="13" text-anchor="middle" fill="#222">10</text>
+<rect x="244" y="179.5" width="36" height="100.5" fill="#1b6fb5"/><text x="262.0" y="174.5" font-size="13" text-anchor="middle" fill="#222">457</text><text x="262.0" y="297" font-size="13" text-anchor="middle" fill="#222">20</text>
+<rect x="291" y="195.1" width="36" height="84.9" fill="#1b6fb5"/><text x="309.0" y="190.1" font-size="13" text-anchor="middle" fill="#222">386</text><text x="309.0" y="297" font-size="13" text-anchor="middle" fill="#222">30</text>
+<rect x="338" y="211.4" width="36" height="68.6" fill="#1b6fb5"/><text x="356.0" y="206.4" font-size="13" text-anchor="middle" fill="#222">312</text><text x="356.0" y="297" font-size="13" text-anchor="middle" fill="#222">40</text>
+<rect x="385" y="226.3" width="36" height="53.7" fill="#1b6fb5"/><text x="403.0" y="221.3" font-size="13" text-anchor="middle" fill="#222">244</text><text x="403.0" y="297" font-size="13" text-anchor="middle" fill="#222">50</text>
+<rect x="432" y="243.3" width="36" height="36.7" fill="#1b6fb5"/><text x="450.0" y="238.3" font-size="13" text-anchor="middle" fill="#222">167</text><text x="450.0" y="297" font-size="13" text-anchor="middle" fill="#222">60</text>
+<rect x="479" y="262.6" width="36" height="17.4" fill="#1b6fb5"/><text x="497.0" y="257.6" font-size="13" text-anchor="middle" fill="#222">79</text><text x="497.0" y="297" font-size="13" text-anchor="middle" fill="#222">70</text>
+<line x1="48" y1="280" x2="526" y2="280" stroke="#222"/><text x="294.0" y="318" font-size="13" text-anchor="middle" fill="#444">age in years</text><text x="230" y="78" font-size="13" fill="#c0392b">nearly half are dead by age 5</text></svg>
