@@ -33,6 +33,7 @@ difficulty axis *within* a field. This is a small, additive schema change.
 | 10 | Politics & Society | new (2026-09-15) — absorbs the two Humanities courses |
 | 11 | Philosophy | new (2026-09-15) |
 | 12 | Catholic Theology | new (2026-09-15) |
+| 13 | History | new (2026-12-24) — 44 courses, ranked in Phase 12 |
 
 **Existing 36 courses → field assignment** (applied in Phase 0):
 
@@ -317,6 +318,62 @@ changes the brief lists) → roots (`ethics`, `fundamental-theology`,
 
 - [x] `public-economics` — Public Economics (2, 26) — syllabus ✓ (2026-09-15), built 2026-09-30 (26 lessons + reference card)
 - [x] `economics-of-debt` — Economics of Debt (2, 34) — syllabus ✓ (2026-09-15; revised 2026-09-28, 30 → 34) — **lessons ✓** (34 lessons + reference card, prepped 2026-09-29)
+### Phase 12 — History · 44 courses · ~1,239 lessons
+
+Expanded at Jacob's request 2026-12-24: the thirty courses first proposed, plus Byzantium, Eastern Europe, Latin America
+(two courses), human prehistory, the nineteenth century (1815–1871 and 1871–1914), a separate Civil War course, and
+the rest of the reserve list. Pedagogy, stance and ownership are in [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
+
+**Build order, and why.** One pilot first (1). Then the classical world and what followed it (2–4). Then the chain that
+leads to the world wars, built in order so that each course can lean on the last (5–9). Then America (10–12). Then the
+medieval East and West (13–18), prehistory, China and the Americas (19–23), the rest of the twentieth century (24–26),
+and the remaining courses by region (27–44). Any course can jump the queue; only direct sequels have prerequisites.
+
+- [x] 1. `roman-republic` — The Roman Republic (33) — built 2026-12-24 (33 lessons + reference card), the pilot of the field
+- [ ] 2. `roman-empire` — The Roman Empire (30)
+- [ ] 3. `ancient-greece` — Ancient Greece & Macedon (36)
+- [ ] 4. `early-middle-ages` — The Early Middle Ages (28)
+- [ ] 5. `french-revolution` — The French Revolution & Napoleon (30)
+- [ ] 6. `nineteenth-century-europe` — Europe 1815–1871: Revolution & Nation (30)
+- [ ] 7. `road-to-1914` — The Road to 1914 (28)
+- [ ] 8. `world-war-1` — World War I (26)
+- [ ] 9. `world-war-2` — World War II (36)
+- [ ] 10. `american-history-1` — American History I (30)
+- [ ] 11. `american-civil-war` — The American Civil War & Reconstruction (28)
+- [ ] 12. `american-history-2` — American History II (34)
+- [ ] 13. `byzantium` — Byzantium (30)
+- [ ] 14. `rise-of-islam` — The Rise of Islam & the Caliphates (28)
+- [ ] 15. `crusades` — The Crusades (24)
+- [ ] 16. `medieval-europe` — High & Late Medieval Europe (30)
+- [ ] 17. `black-death` — The Black Death (16)
+- [ ] 18. `eastern-europe` — Eastern Europe & the Balkans (28)
+- [ ] 19. `human-prehistory` — Human Prehistory (28)
+- [ ] 20. `ancient-china` — Ancient China (26)
+- [ ] 21. `ancient-americas` — The Ancient Americas (28)
+- [ ] 22. `colonial-latin-america` — Colonial Latin America & Independence (26)
+- [ ] 23. `modern-latin-america` — Modern Latin America (30)
+- [ ] 24. `russia-and-the-soviet-union` — Russia & the Soviet Union (34)
+- [ ] 25. `cold-war` — The Cold War (32)
+- [ ] 26. `holocaust` — The Holocaust (22)
+- [ ] 27. `mesopotamia-and-persia` — Mesopotamia & Persia (26)
+- [ ] 28. `ancient-egypt` — Ancient Egypt (24)
+- [ ] 29. `renaissance-italy` — Renaissance Italy (24)
+- [ ] 30. `wars-of-religion` — Europe's Wars of Religion (26)
+- [ ] 31. `imperial-china` — Imperial China (32)
+- [ ] 32. `modern-china` — Modern China (30)
+- [ ] 33. `ottoman-empire` — The Ottoman Empire (28)
+- [ ] 34. `modern-middle-east` — The Modern Middle East (30)
+- [ ] 35. `japan` — Japan (32)
+- [ ] 36. `british-empire` — The British Empire (32)
+- [ ] 37. `atlantic-world` — The Atlantic World (28)
+- [ ] 38. `mongol-empire` — The Mongol Empire (22)
+- [ ] 39. `india-to-the-mughals` — India to the Mughals (30)
+- [ ] 40. `african-kingdoms` — African Kingdoms (26)
+- [ ] 41. `vikings` — The Vikings (22)
+- [ ] 42. `medieval-iberia` — Medieval Iberia (22)
+- [ ] 43. `silk-roads` — The Silk Roads & the Indian Ocean (24)
+- [ ] 44. `history-of-science` — A History of Science & Technology (30)
+
 ---
 
 ## Scale & cadence
@@ -359,6 +416,8 @@ changes the brief lists) → roots (`ethics`, `fundamental-theology`,
   owners. Pedagogy is settled in [HUMANITIES-BUILD-BRIEF.md](HUMANITIES-BUILD-BRIEF.md);
   the pilot to build is `philosophical-method`.
 - **Library now holds 186 courses across 12 fields.** Earlier count:
+- **Phase 12 registered (2026-12-24):** 44 History courses join as a 13th field, 229 in all. `roman-republic` is the
+  pilot; the other 43 have no syllabus yet and show as "Planned" in the app.
 - **Library now holds 132 courses across 10 fields** (Foundations 6, Mathematics 29,
   Computer Science 16, Physics 18, Chemistry 9, Engineering 29, Earth & Space 6,
   Life Sciences 9, Economics & Finance 8, Humanities 2). Every course has a syllabus.

@@ -2151,6 +2151,422 @@
       ],
       "lessons_estimate": 34,
       "blurb": "Credit rationing, Modigliani-Miller, debt overhang, Fisher and Minsky, leverage cycles, r - g sustainability, sovereign default. Part of the debt thread."
+    },
+    {
+      "id": "human-prehistory",
+      "title": "Human Prehistory",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 28,
+      "blurb": "Where we came from and how we came to farm: the first humans, the spread out of Africa, Neanderthals, ice-age art, the first farmers and villages, megaliths, and what ancient DNA has changed."
+    },
+    {
+      "id": "mesopotamia-and-persia",
+      "title": "Mesopotamia & Persia",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 26,
+      "blurb": "The first cities and the first writing, Hammurabi, the Assyrian war machine, Babylon, and the Persian Empire from Cyrus to Alexander."
+    },
+    {
+      "id": "ancient-egypt",
+      "title": "Ancient Egypt",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 24,
+      "blurb": "Pyramids and the state that built them, the Middle and New Kingdoms, Akhenaten, Ramesses, religion and death, and daily life along the Nile."
+    },
+    {
+      "id": "ancient-greece",
+      "title": "Ancient Greece & Macedon",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 36,
+      "blurb": "Mycenae and Homer, Athens and Sparta, the Persian and Peloponnesian Wars, Philip and Alexander, and the kingdoms that followed them."
+    },
+    {
+      "id": "roman-republic",
+      "title": "The Roman Republic",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 33,
+      "blurb": "How a town on the Tiber conquered the Mediterranean and lost its freedom doing it: the constitution, Hannibal, the Gracchi, Marius and Sulla, Caesar, and Octavian."
+    },
+    {
+      "id": "roman-empire",
+      "title": "The Roman Empire",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [
+        "roman-republic"
+      ],
+      "lessons_estimate": 30,
+      "blurb": "Augustus and his heirs, the army and the provinces, life in the cities, the third-century crisis, Constantine, the fall of the West, and Justinian."
+    },
+    {
+      "id": "ancient-china",
+      "title": "Ancient China",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 26,
+      "blurb": "Shang and Zhou, the Warring States and their thinkers, the First Emperor, and the Han Empire."
+    },
+    {
+      "id": "india-to-the-mughals",
+      "title": "India to the Mughals",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 30,
+      "blurb": "The Indus cities, the Vedic age, Ashoka, the Guptas, the Delhi Sultanate, Vijayanagara, and the Mughal Empire."
+    },
+    {
+      "id": "early-middle-ages",
+      "title": "The Early Middle Ages",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 28,
+      "blurb": "The so-called Dark Ages, and how dark they were: the successor kingdoms, monks and missionaries, Charlemagne, the Anglo-Saxons, and the breakup of his empire."
+    },
+    {
+      "id": "byzantium",
+      "title": "Byzantium",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [
+        "roman-empire"
+      ],
+      "lessons_estimate": 30,
+      "blurb": "The Rome that did not fall: Justinian's heirs, the war with Persia and the Arab conquests, iconoclasm, the Macedonian emperors, 1071, 1204, and the last siege."
+    },
+    {
+      "id": "rise-of-islam",
+      "title": "The Rise of Islam & the Caliphates",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 28,
+      "blurb": "Arabia and Muhammad, the conquests, the Sunni-Shia split, Damascus and Baghdad, the translators, the Fatimids and Seljuks, and the Mongol sack."
+    },
+    {
+      "id": "vikings",
+      "title": "The Vikings",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 22,
+      "blurb": "Raiders, traders and settlers: ships and silver, the Danelaw, the Rus rivers, Iceland and Vinland, conversion, and Cnut's empire."
+    },
+    {
+      "id": "crusades",
+      "title": "The Crusades",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 24,
+      "blurb": "The campaigns, the crusader states, Zengi, Saladin and Baybars, the sack of Constantinople, and the crusades in Europe, seen from every side."
+    },
+    {
+      "id": "medieval-iberia",
+      "title": "Medieval Iberia",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 22,
+      "blurb": "Al-Andalus and the Christian kingdoms: Cordoba, El Cid, Toledo's translators, Granada, how three faiths lived together, and how that ended."
+    },
+    {
+      "id": "medieval-europe",
+      "title": "High & Late Medieval Europe",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 30,
+      "blurb": "The Normans, lords and peasants, kings and Magna Carta, towns and universities, the Hundred Years' War, and the making of the kingdoms."
+    },
+    {
+      "id": "black-death",
+      "title": "The Black Death",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 16,
+      "blurb": "Where the plague came from and how it spread, what doctors and priests made of it, the persecutions, the revolts, and the plagues that followed."
+    },
+    {
+      "id": "mongol-empire",
+      "title": "The Mongol Empire",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 22,
+      "blurb": "Genghis Khan and his heirs, how the conquests worked, the four khanates, the roads across Eurasia, and Timur."
+    },
+    {
+      "id": "eastern-europe",
+      "title": "Eastern Europe & the Balkans",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 28,
+      "blurb": "The Slavs and the Byzantine orbit: Bulgaria, Kyivan Rus, Serbia, Hungary, Poland-Lithuania, life under the Ottomans, and the partitions of Poland."
+    },
+    {
+      "id": "silk-roads",
+      "title": "The Silk Roads & the Indian Ocean",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 24,
+      "blurb": "The trade that joined Asia, Africa and Europe: Sogdian merchants, Buddhism on the move, monsoon sailors, Srivijaya and Angkor, Zheng He, and Malacca."
+    },
+    {
+      "id": "imperial-china",
+      "title": "Imperial China",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [
+        "ancient-china"
+      ],
+      "lessons_estimate": 32,
+      "blurb": "The age of division, Tang and Song, the examinations, the Mongol Yuan, the Ming and Zheng He, and the Qing at their height."
+    },
+    {
+      "id": "japan",
+      "title": "Japan",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 32,
+      "blurb": "The Heian court, the samurai and the shoguns, the Tokugawa peace, the Meiji revolution, empire and defeat, and the postwar recovery."
+    },
+    {
+      "id": "african-kingdoms",
+      "title": "African Kingdoms",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 26,
+      "blurb": "Kush and Aksum, Ghana, Mali and Songhai, the Swahili coast, Great Zimbabwe, Kongo, Asante, the Zulu, and the Scramble."
+    },
+    {
+      "id": "ancient-americas",
+      "title": "The Ancient Americas",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 28,
+      "blurb": "Olmec, Maya, Teotihuacan, the Aztecs, the Inca, Cahokia and the peoples of the north, and the Spanish conquest seen from both sides."
+    },
+    {
+      "id": "renaissance-italy",
+      "title": "Renaissance Italy",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 24,
+      "blurb": "The city-states, Florence and the Medici, the humanists, artists and their patrons, Venice, and the wars that ended Italian independence."
+    },
+    {
+      "id": "wars-of-religion",
+      "title": "Europe's Wars of Religion",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 26,
+      "blurb": "The Peasants' War, France's civil wars, the Dutch Revolt, the Thirty Years' War, the English Civil War, and Louis XIV: how Europe fought over faith and built states."
+    },
+    {
+      "id": "ottoman-empire",
+      "title": "The Ottoman Empire",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 28,
+      "blurb": "From frontier band to world empire: 1453, Suleiman, ruling many peoples, the long nineteenth century of reform, the Armenian genocide, and collapse."
+    },
+    {
+      "id": "atlantic-world",
+      "title": "The Atlantic World",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 28,
+      "blurb": "Portuguese sailors, plantations and the slave trade, the Caribbean, resistance and the Haitian Revolution, and the long fight for abolition."
+    },
+    {
+      "id": "colonial-latin-america",
+      "title": "Colonial Latin America & Independence",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [
+        "ancient-americas"
+      ],
+      "lessons_estimate": 26,
+      "blurb": "After the conquest: silver and labor, the missions, caste, Brazil, the Bourbon reforms, Tupac Amaru, Bolivar and San Martin."
+    },
+    {
+      "id": "history-of-science",
+      "title": "A History of Science & Technology",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 30,
+      "blurb": "From Babylonian astronomy through the Greek, Islamic and Chinese traditions to Copernicus, Newton, Darwin, the laboratory, and the bomb."
+    },
+    {
+      "id": "american-history-1",
+      "title": "American History I",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 30,
+      "blurb": "Colonies, slavery, the Revolution, the founding, Jefferson and Jackson, removal, and the war with Mexico."
+    },
+    {
+      "id": "american-civil-war",
+      "title": "The American Civil War & Reconstruction",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [
+        "american-history-1"
+      ],
+      "lessons_estimate": 28,
+      "blurb": "Why the Union broke, how the war was fought and won, emancipation, and how Reconstruction was made and unmade."
+    },
+    {
+      "id": "american-history-2",
+      "title": "American History II",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [
+        "american-civil-war"
+      ],
+      "lessons_estimate": 34,
+      "blurb": "The Gilded Age, Jim Crow, the Progressives, Depression and New Deal, world power, civil rights, Vietnam, and the country since."
+    },
+    {
+      "id": "french-revolution",
+      "title": "The French Revolution & Napoleon",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 30,
+      "blurb": "Why the monarchy fell, 1789, the Terror, the Directory, and Napoleon's reforms and wars, to Waterloo and Vienna."
+    },
+    {
+      "id": "nineteenth-century-europe",
+      "title": "Europe 1815–1871: Revolution & Nation",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 30,
+      "blurb": "The Vienna order, 1830, the revolutions of 1848 and why they failed, the Crimean War, the unification of Italy and Germany, and the Paris Commune."
+    },
+    {
+      "id": "road-to-1914",
+      "title": "The Road to 1914",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [
+        "nineteenth-century-europe"
+      ],
+      "lessons_estimate": 28,
+      "blurb": "Bismarck's alliances and their collapse, mass politics and socialism, Dreyfus, the Scramble for Africa, the naval race, the Balkan crises, and July 1914."
+    },
+    {
+      "id": "british-empire",
+      "title": "The British Empire",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 32,
+      "blurb": "The East India Company, the loss of America, the Raj, settler colonies, famine and reform, and decolonization from India to Hong Kong."
+    },
+    {
+      "id": "modern-latin-america",
+      "title": "Modern Latin America",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [
+        "colonial-latin-america"
+      ],
+      "lessons_estimate": 30,
+      "blurb": "Caudillos and liberals, the Mexican Revolution, Peron and Vargas, Cuba, the coups and the disappeared, the return of democracy, and the drug wars."
+    },
+    {
+      "id": "russia-and-the-soviet-union",
+      "title": "Russia & the Soviet Union",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 34,
+      "blurb": "Ivan and Peter, serfdom and its end, 1905 and 1917, civil war, Stalin, the war, and the long decline to 1991."
+    },
+    {
+      "id": "world-war-1",
+      "title": "World War I",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 26,
+      "blurb": "From the first battles to the settlement: the trenches, the global war, the home fronts, the collapse of four empires, and a failed peace."
+    },
+    {
+      "id": "world-war-2",
+      "title": "World War II",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [
+        "world-war-1"
+      ],
+      "lessons_estimate": 36,
+      "blurb": "The rise of the dictators, Asia's war from 1931, the fall of France, the Eastern Front, the Pacific, bombing, occupation, and the end."
+    },
+    {
+      "id": "holocaust",
+      "title": "The Holocaust",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [
+        "world-war-2"
+      ],
+      "lessons_estimate": 22,
+      "blurb": "From exclusion to mass murder: the perpetrators, the ghettos, the shootings, the camps, resistance, bystanders, the trials, and the denial."
+    },
+    {
+      "id": "cold-war",
+      "title": "The Cold War",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 32,
+      "blurb": "Two blocs and everyone between them: Berlin, Korea, Cuba, Vietnam, decolonization and the proxy wars, detente, and 1989."
+    },
+    {
+      "id": "modern-china",
+      "title": "Modern China",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 30,
+      "blurb": "The Opium Wars and the Taiping, 1911, the warlords, Japan's invasion, Mao, the famine and the Cultural Revolution, and reform and rise."
+    },
+    {
+      "id": "modern-middle-east",
+      "title": "The Modern Middle East",
+      "tier": 1,
+      "field": "History",
+      "prereqs": [],
+      "lessons_estimate": 30,
+      "blurb": "The end of the Ottomans, the mandates, Israel and Palestine, Nasser, oil, the Iranian Revolution, the Gulf wars, and the Arab Spring."
     }
   ]
 }

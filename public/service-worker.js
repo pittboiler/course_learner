@@ -5,7 +5,7 @@
    - Lessons/assets use stale-while-revalidate: instant offline reads, and freshly
      /prep-generated lessons appear the next time you're online.
    - /api/* is NEVER cached — grading, quizzes and reviews always hit the network. */
-const CACHE = "learner-v24";
+const CACHE = "learner-v25";
 const CODE = new Set(["/", "/app.js", "/calc.js", "/styles.css", "/manifest.json"]); // network-first
 const SHELL = [
   ...CODE,

@@ -1,0 +1,169 @@
+# History — build brief
+
+Written 2026-12-24, when the History field was added. It settles how a history course is taught, so
+that 44 courses don't each settle it again. It extends
+[HUMANITIES-BUILD-BRIEF.md](HUMANITIES-BUILD-BRIEF.md): problem kinds, rubric format, 150-word limits
+and copyright rules come from there and are not repeated. **Read both before writing a syllabus or
+a lesson in this field.** The pilot is [`roman-republic`](courses/roman-republic/syllabus.md).
+
+The ranked list of courses is in Phase 12 of [EXPANSION.md](EXPANSION.md).
+
+## What a history course is for
+
+Three things, in this order:
+
+1. **The story.** Who did what, when, where, and what followed. A reader who finishes a course can
+   tell it to somebody else, in order, with the names right.
+2. **The causes.** Why it went this way and not another, with rival explanations at full strength.
+3. **The evidence.** How anybody knows. Who wrote the source, how long afterwards, for whom, and what
+   it cannot tell us.
+
+The usual failure is to drop one. Story alone is a television program. Causes alone is a seminar for
+people who already know the story. Evidence alone is a methods class. Every lesson has all three, and
+the story comes first.
+
+## Lesson shape
+
+The template's sections, renamed:
+
+| Template section | In this field |
+|---|---|
+| Why this matters | A scene or a puzzle, two to four sentences. A person in a place with a decision to make. |
+| The idea | The lesson in one paragraph a reader could repeat at dinner. Then the one or two concepts it needs. |
+| The formal version | **`## What happened`** — the story, in time order, with dates. Then **`## How we know`** — the sources, what each can and cannot show, and where historians disagree. |
+| Picture | A map, a timeline, a chart or a family tree. A map whenever geography decided anything. |
+| Worked examples | Example 1 reads a source closely or works a number. Example 2 is a hard case, where the evidence runs out or the obvious explanation fails. |
+| Watch out | Myths, hindsight, words that have changed meaning, numbers nobody should trust. |
+
+One-liner, Problems, Flashback and Connections are unchanged. **1,500–2,000 words above Problems.**
+
+`## How we know` always ends with a bold-led paragraph, **Where historians disagree.** It names the
+sides, the scholars, the single point they divide on, and what evidence would move it. If there is no
+real dispute, it says what is simply unknown.
+
+## Nine problem types
+
+The first four are the core. Use at least two different types in a lesson, and five in a module.
+
+1. **Read the source.** A short public-domain passage. What does it say, what does the author want
+   the reader to think, and which words show it? *(Exegetical.)*
+2. **Two sources disagree.** Which claims conflict, how might each author know, what would you
+   believe and how firmly? *(Exegetical, then evaluative.)*
+3. **Weigh the causes.** Sort causes into background conditions, triggers and choices. Say which one,
+   if removed, changes the outcome most. *(Evaluative.)*
+4. **Decide with what they knew.** Put the reader in the room on a given date, with only the
+   information the actor had. *(Evaluative. Hindsight is the graded error.)*
+5. **Check the number.** Army sizes, marching rates, grain, casualties, prices, population. Simple
+   arithmetic, done to see whether a claim can be true. *(Formal.)*
+6. **What if.** A counterfactual kept honest: change one thing, say what follows for one or two steps,
+   and say where the guess stops being worth anything. *(Evaluative.)*
+7. **Find the crux** between two named historians. *(Exegetical.)*
+8. **Test the popular claim.** An invented op-ed, placard or film voice-over gets something wrong.
+   Say what is wrong, and what is right in it. *(Exegetical.)*
+9. **Compare** two cases already taught, on one named question. *(Exegetical and evaluative.)*
+
+Never ask for a date or a name by itself. Everything is open book.
+
+## Stance
+
+- **Judge by evidence, and let the reader judge people.** Say plainly what was done: massacre,
+  enslavement, expulsion, rape, famine. Use the ordinary word and the best number, with its range. Don't
+  add an adjective telling the reader how to feel, and don't soften it either.
+- **No side gets a pass.** The conquered, the enslaved, women and the poor are in the story as people who
+  acted. Where they left no written record, say so, and say what else we have: graves, bones, coins,
+  letters, law codes, the enemy's account.
+- **Verdict-neutral on live disputes**, as in the other prose fields. Where historians broadly
+  agree, say so and say on what. Where something is settled, don't invent a balance: the Holocaust, the
+  Armenian genocide and the centrality of slavery to secession are facts, and lessons teach them as facts.
+- **No straight line to today.** A parallel with the present may be named in one sentence, with where
+  it breaks. It is never the point of the lesson.
+- **Recent and contested politics** (Israel and Palestine, modern China, American history since about
+  1980): each side's best case in terms its holders would accept, every fact dated and sourced.
+
+## Facts
+
+- **Every date, number, name and quotation is checked** against a source the writer actually opened.
+  Memory is a guess. Famous sayings are usually wrong or late: check who first reports the words.
+- **Numbers come with who says so.** "Polybius says 70,000 died; Livy says about 48,000" is a fact.
+  "50,000 died" is not, unless the lesson says how anybody knows.
+- **Quote only public-domain translations**, named with translator and year. Paraphrase modern historians.
+- **Dates:** BC and AD. Give both forms of a disputed date. Say "about" when it is about.
+- **Names:** the common English form first (Mark Antony, Pompey, Saladin), the original once in
+  brackets if useful. Modern place names in brackets where the ancient one is obscure.
+
+## Maps and figures
+
+Maps are the field's main figure. They come from one shared base-map tool,
+[tools/histmap.py](tools/histmap.py), so every course uses the same coastlines and style. A map answers
+one question, carries at most about a dozen labels, and is marked "schematic". Dates go on arrows. Use
+Mermaid for family trees and cause chains, and a plain SVG timeline when the order of events is the point.
+
+## The reference card
+
+Same template, with these sections: **Timeline** (the course on one page), **People** (one `###` each:
+who, dates, what they did, where they appear), **Terms and institutions**, **Wars and battles** (who,
+when, where, result, numbers with their source), **Sources** (each author: when they lived, how far from
+the events, what they wanted, what survives), **Disputes** (sides and crux), **Assumed, not taught here**,
+**Pitfalls**. Headings use plain ASCII with simple hyphens.
+
+## Who owns what
+
+One course owns each topic, and the others link to it. Check built lessons before writing a syllabus.
+
+| Topic | Owner | History courses |
+|---|---|---|
+| Living standards, the Industrial Revolution, the Great Depression, the economics of plague and slavery | `economic-history` | Tell the events. Link for the economics. |
+| Debt crises, defaults, reparations, Roman *nexum*, Solon | `history-of-debt` | One sentence and a link |
+| The Church: councils, the Reformation, the Inquisition, the papacy | `church-history` | Church events as part of political and social history |
+| Doctrine, Scripture, the historical Jesus | the Catholic Theology courses | Named, never argued |
+| The ideas of Plato, Cicero, Machiavelli, Locke, Marx | `history-of-political-thought` and the Philosophy courses | The person as an actor in events |
+| Theories of why wars start; the Cold War as a system | `international-relations`, `conflict-and-bargaining` | The wars themselves |
+| Why states, revolutions and democracies differ | `comparative-politics`, `institutions-and-development` | The cases as history |
+| US Supreme Court doctrine | `constitutional-law` | Cases as events |
+| Human evolution as biology; dating methods | `evolution-ecology`, `geology` | Results used, with a link |
+
+Between History courses, where two could claim a subject:
+
+| Boundary | Rule |
+|---|---|
+| `roman-republic` / `roman-empire` | The Republic ends with the settlement of 27 BC. Augustus in power belongs to the Empire. |
+| `ancient-greece` / `roman-republic` | Alexander's successors belong to Greece. Rome's wars against them belong to the Republic. |
+| `roman-empire` / `byzantium` / `early-middle-ages` | The Empire course runs both halves to Justinian. Byzantium retells 330–565 in one module and owns everything after. The West after 476 is the Early Middle Ages. |
+| `rise-of-islam` / `crusades` / `byzantium` | Each war is told in full once: the seventh-century conquests in `rise-of-islam`, 1071 and 1453 in `byzantium`, 1095–1291 and the sack of 1204 in `crusades`. |
+| `early-middle-ages` / `vikings` / `eastern-europe` | Viking raids on the Franks and English get one lesson in the first and the full story in the second. Kyivan Rus belongs to `eastern-europe`. |
+| `medieval-europe` / `black-death` | One lesson there, the whole story here. |
+| `eastern-europe` / `ottoman-empire` | Life in the Ottoman Balkans belongs to the first, the Ottoman state to the second. |
+| `ancient-americas` / `colonial-latin-america` / `atlantic-world` | The conquest of Mexico and Peru closes the first. Colonial society is the second. The slave trade, the Caribbean and Haiti are the third. |
+| `french-revolution` / `nineteenth-century-europe` / `road-to-1914` / `world-war-1` | The breaks are the Congress of Vienna (1815, told in the first), 1871, and the declarations of war of August 1914. The July Crisis closes `road-to-1914`. |
+| `world-war-1` / `world-war-2` / `russia-and-the-soviet-union` | 1917 inside Russia belongs to the Russia course, its effect on the war to `world-war-1`. The rise of Hitler belongs to `world-war-2`. |
+| `world-war-2` / `holocaust` | One module there, so that nobody finishes the war without it. The full history here. |
+| `british-empire` / `india-to-the-mughals` / `cold-war` | India to 1757 is the India course. The Raj and Partition are the British Empire. Other decolonization wars are the Cold War. |
+| `imperial-china` / `modern-china` | The break is the First Opium War, 1839. |
+| The three American courses | The breaks are 1848 and 1877. |
+
+## Building a course
+
+1. Check ownership, then write the syllabus: modules of 3–6 lessons, one boss problem each. The lesson count
+   may run up to 25% over the estimate if the story needs it.
+2. The main thread writes two lessons as models, one narrative and one about evidence or numbers.
+3. One agent per module writes the rest, so that a module reads as one story. Agents check every fact
+   at the source and record corrections to the brief.
+4. One fresh reviewer per module, started as soon as that module is written: facts, answers, consistency with
+   the neighbors, wording, then that module's flashbacks. In the pilot every module had errors worth fixing.
+5. The reference card comes last, in three parts: timeline and wars; people; terms, sources, disputes, pitfalls.
+6. `node lint-lessons.cjs`, then look at the lessons in the app at iPad width.
+7. Return links from related lessons in other courses, then register the course (pull, add, push).
+
+The pilot's briefs and scripts are in `.build/roman-republic/` (local, not in git): `BUILD.md`, `REVIEW.md`,
+`CARD.md`, `mk.py`, `card.py`, `src.py`, `uplinks.py`. Copy them for the next course.
+
+**What went wrong in the pilot, so check for it:**
+
+- A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
+  in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
+- "The lowest count", "the first", "no ancient writer": look for the counterexample before writing it.
+- A vivid detail that no source has. If the ancient author can't be named, it goes.
+- A sum that mixes two authors' figures, or a translator's conversion taken for the author's own number.
+- A lesson that works out a boss problem. Change one of them.
+- Two dating systems, or two judgments of the same event, in different lessons.
+- A lesson that is a list of events. Give it acts, say what they are at the start, and cut names.

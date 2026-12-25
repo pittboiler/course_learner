@@ -198,11 +198,12 @@ const GRADE_SCHEMA = {
   },
 };
 
-/* Philosophy, Politics & Society and Catholic Theology problems mostly have no single
+/* Philosophy, Politics & Society, Catholic Theology and History problems mostly have no single
    right answer, so their lessons declare a KIND per problem part and their solution keys
    are rubrics (must-hit moves + wrong turns) rather than worked answers. These clauses
-   teach the grader and the generators that model. See HUMANITIES-BUILD-BRIEF.md. */
-const PROSE_FIELDS = new Set(["Philosophy", "Politics & Society", "Catholic Theology"]);
+   teach the grader and the generators that model. See HUMANITIES-BUILD-BRIEF.md and, for
+   History, HISTORY-BUILD-BRIEF.md. */
+const PROSE_FIELDS = new Set(["Philosophy", "Politics & Society", "Catholic Theology", "History"]);
 
 let fieldCache = null;
 function fieldOf(courseId) {
@@ -223,10 +224,11 @@ const PROSE_GRADING =
   "- EVALUATIVE (is the argument sound? is the policy justified? who wins?): grade ONLY the must-hit moves the rubric names. NEVER mark down a conclusion the rubric does not require, and never reward agreeing with the lesson. Either verdict earns \"correct\" when the moves are made.\n" +
   "- APOLOGETIC (defend a position against a named alternative): grade the student's statement of the OPPOSING view first, strictly, as exegesis; then the quality of the reply. The stance is set by the task.\n" +
   "- FORMAL: grade as any math problem.\n" +
+  "In a history course, dates, names and what a source says are exegetical and strict; causes, motives and judgments are evaluative. Reward saying what the evidence cannot show.\n" +
   "Reconstructions are graded on validity and fidelity to the text, not on style. An answer that misses a rubric move is \"partial\"; one that misreads the text or overstates a level of authority is \"incorrect\". weak_concepts should name the method that slipped (e.g. \"suppressed premise\", \"verbal dispute\", \"levels of authority\").";
 
 const PROSE_GENERATION =
-  "\n\nTHIS IS A PROSE COURSE (philosophy, politics or theology), so write argument problems, not calculations. Use the archetypes: reconstruct a passage into numbered premises; build a counterexample; apply a principle to a hard case; diagnose which concept is doing the work in an invented op-ed or memo; find the crux between two positions; steelman and reply; close-read a short public-domain passage. Label each problem (or part) with its kind — exegetical, evaluative, apologetic or formal. Bound prose answers at 150 words and say so. Write the solution as a RUBRIC: must-hit moves (marking which are strict and which allow any verdict), the one or two wrong turns a smart reader makes, then one model answer. Never write a rubric move that requires a particular verdict on an evaluative part. Never invent a quotation attributed to a real person.";
+  "\n\nTHIS IS A PROSE COURSE (philosophy, politics, theology or history), so write argument problems, not calculations. Use the archetypes: reconstruct a passage into numbered premises; build a counterexample; apply a principle to a hard case; diagnose which concept is doing the work in an invented op-ed or memo; find the crux between two positions; steelman and reply; close-read a short public-domain passage. In a history course also use: weigh two sources that disagree; rank causes and say what would have had to be different; judge a decision by what the actor knew then; check a number an ancient or modern source gives. Label each problem (or part) with its kind — exegetical, evaluative, apologetic or formal. Bound prose answers at 150 words and say so. Write the solution as a RUBRIC: must-hit moves (marking which are strict and which allow any verdict), the one or two wrong turns a smart reader makes, then one model answer. Never write a rubric move that requires a particular verdict on an evaluative part. Never invent a quotation attributed to a real person.";
 
 const GRADER_SYSTEM = `You are a sharp, warm grad-student TA grading one problem from a 15-minute self-study lesson. The student's answer may be typed, a photo of handwritten work, or both — read handwritten math carefully.
 Grade generously on arithmetic slips, strictly on concepts. "correct" = right answer and sound reasoning (minor arithmetic slips allowed if flagged in feedback). "partial" = right idea with a real gap, or right answer with unjustified reasoning. "incorrect" = wrong approach or conclusion.

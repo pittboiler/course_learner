@@ -9,6 +9,7 @@ A personal, self-paced curriculum. Jacob is refreshing undergrad math/physics/ec
 - `courses/<course-id>/lessons/NN-MM-slug.md` — generated **just-in-time** by `/learn`, adapted to recent performance. Diagrams live in `courses/<course-id>/lessons/assets/`.
 - `courses/<course-id>/reference.md` — the course's **reference card**: notation, definitions, formula tables, assumed prerequisites, pitfalls. Open book in the app, including during quizzes. See the Reference cards section below.
 - **Progress lives in Neon Postgres** ([db/db.js](db/db.js), schema in [db/schema.sql](db/schema.sql)): per-lesson completion, self-ratings, problem scores, weak concepts, spaced-review queue, handwriting. [progress/progress.json](progress/progress.json) is a working snapshot of it for the skills: `node progress-sync.mjs pull` before reading it, `push` after editing it. **Always update and push after grading anything.** `DATABASE_URL` is in git-ignored `.env` locally and a Vercel env var in production.
+- **History courses** follow [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md) (lesson shape, problem types, stance, who owns what) on top of [HUMANITIES-BUILD-BRIEF.md](HUMANITIES-BUILD-BRIEF.md). Their maps come from [tools/histmap.py](tools/histmap.py). Build order: Phase 12 of [EXPANSION.md](EXPANSION.md).
 - `templates/` — lesson and syllabus templates. Follow them exactly; sections may be renamed to fit content but none may be dropped (exception noted in the template for "Picture").
 
 ## Skills

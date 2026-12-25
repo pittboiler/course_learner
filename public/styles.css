@@ -83,7 +83,7 @@ a { color: var(--accent); }
 }
 .badge.active { color: var(--good); border-color: var(--good); }
 .badge.ready { color: var(--accent); border-color: var(--accent); }
-.badge.locked { color: var(--locked); }
+.badge.planned { color: var(--locked); }
 .badge.syllabus { color: var(--warn); border-color: var(--warn); border-style: dashed; }
 .tier-tag {
   display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 600;

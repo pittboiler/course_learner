@@ -70,7 +70,7 @@ const TIER_NAMES = { 0: "Tier 0 · Refreshers", 1: "Tier 1 · Bridges", 2: "Tier
 const FIELD_ORDER = [
   "Foundations", "Mathematics", "Computer Science", "Physics", "Chemistry",
   "Engineering", "Earth & Space", "Life Sciences", "Economics & Finance",
-  "Politics & Society", "Philosophy", "Catholic Theology",
+  "Politics & Society", "Philosophy", "Catholic Theology", "History",
 ];
 const TIER_LABEL = { F: "Foundations", 0: "Tier 0", 1: "Tier 1", 2: "Tier 2" };
 const tierRank = (t) => (t === "F" ? -1 : Number(t));
@@ -153,7 +153,7 @@ function courseStatus(c) {
     // Has a syllabus but no lesson files yet → syllabus-only, not a full course.
     return lessonFileCount(c.id) > 0 ? "ready" : "syllabus";
   }
-  return c.prereqs.every((p) => pctDone(p) >= 60) ? "ready" : "locked";
+  return "planned"; // on the roadmap, no syllabus yet
 }
 function streakDays() {
   const days = [...new Set(STATE.progress.log.map((e) => e.date))].sort().reverse();
@@ -205,14 +205,14 @@ function renderDashboard() {
 function cardHTML(c) {
   const status = courseStatus(c);
   const done = doneCount(c.id);
-  const badge = { active: "In progress", ready: "Ready", locked: "Locked", syllabus: "Syllabus only" }[status];
+  const badge = { active: "In progress", ready: "Ready", planned: "Planned", syllabus: "Syllabus only" }[status];
   return `
-    <a class="card ${status === "locked" ? "locked" : ""}" href="#/course/${c.id}">
+    <a class="card ${status === "planned" ? "locked" : ""}" href="#/course/${c.id}">
       <div class="title">${esc(c.title)}</div>
       <span class="badge ${status}">${badge}</span>
       <span class="tier-tag">${TIER_LABEL[c.tier] ?? `Tier ${c.tier}`}</span>
       <div class="blurb">${esc(c.blurb)}</div>
-      <div class="muted" style="font-size:12px">${status === "syllabus" ? `Syllabus only · ~${c.lessons_estimate} lessons planned` : `${done} / ~${c.lessons_estimate} lessons`}</div>
+      <div class="muted" style="font-size:12px">${status === "syllabus" ? `Syllabus only · ~${c.lessons_estimate} lessons planned` : status === "planned" ? `~${c.lessons_estimate} lessons planned` : `${done} / ~${c.lessons_estimate} lessons`}</div>
       <div class="bar"><div style="width:${pctDone(c.id)}%"></div></div>
     </a>`;
 }
@@ -227,7 +227,7 @@ function renderLibrary() {
   ];
   $app.innerHTML = `
     <h1>Library</h1>
-    <p class="muted">Shelved by field; within a field, ordered by tier. Courses unlock when each prerequisite is ~60% complete. To stand one up, run <code>/new-course &lt;id&gt;</code> in Claude Code.</p>
+    <p class="muted">Shelved by field; within a field, ordered by tier. To stand one up, run <code>/new-course &lt;id&gt;</code> in Claude Code.</p>
     ${fields
       .map((f) => {
         const cs = courses
@@ -552,6 +552,7 @@ async function renderCourse(id) {
     ${lessons.length ? `<div class="bar" style="max-width:340px"><div style="width:${pctDone(id)}%"></div></div>` : ""}
     ${lessons.length
       ? `<h2>Lessons</h2><ul class="lesson-list">${lessonItems}</ul>`
+      : !created?.hasSyllabus ? ""
       : `<div class="notice syllabus-only">📄 <strong>Syllabus only.</strong> Lessons for this course haven\'t been generated yet — the outline below is the plan. Run <code>/prep ${esc(id)}</code> in Claude Code to build them.</div>`}
     ${quizSectionHTML(id)}
     <h2>Syllabus</h2>

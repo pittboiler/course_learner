@@ -4,7 +4,7 @@ The library is shelved by **field** (the subject area) and, within each field, b
 
 **Target:** every course ends at "enough to be dangerous" — defined per course by a concrete *Dangerous Checklist* in its syllabus (can-do statements, not topics covered).
 
-Field expansion (Foundations, CS, Chemistry, Engineering, Earth/Space, Life Sciences, and the Philosophy / Politics & Society / Catholic Theology fields) is planned in [EXPANSION.md](EXPANSION.md); the three prose fields follow [HUMANITIES-BUILD-BRIEF.md](HUMANITIES-BUILD-BRIEF.md); [roadmap.json](roadmap.json) is the machine-readable companion — keep the two in sync.
+Field expansion (Foundations, CS, Chemistry, Engineering, Earth/Space, Life Sciences, and the Philosophy / Politics & Society / Catholic Theology fields) is planned in [EXPANSION.md](EXPANSION.md); the three prose fields follow [HUMANITIES-BUILD-BRIEF.md](HUMANITIES-BUILD-BRIEF.md), and History (Phase 12) follows [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md); [roadmap.json](roadmap.json) is the machine-readable companion — keep the two in sync.
 
 ## Fields
 
@@ -22,6 +22,7 @@ Field expansion (Foundations, CS, Chemistry, Engineering, Earth/Space, Life Scie
 | Politics & Society | planned |
 | Philosophy | planned |
 | Catholic Theology | planned |
+| History | seeding (44 courses, ranked) |
 
 ## Dependency graph
 
@@ -443,6 +444,76 @@ Four courses on debt, one in each new field plus one in Economics & Finance, as 
 ---|---|---|---|---|
 | `political-economy` | Political Economy & Social Choice | 2 | grad-game-theory, micro | Social choice, voting & elections, collective action, political agency, coalitions & redistribution. |
 | `political-philosophy` | Political Philosophy | 1 | — (proofs optional) | Authority, justice (Rawls/Nozick), liberty, equality, democracy. Prose-driven, no math. The normative companion to `political-economy`. |
+
+---
+
+## History
+
+Human history from the first people to the present: 44 courses, about 1,239 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
+
+### Ancient world
+
+| id | Course | Years | Lessons | Prereqs | Build | Notes |
+|---|---|---|---|---|---|---|
+| `human-prehistory` | Human Prehistory | to c. 3500 BC | ~28 | — | 19 | Where we came from and how we came to farm: the first humans, the spread out of Africa, Neanderthals, ice-age art, the first farmers and villages, megaliths, and what ancient DNA has changed. |
+| `mesopotamia-and-persia` | Mesopotamia & Persia | 3500–330 BC | ~26 | — | 27 | The first cities and the first writing, Hammurabi, the Assyrian war machine, Babylon, and the Persian Empire from Cyrus to Alexander. |
+| `ancient-egypt` | Ancient Egypt | 3100–332 BC | ~24 | — | 28 | Pyramids and the state that built them, the Middle and New Kingdoms, Akhenaten, Ramesses, religion and death, and daily life along the Nile. |
+| `ancient-greece` | Ancient Greece & Macedon | 1600–30 BC | ~36 | — | 3 | Mycenae and Homer, Athens and Sparta, the Persian and Peloponnesian Wars, Philip and Alexander, and the kingdoms that followed them. |
+| `roman-republic` | The Roman Republic | 753–27 BC | ~33 | — | 1 | How a town on the Tiber conquered the Mediterranean and lost its freedom doing it: the constitution, Hannibal, the Gracchi, Marius and Sulla, Caesar, and Octavian. |
+| `roman-empire` | The Roman Empire | 27 BC–AD 565 | ~30 | roman-republic | 2 | Augustus and his heirs, the army and the provinces, life in the cities, the third-century crisis, Constantine, the fall of the West, and Justinian. |
+| `ancient-china` | Ancient China | 1600 BC–AD 220 | ~26 | — | 20 | Shang and Zhou, the Warring States and their thinkers, the First Emperor, and the Han Empire. |
+| `india-to-the-mughals` | India to the Mughals | 2600 BC–1757 | ~30 | — | 39 | The Indus cities, the Vedic age, Ashoka, the Guptas, the Delhi Sultanate, Vijayanagara, and the Mughal Empire. |
+
+### Medieval world
+
+| id | Course | Years | Lessons | Prereqs | Build | Notes |
+|---|---|---|---|---|---|---|
+| `early-middle-ages` | The Early Middle Ages | 400–1000 | ~28 | — | 4 | The so-called Dark Ages, and how dark they were: the successor kingdoms, monks and missionaries, Charlemagne, the Anglo-Saxons, and the breakup of his empire. |
+| `byzantium` | Byzantium | 330–1453 | ~30 | roman-empire | 13 | The Rome that did not fall: Justinian's heirs, the war with Persia and the Arab conquests, iconoclasm, the Macedonian emperors, 1071, 1204, and the last siege. |
+| `rise-of-islam` | The Rise of Islam & the Caliphates | 570–1258 | ~28 | — | 14 | Arabia and Muhammad, the conquests, the Sunni-Shia split, Damascus and Baghdad, the translators, the Fatimids and Seljuks, and the Mongol sack. |
+| `vikings` | The Vikings | 750–1100 | ~22 | — | 41 | Raiders, traders and settlers: ships and silver, the Danelaw, the Rus rivers, Iceland and Vinland, conversion, and Cnut's empire. |
+| `crusades` | The Crusades | 1095–1291 | ~24 | — | 15 | The campaigns, the crusader states, Zengi, Saladin and Baybars, the sack of Constantinople, and the crusades in Europe, seen from every side. |
+| `medieval-iberia` | Medieval Iberia | 711–1492 | ~22 | — | 42 | Al-Andalus and the Christian kingdoms: Cordoba, El Cid, Toledo's translators, Granada, how three faiths lived together, and how that ended. |
+| `medieval-europe` | High & Late Medieval Europe | 1000–1500 | ~30 | — | 16 | The Normans, lords and peasants, kings and Magna Carta, towns and universities, the Hundred Years' War, and the making of the kingdoms. |
+| `black-death` | The Black Death | 1346–1353 and after | ~16 | — | 17 | Where the plague came from and how it spread, what doctors and priests made of it, the persecutions, the revolts, and the plagues that followed. |
+| `mongol-empire` | The Mongol Empire | 1206–1405 | ~22 | — | 38 | Genghis Khan and his heirs, how the conquests worked, the four khanates, the roads across Eurasia, and Timur. |
+| `eastern-europe` | Eastern Europe & the Balkans | 600–1795 | ~28 | — | 18 | The Slavs and the Byzantine orbit: Bulgaria, Kyivan Rus, Serbia, Hungary, Poland-Lithuania, life under the Ottomans, and the partitions of Poland. |
+| `silk-roads` | The Silk Roads & the Indian Ocean | 200 BC–1500 | ~24 | — | 43 | The trade that joined Asia, Africa and Europe: Sogdian merchants, Buddhism on the move, monsoon sailors, Srivijaya and Angkor, Zheng He, and Malacca. |
+
+### Wider and early modern world
+
+| id | Course | Years | Lessons | Prereqs | Build | Notes |
+|---|---|---|---|---|---|---|
+| `imperial-china` | Imperial China | 220–1839 | ~32 | ancient-china | 31 | The age of division, Tang and Song, the examinations, the Mongol Yuan, the Ming and Zheng He, and the Qing at their height. |
+| `japan` | Japan | 700–today | ~32 | — | 35 | The Heian court, the samurai and the shoguns, the Tokugawa peace, the Meiji revolution, empire and defeat, and the postwar recovery. |
+| `african-kingdoms` | African Kingdoms | to 1900 | ~26 | — | 40 | Kush and Aksum, Ghana, Mali and Songhai, the Swahili coast, Great Zimbabwe, Kongo, Asante, the Zulu, and the Scramble. |
+| `ancient-americas` | The Ancient Americas | to 1572 | ~28 | — | 21 | Olmec, Maya, Teotihuacan, the Aztecs, the Inca, Cahokia and the peoples of the north, and the Spanish conquest seen from both sides. |
+| `renaissance-italy` | Renaissance Italy | 1300–1550 | ~24 | — | 29 | The city-states, Florence and the Medici, the humanists, artists and their patrons, Venice, and the wars that ended Italian independence. |
+| `wars-of-religion` | Europe's Wars of Religion | 1517–1715 | ~26 | — | 30 | The Peasants' War, France's civil wars, the Dutch Revolt, the Thirty Years' War, the English Civil War, and Louis XIV: how Europe fought over faith and built states. |
+| `ottoman-empire` | The Ottoman Empire | 1299–1922 | ~28 | — | 33 | From frontier band to world empire: 1453, Suleiman, ruling many peoples, the long nineteenth century of reform, the Armenian genocide, and collapse. |
+| `atlantic-world` | The Atlantic World | 1415–1888 | ~28 | — | 37 | Portuguese sailors, plantations and the slave trade, the Caribbean, resistance and the Haitian Revolution, and the long fight for abolition. |
+| `colonial-latin-america` | Colonial Latin America & Independence | 1492–1830 | ~26 | ancient-americas | 22 | After the conquest: silver and labor, the missions, caste, Brazil, the Bourbon reforms, Tupac Amaru, Bolivar and San Martin. |
+| `history-of-science` | A History of Science & Technology | antiquity-today | ~30 | — | 44 | From Babylonian astronomy through the Greek, Islamic and Chinese traditions to Copernicus, Newton, Darwin, the laboratory, and the bomb. |
+
+### Modern world
+
+| id | Course | Years | Lessons | Prereqs | Build | Notes |
+|---|---|---|---|---|---|---|
+| `american-history-1` | American History I | 1607–1848 | ~30 | — | 10 | Colonies, slavery, the Revolution, the founding, Jefferson and Jackson, removal, and the war with Mexico. |
+| `american-civil-war` | The American Civil War & Reconstruction | 1848–1877 | ~28 | american-history-1 | 11 | Why the Union broke, how the war was fought and won, emancipation, and how Reconstruction was made and unmade. |
+| `american-history-2` | American History II | 1877–today | ~34 | american-civil-war | 12 | The Gilded Age, Jim Crow, the Progressives, Depression and New Deal, world power, civil rights, Vietnam, and the country since. |
+| `french-revolution` | The French Revolution & Napoleon | 1789–1815 | ~30 | — | 5 | Why the monarchy fell, 1789, the Terror, the Directory, and Napoleon's reforms and wars, to Waterloo and Vienna. |
+| `nineteenth-century-europe` | Europe 1815–1871: Revolution & Nation | 1815–1871 | ~30 | — | 6 | The Vienna order, 1830, the revolutions of 1848 and why they failed, the Crimean War, the unification of Italy and Germany, and the Paris Commune. |
+| `road-to-1914` | The Road to 1914 | 1871–1914 | ~28 | nineteenth-century-europe | 7 | Bismarck's alliances and their collapse, mass politics and socialism, Dreyfus, the Scramble for Africa, the naval race, the Balkan crises, and July 1914. |
+| `british-empire` | The British Empire | 1600–1997 | ~32 | — | 36 | The East India Company, the loss of America, the Raj, settler colonies, famine and reform, and decolonization from India to Hong Kong. |
+| `modern-latin-america` | Modern Latin America | 1830–today | ~30 | colonial-latin-america | 23 | Caudillos and liberals, the Mexican Revolution, Peron and Vargas, Cuba, the coups and the disappeared, the return of democracy, and the drug wars. |
+| `russia-and-the-soviet-union` | Russia & the Soviet Union | 1547–1991 | ~34 | — | 24 | Ivan and Peter, serfdom and its end, 1905 and 1917, civil war, Stalin, the war, and the long decline to 1991. |
+| `world-war-1` | World War I | 1914–1923 | ~26 | — | 8 | From the first battles to the settlement: the trenches, the global war, the home fronts, the collapse of four empires, and a failed peace. |
+| `world-war-2` | World War II | 1931–1945 | ~36 | world-war-1 | 9 | The rise of the dictators, Asia's war from 1931, the fall of France, the Eastern Front, the Pacific, bombing, occupation, and the end. |
+| `holocaust` | The Holocaust | 1933–1945 | ~22 | world-war-2 | 26 | From exclusion to mass murder: the perpetrators, the ghettos, the shootings, the camps, resistance, bystanders, the trials, and the denial. |
+| `cold-war` | The Cold War | 1945–1991 | ~32 | — | 25 | Two blocs and everyone between them: Berlin, Korea, Cuba, Vietnam, decolonization and the proxy wars, detente, and 1989. |
+| `modern-china` | Modern China | 1839–today | ~30 | — | 32 | The Opium Wars and the Taiping, 1911, the warlords, Japan's invasion, Mao, the famine and the Cultural Revolution, and reform and rise. |
+| `modern-middle-east` | The Modern Middle East | 1914–today | ~30 | — | 34 | The end of the Ottomans, the mandates, Israel and Palestine, Nasser, oil, the Iranian Revolution, the Gulf wars, and the Arab Spring. |
 
 ---
 
