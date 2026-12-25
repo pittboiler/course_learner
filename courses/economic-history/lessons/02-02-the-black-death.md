@@ -100,4 +100,4 @@ $12 + 8w = 48 - 10w$ gives $w^{*} = 2$. At $w = 3$ births are 36 and deaths 18, 
 
 - **Backward:** This is [2.1](02-01-the-malthusian-trap.md) run as an experiment, with the measurement doubts of [1.4](01-04-how-do-we-know.md).
 - **Forward:** [2.4](02-04-free-or-bound.md) explains why the same shock freed peasants in the west and bound them in the east.
-- **Sideways:** The wage rule is the marginal product of labor from [`macro-refresher` 2.1](../../macro-refresher/lessons/02-01-production-and-who-gets-what.md).
+- **Sideways:** The wage rule is the marginal product of labor from [`macro-refresher` 2.1](../../macro-refresher/lessons/02-01-production-and-who-gets-what.md). The same disease had come once before, in 541, and historians still argue about how many it killed: [`roman-empire` 7.4](../../roman-empire/lessons/07-04-the-plague-of-541.md).

@@ -1,6 +1,6 @@
 # The Roman Republic · Lesson 7.6: Why did the Republic fall?
 
-> ⏱ ~15 min · Module 7: The end of the Republic · Builds on: [7.5 Antony, Cleopatra and the last war](07-05-antony-cleopatra-and-the-last-war.md), [5.5 Sulla](05-05-sulla.md) · Unlocks: `roman-empire`
+> ⏱ ~15 min · Module 7: The end of the Republic · Builds on: [7.5 Antony, Cleopatra and the last war](07-05-antony-cleopatra-and-the-last-war.md), [5.5 Sulla](05-05-sulla.md) · Unlocks: [The Roman Empire](../../roman-empire/syllabus.md)
 
 ## Why this matters
 
@@ -184,7 +184,7 @@ The mutinies are the useful part. **They show men who bargained.** That fits Bru
 ## Connections
 
 - **Backward:** the three questions of [1.1](01-01-who-told-us.md) apply to modern historians too: who says so, how could he know, and who gains. The working Republic is in [1.4](01-04-how-the-republic-worked.md).
-- **Forward:** how one man's rule was made to last is the subject of `roman-empire`. This lesson is also the ground for boss problem 7, which asks you to set two of the five against each other and then to defend your own answer.
+- **Forward:** how one man's rule was made to last is the subject of [The Roman Empire](../../roman-empire/syllabus.md). This lesson is also the ground for boss problem 7, which asks you to set two of the five against each other and then to defend your own answer.
 - **Sideways:** [`institutions-and-development` 6.5](../../institutions-and-development/lessons/06-05-why-bad-institutions-survive-and-when-they-change.md) asks in general why bad institutions survive and when they change. [`history-of-political-thought` 2.1](../../history-of-political-thought/lessons/02-01-cicero-the-commonwealth-and-natural-law.md) reads the book that Example 1 quotes.
 
 ## Closing the course
@@ -195,4 +195,4 @@ Three habits are worth keeping. Ask who says so, how he could know, and who gain
 
 If you want to read on, start with the Romans. Plutarch's *Caesar* and *Antony* can each be read in an evening, and Cicero's letters are the nearest thing we have to a voice from the room. Mary Beard's *SPQR* (2015) retells the whole story and argues with it. Syme's *The Roman Revolution* is dark and dense, and worth the trouble after this course.
 
-Two roads lead out. `roman-empire` goes forward from the morning in January 27. `ancient-greece` goes back to the world that Rome conquered and then went to school with. Before either, write the essay in boss problem 7. It is the one question in the course that nobody can look up.
+Two roads lead out. [The Roman Empire](../../roman-empire/syllabus.md) goes forward from the morning in January 27. [Ancient Greece & Macedon](../../ancient-greece/syllabus.md) goes back to the world that Rome conquered and then went to school with. Before either, write the essay in boss problem 7. It is the one question in the course that nobody can look up.

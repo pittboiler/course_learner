@@ -30,7 +30,7 @@ Underneath was a plain problem. The two men had divided the Roman world between 
 
 **Alexandria, August 30.** Antony, fifty-three, killed himself when Octavian reached the city. Cleopatra killed herself some days later, to avoid being walked through Rome in his [triumph](../reference.md#triumph). She was thirty-nine. Caesarion was seventeen. A philosopher friend remarked that too many Caesars were not a good thing, and Octavian had him killed.
 
-**The gift, January 27.** As Dio tells it, Octavian told the [senate](../reference.md#senate) that he was handing back the army, the laws and the provinces. A few senators knew what he really meant. All of them begged him to stay. He agreed to look after the troubled provinces, for ten years only. Those were the ones with most of the legions in them. The ten years were renewed until he died. Elections went on, the senate met, there were consuls every year. He took a new name, Augustus, the revered one. He was thirty-five, and he would rule for forty years more. What he built is the story of `roman-empire`.
+**The gift, January 27.** As Dio tells it, Octavian told the [senate](../reference.md#senate) that he was handing back the army, the laws and the provinces. A few senators knew what he really meant. All of them begged him to stay. He agreed to look after the troubled provinces, for ten years only. Those were the ones with most of the legions in them. The ten years were renewed until he died. Elections went on, the senate met, there were consuls every year. He took a new name, Augustus, the revered one. He was thirty-five, and he would rule for forty years more. What he built is the story of [The Roman Empire](../../roman-empire/syllabus.md).
 
 ## How we know
 

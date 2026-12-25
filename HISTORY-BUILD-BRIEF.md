@@ -154,10 +154,15 @@ Between History courses, where two could claim a subject:
 6. `node lint-lessons.cjs`, then look at the lessons in the app at iPad width.
 7. Return links from related lessons in other courses, then register the course (pull, add, push).
 
-The pilot's briefs and scripts are in `.build/roman-republic/` (local, not in git): `BUILD.md`, `REVIEW.md`,
-`CARD.md`, `mk.py`, `card.py`, `src.py`, `uplinks.py`. Copy them for the next course.
+The briefs and scripts are in `.build/history-kit/` (local, not in git): `BUILD.md`, `REVIEW.md`, `CARD.md`,
+`mk.py`, `card.py`, `src.py`, `sheet.py` (all figures on one page), `uplinks.py` (return links) and `APPCHECK.md`.
+Run them from the course's own build folder, `.build/<course-id>/`.
 
-**What went wrong in the pilot, so check for it:**
+**Working with agents.** Run at most about nine at once: fourteen used up a five-hour allowance. Agents save as they
+go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
+reviewer missed, so act on what it reports.
+
+**What went wrong in the first four courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -167,3 +172,10 @@ The pilot's briefs and scripts are in `.build/roman-republic/` (local, not in gi
 - A lesson that works out a boss problem. Change one of them.
 - Two dating systems, or two judgments of the same event, in different lessons.
 - A lesson that is a list of events. Give it acts, say what they are at the start, and cut names.
+- A boss problem written before the lessons that misstates its source. Check each one against the text when its module
+  is written: in the second to fourth courses about ten had to be reworded.
+- A source page labeled with an old translator's name that prints a modern, copyrighted translation.
+- Figures that everybody repeats and nobody can trace (the population of Rome in 550). Find the page, or use a number
+  that somebody counted at the time.
+- A closing lesson that copies the frame of an earlier course's closing lesson.
+- An open `<summary>` tag, which shows the solution before the reader has clicked. `mk.py` now warns.

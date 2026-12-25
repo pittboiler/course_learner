@@ -106,4 +106,4 @@ One spot: $\tfrac12$. Two spots give $19$, $13.3$ or $7.6$ with chances $\tfrac1
 
 - **Backward:** The rise in $\bar w$ is the wage rule of [2.2](02-02-the-black-death.md).
 - **Forward:** [3.2](03-02-slavery-and-the-atlantic-economy.md) turns to slavery in the Americas, where land was plentiful and the exits were closed by law and by race. [7.4](07-04-the-soviet-experiment.md) meets a state that ties farmers to collective farms.
-- **Sideways:** What a landlord or a state can take when people can leave is a theme of [the course on institutions](../../institutions-and-development/lessons/01-02-the-predatory-state-rulers-bandits-and-property-rights.md).
+- **Sideways:** What a landlord or a state can take when people can leave is a theme of [the course on institutions](../../institutions-and-development/lessons/01-02-the-predatory-state-rulers-bandits-and-property-rights.md). A much older rule that tied free tenants to the land, in the later Roman Empire, is in [`roman-empire` 5.5](../../roman-empire/lessons/05-05-officials-bishops-and-landlords.md).

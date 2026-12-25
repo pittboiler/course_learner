@@ -449,7 +449,7 @@ Four courses on debt, one in each new field plus one in Economics & Finance, as 
 
 ## History
 
-Human history from the first people to the present: 44 courses, about 1,239 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
+Human history from the first people to the present: 44 courses, about 1,255 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
 
 ### Ancient world
 
@@ -458,9 +458,9 @@ Human history from the first people to the present: 44 courses, about 1,239 less
 | `human-prehistory` | Human Prehistory | to c. 3500 BC | ~28 | — | 19 | Where we came from and how we came to farm: the first humans, the spread out of Africa, Neanderthals, ice-age art, the first farmers and villages, megaliths, and what ancient DNA has changed. |
 | `mesopotamia-and-persia` | Mesopotamia & Persia | 3500–330 BC | ~26 | — | 27 | The first cities and the first writing, Hammurabi, the Assyrian war machine, Babylon, and the Persian Empire from Cyrus to Alexander. |
 | `ancient-egypt` | Ancient Egypt | 3100–332 BC | ~24 | — | 28 | Pyramids and the state that built them, the Middle and New Kingdoms, Akhenaten, Ramesses, religion and death, and daily life along the Nile. |
-| `ancient-greece` | Ancient Greece & Macedon | 1600–30 BC | ~36 | — | 3 | Mycenae and Homer, Athens and Sparta, the Persian and Peloponnesian Wars, Philip and Alexander, and the kingdoms that followed them. |
-| `roman-republic` | The Roman Republic | 753–27 BC | ~33 | — | 1 | How a town on the Tiber conquered the Mediterranean and lost its freedom doing it: the constitution, Hannibal, the Gracchi, Marius and Sulla, Caesar, and Octavian. |
-| `roman-empire` | The Roman Empire | 27 BC–AD 565 | ~30 | roman-republic | 2 | Augustus and his heirs, the army and the provinces, life in the cities, the third-century crisis, Constantine, the fall of the West, and Justinian. |
+| `ancient-greece` | Ancient Greece & Macedon | 1600–30 BC | 39 | — | 3 | Mycenae and Homer, Athens and Sparta, the Persian and Peloponnesian Wars, Philip and Alexander, and the kingdoms that followed them. |
+| `roman-republic` | The Roman Republic | 753–27 BC | 33 | — | 1 | How a town on the Tiber conquered the Mediterranean and lost its freedom doing it: the constitution, Hannibal, the Gracchi, Marius and Sulla, Caesar, and Octavian. |
+| `roman-empire` | The Roman Empire | 27 BC–AD 565 | 36 | roman-republic | 2 | Augustus and his heirs, the army and the provinces, life in the cities, the third-century crisis, Constantine, the fall of the West, and Justinian. |
 | `ancient-china` | Ancient China | 1600 BC–AD 220 | ~26 | — | 20 | Shang and Zhou, the Warring States and their thinkers, the First Emperor, and the Han Empire. |
 | `india-to-the-mughals` | India to the Mughals | 2600 BC–1757 | ~30 | — | 39 | The Indus cities, the Vedic age, Ashoka, the Guptas, the Delhi Sultanate, Vijayanagara, and the Mughal Empire. |
 
@@ -468,7 +468,7 @@ Human history from the first people to the present: 44 courses, about 1,239 less
 
 | id | Course | Years | Lessons | Prereqs | Build | Notes |
 |---|---|---|---|---|---|---|
-| `early-middle-ages` | The Early Middle Ages | 400–1000 | ~28 | — | 4 | The so-called Dark Ages, and how dark they were: the successor kingdoms, monks and missionaries, Charlemagne, the Anglo-Saxons, and the breakup of his empire. |
+| `early-middle-ages` | The Early Middle Ages | 400–1000 | 35 | — | 4 | The so-called Dark Ages, and how dark they were: the successor kingdoms, monks and missionaries, Charlemagne, the Anglo-Saxons, and the breakup of his empire. |
 | `byzantium` | Byzantium | 330–1453 | ~30 | roman-empire | 13 | The Rome that did not fall: Justinian's heirs, the war with Persia and the Arab conquests, iconoclasm, the Macedonian emperors, 1071, 1204, and the last siege. |
 | `rise-of-islam` | The Rise of Islam & the Caliphates | 570–1258 | ~28 | — | 14 | Arabia and Muhammad, the conquests, the Sunni-Shia split, Damascus and Baghdad, the translators, the Fatimids and Seljuks, and the Mongol sack. |
 | `vikings` | The Vikings | 750–1100 | ~22 | — | 41 | Raiders, traders and settlers: ships and silver, the Danelaw, the Rus rivers, Iceland and Vinland, conversion, and Cnut's empire. |

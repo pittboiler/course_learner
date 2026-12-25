@@ -1132,7 +1132,7 @@ Marcus Aemilius Lepidus, died 13 or 12, Caesar's deputy, with a legion on the ed
 
 Gaius Octavius, 23 September 63 BC to AD 14, Caesar's great-nephew, later the emperor Augustus. At eighteen he was adopted in Caesar's will. He took the name, bought an army, and was consul at nineteen. He used Cicero, then joined Antony and gave Cicero up. With [Agrippa's](#agrippa) help he beat [Sextus Pompey](#sextus-pompey). He pushed out Lepidus, and beat Antony and Cleopatra at Actium in 31. In January 27 he gave back the Republic, and kept the provinces with most of the legions. He never called himself Octavian. That is the historians' name for him before 27.
 
-*See* [7.4](lessons/07-04-an-eighteen-year-old-heir.md), [7.5](lessons/07-05-antony-cleopatra-and-the-last-war.md), `roman-empire`
+*See* [7.4](lessons/07-04-an-eighteen-year-old-heir.md), [7.5](lessons/07-05-antony-cleopatra-and-the-last-war.md), [The Roman Empire](../roman-empire/syllabus.md)
 
 ### Hortensia
 
@@ -2857,15 +2857,15 @@ This course has no prerequisites. The lessons lean on a few things from outside 
 
 | Fact | Where it's taught |
 |---|---|
-| **Alexander's successors.** Alexander the Great died in 323. His generals split his empire into the kingdoms of Macedon, Syria and Egypt | `ancient-greece` |
-| **Sparta's three hundred.** They died at Thermopylae in 480, holding a pass against Persia | `ancient-greece` |
+| **Alexander's successors.** Alexander the Great died in 323. His generals split his empire into the kingdoms of Macedon, Syria and Egypt | [Ancient Greece & Macedon](../ancient-greece/syllabus.md) |
+| **Sparta's three hundred.** They died at Thermopylae in 480, holding a pass against Persia | [Ancient Greece & Macedon](../ancient-greece/syllabus.md) |
 | **Greek theory of governments.** Rule by one, by few or by many, and the mixture of the three | [`history-of-political-thought` 2.1](../history-of-political-thought/lessons/02-01-cicero-the-commonwealth-and-natural-law.md) |
 | **Debt bondage** (*nexum*). A debtor pledged his own body. Also the debt measures of Catiline's and Caesar's day | [`history-of-debt` 1.5](../history-of-debt/lessons/01-05-nexum-and-the-roman-plebs.md) |
 | **Cicero's commonwealth.** The state is the people's affair, joined by law | [`history-of-political-thought` 2.1](../history-of-political-thought/lessons/02-01-cicero-the-commonwealth-and-natural-law.md) |
 | **Machiavelli on Rome.** The quarrels of plebs and senate kept it free | [`history-of-political-thought` 3.2](../history-of-political-thought/lessons/03-02-machiavelli-the-discourses.md) |
 | **The skeptics.** They argued both sides of a question and held back their verdict | [`ancient-medieval-philosophy` 4.3](../ancient-medieval-philosophy/lessons/04-03-the-skeptics.md) |
 | **Judaea under Rome,** after Pompey took Jerusalem in 63 | [`new-testament` 1.3](../new-testament/lessons/01-03-under-rome.md) |
-| **What Augustus built** after 27 | `roman-empire` |
+| **What Augustus built** after 27 | [The Roman Empire](../roman-empire/syllabus.md) |
 | **Anarchy between states.** No power stands above them, so each must look after itself | [`international-relations` 2.2](../international-relations/lessons/02-02-structural-realism-anarchy-balance-and-polarity.md) |
 | **Security dilemma.** What I do to be safe frightens you | [`international-relations` 2.4](../international-relations/lessons/02-04-the-security-dilemma.md) |
 | **Commitment problem.** A promise is weak if nobody can enforce it later | [`institutions-and-development` 1.3](../institutions-and-development/lessons/01-03-the-commitment-problem.md), [`conflict-and-bargaining` 4.2](../conflict-and-bargaining/lessons/04-02-settling-civil-wars-disarmament-and-guarantees.md) |

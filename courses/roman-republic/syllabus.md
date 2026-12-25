@@ -4,7 +4,7 @@
 
 ## Goal
 
-This course tells how a town on the Tiber drove out its kings, conquered Italy and then the Mediterranean, and lost its free government in the process. It runs from the legendary founding in 753 BC to the settlement of 27 BC, when Octavian became Augustus. You will finish able to tell the story in order, explain why Rome won and why the Republic fell with the rival explanations at full strength, and read Livy, Polybius, Plutarch, Appian, Cicero and Caesar as a historian does: who is writing, how long afterwards, and for whom. It deliberately skips most battles after the ones that decided something, Roman private law, Latin literature as literature, and the emperors: Augustus in power belongs to `roman-empire`.
+This course tells how a town on the Tiber drove out its kings, conquered Italy and then the Mediterranean, and lost its free government in the process. It runs from the legendary founding in 753 BC to the settlement of 27 BC, when Octavian became Augustus. You will finish able to tell the story in order, explain why Rome won and why the Republic fell with the rival explanations at full strength, and read Livy, Polybius, Plutarch, Appian, Cicero and Caesar as a historian does: who is writing, how long afterwards, and for whom. It deliberately skips most battles after the ones that decided something, Roman private law, Latin literature as literature, and the emperors: Augustus in power belongs to [The Roman Empire](../roman-empire/syllabus.md).
 
 **Scope discipline.**
 
@@ -15,8 +15,8 @@ This course tells how a town on the Tiber drove out its kings, conquered Italy a
 | Machiavelli's reading of the fight between plebs and senate | [`history-of-political-thought`](../history-of-political-thought/syllabus.md) [3.2](../history-of-political-thought/lessons/03-02-machiavelli-the-discourses.md) | Named (1.3) |
 | Theories of why wars start | [`international-relations`](../international-relations/syllabus.md), [`conflict-and-bargaining`](../conflict-and-bargaining/syllabus.md) | The wars, and the ancient and modern explanations of these ones (2.4, 3.4, 3.5) |
 | Roman rule in Judaea | [`new-testament`](../new-testament/syllabus.md) [1.3](../new-testament/lessons/01-03-under-rome.md) | Pompey at Jerusalem in one line (6.1) |
-| Alexander's successors as societies | `ancient-greece` (planned) | Rome's wars with them (3.4, 7.5) |
-| Augustus as ruler | `roman-empire` (planned) | The settlement of 27 BC as an ending (7.5) |
+| Alexander's successors as societies | [Ancient Greece & Macedon](../ancient-greece/syllabus.md) | Rome's wars with them (3.4, 7.5) |
+| Augustus as ruler | [The Roman Empire](../roman-empire/syllabus.md) | The settlement of 27 BC as an ending (7.5) |
 
 ## How practice works in this course
 

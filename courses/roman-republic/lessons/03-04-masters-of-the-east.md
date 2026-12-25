@@ -14,7 +14,7 @@ So the key word of the story is **free**. To a Greek it meant that no one gave h
 
 ## What happened
 
-**The kings.** Alexander's empire had broken into kingdoms run by the families of his generals (their story belongs to `ancient-greece`). In 200 BC the ones that counted were Macedon under Philip V, Syria and most of western Asia under Antiochus III, and Egypt, whose king was a child. Around them lived smaller states that survived by finding protectors: Pergamum, Rhodes, and leagues of Greek cities.
+**The kings.** Alexander's empire had broken into kingdoms run by the families of his generals (their story belongs to [Ancient Greece & Macedon](../../ancient-greece/syllabus.md)). In 200 BC the ones that counted were Macedon under Philip V, Syria and most of western Asia under Antiochus III, and Egypt, whose king was a child. Around them lived smaller states that survived by finding protectors: Pergamum, Rhodes, and leagues of Greek cities.
 
 **Back to war, 200.** Philip had signed a treaty with Hannibal after Cannae, and Rome had not forgotten. Now envoys from Pergamum and Rhodes came to say that he was swallowing his neighbors. The [assembly](../reference.md#assemblies) agreed to a new war only at the second vote, as you saw in [1.4](01-04-how-the-republic-worked.md).
 

@@ -2185,7 +2185,7 @@
       "tier": 1,
       "field": "History",
       "prereqs": [],
-      "lessons_estimate": 36,
+      "lessons_estimate": 39,
       "blurb": "Mycenae and Homer, Athens and Sparta, the Persian and Peloponnesian Wars, Philip and Alexander, and the kingdoms that followed them."
     },
     {
@@ -2205,7 +2205,7 @@
       "prereqs": [
         "roman-republic"
       ],
-      "lessons_estimate": 30,
+      "lessons_estimate": 36,
       "blurb": "Augustus and his heirs, the army and the provinces, life in the cities, the third-century crisis, Constantine, the fall of the West, and Justinian."
     },
     {
@@ -2232,7 +2232,7 @@
       "tier": 1,
       "field": "History",
       "prereqs": [],
-      "lessons_estimate": 28,
+      "lessons_estimate": 35,
       "blurb": "The so-called Dark Ages, and how dark they were: the successor kingdoms, monks and missionaries, Charlemagne, the Anglo-Saxons, and the breakup of his empire."
     },
     {

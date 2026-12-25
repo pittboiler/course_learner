@@ -100,4 +100,4 @@ $(1/0.6)^{0.4} = 1.23$, so by 23 percent.
 
 - **Backward:** The hunger line here is the basket of [1.2](01-02-what-a-wage-could-buy.md).
 - **Forward:** [7.4](07-04-the-soviet-experiment.md) and [7.5](07-05-chinas-two-turns.md) watch two governments abolish the family farm altogether.
-- **Sideways:** The formula is the one behind a diversified portfolio in [`accounting-and-finance` 4.1](../../accounting-and-finance/lessons/04-01-spreading-it-out.md). The problem of a pasture open to everyone is a game in [`game-theory-refresher` 1.4](../../game-theory-refresher/lessons/01-04-cournot-bertrand-applications.md).
+- **Sideways:** The formula is the one behind a diversified portfolio in [`accounting-and-finance` 4.1](../../accounting-and-finance/lessons/04-01-spreading-it-out.md). The problem of a pasture open to everyone is a game in [`game-theory-refresher` 1.4](../../game-theory-refresher/lessons/01-04-cournot-bertrand-applications.md). A farming family around 800, with its strips, its dues and its week, is met in [`early-middle-ages` 5.1](../../early-middle-ages/lessons/05-01-the-people-of-the-manor.md).
