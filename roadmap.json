@@ -1560,6 +1560,17 @@
       "blurb": "Neurons & action potentials, synapses, neural circuits, sensory systems, and plasticity."
     },
     {
+      "id": "psychology",
+      "title": "Psychology",
+      "tier": 1,
+      "field": "Life Sciences",
+      "prereqs": [
+        "prob-stat-refresher"
+      ],
+      "lessons_estimate": 37,
+      "blurb": "Why people see, remember, choose, love and suffer as they do, and how anyone could find out: effect sizes and the replication crisis, the limits of the senses, conditioning and memory, how to study, shortcuts and biases, babies and first bonds, IQ, personality and twins, happiness, obedience and prejudice, and what therapy, drugs and time do for disorders."
+    },
+    {
       "id": "computational-biology",
       "title": "Computational Biology",
       "tier": 2,

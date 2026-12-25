@@ -1,0 +1,20 @@
+<svg viewBox="0 0 560 400" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="50.0" y1="140.1" x2="518.0" y2="140.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="280.0" y1="350.0" x2="280.0" y2="20.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="512.0" y="174.1" fill="#8a8a8a" text-anchor="end">gain</text>
+  <text x="52.0" y="110.1" fill="#8a8a8a">loss</text>
+  <text x="288.0" y="28.0" fill="#8a8a8a">value</text>
+  <line x1="280.0" y1="140.1" x2="500.0" y2="39.7" stroke="#4a90d9" stroke-width="3.2"/>
+  <line x1="60.0" y1="340.9" x2="280.0" y2="140.1" stroke="#e0645c" stroke-width="3.2"/>
+  <line x1="60.0" y1="240.5" x2="280.0" y2="140.1" stroke="#8a8a8a" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <circle cx="480.0" cy="48.8" r="5.5" fill="#4a90d9"/>
+  <line x1="480.0" y1="140.1" x2="480.0" y2="48.8" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <circle cx="80.0" cy="322.6" r="5.5" fill="#e0645c"/>
+  <line x1="80.0" y1="140.1" x2="80.0" y2="322.6" stroke="#8a8a8a" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="470.0" y="50.8" fill="#4a90d9" text-anchor="end" font-weight="bold">+100</text>
+  <text x="92.0" y="330.6" fill="#e0645c" font-weight="bold">−200</text>
+  <text x="480.0" y="158.1" fill="#8a8a8a" text-anchor="middle" font-size="13">100</text>
+  <text x="80.0" y="132.1" fill="#8a8a8a" text-anchor="middle" font-size="13">−100</text>
+  <text x="268.0" y="307.0" fill="#e0645c" text-anchor="end">losses count double</text>
+  <text x="280.0" y="392.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">A kink at the point where you stand now</text>
+</svg>

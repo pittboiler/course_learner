@@ -1,0 +1,37 @@
+<svg viewBox="0 0 600 350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <rect x="225.0" y="14.0" width="150.0" height="52.0" rx="5" fill="#8a8a8a" fill-opacity="0.13" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="300.0" y="37.0" fill="#8a8a8a" text-anchor="middle" font-size="17" font-weight="bold">1,000</text>
+  <text x="300.0" y="56.0" fill="#8a8a8a" text-anchor="middle" font-size="13">people</text>
+  <rect x="85.0" y="112.0" width="130.0" height="52.0" rx="5" fill="#e0645c" fill-opacity="0.13" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="150.0" y="135.0" fill="#e0645c" text-anchor="middle" font-size="17" font-weight="bold">10</text>
+  <text x="150.0" y="154.0" fill="#8a8a8a" text-anchor="middle" font-size="13">ill</text>
+  <rect x="385.0" y="112.0" width="130.0" height="52.0" rx="5" fill="#4a90d9" fill-opacity="0.13" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="450.0" y="135.0" fill="#4a90d9" text-anchor="middle" font-size="17" font-weight="bold">990</text>
+  <text x="450.0" y="154.0" fill="#8a8a8a" text-anchor="middle" font-size="13">healthy</text>
+  <rect x="19.0" y="210.0" width="112.0" height="52.0" rx="5" fill="#e0645c" fill-opacity="0.13" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="75.0" y="233.0" fill="#e0645c" text-anchor="middle" font-size="17" font-weight="bold">8</text>
+  <text x="75.0" y="252.0" fill="#8a8a8a" text-anchor="middle" font-size="13">positive</text>
+  <rect x="159.0" y="210.0" width="112.0" height="52.0" rx="5" fill="#8a8a8a" fill-opacity="0.13" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="215.0" y="233.0" fill="#8a8a8a" text-anchor="middle" font-size="17" font-weight="bold">2</text>
+  <text x="215.0" y="252.0" fill="#8a8a8a" text-anchor="middle" font-size="13">negative</text>
+  <rect x="329.0" y="210.0" width="112.0" height="52.0" rx="5" fill="#4a90d9" fill-opacity="0.13" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="385.0" y="233.0" fill="#4a90d9" text-anchor="middle" font-size="17" font-weight="bold">95</text>
+  <text x="385.0" y="252.0" fill="#8a8a8a" text-anchor="middle" font-size="13">positive</text>
+  <rect x="469.0" y="210.0" width="112.0" height="52.0" rx="5" fill="#8a8a8a" fill-opacity="0.13" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="525.0" y="233.0" fill="#8a8a8a" text-anchor="middle" font-size="17" font-weight="bold">895</text>
+  <text x="525.0" y="252.0" fill="#8a8a8a" text-anchor="middle" font-size="13">negative</text>
+  <line x1="270.0" y1="66.0" x2="175.1" y2="107.7" stroke="#8a8a8a" stroke-width="1.6"/>
+  <polygon points="170.0,110.0 178.0,110.3 175.2,103.9" fill="#8a8a8a"/>
+  <line x1="330.0" y1="66.0" x2="424.9" y2="107.7" stroke="#8a8a8a" stroke-width="1.6"/>
+  <polygon points="430.0,110.0 424.8,103.9 422.0,110.3" fill="#8a8a8a"/>
+  <line x1="135.0" y1="164.0" x2="89.2" y2="204.3" stroke="#8a8a8a" stroke-width="1.6"/>
+  <polygon points="85.0,208.0 92.7,205.9 88.1,200.6" fill="#8a8a8a"/>
+  <line x1="165.0" y1="164.0" x2="201.2" y2="203.9" stroke="#8a8a8a" stroke-width="1.6"/>
+  <polygon points="205.0,208.0 202.7,200.3 197.6,205.0" fill="#8a8a8a"/>
+  <line x1="435.0" y1="164.0" x2="398.8" y2="203.9" stroke="#8a8a8a" stroke-width="1.6"/>
+  <polygon points="395.0,208.0 402.4,205.0 397.3,200.3" fill="#8a8a8a"/>
+  <line x1="465.0" y1="164.0" x2="510.8" y2="204.3" stroke="#8a8a8a" stroke-width="1.6"/>
+  <polygon points="515.0,208.0 511.9,200.6 507.3,205.9" fill="#8a8a8a"/>
+  <text x="300.0" y="298.0" fill="#e0645c" text-anchor="middle" font-size="15" font-weight="bold">103 positives, 8 of them ill: about 8 percent</text>
+  <text x="300.0" y="342.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Count people instead of percentages</text>
+</svg>

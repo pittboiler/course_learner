@@ -1,0 +1,23 @@
+<svg viewBox="0 0 560 340" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="270.0" x2="538.0" y2="270.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="270.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,270.0 535,265.5 535,274.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="74.0" y="22.0" fill="#8a8a8a">average IQ at 4½ years</text>
+  <rect x="95.1" y="129.3" width="93.2" height="140.7" rx="2" fill="#e0645c" fill-opacity="0.35" stroke="#e0645c" stroke-width="1.8"/>
+  <text x="141.7" y="120.3" fill="#e0645c" text-anchor="middle" font-size="17" font-weight="bold">73</text>
+  <text x="141.7" y="290.0" fill="#8a8a8a" text-anchor="middle" font-size="13">stayed in</text>
+  <text x="141.7" y="306.0" fill="#8a8a8a" text-anchor="middle" font-size="13">the institution</text>
+  <rect x="250.4" y="114.5" width="93.2" height="155.5" rx="2" fill="#4a90d9" fill-opacity="0.35" stroke="#4a90d9" stroke-width="1.8"/>
+  <text x="297.0" y="105.5" fill="#4a90d9" text-anchor="middle" font-size="17" font-weight="bold">81</text>
+  <text x="297.0" y="290.0" fill="#8a8a8a" text-anchor="middle" font-size="13">foster home,</text>
+  <text x="297.0" y="306.0" fill="#8a8a8a" text-anchor="middle" font-size="13">by lot</text>
+  <rect x="405.7" y="60.1" width="93.2" height="209.9" rx="2" fill="#8a8a8a" fill-opacity="0.35" stroke="#8a8a8a" stroke-width="1.8"/>
+  <text x="452.3" y="51.1" fill="#8a8a8a" text-anchor="middle" font-size="17" font-weight="bold">109</text>
+  <text x="452.3" y="290.0" fill="#8a8a8a" text-anchor="middle" font-size="13">never in an</text>
+  <text x="452.3" y="306.0" fill="#8a8a8a" text-anchor="middle" font-size="13">institution</text>
+  <line x1="59.0" y1="174.0" x2="64.0" y2="174.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="178.5" fill="#8a8a8a" text-anchor="end" font-size="13">50</text>
+  <line x1="59.0" y1="78.0" x2="64.0" y2="78.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="82.5" fill="#8a8a8a" text-anchor="end" font-size="13">100</text>
+  <text x="280.0" y="332.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">A family helps, and does not undo everything</text>
+</svg>

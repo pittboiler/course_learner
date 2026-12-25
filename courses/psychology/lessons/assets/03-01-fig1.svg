@@ -1,0 +1,42 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="300.0" x2="538.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,300.0 535,295.5 535,304.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="336.0" fill="#8a8a8a" text-anchor="end">trial</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">expectation V</text>
+  <path d="M 64.0 300.0 L 101.0 222.1 L 138.0 167.6 L 175.0 129.4 L 211.9 102.7 L 248.9 84.0 L 285.9 70.9 L 322.9 61.8 L 359.9 55.4 L 396.9 50.9 L 433.8 49.1 L 470.8 48.3 L 507.8 48.1" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 359.9 300.0 L 396.9 295.5 L 433.8 293.7 L 470.8 293.0 L 507.8 292.7" fill="none" stroke="#e0645c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 359.9 300.0 L 396.9 222.1 L 433.8 191.0 L 470.8 178.5 L 507.8 173.5" fill="none" stroke="#8a8a8a" stroke-width="2.4" stroke-dasharray="6 5" stroke-linejoin="round"/>
+  <circle cx="64.0" cy="300.0" r="3.6" fill="#4a90d9"/>
+  <circle cx="101.0" cy="222.1" r="3.6" fill="#4a90d9"/>
+  <circle cx="138.0" cy="167.6" r="3.6" fill="#4a90d9"/>
+  <circle cx="175.0" cy="129.4" r="3.6" fill="#4a90d9"/>
+  <circle cx="211.9" cy="102.7" r="3.6" fill="#4a90d9"/>
+  <circle cx="248.9" cy="84.0" r="3.6" fill="#4a90d9"/>
+  <circle cx="285.9" cy="70.9" r="3.6" fill="#4a90d9"/>
+  <circle cx="322.9" cy="61.8" r="3.6" fill="#4a90d9"/>
+  <circle cx="359.9" cy="55.4" r="3.6" fill="#4a90d9"/>
+  <line x1="359.9" y1="30.0" x2="359.9" y2="300.0" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <text x="211.9" y="34.0" fill="#8a8a8a" text-anchor="middle" font-size="13">noise alone</text>
+  <text x="448.6" y="34.0" fill="#8a8a8a" text-anchor="middle" font-size="13">noise + light</text>
+  <text x="219.3" y="128.7" fill="#4a90d9">noise</text>
+  <text x="507.8" y="283.7" fill="#e0645c" text-anchor="end" font-weight="bold">light: 3</text>
+  <text x="507.8" y="163.5" fill="#8a8a8a" text-anchor="end">light, new noise: 49</text>
+  <line x1="101.0" y1="300.0" x2="101.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="101.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1</text>
+  <line x1="211.9" y1="300.0" x2="211.9" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="211.9" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4</text>
+  <line x1="359.9" y1="300.0" x2="359.9" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="359.9" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">8</text>
+  <line x1="507.8" y1="300.0" x2="507.8" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="507.8" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">12</text>
+  <line x1="59.0" y1="235.1" x2="64.0" y2="235.1" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="239.6" fill="#8a8a8a" text-anchor="end" font-size="13">25</text>
+  <line x1="59.0" y1="170.2" x2="64.0" y2="170.2" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="174.7" fill="#8a8a8a" text-anchor="end" font-size="13">50</text>
+  <line x1="59.0" y1="105.3" x2="64.0" y2="105.3" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="109.8" fill="#8a8a8a" text-anchor="end" font-size="13">75</text>
+  <line x1="59.0" y1="40.4" x2="64.0" y2="40.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="44.9" fill="#8a8a8a" text-anchor="end" font-size="13">100</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">What is already explained leaves nothing to learn</text>
+</svg>

@@ -344,6 +344,7 @@ New field (Phase 9 in [EXPANSION.md](EXPANSION.md)).
 | `evolution-ecology` | Evolution & Ecology | 1 | general-biology, prob-stat | Natural selection, drift, speciation, population dynamics, and community ecology. |
 | `physiology` | Human Physiology | 1 | general-biology | Organ systems, homeostasis, nerve & muscle, circulation, and feedback control. |
 | `neuroscience` | Neuroscience | 2 | molecular-cell-biology | Neurons & action potentials, synapses, neural circuits, sensory systems, and plasticity. |
+| `psychology` | Psychology | 1 | prob-stat | Why people see, remember, choose, love and suffer as they do, and how anyone could find out: effect sizes and the replication crisis, the limits of the senses, conditioning and memory, how to study, shortcuts and biases, babies and first bonds, IQ, personality and twins, happiness, obedience and prejudice, and what therapy, drugs and time do for disorders. |
 | `computational-biology` | Computational Biology | 2 | molecular-cell-biology, algorithms | Sequence alignment, phylogenetics, genomics, and modeling biological data. |
 | `systems-biology` | Systems Biology | 2 | molecular-cell-biology, dynamical-systems | Gene-regulatory & metabolic networks, dynamics, feedback, and modeling the cell. |
 | `immunology` | Immunology | 2 | molecular-cell-biology | Innate & adaptive immunity, antibodies, T & B cells, and the logic of immune defense. |

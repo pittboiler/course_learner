@@ -1,0 +1,33 @@
+<svg viewBox="0 0 560 350" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="280.0" x2="538.0" y2="280.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="280.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,280.0 535,275.5 535,284.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="74.0" y="22.0" fill="#8a8a8a">average score, by the norms of 1910</text>
+  <line x1="85.2" y1="242.5" x2="508.8" y2="67.5" stroke="#4a90d9" stroke-width="3"/>
+  <circle cx="85.2" cy="242.5" r="5.5" fill="#4a90d9"/>
+  <circle cx="508.8" cy="67.5" r="5.5" fill="#4a90d9"/>
+  <circle cx="297.0" cy="155.0" r="4.5" fill="#4a90d9"/>
+  <text x="89.2" y="264.5" fill="#4a90d9" font-weight="bold">100</text>
+  <text x="508.8" y="56.5" fill="#4a90d9" text-anchor="middle" font-weight="bold">128</text>
+  <text x="291.0" y="147.0" fill="#4a90d9" text-anchor="end" font-weight="bold">114</text>
+  <line x1="64.0" y1="242.5" x2="521.5" y2="242.5" stroke="#8a8a8a" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="347.8" y="198.8" fill="#4a90d9">0.28 points a year</text>
+  <text x="521.5" y="260.5" fill="#8a8a8a" text-anchor="end" font-size="13">each test calls its own year 100</text>
+  <line x1="85.2" y1="280.0" x2="85.2" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="85.2" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1910</text>
+  <line x1="191.1" y1="280.0" x2="191.1" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="191.1" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1935</text>
+  <line x1="297.0" y1="280.0" x2="297.0" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="297.0" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1960</text>
+  <line x1="402.9" y1="280.0" x2="402.9" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="402.9" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1985</text>
+  <line x1="508.8" y1="280.0" x2="508.8" y2="285.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="508.8" y="299.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2010</text>
+  <line x1="59.0" y1="242.5" x2="64.0" y2="242.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="247.0" fill="#8a8a8a" text-anchor="end" font-size="13">100</text>
+  <line x1="59.0" y1="148.8" x2="64.0" y2="148.8" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="153.2" fill="#8a8a8a" text-anchor="end" font-size="13">115</text>
+  <line x1="59.0" y1="55.0" x2="64.0" y2="55.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="59.5" fill="#8a8a8a" text-anchor="end" font-size="13">130</text>
+  <text x="280.0" y="342.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Average gain over 31 countries, drawn as a line</text>
+</svg>

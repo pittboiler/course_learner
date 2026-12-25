@@ -1,0 +1,42 @@
+<svg viewBox="0 0 560 370" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="300.0" x2="538.0" y2="300.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="300.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,300.0 535,295.5 535,304.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="336.0" fill="#8a8a8a" text-anchor="end">number of questions</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">reliability</text>
+  <path d="M 81.9 230.0 L 87.3 215.5 L 92.7 203.0 L 98.1 192.1 L 103.4 182.5 L 108.8 173.9 L 114.2 166.3 L 119.6 159.4 L 124.9 153.2 L 130.3 147.6 L 135.7 142.4 L 141.1 137.7 L 146.4 133.4 L 151.8 129.4 L 157.2 125.7 L 162.6 122.3 L 168.0 119.1 L 173.3 116.1 L 178.7 113.3 L 184.1 110.7 L 189.5 108.2 L 194.8 105.9 L 200.2 103.7 L 205.6 101.7 L 211.0 99.7 L 216.3 97.9 L 221.7 96.1 L 227.1 94.5 L 232.5 92.9 L 237.9 91.4 L 243.2 90.0 L 248.6 88.6 L 254.0 87.3 L 259.4 86.0 L 264.7 84.8 L 270.1 83.7 L 275.5 82.6 L 280.9 81.5 L 286.2 80.5 L 291.6 79.6 L 297.0 78.6 L 302.4 77.7 L 307.8 76.8 L 313.1 76.0 L 318.5 75.2 L 323.9 74.4 L 329.3 73.7 L 334.6 72.9 L 340.0 72.2 L 345.4 71.5 L 350.8 70.9 L 356.1 70.2 L 361.5 69.6 L 366.9 69.0 L 372.3 68.4 L 377.7 67.9 L 383.0 67.3 L 388.4 66.8 L 393.8 66.3 L 399.2 65.8 L 404.5 65.3 L 409.9 64.8 L 415.3 64.3 L 420.7 63.9 L 426.0 63.4 L 431.4 63.0 L 436.8 62.6 L 442.2 62.2 L 447.6 61.8 L 452.9 61.4 L 458.3 61.0 L 463.7 60.6 L 469.1 60.3 L 474.4 59.9 L 479.8 59.6 L 485.2 59.2 L 490.6 58.9 L 495.9 58.6 L 501.3 58.3 L 506.7 58.0 L 512.1 57.7" fill="none" stroke="#4a90d9" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="108.8" cy="173.9" r="5.5" fill="#4a90d9"/>
+  <text x="116.8" y="188.9" fill="#4a90d9" font-weight="bold">0.47</text>
+  <circle cx="153.6" cy="130.0" r="5.5" fill="#4a90d9"/>
+  <circle cx="198.4" cy="105.4" r="5.5" fill="#4a90d9"/>
+  <circle cx="243.2" cy="90.4" r="5.5" fill="#4a90d9"/>
+  <circle cx="288.0" cy="80.4" r="5.5" fill="#4a90d9"/>
+  <text x="296.0" y="95.4" fill="#4a90d9" font-weight="bold">0.81</text>
+  <text x="512.1" y="47.7" fill="#4a90d9" text-anchor="end">nerves</text>
+  <path d="M 81.9 270.1 L 87.3 262.4 L 92.7 255.1 L 98.1 248.3 L 103.4 241.9 L 108.8 235.9 L 114.2 230.2 L 119.6 224.8 L 124.9 219.7 L 130.3 214.8 L 135.7 210.2 L 141.1 205.8 L 146.4 201.6 L 151.8 197.7 L 157.2 193.9 L 162.6 190.2 L 168.0 186.7 L 173.3 183.4 L 178.7 180.2 L 184.1 177.2 L 189.5 174.2 L 194.8 171.4 L 200.2 168.7 L 205.6 166.1 L 211.0 163.6 L 216.3 161.1 L 221.7 158.8 L 227.1 156.5 L 232.5 154.4 L 237.9 152.3 L 243.2 150.2 L 248.6 148.3 L 254.0 146.4 L 259.4 144.5 L 264.7 142.7 L 270.1 141.0 L 275.5 139.3 L 280.9 137.7 L 286.2 136.1 L 291.6 134.6 L 297.0 133.1 L 302.4 131.6 L 307.8 130.2 L 313.1 128.8 L 318.5 127.5 L 323.9 126.2 L 329.3 124.9 L 334.6 123.7 L 340.0 122.5 L 345.4 121.3 L 350.8 120.2 L 356.1 119.1 L 361.5 118.0 L 366.9 116.9 L 372.3 115.9 L 377.7 114.9 L 383.0 113.9 L 388.4 113.0 L 393.8 112.0 L 399.2 111.1 L 404.5 110.2 L 409.9 109.3 L 415.3 108.4 L 420.7 107.6 L 426.0 106.8 L 431.4 106.0 L 436.8 105.2 L 442.2 104.4 L 447.6 103.7 L 452.9 102.9 L 458.3 102.2 L 463.7 101.5 L 469.1 100.8 L 474.4 100.1 L 479.8 99.4 L 485.2 98.7 L 490.6 98.1 L 495.9 97.5 L 501.3 96.8 L 506.7 96.2 L 512.1 95.6" fill="none" stroke="#e0645c" stroke-width="2.4" stroke-linejoin="round"/>
+  <circle cx="108.8" cy="235.9" r="5.5" fill="#e0645c"/>
+  <text x="116.8" y="250.9" fill="#e0645c" font-weight="bold">0.24</text>
+  <circle cx="153.6" cy="199.6" r="5.5" fill="#e0645c"/>
+  <circle cx="198.4" cy="172.5" r="5.5" fill="#e0645c"/>
+  <circle cx="243.2" cy="152.5" r="5.5" fill="#e0645c"/>
+  <circle cx="288.0" cy="137.3" r="5.5" fill="#e0645c"/>
+  <text x="296.0" y="152.3" fill="#e0645c" font-weight="bold">0.60</text>
+  <text x="512.1" y="85.6" fill="#e0645c" text-anchor="end">openness</text>
+  <line x1="108.8" y1="300.0" x2="108.8" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="108.8" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">1</text>
+  <line x1="198.4" y1="300.0" x2="198.4" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="198.4" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">3</text>
+  <line x1="288.0" y1="300.0" x2="288.0" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="288.0" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">5</text>
+  <line x1="512.1" y1="300.0" x2="512.1" y2="305.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="512.1" y="319.0" fill="#8a8a8a" text-anchor="middle" font-size="13">10</text>
+  <line x1="59.0" y1="232.5" x2="64.0" y2="232.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="237.0" fill="#8a8a8a" text-anchor="end" font-size="13">0.25</text>
+  <line x1="59.0" y1="165.0" x2="64.0" y2="165.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="169.5" fill="#8a8a8a" text-anchor="end" font-size="13">0.5</text>
+  <line x1="59.0" y1="97.5" x2="64.0" y2="97.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="102.0" fill="#8a8a8a" text-anchor="end" font-size="13">0.75</text>
+  <line x1="59.0" y1="30.0" x2="64.0" y2="30.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="34.5" fill="#8a8a8a" text-anchor="end" font-size="13">1</text>
+  <text x="280.0" y="362.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Dots: real answers. Curves: the rule</text>
+</svg>

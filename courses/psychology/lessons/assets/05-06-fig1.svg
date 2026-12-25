@@ -1,0 +1,33 @@
+<svg viewBox="0 0 560 340" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="270.0" x2="538.0" y2="270.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="270.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,270.0 535,265.5 535,274.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="306.0" fill="#8a8a8a" text-anchor="end">age</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">share of the differences, percent</text>
+  <path d="M 157.2 270.0 L 157.2 171.6 L 269.0 138.0 L 455.4 111.6 L 455.4 270.0 L 157.2 270.0" fill="#4a90d9" opacity="0.25" stroke-linejoin="round"/>
+  <path d="M 157.2 30.0 L 157.2 171.6 L 269.0 138.0 L 455.4 111.6 L 455.4 30.0 L 157.2 30.0" fill="#8a8a8a" opacity="0.18" stroke-linejoin="round"/>
+  <path d="M 157.2 171.6 L 269.0 138.0 L 455.4 111.6" fill="none" stroke="#4a90d9" stroke-width="3.2" stroke-linejoin="round"/>
+  <circle cx="157.2" cy="171.6" r="6" fill="#4a90d9"/>
+  <text x="157.2" y="159.6" fill="#4a90d9" text-anchor="middle" font-weight="bold">41%</text>
+  <line x1="157.2" y1="270.0" x2="157.2" y2="275.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="157.2" y="289.0" fill="#8a8a8a" text-anchor="middle" font-size="13">9</text>
+  <circle cx="269.0" cy="138.0" r="6" fill="#4a90d9"/>
+  <text x="269.0" y="126.0" fill="#4a90d9" text-anchor="middle" font-weight="bold">55%</text>
+  <line x1="269.0" y1="270.0" x2="269.0" y2="275.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="269.0" y="289.0" fill="#8a8a8a" text-anchor="middle" font-size="13">12</text>
+  <circle cx="455.4" cy="111.6" r="6" fill="#4a90d9"/>
+  <text x="455.4" y="99.6" fill="#4a90d9" text-anchor="middle" font-weight="bold">66%</text>
+  <line x1="455.4" y1="270.0" x2="455.4" y2="275.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="455.4" y="289.0" fill="#8a8a8a" text-anchor="middle" font-size="13">17</text>
+  <text x="306.3" y="207.6" fill="#4a90d9" text-anchor="middle">goes with genes</text>
+  <text x="306.3" y="70.8" fill="#8a8a8a" text-anchor="middle">home, everything else, and noise</text>
+  <line x1="59.0" y1="210.0" x2="64.0" y2="210.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="214.5" fill="#8a8a8a" text-anchor="end" font-size="13">25</text>
+  <line x1="59.0" y1="150.0" x2="64.0" y2="150.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="154.5" fill="#8a8a8a" text-anchor="end" font-size="13">50</text>
+  <line x1="59.0" y1="90.0" x2="64.0" y2="90.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="94.5" fill="#8a8a8a" text-anchor="end" font-size="13">75</text>
+  <line x1="59.0" y1="30.0" x2="64.0" y2="30.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="34.5" fill="#8a8a8a" text-anchor="end" font-size="13">100</text>
+  <text x="280.0" y="332.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Mental ability in 11,000 pairs of twins</text>
+</svg>

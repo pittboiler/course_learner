@@ -1,0 +1,27 @@
+<svg viewBox="0 0 560 250" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="130.0" y1="180.0" x2="528.0" y2="180.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="325.0" y1="30.0" x2="325.0" y2="180.0" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <text x="325.0" y="22.0" fill="#8a8a8a" text-anchor="middle" font-size="13">coin toss</text>
+  <rect x="229.4" y="51.0" width="191.1" height="30.0" rx="4" fill="#8a8a8a" fill-opacity="0.3"/>
+  <circle cx="471.2" cy="66" r="7.5" fill="#e0645c"/>
+  <text x="118.0" y="65.0" fill="#e0645c" text-anchor="end" font-weight="bold">2007</text>
+  <text x="118.0" y="82.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">16 babies</text>
+  <text x="471.2" y="52.0" fill="#e0645c" text-anchor="middle" font-weight="bold">88%</text>
+  <rect x="303.0" y="117.0" width="44.0" height="30.0" rx="4" fill="#8a8a8a" fill-opacity="0.3"/>
+  <circle cx="322.3" cy="132" r="7.5" fill="#4a90d9"/>
+  <text x="118.0" y="131.0" fill="#4a90d9" text-anchor="end" font-weight="bold">2025</text>
+  <text x="118.0" y="148.0" fill="#8a8a8a" text-anchor="end" font-size="12.5">302 babies</text>
+  <text x="348.3" y="162.0" fill="#4a90d9" font-weight="bold">49%</text>
+  <line x1="130.0" y1="180.0" x2="130.0" y2="185.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="130.0" y="199.0" fill="#8a8a8a" text-anchor="middle" font-size="13">0</text>
+  <line x1="227.5" y1="180.0" x2="227.5" y2="185.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="227.5" y="199.0" fill="#8a8a8a" text-anchor="middle" font-size="13">25</text>
+  <line x1="325.0" y1="180.0" x2="325.0" y2="185.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="325.0" y="199.0" fill="#8a8a8a" text-anchor="middle" font-size="13">50</text>
+  <line x1="422.5" y1="180.0" x2="422.5" y2="185.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="422.5" y="199.0" fill="#8a8a8a" text-anchor="middle" font-size="13">75</text>
+  <line x1="520.0" y1="180.0" x2="520.0" y2="185.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="520.0" y="199.0" fill="#8a8a8a" text-anchor="middle" font-size="13">100</text>
+  <text x="325.0" y="220.0" fill="#8a8a8a" text-anchor="middle" font-size="13">percent who chose the helper</text>
+  <text x="280.0" y="242.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Gray: what coin tosses would cover</text>
+</svg>

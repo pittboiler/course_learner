@@ -1,0 +1,52 @@
+<svg viewBox="0 0 560 340" xmlns="http://www.w3.org/2000/svg" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <line x1="64.0" y1="270.0" x2="538.0" y2="270.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <line x1="64.0" y1="270.0" x2="64.0" y2="22.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <polygon points="544,270.0 535,265.5 535,274.5" fill="#8a8a8a"/><polygon points="64,16 59.5,25 68.5,25" fill="#8a8a8a"/>
+  <text x="542.0" y="306.0" fill="#8a8a8a" text-anchor="end">occasion</text>
+  <text x="74.0" y="22.0" fill="#8a8a8a">expected danger</text>
+  <path d="M 64.0 67.9 L 503.6 67.9" fill="none" stroke="#e0645c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 64.0 67.9 L 108.0 83.1 L 151.9 89.1 L 195.9 91.5 L 239.8 92.5 L 283.8 92.9 L 327.8 93.1 L 371.7 93.1 L 415.7 93.1 L 459.7 93.2 L 503.6 93.2" fill="none" stroke="#8a8a8a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 64.0 67.9 L 108.0 128.5 L 151.9 171.0 L 195.9 200.7 L 239.8 221.5 L 283.8 236.0 L 327.8 246.2 L 371.7 253.4 L 415.7 258.3 L 459.7 261.8 L 503.6 264.3" fill="none" stroke="#4a90d9" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="108.0" cy="128.5" r="3.6" fill="#4a90d9"/>
+  <circle cx="108.0" cy="83.1" r="3.6" fill="#8a8a8a"/>
+  <circle cx="151.9" cy="171.0" r="3.6" fill="#4a90d9"/>
+  <circle cx="151.9" cy="89.1" r="3.6" fill="#8a8a8a"/>
+  <circle cx="195.9" cy="200.7" r="3.6" fill="#4a90d9"/>
+  <circle cx="195.9" cy="91.5" r="3.6" fill="#8a8a8a"/>
+  <circle cx="239.8" cy="221.5" r="3.6" fill="#4a90d9"/>
+  <circle cx="239.8" cy="92.5" r="3.6" fill="#8a8a8a"/>
+  <circle cx="283.8" cy="236.0" r="3.6" fill="#4a90d9"/>
+  <circle cx="283.8" cy="92.9" r="3.6" fill="#8a8a8a"/>
+  <circle cx="327.8" cy="246.2" r="3.6" fill="#4a90d9"/>
+  <circle cx="327.8" cy="93.1" r="3.6" fill="#8a8a8a"/>
+  <circle cx="371.7" cy="253.4" r="3.6" fill="#4a90d9"/>
+  <circle cx="371.7" cy="93.1" r="3.6" fill="#8a8a8a"/>
+  <circle cx="415.7" cy="258.3" r="3.6" fill="#4a90d9"/>
+  <circle cx="415.7" cy="93.1" r="3.6" fill="#8a8a8a"/>
+  <circle cx="459.7" cy="261.8" r="3.6" fill="#4a90d9"/>
+  <circle cx="459.7" cy="93.2" r="3.6" fill="#8a8a8a"/>
+  <circle cx="503.6" cy="264.3" r="3.6" fill="#4a90d9"/>
+  <circle cx="503.6" cy="93.2" r="3.6" fill="#8a8a8a"/>
+  <text x="301.4" y="57.9" fill="#e0645c" text-anchor="middle" font-weight="bold">stays away</text>
+  <text x="301.4" y="113.2" fill="#8a8a8a" text-anchor="middle" font-weight="bold">goes, with a crutch</text>
+  <text x="207.9" y="194.7" fill="#4a90d9" font-weight="bold">goes, without a crutch</text>
+  <line x1="59.0" y1="219.5" x2="64.0" y2="219.5" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="224.0" fill="#8a8a8a" text-anchor="end" font-size="13">20</text>
+  <line x1="59.0" y1="168.9" x2="64.0" y2="168.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="173.4" fill="#8a8a8a" text-anchor="end" font-size="13">40</text>
+  <line x1="59.0" y1="118.4" x2="64.0" y2="118.4" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="122.9" fill="#8a8a8a" text-anchor="end" font-size="13">60</text>
+  <line x1="59.0" y1="67.9" x2="64.0" y2="67.9" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="56.0" y="72.4" fill="#8a8a8a" text-anchor="end" font-size="13">80</text>
+  <line x1="151.9" y1="270.0" x2="151.9" y2="275.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="151.9" y="289.0" fill="#8a8a8a" text-anchor="middle" font-size="13">2</text>
+  <line x1="239.8" y1="270.0" x2="239.8" y2="275.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="239.8" y="289.0" fill="#8a8a8a" text-anchor="middle" font-size="13">4</text>
+  <line x1="327.8" y1="270.0" x2="327.8" y2="275.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="327.8" y="289.0" fill="#8a8a8a" text-anchor="middle" font-size="13">6</text>
+  <line x1="415.7" y1="270.0" x2="415.7" y2="275.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="415.7" y="289.0" fill="#8a8a8a" text-anchor="middle" font-size="13">8</text>
+  <line x1="503.6" y1="270.0" x2="503.6" y2="275.0" stroke="#8a8a8a" stroke-width="1.5"/>
+  <text x="503.6" y="289.0" fill="#8a8a8a" text-anchor="middle" font-size="13">10</text>
+  <text x="280.0" y="332.0" fill="#8a8a8a" text-anchor="middle" font-size="13.5" font-style="italic">Only the surprise teaches</text>
+</svg>
