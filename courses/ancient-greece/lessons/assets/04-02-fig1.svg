@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" font-family="Helvetica, Arial, sans-serif"><title>How the council of 500, the assembly and the courts fitted together</title><rect width="560" height="430" fill="#fff"/>
+<defs><marker id="a" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111"/></marker></defs>
+<text x="280" y="22" font-size="15" text-anchor="middle" fill="#111" font-weight="700">Council of 500: drawn by lot for one year</text>
+<rect x="20" y="34" width="46" height="48" rx="5" fill="#dce9f5" stroke="#111" stroke-width="1.3"/>
+<text x="43" y="56" font-size="13" text-anchor="middle" fill="#111" font-weight="400">tribe</text>
+<text x="43" y="73" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<rect x="73" y="34" width="46" height="48" rx="5" fill="#dce9f5" stroke="#111" stroke-width="1.3"/>
+<text x="96" y="56" font-size="13" text-anchor="middle" fill="#111" font-weight="400">tribe</text>
+<text x="96" y="73" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<rect x="126" y="34" width="46" height="48" rx="5" fill="#dce9f5" stroke="#111" stroke-width="1.3"/>
+<text x="149" y="56" font-size="13" text-anchor="middle" fill="#111" font-weight="400">tribe</text>
+<text x="149" y="73" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<rect x="179" y="34" width="46" height="48" rx="5" fill="#d1495b" stroke="#111" stroke-width="1.3"/>
+<text x="202" y="56" font-size="13" text-anchor="middle" fill="#fff" font-weight="400">tribe</text>
+<text x="202" y="73" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">50</text>
+<rect x="232" y="34" width="46" height="48" rx="5" fill="#dce9f5" stroke="#111" stroke-width="1.3"/>
+<text x="255" y="56" font-size="13" text-anchor="middle" fill="#111" font-weight="400">tribe</text>
+<text x="255" y="73" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<rect x="285" y="34" width="46" height="48" rx="5" fill="#dce9f5" stroke="#111" stroke-width="1.3"/>
+<text x="308" y="56" font-size="13" text-anchor="middle" fill="#111" font-weight="400">tribe</text>
+<text x="308" y="73" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<rect x="338" y="34" width="46" height="48" rx="5" fill="#dce9f5" stroke="#111" stroke-width="1.3"/>
+<text x="361" y="56" font-size="13" text-anchor="middle" fill="#111" font-weight="400">tribe</text>
+<text x="361" y="73" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<rect x="391" y="34" width="46" height="48" rx="5" fill="#dce9f5" stroke="#111" stroke-width="1.3"/>
+<text x="414" y="56" font-size="13" text-anchor="middle" fill="#111" font-weight="400">tribe</text>
+<text x="414" y="73" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<rect x="444" y="34" width="46" height="48" rx="5" fill="#dce9f5" stroke="#111" stroke-width="1.3"/>
+<text x="467" y="56" font-size="13" text-anchor="middle" fill="#111" font-weight="400">tribe</text>
+<text x="467" y="73" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<rect x="497" y="34" width="46" height="48" rx="5" fill="#dce9f5" stroke="#111" stroke-width="1.3"/>
+<text x="520" y="56" font-size="13" text-anchor="middle" fill="#111" font-weight="400">tribe</text>
+<text x="520" y="73" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<line x1="202" y1="84" x2="202" y2="112" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="60" y="114" width="284" height="62" rx="5" fill="#fbe7ea" stroke="#a32c3d" stroke-width="1.3"/>
+<text x="202" y="135" font-size="13" text-anchor="middle" fill="#a32c3d" font-weight="700">One tribe on duty, a tenth of the year</text>
+<text x="202" y="153" font-size="13" text-anchor="middle" fill="#111" font-weight="400">calls the meetings, writes the agenda</text>
+<text x="202" y="169" font-size="13" text-anchor="middle" fill="#111" font-weight="400">draws one president for each day</text>
+<text x="456" y="133" font-size="13" text-anchor="middle" fill="#111" font-weight="400">All 500 meet on most days:</text>
+<text x="456" y="150" font-size="13" text-anchor="middle" fill="#111" font-weight="400">money, ships, envoys,</text>
+<text x="456" y="167" font-size="13" text-anchor="middle" fill="#111" font-weight="400">draft proposals</text>
+<line x1="202" y1="178" x2="202" y2="212" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="214" y="200" font-size="13" text-anchor="start" fill="#111" font-weight="400">the agenda</text>
+<rect x="60" y="214" width="440" height="66" rx="5" fill="#e3f2e6" stroke="#1f6b43" stroke-width="1.3"/>
+<text x="280" y="236" font-size="15" text-anchor="middle" fill="#1f6b43" font-weight="700">Assembly on the Pnyx</text>
+<text x="280" y="254" font-size="13" text-anchor="middle" fill="#111" font-weight="400">every citizen who comes may speak and vote</text>
+<text x="280" y="271" font-size="13" text-anchor="middle" fill="#111" font-weight="400">votes on laws, war, money, and elects the ten generals</text>
+<line x1="150" y1="282" x2="150" y2="320" stroke="#111" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="162" y="305" font-size="13" text-anchor="start" fill="#111" font-weight="400">one year in office, accounts to give</text>
+<rect x="60" y="322" width="440" height="66" rx="5" fill="#fdf3d8" stroke="#8a6a10" stroke-width="1.3"/>
+<text x="280" y="344" font-size="15" text-anchor="middle" fill="#8a6a10" font-weight="700">Courts</text>
+<text x="280" y="362" font-size="13" text-anchor="middle" fill="#111" font-weight="400">6,000 jurors drawn by lot each year, hundreds for a case</text>
+<text x="280" y="379" font-size="13" text-anchor="middle" fill="#111" font-weight="400">judge anyone, generals too</text>
+<text x="280" y="414" font-size="13" text-anchor="middle" fill="#444" font-weight="400">Only the generals and a few experts were elected. The rest was the lot.</text>
+</svg>

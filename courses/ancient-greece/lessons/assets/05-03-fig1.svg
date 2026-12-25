@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 470" width="520" height="470" font-family="Helvetica, Arial, sans-serif">
+<title>Plan of Syracuse and its Great Harbor, 414 to 413 BC</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#1c6fb5"/></marker></defs>
+<rect width="520" height="470" fill="#dbe9f5"/>
+<polygon points="0,0 150,0 178,42 238,70 330,62 398,82 424,130 418,200 402,236 384,252 342,262 304,258 266,276 244,312 248,352 270,394 318,418 362,410 388,392 424,378 468,388 480,424 452,470 0,470" fill="#f5efe0" stroke="#8b8360" stroke-width="1.3"/>
+<polygon points="48,148 120,106 200,74 240,74 330,68 394,88 414,130 408,196 392,226 330,232 250,226 150,192" fill="#e6dcc0" stroke="#b3a77c" stroke-width="1"/>
+<polygon points="326,72 394,88 414,130 408,200 396,232 378,248 336,254 326,200" fill="#eebfb8" stroke="#c0392b" stroke-width="1.8"/>
+<polygon points="386,258 408,264 424,304 418,334 404,326 394,292" fill="#eebfb8" stroke="#c0392b" stroke-width="1.8"/>
+<path d="M0,352 C70,330 120,350 170,326 S230,330 246,328" fill="none" stroke="#7fb0d8" stroke-width="3"/>
+<path d="M280,268 L252,204 M292,262 L262,200" stroke="#1c6fb5" stroke-width="3.2" fill="none"/>
+<circle cx="256" cy="196" r="9" fill="none" stroke="#1c6fb5" stroke-width="3.2"/>
+<path d="M255,186 L247,82" stroke="#1c6fb5" stroke-width="2.6" stroke-dasharray="3 6" fill="none"/>
+<path d="M326,150 L70,146" stroke="#c0392b" stroke-width="3.2" fill="none"/>
+<path d="M418,336 L425,376" stroke="#c0392b" stroke-width="5" stroke-dasharray="6 4" fill="none"/>
+<path d="M238,296 C180,290 130,300 84,318 C50,340 52,390 60,448" stroke="#1c6fb5" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+<text x="368" y="130" font-size="13" fill="#a82a1c" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">SYRACUSE</text>
+<text x="433" y="300" font-size="13" fill="#a82a1c" text-anchor="start" font-weight="normal" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">Ortygia</text>
+<text x="322" y="335" font-size="13" fill="#2a6496" text-anchor="middle" font-weight="normal" font-style="italic" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">GREAT</text>
+<text x="322" y="351" font-size="13" fill="#2a6496" text-anchor="middle" font-weight="normal" font-style="italic" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">HARBOR</text>
+<text x="436" y="352" font-size="13" fill="#a82a1c" text-anchor="start" font-weight="normal" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">mouth closed</text>
+<text x="436" y="368" font-size="13" fill="#a82a1c" text-anchor="start" font-weight="normal" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">with boats</text>
+<text x="200" y="136" font-size="13" fill="#a82a1c" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">Syracusan cross-wall</text>
+<text x="242" y="216" font-size="13" fill="#155a96" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">Athenian walls</text>
+<text x="238" y="100" font-size="13" fill="#155a96" text-anchor="end" font-weight="normal" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">never finished</text>
+<text x="236" y="282" font-size="13" fill="#155a96" text-anchor="end" font-weight="bold" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">camp</text>
+<circle cx="258" cy="288" r="5" fill="#1c6fb5"/>
+<text x="56" y="178" font-size="13" fill="#5b5130" text-anchor="start" font-weight="normal" font-style="italic" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">heights of Epipolae</text>
+<text x="74" y="400" font-size="13" fill="#155a96" text-anchor="start" font-weight="bold" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">the retreat, September 413</text>
+<text x="336" y="223" font-size="20" fill="#a82a1c" text-anchor="middle" font-weight="bold" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">×</text>
+<text x="346" y="222" font-size="13" fill="#a82a1c" text-anchor="start" font-weight="normal" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">quarries</text>
+<text x="496" y="60" font-size="14" fill="#2a6496" text-anchor="end" font-weight="normal" font-style="italic" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">SEA</text>
+<path d="M20,458 l0,-28 m-5,8 l5,-9 l5,9" stroke="#555" fill="none" stroke-width="1.5"/>
+<text x="20" y="424" font-size="13" fill="#555" text-anchor="middle" font-weight="normal" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">N</text>
+<text x="508" y="460" font-size="13" fill="#777" text-anchor="end" font-weight="normal" stroke="#ffffff" stroke-width="3" stroke-opacity="0.75" paint-order="stroke">schematic</text>
+<rect x="0.5" y="0.5" width="519" height="469" fill="none" stroke="#999" rx="4"/></svg>

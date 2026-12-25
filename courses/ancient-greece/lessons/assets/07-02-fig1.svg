@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 452" font-family="Helvetica, Arial, sans-serif"><title>Gaugamela, 1 October 331 BC</title><rect width="560" height="452" fill="#fff"/>
+<defs><marker id="r" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#c0392b"/></marker><marker id="b" markerWidth="9" markerHeight="9" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#1a6fb5"/></marker></defs>
+<text x="14" y="22" font-size="15" text-anchor="start" fill="#111" font-weight="700">Gaugamela, 1 October 331 BC</text>
+<rect x="24" y="72" width="130" height="24" fill="#c0392b" fill-opacity="1" stroke="#fff" transform="rotate(0 89.0 84.0)"/>
+<rect x="160" y="72" width="150" height="24" fill="#c0392b" fill-opacity="1" stroke="#fff" transform="rotate(0 235.0 84.0)"/>
+<rect x="410" y="72" width="110" height="24" fill="#c0392b" fill-opacity="1" stroke="#fff" transform="rotate(0 465.0 84.0)"/>
+<circle cx="296" cy="56" r="7" fill="#c0392b"/>
+<text x="296" y="42" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="700">Darius</text>
+<text x="89" y="62" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="400">Mazaeus</text>
+<text x="470" y="62" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="400">cavalry of the east</text>
+<rect x="314" y="72" width="92" height="24" fill="none" stroke="#c0392b" stroke-dasharray="4 4"/>
+<text x="360" y="89" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="400">gap</text>
+<rect x="150" y="214" width="96" height="20" fill="#1a6fb5" fill-opacity="1" stroke="#fff" transform="rotate(0 198.0 224.0)"/>
+<rect x="250" y="214" width="96" height="20" fill="#1a6fb5" fill-opacity="1" stroke="#fff" transform="rotate(0 298.0 224.0)"/>
+<rect x="350" y="214" width="56" height="20" fill="#1a6fb5" fill-opacity="1" stroke="#fff" transform="rotate(0 378.0 224.0)"/>
+<rect x="118" y="232" width="38" height="14" fill="#1a6fb5" fill-opacity="0.6" stroke="#fff" transform="rotate(-55 137.0 239.0)"/>
+<rect x="402" y="232" width="38" height="14" fill="#1a6fb5" fill-opacity="0.6" stroke="#fff" transform="rotate(55 421.0 239.0)"/>
+<rect x="170" y="262" width="210" height="14" fill="#1a6fb5" fill-opacity="0.45" stroke="#fff" transform="rotate(0 275.0 269.0)"/>
+<text x="196" y="208" font-size="14" text-anchor="middle" fill="#1a6fb5" font-weight="400">Parmenion</text>
+<text x="378" y="208" font-size="14" text-anchor="middle" fill="#1a6fb5" font-weight="700">Alexander</text>
+<text x="275" y="294" font-size="13" text-anchor="middle" fill="#1a6fb5" font-weight="400">second line, facing back if need be</text>
+<rect x="236" y="308" width="78" height="16" fill="#8a6a10" fill-opacity="1" stroke="#fff" transform="rotate(0 275.0 316.0)"/>
+<text x="275" y="340" font-size="14" text-anchor="middle" fill="#8a6a10" font-weight="400">baggage</text>
+<path d="M424 224 L505 224" fill="none" stroke="#1a6fb5" stroke-width="3" marker-end="url(#b)"/>
+<circle cx="466" cy="242" r="11" fill="#1a6fb5"/><text x="466" y="247" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<path d="M500 100 C530 140 530 170 512 205" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+<circle cx="541" cy="150" r="11" fill="#c0392b"/><text x="541" y="155" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<path d="M386 190 C384 150 372 120 322 66" fill="none" stroke="#1a6fb5" stroke-width="3" marker-end="url(#b)"/>
+<circle cx="396" cy="150" r="11" fill="#1a6fb5"/><text x="396" y="155" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<path d="M60 100 C40 160 70 230 112 250" fill="none" stroke="#c0392b" stroke-width="3" marker-end="url(#r)"/>
+<circle cx="38" cy="170" r="11" fill="#c0392b"/><text x="38" y="175" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<circle cx="24" cy="366" r="9" fill="#1a6fb5"/><text x="24" y="370.5" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+<text x="42" y="371" font-size="14" text-anchor="start" fill="#111" font-weight="400">Alexander leads his line slantwise to the right.</text>
+<circle cx="24" cy="388" r="9" fill="#c0392b"/><text x="24" y="392.5" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+<text x="42" y="393" font-size="14" text-anchor="start" fill="#111" font-weight="400">The cavalry of the east rides out to stop him, and a gap opens.</text>
+<circle cx="24" cy="410" r="9" fill="#1a6fb5"/><text x="24" y="414.5" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+<text x="42" y="415" font-size="14" text-anchor="start" fill="#111" font-weight="400">He charges through the gap at Darius, who leaves the field.</text>
+<circle cx="24" cy="432" r="9" fill="#c0392b"/><text x="24" y="436.5" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+<text x="42" y="437" font-size="14" text-anchor="start" fill="#111" font-weight="400">Mazaeus rides round Parmenion, who sends for help.</text>
+</svg>

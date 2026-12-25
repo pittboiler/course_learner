@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 556" font-family="Helvetica, Arial, sans-serif" role="img"><title>The tribe Akamantis in the land of Athens</title><defs><clipPath id="l"><path d="M-81.4 -119.2L388.4 -119.2L288.2 -15.9L357.1 23.8L438.6 63.6L460.5 131.1L435.4 115.2L410.4 139.0L416.6 182.7L429.2 222.5L413.5 270.1L432.3 325.7L457.3 397.3L454.2 444.9L451.1 500.5L435.4 516.4L388.4 476.7L357.1 429.0L294.5 389.3L269.4 357.5L238.1 309.9L194.2 290.0L169.2 262.2L150.4 222.5L106.5 214.5L56.4 230.4L18.8 230.4L-81.4 254.2Z"/></clipPath><clipPath id="v"><rect width="520" height="556"/></clipPath></defs><g clip-path="url(#v)"><rect width="520" height="556" fill="#dcebf5"/>
+<path d="M-81.4 -119.2L388.4 -119.2L288.2 -15.9L357.1 23.8L438.6 63.6L460.5 131.1L435.4 115.2L410.4 139.0L416.6 182.7L429.2 222.5L413.5 270.1L432.3 325.7L457.3 397.3L454.2 444.9L451.1 500.5L435.4 516.4L388.4 476.7L357.1 429.0L294.5 389.3L269.4 357.5L238.1 309.9L194.2 290.0L169.2 262.2L150.4 222.5L106.5 214.5L56.4 230.4L18.8 230.4L-81.4 254.2Z" fill="#f4efe1" stroke="#8a8468"/>
+<path d="M75.2 254.2L125.3 266.2L137.8 294.0L106.5 317.8L56.4 309.9L68.9 282.0Z" fill="#f4efe1" stroke="#8a8468"/>
+<path d="M388.4 -119.2L432.3 -47.7L520.0 0.0L607.7 15.9L607.7 -158.9Z" fill="#f4efe1" stroke="#8a8468"/>
+<path d="M28.2 228.8L43.9 158.9L56.4 103.3L137.8 87.4L206.7 63.6L288.2 -15.9" fill="none" stroke="#8a8468" stroke-dasharray="6 4" stroke-width="1.5"/>
+<path clip-path="url(#l)" d="M203.6 234.4L222.4 186.7L253.7 190.7L253.7 238.4L245.6 251.1L225.5 251.1Z" fill="#d1495b" fill-opacity=".6" stroke="#d1495b" stroke-width="1.5" stroke-linejoin="round"/>
+<path clip-path="url(#l)" d="M382.2 377.4L419.8 369.4L469.9 405.2L469.9 468.8L426.0 456.8L388.4 421.1Z" fill="#1a6fb5" fill-opacity=".6" stroke="#1a6fb5" stroke-width="1.5" stroke-linejoin="round"/>
+<path clip-path="url(#l)" d="M316.4 301.9L357.1 294.0L397.8 317.8L391.6 361.5L357.1 373.4L325.8 349.6Z" fill="#2e8b57" fill-opacity=".6" stroke="#2e8b57" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="228.7" y="166.8" font-size="15" text-anchor="middle" fill="#a32c3d" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-weight="700">City piece: 14</text>
+<text x="357.1" y="282.0" font-size="15" text-anchor="middle" fill="#1f6b43" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-weight="700">Inland piece: 19</text>
+<text x="357.1" y="484.6" font-size="15" text-anchor="end" fill="#1a4f7d" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-weight="700">Coast piece: 17</text>
+<line x1="360.2" y1="480.7" x2="397.8" y2="425.1" stroke="#1a4f7d" stroke-width="1.5"/>
+<circle cx="249.3" cy="260.6" r="3.5" fill="#222" stroke="#fff"/>
+<text x="256.3" y="265.6" font-size="14" text-anchor="start" fill="#222" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Athens</text>
+<circle cx="131.6" cy="206.6" r="3.5" fill="#222" stroke="#fff"/>
+<text x="131.6" y="197.6" font-size="14" text-anchor="middle" fill="#222" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Eleusis</text>
+<circle cx="397.8" cy="135.1" r="3.5" fill="#222" stroke="#fff"/>
+<text x="390.8" y="140.1" font-size="14" text-anchor="end" fill="#222" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Marathon</text>
+<circle cx="435.4" cy="512.5" r="3.5" fill="#222" stroke="#fff"/>
+<text x="435.4" y="530.5" font-size="14" text-anchor="middle" fill="#222" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Sounion</text>
+<circle cx="454.2" cy="444.9" r="3.5" fill="#222" stroke="#fff"/>
+<text x="460.2" y="449.9" font-size="13" text-anchor="start" fill="#222" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Thorikos</text>
+<text x="106.5" y="397.3" font-size="13" text-anchor="middle" fill="#222" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" ></text>
+<text x="137.8" y="39.7" font-size="13" text-anchor="middle" fill="#5b5130" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" letter-spacing="1">BOEOTIA</text>
+<text x="97.1" y="290.0" font-size="13" text-anchor="middle" fill="#5b5130" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Salamis</text>
+<text x="8" y="548" font-size="13" fill="#777">schematic</text></g><rect x=".5" y=".5" width="519" height="555" fill="none" stroke="#999"/></svg>

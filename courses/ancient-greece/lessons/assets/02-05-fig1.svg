@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" font-family="Helvetica, Arial, sans-serif" role="img"><title>The four great festivals in one four-year round</title><rect width="560" height="330" fill="#fff"/>
+<text x="34.0" y="96.0" font-size="14" text-anchor="middle" fill="#222" >spring</text>
+<text x="34.0" y="202.0" font-size="14" text-anchor="middle" fill="#222" >summer</text>
+<rect x="64" y="38" width="116" height="222" rx="5" fill="#f4f1e8" stroke="#cfc8b4"/>
+<text x="122.0" y="28.0" font-size="15" text-anchor="middle" fill="#222" font-weight="700">500 BC</text>
+<rect x="186" y="38" width="116" height="222" rx="5" fill="#f4f1e8" stroke="#cfc8b4"/>
+<text x="244.0" y="28.0" font-size="15" text-anchor="middle" fill="#222" font-weight="700">499 BC</text>
+<rect x="308" y="38" width="116" height="222" rx="5" fill="#f4f1e8" stroke="#cfc8b4"/>
+<text x="366.0" y="28.0" font-size="15" text-anchor="middle" fill="#222" font-weight="700">498 BC</text>
+<rect x="430" y="38" width="116" height="222" rx="5" fill="#f4f1e8" stroke="#cfc8b4"/>
+<text x="488.0" y="28.0" font-size="15" text-anchor="middle" fill="#222" font-weight="700">497 BC</text>
+<rect x="70" y="48" width="104" height="96" rx="5" fill="#2e8b57"/>
+<text x="122.0" y="76.0" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">ISTHMUS</text>
+<text x="122.0" y="100.0" font-size="14" text-anchor="middle" fill="#fff" >Poseidon</text>
+<text x="122.0" y="124.0" font-size="14" text-anchor="middle" fill="#fff" >pine or celery</text>
+<rect x="70" y="152" width="104" height="96" rx="5" fill="#d1495b"/>
+<text x="122.0" y="180.0" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">OLYMPIA</text>
+<text x="122.0" y="204.0" font-size="14" text-anchor="middle" fill="#fff" >Zeus</text>
+<text x="122.0" y="228.0" font-size="14" text-anchor="middle" fill="#fff" >olive</text>
+<rect x="192" y="152" width="104" height="96" rx="5" fill="#8a6d1d"/>
+<text x="244.0" y="180.0" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">NEMEA</text>
+<text x="244.0" y="204.0" font-size="14" text-anchor="middle" fill="#fff" >Zeus</text>
+<text x="244.0" y="228.0" font-size="14" text-anchor="middle" fill="#fff" >wild celery</text>
+<rect x="314" y="48" width="104" height="96" rx="5" fill="#2e8b57"/>
+<text x="366.0" y="76.0" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">ISTHMUS</text>
+<text x="366.0" y="100.0" font-size="14" text-anchor="middle" fill="#fff" >Poseidon</text>
+<text x="366.0" y="124.0" font-size="14" text-anchor="middle" fill="#fff" >pine or celery</text>
+<rect x="314" y="152" width="104" height="96" rx="5" fill="#1a6fb5"/>
+<text x="366.0" y="180.0" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">DELPHI</text>
+<text x="366.0" y="204.0" font-size="14" text-anchor="middle" fill="#fff" >Apollo</text>
+<text x="366.0" y="228.0" font-size="14" text-anchor="middle" fill="#fff" >laurel</text>
+<rect x="436" y="152" width="104" height="96" rx="5" fill="#8a6d1d"/>
+<text x="488.0" y="180.0" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">NEMEA</text>
+<text x="488.0" y="204.0" font-size="14" text-anchor="middle" fill="#fff" >Zeus</text>
+<text x="488.0" y="228.0" font-size="14" text-anchor="middle" fill="#fff" >wild celery</text>
+<path d="M64 284H538" stroke="#555" stroke-width="2"/><path d="M546 284l-10 -5v10z" fill="#555"/>
+<text x="305.0" y="310.0" font-size="14" text-anchor="middle" fill="#444" >one Olympiad, then Olympia again in 496 BC</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" font-family="Helvetica, Arial, sans-serif"><title>Five portraits of Alexander</title><rect width="560" height="330" fill="#fff"/>
+<text x="14" y="22" font-size="15" text-anchor="start" fill="#111" font-weight="700">Five portraits of Alexander, by year of publication</text>
+<line x1="20" y1="176" x2="546" y2="176" stroke="#444" stroke-width="2"/>
+<line x1="111" y1="171" x2="111" y2="181" stroke="#444"/>
+<text x="111" y="166" font-size="13" text-anchor="middle" fill="#555" font-weight="400">1850</text>
+<line x1="240" y1="171" x2="240" y2="181" stroke="#444"/>
+<text x="240" y="166" font-size="13" text-anchor="middle" fill="#555" font-weight="400">1900</text>
+<line x1="369" y1="171" x2="369" y2="181" stroke="#444"/>
+<text x="369" y="166" font-size="13" text-anchor="middle" fill="#555" font-weight="400">1950</text>
+<rect x="9.0" y="52" width="150" height="82" rx="6" fill="#1a6fb5" fill-opacity=".08" stroke="#1a6fb5" stroke-width="1.6"/>
+<text x="84" y="71" font-size="14" text-anchor="middle" fill="#1a6fb5" font-weight="700">Droysen 1833</text>
+<text x="84" y="90" font-size="14" text-anchor="middle" fill="#111" font-weight="700">the builder</text>
+<text x="84" y="108" font-size="14" text-anchor="middle" fill="#111" font-weight="400">melts two peoples</text>
+<text x="84" y="124" font-size="14" text-anchor="middle" fill="#111" font-weight="400">into one</text>
+<line x1="68" y1="134" x2="68" y2="176" stroke="#1a6fb5" stroke-width="1.6"/><circle cx="68" cy="176" r="5" fill="#1a6fb5"/>
+<rect x="225.0" y="52" width="150" height="82" rx="6" fill="#2e7d32" fill-opacity=".08" stroke="#2e7d32" stroke-width="1.6"/>
+<text x="300" y="71" font-size="14" text-anchor="middle" fill="#2e7d32" font-weight="700">Tarn 1933</text>
+<text x="300" y="90" font-size="14" text-anchor="middle" fill="#111" font-weight="700">the dreamer</text>
+<text x="300" y="108" font-size="14" text-anchor="middle" fill="#111" font-weight="400">all people are</text>
+<text x="300" y="124" font-size="14" text-anchor="middle" fill="#111" font-weight="400">brothers</text>
+<line x1="325" y1="134" x2="325" y2="176" stroke="#2e7d32" stroke-width="1.6"/><circle cx="325" cy="176" r="5" fill="#2e7d32"/>
+<rect x="225.0" y="226" width="150" height="82" rx="6" fill="#8a6a10" fill-opacity=".08" stroke="#8a6a10" stroke-width="1.6"/>
+<text x="300" y="245" font-size="14" text-anchor="middle" fill="#8a6a10" font-weight="700">Badian 1958, 1962</text>
+<text x="300" y="264" font-size="14" text-anchor="middle" fill="#111" font-weight="700">the lonely ruler</text>
+<text x="300" y="282" font-size="14" text-anchor="middle" fill="#111" font-weight="400">no dream, only</text>
+<text x="300" y="298" font-size="14" text-anchor="middle" fill="#111" font-weight="400">power and fear</text>
+<line x1="367" y1="226" x2="390" y2="176" stroke="#8a6a10" stroke-width="1.6"/><circle cx="390" cy="176" r="5" fill="#8a6a10"/>
+<rect x="393.0" y="226" width="150" height="82" rx="6" fill="#c0392b" fill-opacity=".08" stroke="#c0392b" stroke-width="1.6"/>
+<text x="468" y="245" font-size="14" text-anchor="middle" fill="#c0392b" font-weight="700">Bosworth 1996</text>
+<text x="468" y="264" font-size="14" text-anchor="middle" fill="#111" font-weight="700">the destroyer</text>
+<text x="468" y="282" font-size="14" text-anchor="middle" fill="#111" font-weight="400">massacre and</text>
+<text x="468" y="298" font-size="14" text-anchor="middle" fill="#111" font-weight="400">repression</text>
+<line x1="488" y1="226" x2="488" y2="176" stroke="#c0392b" stroke-width="1.6"/><circle cx="488" cy="176" r="5" fill="#c0392b"/>
+<rect x="393.0" y="52" width="150" height="82" rx="6" fill="#6a3d9a" fill-opacity=".08" stroke="#6a3d9a" stroke-width="1.6"/>
+<text x="468" y="71" font-size="14" text-anchor="middle" fill="#6a3d9a" font-weight="700">Briant 2002</text>
+<text x="468" y="90" font-size="14" text-anchor="middle" fill="#111" font-weight="700">the heir</text>
+<text x="468" y="108" font-size="14" text-anchor="middle" fill="#111" font-weight="400">takes over the</text>
+<text x="468" y="124" font-size="14" text-anchor="middle" fill="#111" font-weight="400">Persian empire</text>
+<line x1="503" y1="134" x2="503" y2="176" stroke="#6a3d9a" stroke-width="1.6"/><circle cx="503" cy="176" r="5" fill="#6a3d9a"/>
+</svg>

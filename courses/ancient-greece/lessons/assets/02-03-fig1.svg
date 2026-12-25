@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" font-family="Helvetica, Arial, sans-serif" role="img"><title>Years of the tyranny at Athens, two ways of counting</title><rect width="560" height="330" fill="#fff"/>
+<line x1="87.4" x2="87.4" y1="40" y2="252" stroke="#ddd"/>
+<text x="87.4" y="272" font-size="14" text-anchor="middle" fill="#555" >560</text>
+<line x1="174.4" x2="174.4" y1="40" y2="252" stroke="#ddd"/>
+<text x="174.4" y="272" font-size="14" text-anchor="middle" fill="#555" >550</text>
+<line x1="261.5" x2="261.5" y1="40" y2="252" stroke="#ddd"/>
+<text x="261.5" y="272" font-size="14" text-anchor="middle" fill="#555" >540</text>
+<line x1="348.5" x2="348.5" y1="40" y2="252" stroke="#ddd"/>
+<text x="348.5" y="272" font-size="14" text-anchor="middle" fill="#555" >530</text>
+<line x1="435.6" x2="435.6" y1="40" y2="252" stroke="#ddd"/>
+<text x="435.6" y="272" font-size="14" text-anchor="middle" fill="#555" >520</text>
+<line x1="522.6" x2="522.6" y1="40" y2="252" stroke="#ddd"/>
+<text x="522.6" y="272" font-size="14" text-anchor="middle" fill="#555" >510</text>
+<text x="68.0" y="292" font-size="13" text-anchor="start" fill="#777" >years BC</text>
+<text x="70.0" y="30" font-size="15" text-anchor="start" fill="#222" font-weight="700">As the Athenian Constitution counts</text>
+<rect x="78.7" y="62" width="43.5" height="34" fill="#a32c3d" stroke="#fff" stroke-width="1.5"/>
+<text x="100.5" y="84.0" font-size="14" text-anchor="middle" fill="#fff">5</text>
+<rect x="122.2" y="62" width="95.7" height="34" fill="#f0d5d8" stroke="#fff" stroke-width="1.5"/>
+<text x="170.1" y="84.0" font-size="14" text-anchor="middle" fill="#222">out 11</text>
+<rect x="218.0" y="62" width="52.2" height="34" fill="#a32c3d" stroke="#fff" stroke-width="1.5"/>
+<text x="244.1" y="84.0" font-size="14" text-anchor="middle" fill="#fff">6</text>
+<rect x="270.2" y="62" width="87.0" height="34" fill="#f0d5d8" stroke="#fff" stroke-width="1.5"/>
+<text x="313.7" y="84.0" font-size="14" text-anchor="middle" fill="#222">out 10</text>
+<rect x="357.2" y="62" width="8.7" height="34" fill="#a32c3d" stroke="#fff" stroke-width="1.5"/>
+<rect x="365.9" y="62" width="156.7" height="34" fill="#1a6fb5" stroke="#fff" stroke-width="1.5"/>
+<text x="444.3" y="84.0" font-size="14" text-anchor="middle" fill="#fff">sons</text>
+<text x="361.6" y="114" font-size="14" text-anchor="middle" fill="#a32c3d" font-weight="700">1 year</text>
+<text x="70.0" y="150" font-size="15" text-anchor="start" fill="#222" font-weight="700">As many historians place it</text>
+<rect x="78.7" y="176" width="8.7" height="34" fill="#a32c3d" stroke="#fff" stroke-width="1.5"/>
+<rect x="87.4" y="176" width="34.8" height="34" fill="#f0d5d8" stroke="#fff" stroke-width="1.5"/>
+<rect x="122.2" y="176" width="8.7" height="34" fill="#a32c3d" stroke="#fff" stroke-width="1.5"/>
+<rect x="130.9" y="176" width="78.3" height="34" fill="#f0d5d8" stroke="#fff" stroke-width="1.5"/>
+<text x="170.1" y="198.0" font-size="14" text-anchor="middle" fill="#222">out about 10</text>
+<rect x="209.3" y="176" width="156.7" height="34" fill="#a32c3d" stroke="#fff" stroke-width="1.5"/>
+<text x="287.6" y="198.0" font-size="14" text-anchor="middle" fill="#fff">third rule: 18</text>
+<rect x="365.9" y="176" width="156.7" height="34" fill="#1a6fb5" stroke="#fff" stroke-width="1.5"/>
+<text x="444.3" y="198.0" font-size="14" text-anchor="middle" fill="#fff">sons</text>
+<text x="72.0" y="228" font-size="14" text-anchor="start" fill="#a32c3d" >first and second try</text>
+<line x1="487.8" x2="487.8" y1="170" y2="216" stroke="#222" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="487.8" y="232" font-size="14" text-anchor="middle" fill="#222" >murder 514</text>
+<rect x="70" y="306" width="14" height="12" fill="#a32c3d"/>
+<text x="90.0" y="317" font-size="14" text-anchor="start" fill="#222" >Peisistratus rules</text>
+<rect x="230" y="306" width="14" height="12" fill="#f0d5d8"/>
+<text x="250.0" y="317" font-size="14" text-anchor="start" fill="#222" >in exile</text>
+<rect x="330" y="306" width="14" height="12" fill="#1a6fb5"/>
+<text x="350.0" y="317" font-size="14" text-anchor="start" fill="#222" >Hippias and Hipparchus</text>
+</svg>

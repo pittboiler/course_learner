@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" width="520" height="400" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1b1b1b">
+<title>Eratosthenes: the angle of the shadow at Alexandria equals the angle at the center of the earth</title>
+<rect width="520" height="400" fill="#ffffff"/>
+<path d="M106.1 259.3A240 240 0 0 1 472.3 188.1L318 372Z" fill="#eef3e6"/>
+<path d="M106.1 259.3A240 240 0 0 1 472.3 188.1" fill="none" stroke="#5b6b3a" stroke-width="2.5"/>
+<line x1="318.0" y1="372.0" x2="209.0" y2="158.2" stroke="#1a5a9e" stroke-width="1.8" stroke-dasharray="6 5"/>
+<line x1="318.0" y1="372.0" x2="318.0" y2="132.0" stroke="#1a5a9e" stroke-width="1.8" stroke-dasharray="6 5"/>
+<line x1="209.0" y1="158.2" x2="177.3" y2="95.8" stroke="#1b1b1b" stroke-width="5"/>
+<line x1="177.3" y1="34.0" x2="177.3" y2="177.6" stroke="#d08a00" stroke-width="2"/>
+<path d="M172.3 168.6L182.3 168.6L177.3 177.6Z" fill="#d08a00"/>
+<line x1="318.0" y1="34.0" x2="318.0" y2="132.0" stroke="#d08a00" stroke-width="2"/>
+<path d="M313.0 123.0L323.0 123.0L318.0 132.0Z" fill="#d08a00"/>
+<line x1="247.6" y1="34.0" x2="247.6" y2="90.0" stroke="#d08a00" stroke-width="2"/>
+<path d="M242.6 81.0L252.6 81.0L247.6 90.0Z" fill="#d08a00"/>
+<line x1="393.0" y1="34.0" x2="393.0" y2="90.0" stroke="#d08a00" stroke-width="2"/>
+<path d="M388.0 81.0L398.0 81.0L393.0 90.0Z" fill="#d08a00"/>
+<path d="M209.0 158.2A240 240 0 0 0 177.3 177.6" fill="none" stroke="#1b1b1b" stroke-width="7"/>
+<path d="M177.3 135.8A40 40 0 0 0 195.4 131.4" fill="none" stroke="#b3261e" stroke-width="2.5"/>
+<path d="M318.0 310.0A62 62 0 0 0 289.9 316.8" fill="none" stroke="#b3261e" stroke-width="2.5"/>
+<text x="403" y="28" text-anchor="middle" fill="#9a6500">rays of the noon sun</text>
+<text x="165" y="102" text-anchor="end" fill="#1b1b1b">pole</text>
+<text x="165" y="182" text-anchor="end" fill="#1b1b1b">shadow</text>
+<text x="225" y="163" text-anchor="start" fill="#1b1b1b" font-weight="bold">Alexandria</text>
+<text x="328" y="124" text-anchor="start" fill="#1b1b1b" font-weight="bold">Syene: no shadow</text>
+<text x="213" y="126" text-anchor="start" fill="#b3261e" font-weight="bold">7.2&#176;</text>
+<text x="272" y="314" text-anchor="end" fill="#b3261e" font-weight="bold">7.2&#176;</text>
+<text x="275" y="190" text-anchor="middle" fill="#1b1b1b">5,000 stades</text>
+<text x="328" y="366" text-anchor="start" fill="#1b1b1b">center of the earth</text>
+</svg>
