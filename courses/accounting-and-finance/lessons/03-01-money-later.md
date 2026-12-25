@@ -100,4 +100,4 @@ Contribution $10\times4{,}000 = 40{,}000$, profit $10{,}000$, leverage 4. Profit
 ## Connections
 
 - **Forward:** The rest of the module is this formula in different clothes: a loan ([3.2](03-02-the-same-payment-every-month.md)), a bond ([3.3](03-03-bonds.md)), a share ([3.4](03-04-shares.md)) and a project ([3.5](03-05-should-we-do-it.md)).
-- **Sideways:** The sum of a geometric series does all the work here ([`precalculus` 3.3](../../precalculus/lessons/03-03-series-and-infinite-geometric-sum.md)). Whether we may discount the welfare of people not yet born is argued in [`philosophy-of-debt` 6.2](../../philosophy-of-debt/lessons/06-02-public-debt-and-the-unborn.md).
+- **Sideways:** The sum of a geometric series does all the work here ([`precalculus` 3.3](../../precalculus/lessons/03-03-series-and-infinite-geometric-sum.md)). Whether we may discount the welfare of people not yet born is argued in [`philosophy-of-debt` 6.2](../../philosophy-of-debt/lessons/06-02-public-debt-and-the-unborn.md). How people really discount, and why they change their minds as the day comes near, is [`psychology` 4.3](../../psychology/lessons/04-03-now-or-later.md).

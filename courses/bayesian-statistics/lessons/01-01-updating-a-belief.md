@@ -91,4 +91,4 @@ The analysts of the real crash did this with thousands of cells instead of three
 
 - **Backward:** The rule itself, and why a positive test for a rare disease usually misleads, are in [`prob-stat-refresher` 1.2](../../prob-stat-refresher/lessons/01-02-conditional-probability-bayes.md).
 - **Forward:** Here there were three possibilities. In [1.2](01-02-estimating-a-proportion.md) there are infinitely many, and the same multiplication gives a curve.
-- **Sideways:** Why beliefs *should* follow this rule is argued in [`epistemology` 5.4](../../epistemology/lessons/05-04-the-problem-of-priors.md) and the lessons before it. [`robotics` 4.5](../../robotics/lessons/04-05-localization.md) runs it many times a second to tell a robot where it is.
+- **Sideways:** Why beliefs *should* follow this rule is argued in [`epistemology` 5.4](../../epistemology/lessons/05-04-the-problem-of-priors.md) and the lessons before it. [`robotics` 4.5](../../robotics/lessons/04-05-localization.md) runs it many times a second to tell a robot where it is. What people do in place of this rule is [`psychology` 4.1](../../psychology/lessons/04-01-rules-of-thumb.md).

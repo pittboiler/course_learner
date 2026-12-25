@@ -92,4 +92,4 @@ $a + b = 0.16/0.0064 - 1 = 24$, so $\text{Beta}(4.8, 19.2)$. Then $\text{Beta}(1
 
 - **Backward:** The compromise between prior and data is the one of [1.2](01-02-estimating-a-proportion.md), with precision in place of the number of observations.
 - **Forward:** In [3.2](03-02-partial-pooling.md) the prior is the distribution of other groups like this one.
-- **Sideways:** The formula in P3(c) is one step of the Kalman filter ([`time-series` 4.2](../../time-series/lessons/04-02-the-kalman-filter.md)), with the same $K$. It is also the best weighting of two forecasts in [`time-series` 2.6](../../time-series/lessons/02-06-ranges-combinations-and-machine-learning.md).
+- **Sideways:** The formula in P3(c) is one step of the Kalman filter ([`time-series` 4.2](../../time-series/lessons/04-02-the-kalman-filter.md)), with the same $K$. It is also the best weighting of two forecasts in [`time-series` 2.6](../../time-series/lessons/02-06-ranges-combinations-and-machine-learning.md). The eye and the hand combine what they report with these same weights: [`psychology` 2.3](../../psychology/lessons/02-03-seeing-is-guessing.md).
