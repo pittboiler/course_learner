@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" font-family="Helvetica, Arial, sans-serif">
+<rect width="560" height="560" fill="#ffffff"/>
+<polyline points="280,57 280,82" fill="none" stroke="#666" stroke-width="1.6"/>
+<polyline points="150,82 430,82" fill="none" stroke="#666" stroke-width="1.6"/>
+<polyline points="150,82 150,100" fill="none" stroke="#666" stroke-width="1.6"/>
+<polyline points="430,82 430,100" fill="none" stroke="#666" stroke-width="1.6"/>
+<polyline points="150,142 150,170" fill="none" stroke="#666" stroke-width="1.6"/>
+<polyline points="430,142 430,240" fill="none" stroke="#666" stroke-width="1.6"/>
+<polyline points="62,240 62,226 430,226" fill="none" stroke="#666" stroke-width="1.6"/>
+<polyline points="182,226 182,240" fill="none" stroke="#666" stroke-width="1.6"/>
+<line x1="238" x2="252" y1="259" y2="259" stroke="#a07a1c" stroke-width="1.6"/><line x1="238" x2="252" y1="263" y2="263" stroke="#a07a1c" stroke-width="1.6"/>
+<polyline points="398,282 398,306" fill="none" stroke="#a07a1c" stroke-width="1.6"/>
+<polyline points="402,282 402,306" fill="none" stroke="#a07a1c" stroke-width="1.6"/>
+<polyline points="466,282 466,306" fill="none" stroke="#a07a1c" stroke-width="1.6"/>
+<polyline points="470,282 470,306" fill="none" stroke="#a07a1c" stroke-width="1.6"/>
+<rect x="215.0" y="15" width="130" height="42" rx="3" fill="#e4edf6" stroke="#34597f" stroke-width="1.6"/>
+<text x="280" y="33" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Clovis</text>
+<text x="280" y="49" text-anchor="middle" font-size="13" fill="#333">died 511</text>
+<rect x="75.0" y="100" width="150" height="42" rx="3" fill="#e4edf6" stroke="#34597f" stroke-width="1.6"/>
+<text x="150" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Chlodomer</text>
+<text x="150" y="134" text-anchor="middle" font-size="13" fill="#333">died in battle 524</text>
+<rect x="345.0" y="100" width="170" height="42" rx="3" fill="#e4edf6" stroke="#34597f" stroke-width="1.6"/>
+<text x="430" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Clothar I</text>
+<text x="430" y="134" text-anchor="middle" font-size="13" fill="#333">died 561</text>
+<rect x="65.0" y="170" width="170" height="42" rx="3" fill="#f6c9c4" stroke="#a32a20" stroke-width="1.6"/>
+<text x="150" y="188" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">two small sons</text>
+<text x="150" y="204" text-anchor="middle" font-size="13" fill="#333">killed by their uncles</text>
+<rect x="12.0" y="240" width="100" height="42" rx="3" fill="#e4edf6" stroke="#34597f" stroke-width="1.6"/>
+<text x="62" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Guntram</text>
+<text x="62" y="274" text-anchor="middle" font-size="13" fill="#333">died 592</text>
+<rect x="126.0" y="240" width="112" height="42" rx="3" fill="#f6c9c4" stroke="#a32a20" stroke-width="1.6"/>
+<text x="182" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Sigibert</text>
+<text x="182" y="274" text-anchor="middle" font-size="13" fill="#333">killed 575</text>
+<rect x="252.0" y="240" width="100" height="42" rx="18" fill="#f6c9c4" stroke="#a32a20" stroke-width="1.6"/>
+<text x="302" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Brunhild</text>
+<text x="302" y="274" text-anchor="middle" font-size="13" fill="#333">killed 613</text>
+<rect x="380.0" y="240" width="100" height="42" rx="3" fill="#f6c9c4" stroke="#a32a20" stroke-width="1.6"/>
+<text x="430" y="258" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Chilperic</text>
+<text x="430" y="274" text-anchor="middle" font-size="13" fill="#333">killed 584</text>
+<rect x="444.0" y="306" width="104" height="42" rx="18" fill="#fdf3d6" stroke="#a07a1c" stroke-width="1.6"/>
+<text x="496" y="324" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Fredegund</text>
+<text x="496" y="340" text-anchor="middle" font-size="13" fill="#333">died 597</text>
+<rect x="320.0" y="306" width="116" height="42" rx="18" fill="#f6c9c4" stroke="#a32a20" stroke-width="1.6"/>
+<text x="378" y="324" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Galswintha</text>
+<text x="378" y="340" text-anchor="middle" font-size="13" fill="#333">killed c. 567</text>
+<polyline points="245,261 245,318" fill="none" stroke="#666" stroke-width="1.6"/>
+<rect x="185.0" y="318" width="120" height="42" rx="3" fill="#e4edf6" stroke="#34597f" stroke-width="1.6"/>
+<text x="245" y="336" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Childebert II</text>
+<text x="245" y="352" text-anchor="middle" font-size="13" fill="#333">died about 596</text>
+<polyline points="245,360 245,382" fill="none" stroke="#666" stroke-width="1.6"/>
+<polyline points="150,382 320,382" fill="none" stroke="#666" stroke-width="1.6"/>
+<polyline points="150,382 150,400" fill="none" stroke="#666" stroke-width="1.6"/>
+<polyline points="320,382 320,400" fill="none" stroke="#666" stroke-width="1.6"/>
+<rect x="75.0" y="400" width="150" height="42" rx="3" fill="#f6c9c4" stroke="#a32a20" stroke-width="1.6"/>
+<text x="150" y="418" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Theudebert II</text>
+<text x="150" y="434" text-anchor="middle" font-size="13" fill="#333">beaten, killed 612</text>
+<rect x="245.0" y="400" width="150" height="42" rx="3" fill="#e4edf6" stroke="#34597f" stroke-width="1.6"/>
+<text x="320" y="418" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Theuderic II</text>
+<text x="320" y="434" text-anchor="middle" font-size="13" fill="#333">died 613</text>
+<polyline points="320,442 320,466" fill="none" stroke="#666" stroke-width="1.6"/>
+<rect x="245.0" y="466" width="150" height="42" rx="3" fill="#f6c9c4" stroke="#a32a20" stroke-width="1.6"/>
+<text x="320" y="484" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Sigibert II</text>
+<text x="320" y="500" text-anchor="middle" font-size="13" fill="#333">aged 11, killed 613</text>
+<polyline points="492,348 492,400" fill="none" stroke="#666" stroke-width="1.6"/>
+<rect x="428.0" y="400" width="120" height="42" rx="3" fill="#e4edf6" stroke="#34597f" stroke-width="1.6"/>
+<text x="488" y="418" text-anchor="middle" font-size="14" font-weight="bold" fill="#1c1c1c">Clothar II</text>
+<text x="488" y="434" text-anchor="middle" font-size="13" fill="#333">sole king 613</text>
+<rect x="20" y="530" width="22" height="16" rx="2" fill="#e4edf6" stroke="#34597f" stroke-width="1.4"/><text x="49" y="543" font-size="13" fill="#333">king</text>
+<rect x="100" y="530" width="22" height="16" rx="8" fill="#fdf3d6" stroke="#a07a1c" stroke-width="1.4"/><text x="129" y="543" font-size="13" fill="#333">queen</text>
+<rect x="195" y="530" width="22" height="16" rx="2" fill="#f6c9c4" stroke="#a32a20" stroke-width="1.4"/><text x="224" y="543" font-size="13" fill="#333">murdered or executed</text>
+<text x="385" y="543" font-size="13" fill="#333">double line: married</text>
+</svg>

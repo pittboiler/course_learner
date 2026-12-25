@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" font-family="Helvetica, Arial, sans-serif"><title>Three ways of writing, and how many Latin manuscripts survive</title><rect width="560" height="430" fill="#fff"/>
+<text x="20" y="26" font-size="14" fill="#1a5a96" font-weight="700" >A Roman book, about 400: capitals, no gaps</text>
+<rect x="20" y="34" width="520" height="50" rx="4" fill="#f7f1e1" stroke="#c9bd96"/>
+<text x="32" y="54" font-size="17" fill="#111" font-family="Georgia, 'Times New Roman', serif" textLength="430">INTHEBEGINNINGGODMADEHEAVENANDEARTH</text>
+<text x="32" y="75" font-size="17" fill="#111" font-family="Georgia, 'Times New Roman', serif" textLength="232">ANDTHEEARTHWASEMPTY</text>
+<text x="20" y="110" font-size="14" fill="#1a5a96" font-weight="700" >Many a hand of the 700s: letters tied together, few gaps</text>
+<rect x="20" y="118" width="520" height="50" rx="4" fill="#f7f1e1" stroke="#c9bd96"/>
+<text x="32" y="138" font-size="18" fill="#111" font-family="Georgia, 'Times New Roman', serif" font-style="italic" textLength="282" lengthAdjust="spacingAndGlyphs">inthebeginning godmadeheaven andearth</text>
+<text x="32" y="159" font-size="18" fill="#111" font-family="Georgia, 'Times New Roman', serif" font-style="italic" textLength="150" lengthAdjust="spacingAndGlyphs">andtheearth wasempty</text>
+<text x="20" y="194" font-size="14" fill="#1a5a96" font-weight="700" >Caroline, 800s: separate letters, gaps, a capital, a point</text>
+<rect x="20" y="202" width="520" height="50" rx="4" fill="#f7f1e1" stroke="#c9bd96"/>
+<text x="32" y="223" font-size="18" fill="#111" font-family="Georgia, 'Times New Roman', serif">In the beginning God made heaven and earth.</text>
+<text x="32" y="244" font-size="18" fill="#111" font-family="Georgia, 'Times New Roman', serif">And the earth was empty.</text>
+<text x="20" y="292" font-size="14" fill="#a32c3d" font-weight="700" >Latin manuscripts that survive today</text>
+<rect x="130" y="304" width="106" height="26" fill="#9a9a9a" fill-opacity=".75"/>
+<text x="20" y="322" font-size="14" fill="#111" >from before 800</text>
+<text x="243.71428571428572" y="322" font-size="14" fill="#111" >fewer than 2,000</text>
+<rect x="130" y="344" width="370" height="26" fill="#a32c3d" fill-opacity=".75"/>
+<text x="20" y="362" font-size="14" fill="#111" >from the 800s</text>
+<text x="142" y="362" font-size="14" fill="#fff" font-weight="700" >more than 7,000</text>
+<line x1="130" y1="298" x2="130" y2="376" stroke="#111"/>
+<text x="20" y="404" font-size="13" fill="#6b6b6b" >Four centuries and more on the upper bar, one century on the lower.</text>
+</svg>

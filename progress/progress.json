@@ -21,6 +21,11 @@
       "started": "2026-08-04",
       "lessons": {}
     },
+    "qft": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
     "biochemistry": {
       "status": "available",
       "started": "2026-08-04",
@@ -456,11 +461,6 @@
       "started": "2026-07-22",
       "lessons": {}
     },
-    "qft": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
     "fluid-dynamics": {
       "status": "available",
       "started": "2026-07-22",
@@ -869,6 +869,21 @@
     "bayesian-statistics": {
       "status": "available",
       "started": "2026-12-24",
+      "lessons": {}
+    },
+    "roman-empire": {
+      "status": "available",
+      "started": "2026-12-25",
+      "lessons": {}
+    },
+    "ancient-greece": {
+      "status": "available",
+      "started": "2026-12-25",
+      "lessons": {}
+    },
+    "early-middle-ages": {
+      "status": "available",
+      "started": "2026-12-25",
       "lessons": {}
     },
     "biophysics": {

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 372" font-family="Helvetica, Arial, sans-serif"><title>A farm year around 800, with the Frankish names of the months</title><rect width="560" height="372" fill="#fff"/>
+<text x="8.0" y="22.0" font-size="15" text-anchor="start" fill="#111" font-weight="700">The farm year around 800</text>
+<rect x="112.0" y="34" width="36.7" height="306" fill="#f4efe1"/>
+<text x="130.3" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Jan</text>
+<text transform="translate(135.3,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">winter</text>
+<text x="167.0" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Feb</text>
+<text transform="translate(172.0,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">Hornung</text>
+<rect x="185.3" y="34" width="36.7" height="306" fill="#f4efe1"/>
+<text x="203.7" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Mar</text>
+<text transform="translate(208.7,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">spring</text>
+<text x="240.3" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Apr</text>
+<text transform="translate(245.3,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">Easter</text>
+<rect x="258.7" y="34" width="36.7" height="306" fill="#f4efe1"/>
+<text x="277.0" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">May</text>
+<text transform="translate(282.0,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">pasture</text>
+<text x="313.7" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Jun</text>
+<text transform="translate(318.7,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">fallow</text>
+<rect x="332.0" y="34" width="36.7" height="306" fill="#f4efe1"/>
+<text x="350.3" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Jul</text>
+<text transform="translate(355.3,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">hay</text>
+<text x="387.0" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Aug</text>
+<text transform="translate(392.0,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">harvest</text>
+<rect x="405.3" y="34" width="36.7" height="306" fill="#f4efe1"/>
+<text x="423.7" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Sep</text>
+<text transform="translate(428.7,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">wood</text>
+<text x="460.3" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Oct</text>
+<text transform="translate(465.3,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">vintage</text>
+<rect x="478.7" y="34" width="36.7" height="306" fill="#f4efe1"/>
+<text x="497.0" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Nov</text>
+<text transform="translate(502.0,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">autumn</text>
+<text x="533.7" y="52.0" font-size="13" text-anchor="middle" fill="#111" font-weight="700">Dec</text>
+<text transform="translate(538.7,116) rotate(-90)" font-size="14" fill="#7a5a12" text-anchor="start">holy</text>
+<text x="8.0" y="78.0" font-size="13" text-anchor="start" fill="#7a5a12">Charlemagne</text>
+<text x="8.0" y="94.0" font-size="13" text-anchor="start" fill="#7a5a12">called it the</text>
+<text x="8.0" y="110.0" font-size="13" text-anchor="start" fill="#7a5a12">month of ...</text>
+<text x="8.0" y="145.0" font-size="13" text-anchor="start" fill="#111">Plow, sow</text>
+<line x1="8" y1="155" x2="552" y2="155" stroke="#ddd"/>
+<rect x="157.0" y="131" width="71.3" height="19" rx="3" fill="#8a5a2b"/>
+<text x="192.7" y="145.0" font-size="13" text-anchor="middle" fill="#fff">spring grain</text>
+<rect x="428.3" y="131" width="86.0" height="19" rx="3" fill="#8a5a2b"/>
+<text x="471.3" y="145.0" font-size="13" text-anchor="middle" fill="#fff">winter grain</text>
+<text x="8.0" y="175.0" font-size="13" text-anchor="start" fill="#111">Turn fallow</text>
+<line x1="8" y1="185" x2="552" y2="185" stroke="#ddd"/>
+<rect x="296.3" y="161" width="34.7" height="19" rx="3" fill="#8a5a2b"/>
+<text x="8.0" y="205.0" font-size="13" text-anchor="start" fill="#111">Mow hay</text>
+<line x1="8" y1="215" x2="552" y2="215" stroke="#ddd"/>
+<rect x="333.0" y="191" width="34.7" height="19" rx="3" fill="#2e8b57"/>
+<text x="8.0" y="235.0" font-size="13" text-anchor="start" fill="#111">Reap, cart</text>
+<line x1="8" y1="245" x2="552" y2="245" stroke="#ddd"/>
+<rect x="369.7" y="221" width="49.3" height="19" rx="3" fill="#c48a00"/>
+<text x="8.0" y="265.0" font-size="13" text-anchor="start" fill="#111">Pick grapes</text>
+<line x1="8" y1="275" x2="552" y2="275" stroke="#ddd"/>
+<rect x="443.0" y="251" width="34.7" height="19" rx="3" fill="#7d3c98"/>
+<text x="8.0" y="295.0" font-size="13" text-anchor="start" fill="#111">Cut wood</text>
+<line x1="8" y1="305" x2="552" y2="305" stroke="#ddd"/>
+<rect x="406.3" y="281" width="34.7" height="19" rx="3" fill="#555"/>
+<text x="8.0" y="325.0" font-size="13" text-anchor="start" fill="#111">Pigs in woods</text>
+<line x1="8" y1="335" x2="552" y2="335" stroke="#ddd"/>
+<rect x="443.0" y="311" width="108.0" height="19" rx="3" fill="#a33"/>
+<text x="497.0" y="325.0" font-size="13" text-anchor="middle" fill="#fff">acorns</text>
+<text x="8.0" y="362.0" font-size="13" text-anchor="start" fill="#a32c3d" font-weight="700">The abbey claimed some of Bodo&#8217;s days in every week of the year</text>
+</svg>

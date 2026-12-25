@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 520" width="560" height="520" font-family="Helvetica, Arial, sans-serif">
+<rect width="560" height="520" fill="#ffffff"/>
+<text x="280.0" y="26" font-size="16" text-anchor="middle" font-weight="bold" fill="#1b1b1b">What a wound cost in Kent, about 600 (in shillings)</text>
+<text x="280.0" y="46" font-size="14" text-anchor="middle" font-weight="normal" fill="#a3271c">A whole freeman: 100</text>
+<g fill="#e9dcc6" stroke="#6b5a3e" stroke-width="2" stroke-linejoin="round"><path d="M138 150 L186 150 L200 160 L222 262 L208 266 L188 196 L186 270 L192 380 L190 462 L166 462 L164 384 L162 300 L160 384 L158 462 L134 462 L132 380 L138 270 L136 196 L116 266 L102 262 L124 160 Z"/><ellipse cx="162" cy="108" rx="26" ry="32"/><rect x="152" y="136" width="20" height="16" stroke="none"/><ellipse cx="108" cy="274" rx="10" ry="13"/><ellipse cx="216" cy="274" rx="10" ry="13"/><path d="M134 462 L158 462 L158 476 L118 476 Q118 466 134 462 Z"/><path d="M190 462 L166 462 L166 476 L206 476 Q206 466 190 462 Z"/></g>
+<g stroke="#6b5a3e" stroke-width="1.6" fill="none"><path d="M150 102h7M167 102h7M162 106v9M152 123q10 5 20 0"/></g>
+<text x="8" y="84" font-size="14" text-anchor="start" font-weight="normal" fill="#1b1b1b">an eye</text>
+<text x="8" y="100" font-size="14" text-anchor="start" font-weight="bold" fill="#a3271c">50</text>
+<line x1="66" y1="83" x2="152" y2="102" stroke="#777" stroke-width="1.2"/><circle cx="152" cy="102" r="3" fill="#a3271c"/>
+<text x="8" y="128" font-size="14" text-anchor="start" font-weight="normal" fill="#1b1b1b">front tooth</text>
+<text x="8" y="144" font-size="14" text-anchor="start" font-weight="bold" fill="#a3271c">6</text>
+<line x1="80" y1="127" x2="156" y2="125" stroke="#777" stroke-width="1.2"/><circle cx="156" cy="125" r="3" fill="#a3271c"/>
+<text x="8" y="196" font-size="14" text-anchor="start" font-weight="normal" fill="#1b1b1b">a rib</text>
+<text x="8" y="212" font-size="14" text-anchor="start" font-weight="bold" fill="#a3271c">3</text>
+<line x1="66" y1="195" x2="146" y2="208" stroke="#777" stroke-width="1.2"/><circle cx="146" cy="208" r="3" fill="#a3271c"/>
+<text x="8" y="330" font-size="14" text-anchor="start" font-weight="normal" fill="#1b1b1b">thigh</text>
+<text x="8" y="346" font-size="14" text-anchor="start" font-weight="bold" fill="#a3271c">12, if broken</text>
+<line x1="66" y1="329" x2="147" y2="320" stroke="#777" stroke-width="1.2"/><circle cx="147" cy="320" r="3" fill="#a3271c"/>
+<text x="8" y="440" font-size="14" text-anchor="start" font-weight="normal" fill="#1b1b1b">a foot</text>
+<text x="8" y="456" font-size="14" text-anchor="start" font-weight="bold" fill="#a3271c">50</text>
+<line x1="66" y1="439" x2="138" y2="470" stroke="#777" stroke-width="1.2"/><circle cx="138" cy="470" r="3" fill="#a3271c"/>
+<text x="226" y="84" font-size="14" text-anchor="start" font-weight="normal" fill="#1b1b1b">an ear</text>
+<text x="226" y="100" font-size="14" text-anchor="start" font-weight="bold" fill="#a3271c">12</text>
+<line x1="222" y1="80" x2="188" y2="108" stroke="#777" stroke-width="1.2"/><circle cx="188" cy="108" r="3" fill="#a3271c"/>
+<text x="226" y="128" font-size="14" text-anchor="start" font-weight="normal" fill="#1b1b1b">speech</text>
+<text x="226" y="144" font-size="14" text-anchor="start" font-weight="bold" fill="#a3271c">12</text>
+<line x1="222" y1="124" x2="170" y2="125" stroke="#777" stroke-width="1.2"/><circle cx="170" cy="125" r="3" fill="#a3271c"/>
+<text x="226" y="440" font-size="14" text-anchor="start" font-weight="normal" fill="#1b1b1b">big toe</text>
+<text x="226" y="456" font-size="14" text-anchor="start" font-weight="bold" fill="#a3271c">10</text>
+<line x1="222" y1="436" x2="203" y2="472" stroke="#777" stroke-width="1.2"/><circle cx="203" cy="472" r="3" fill="#a3271c"/>
+<g fill="#e9dcc6" stroke="#6b5a3e" stroke-width="2" stroke-linejoin="round">
+<rect x="372" y="206" width="28" height="139" rx="14"/>
+<rect x="406" y="184" width="28" height="161" rx="14"/>
+<rect x="440" y="198" width="28" height="147" rx="14"/>
+<rect x="474" y="232" width="28" height="113" rx="14"/>
+<path d="M372 322 L340 290 Q326 276 316 288 Q310 298 318 310 L372 398 Q384 428 410 432 L462 432 Q500 424 502 380 L502 322 Z" stroke="none"/><path d="M372 318 L340 290 Q326 276 316 288 Q310 298 318 310 L372 398 Q384 428 410 432 L462 432 Q500 424 502 380 L502 318 M400 322h6M434 322h6M468 322h6" fill="none"/></g>
+<text x="308" y="276" font-size="17" text-anchor="middle" font-weight="bold" fill="#a3271c">20</text>
+<text x="386" y="198" font-size="17" text-anchor="middle" font-weight="bold" fill="#a3271c">9</text>
+<text x="420" y="176" font-size="17" text-anchor="middle" font-weight="bold" fill="#a3271c">4</text>
+<text x="454" y="190" font-size="17" text-anchor="middle" font-weight="bold" fill="#a3271c">6</text>
+<text x="490" y="224" font-size="17" text-anchor="middle" font-weight="bold" fill="#a3271c">11</text>
+<text x="300" y="256" font-size="13" text-anchor="middle" font-weight="normal" fill="#1b1b1b">thumb</text>
+<text x="436" y="384" font-size="14" text-anchor="middle" font-weight="normal" fill="#1b1b1b">fingers and thumb:</text>
+<text x="436" y="404" font-size="17" text-anchor="middle" font-weight="bold" fill="#a3271c">50</text>
+<text x="430" y="462" font-size="14" text-anchor="middle" font-weight="normal" fill="#1b1b1b">The five numbers add up to a foot,</text>
+<text x="430" y="480" font-size="14" text-anchor="middle" font-weight="normal" fill="#1b1b1b">or an eye, or half a man.</text>
+<text x="280.0" y="508" font-size="13" text-anchor="middle" font-weight="normal" fill="#555">Source: laws of &#198;thelberht, chapters 21 and 40&#8211;71</text>
+</svg>

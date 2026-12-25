@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 372" width="560" height="372" font-family="Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="560" height="372" fill="#ffffff"/>
+<text x="14" y="24" font-size="15" font-weight="700" fill="#222">Was the king a Christian? Six kingdoms, 590 to 690</text>
+<line x1="112.0" y1="54" x2="112.0" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="154.8" y1="54" x2="154.8" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="197.6" y1="54" x2="197.6" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="240.4" y1="54" x2="240.4" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="283.2" y1="54" x2="283.2" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="326.0" y1="54" x2="326.0" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="368.8" y1="54" x2="368.8" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="411.6" y1="54" x2="411.6" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="454.4" y1="54" x2="454.4" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="497.2" y1="54" x2="497.2" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<line x1="540.0" y1="54" x2="540.0" y2="276" stroke="#e3dfd6" stroke-width="1"/>
+<text x="154.8" y="48" font-size="13" text-anchor="middle" fill="#444">600</text>
+<text x="240.4" y="48" font-size="13" text-anchor="middle" fill="#444">620</text>
+<text x="326.0" y="48" font-size="13" text-anchor="middle" fill="#444">640</text>
+<text x="411.6" y="48" font-size="13" text-anchor="middle" fill="#444">660</text>
+<text x="497.2" y="48" font-size="13" text-anchor="middle" fill="#444">680</text>
+<text x="102" y="82" font-size="14" text-anchor="end" fill="#222" font-weight="600">Kent</text>
+<rect x="112.0" y="64" width="38.5" height="24" fill="#c9c2b4"/>
+<rect x="150.5" y="64" width="72.8" height="24" fill="#2f7d5b"/>
+<rect x="223.3" y="64" width="8.6" height="24" fill="#c0392b"/>
+<rect x="231.8" y="64" width="308.2" height="24" fill="#2f7d5b"/>
+<text x="102" y="118" font-size="14" text-anchor="end" fill="#222" font-weight="600">Essex</text>
+<rect x="112.0" y="100" width="59.9" height="24" fill="#c9c2b4"/>
+<rect x="171.9" y="100" width="51.4" height="24" fill="#2f7d5b"/>
+<rect x="223.3" y="100" width="158.4" height="24" fill="#c0392b"/>
+<rect x="381.6" y="100" width="47.1" height="24" fill="#2f7d5b"/>
+<rect x="428.7" y="100" width="8.6" height="24" fill="#d9a441"/>
+<rect x="437.3" y="100" width="102.7" height="24" fill="#2f7d5b"/>
+<text x="102" y="154" font-size="14" text-anchor="end" fill="#222" font-weight="600">East Anglia</text>
+<rect x="112.0" y="136" width="158.4" height="24" fill="#c9c2b4"/>
+<rect x="270.4" y="136" width="4.3" height="24" fill="#2f7d5b"/>
+<rect x="274.6" y="136" width="12.8" height="24" fill="#c0392b"/>
+<rect x="287.5" y="136" width="252.5" height="24" fill="#2f7d5b"/>
+<text x="102" y="190" font-size="14" text-anchor="end" fill="#222" font-weight="600">Northumbria</text>
+<rect x="112.0" y="172" width="158.4" height="24" fill="#c9c2b4"/>
+<rect x="270.4" y="172" width="25.7" height="24" fill="#2f7d5b"/>
+<rect x="296.0" y="172" width="4.3" height="24" fill="#c0392b"/>
+<rect x="300.3" y="172" width="239.7" height="24" fill="#2f7d5b"/>
+<text x="102" y="226" font-size="14" text-anchor="end" fill="#222" font-weight="600">Wessex</text>
+<rect x="112.0" y="208" width="192.6" height="24" fill="#c9c2b4"/>
+<rect x="304.6" y="208" width="30.0" height="24" fill="#2f7d5b"/>
+<rect x="334.6" y="208" width="17.1" height="24" fill="#c0392b"/>
+<rect x="351.7" y="208" width="188.3" height="24" fill="#2f7d5b"/>
+<text x="102" y="262" font-size="14" text-anchor="end" fill="#222" font-weight="600">Mercia</text>
+<rect x="112.0" y="244" width="278.2" height="24" fill="#c9c2b4"/>
+<rect x="390.2" y="244" width="149.8" height="24" fill="#2f7d5b"/>
+<line x1="142.0" y1="58" x2="142.0" y2="284" stroke="#222" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="124.0" y="299" font-size="13" text-anchor="start" fill="#222">Augustine lands, 597</text>
+<line x1="304.6" y1="58" x2="304.6" y2="284" stroke="#222" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="304.6" y="299" font-size="13" text-anchor="middle" fill="#222">Aidan, 635</text>
+<line x1="428.7" y1="58" x2="428.7" y2="284" stroke="#222" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="428.7" y="299" font-size="13" text-anchor="middle" fill="#222">Whitby, 664</text>
+<rect x="14" y="311" width="14" height="14" fill="#c9c2b4"/><text x="34" y="323" font-size="13" fill="#222">pagan king</text>
+<rect x="130" y="311" width="14" height="14" fill="#2f7d5b"/><text x="150" y="323" font-size="13" fill="#222">Christian king</text>
+<rect x="268" y="311" width="14" height="14" fill="#c0392b"/><text x="288" y="323" font-size="13" fill="#222">back to the old gods</text>
+<rect x="14" y="335" width="14" height="14" fill="#d9a441"/><text x="34" y="347" font-size="13" fill="#222">one of two kings goes back</text>
+<text x="540" y="347" font-size="13" text-anchor="end" fill="#555" font-style="italic">Dates from Bede; some are a year or two uncertain.</text>
+</svg>

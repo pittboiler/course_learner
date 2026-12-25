@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" width="560" height="500" font-family="Helvetica, Arial, sans-serif">
+<rect width="560" height="500" fill="#ffffff"/>
+<text x="280.0" y="24.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#1b1b1b">People on lists in the city of Rome</text>
+<text x="280.0" y="44.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#444">Thousands of names. These are lists, not totals for the city.</text>
+<rect x="292" y="74" width="164" height="276" fill="#efefef"/>
+<line x1="66" y1="350.0" x2="292" y2="350.0" stroke="#d3d3d3" stroke-width="1"/><line x1="456" y1="350.0" x2="544" y2="350.0" stroke="#d3d3d3" stroke-width="1"/>
+<text x="58.0" y="355.0" font-size="13" text-anchor="end" font-weight="normal" fill="#1b1b1b">0</text>
+<line x1="66" y1="288.6" x2="292" y2="288.6" stroke="#d3d3d3" stroke-width="1"/><line x1="456" y1="288.6" x2="544" y2="288.6" stroke="#d3d3d3" stroke-width="1"/>
+<text x="58.0" y="293.6" font-size="13" text-anchor="end" font-weight="normal" fill="#1b1b1b">50</text>
+<line x1="66" y1="227.3" x2="292" y2="227.3" stroke="#d3d3d3" stroke-width="1"/><line x1="456" y1="227.3" x2="544" y2="227.3" stroke="#d3d3d3" stroke-width="1"/>
+<text x="58.0" y="232.3" font-size="13" text-anchor="end" font-weight="normal" fill="#1b1b1b">100</text>
+<line x1="66" y1="165.9" x2="292" y2="165.9" stroke="#d3d3d3" stroke-width="1"/><line x1="456" y1="165.9" x2="544" y2="165.9" stroke="#d3d3d3" stroke-width="1"/>
+<text x="58.0" y="170.9" font-size="13" text-anchor="end" font-weight="normal" fill="#1b1b1b">150</text>
+<line x1="66" y1="104.5" x2="292" y2="104.5" stroke="#d3d3d3" stroke-width="1"/><line x1="456" y1="104.5" x2="544" y2="104.5" stroke="#d3d3d3" stroke-width="1"/>
+<text x="58.0" y="109.5" font-size="13" text-anchor="end" font-weight="normal" fill="#1b1b1b">200</text>
+<rect x="98" y="104.5" width="54" height="245.5" fill="#1a6fb5"/>
+<text x="125.0" y="96.5" font-size="17" text-anchor="middle" font-weight="bold" fill="#1a6fb5">200</text>
+<text x="125.0" y="370.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b1b1b">2 BC</text>
+<text x="125.0" y="388.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#1b1b1b">men given</text>
+<text x="125.0" y="404.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#1b1b1b">free grain</text>
+<rect x="209" y="202.7" width="54" height="147.3" fill="#1a6fb5"/>
+<text x="236.0" y="194.7" font-size="17" text-anchor="middle" font-weight="bold" fill="#1a6fb5">120</text>
+<text x="236.0" y="370.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b1b1b">419</text>
+<text x="236.0" y="388.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#1b1b1b">people given</text>
+<text x="236.0" y="404.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#1b1b1b">free pork</text>
+<rect x="473" y="346.3" width="54" height="4.0" fill="#8a4b16"/>
+<text x="500.0" y="338.3" font-size="17" text-anchor="middle" font-weight="bold" fill="#8a4b16">3</text>
+<text x="500.0" y="370.0" font-size="15" text-anchor="middle" font-weight="bold" fill="#1b1b1b">597</text>
+<text x="500.0" y="388.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#1b1b1b">nuns paid by</text>
+<text x="500.0" y="404.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#1b1b1b">the pope</text>
+<text x="374.0" y="98.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#a3271c">In between</text>
+<text x="374.0" y="126.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#a3271c">439 African tax stops</text>
+<text x="374.0" y="150.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#a3271c">535&#8211;554 war in Italy</text>
+<text x="374.0" y="174.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#a3271c">541 plague begins</text>
+<text x="374.0" y="198.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#a3271c">568 Lombards arrive</text>
+<text x="374.0" y="252.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#333">After the 450s we</text>
+<text x="374.0" y="270.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#333">know of no food list</text>
+<text x="374.0" y="288.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#333">with a number.</text>
+<line x1="66" y1="350" x2="544" y2="350" stroke="#333" stroke-width="1.6"/>
+<text x="280.0" y="430.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#555">Sources: Augustus, Res Gestae 15; Theodosian Code 14.4.10 (4,000 portions</text>
+<text x="280.0" y="447.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#555">a day for 30 days); Gregory the Great, Letters 7.26. The three lists count</text>
+<text x="280.0" y="464.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#555">different kinds of people, so the bars show our evidence, not Rome&#8217;s size.</text>
+</svg>
