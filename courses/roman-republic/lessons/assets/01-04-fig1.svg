@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" font-family="Helvetica, Arial, sans-serif"><title>How a law was made about 180 BC: who proposed, who advised, who voted, who could forbid</title><rect width="560" height="470" fill="#fff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1a6fb5"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a32c3d"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f6b43"/></marker><marker id="k" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#111"/></marker></defs>
+<rect x="150" y="14" width="260" height="64" rx="6" fill="#eaf5ee" stroke="#1f6b43" stroke-width="1.6"/>
+<text x="280.0" y="35" font-size="15" text-anchor="middle" fill="#111" font-weight="700">SENATE</text>
+<text x="280.0" y="52" font-size="13" text-anchor="middle" fill="#111">about 300 former officials, for life</text>
+<text x="280.0" y="69" font-size="13" text-anchor="middle" fill="#111">money, commands, foreign policy</text>
+<rect x="20" y="186" width="200" height="64" rx="6" fill="#e8f1f9" stroke="#1a6fb5" stroke-width="1.6"/>
+<text x="120.0" y="207" font-size="15" text-anchor="middle" fill="#111" font-weight="700">2 CONSULS, 6 PRAETORS</text>
+<text x="120.0" y="224" font-size="13" text-anchor="middle" fill="#111">one year, never alone</text>
+<text x="120.0" y="241" font-size="13" text-anchor="middle" fill="#111">army, courts, elections</text>
+<rect x="340" y="186" width="200" height="64" rx="6" fill="#faecee" stroke="#a32c3d" stroke-width="1.6"/>
+<text x="440.0" y="207" font-size="15" text-anchor="middle" fill="#111" font-weight="700">10 TRIBUNES</text>
+<text x="440.0" y="224" font-size="13" text-anchor="middle" fill="#111">one year, plebeians only</text>
+<text x="440.0" y="241" font-size="13" text-anchor="middle" fill="#111">help citizens, propose laws</text>
+<rect x="20" y="360" width="200" height="80" rx="6" fill="#e8f1f9" stroke="#1a6fb5" stroke-width="1.6"/>
+<text x="120.0" y="381" font-size="15" text-anchor="middle" fill="#111" font-weight="700">CENTURIES</text>
+<text x="120.0" y="398" font-size="13" text-anchor="middle" fill="#111">193 votes, by wealth and age</text>
+<text x="120.0" y="415" font-size="13" text-anchor="middle" fill="#111">elect consuls and praetors,</text>
+<text x="120.0" y="432" font-size="13" text-anchor="middle" fill="#111">decide on war</text>
+<rect x="340" y="360" width="200" height="80" rx="6" fill="#faecee" stroke="#a32c3d" stroke-width="1.6"/>
+<text x="440.0" y="381" font-size="15" text-anchor="middle" fill="#111" font-weight="700">TRIBES</text>
+<text x="440.0" y="398" font-size="13" text-anchor="middle" fill="#111">35 votes, by district</text>
+<text x="440.0" y="415" font-size="13" text-anchor="middle" fill="#111">elect tribunes,</text>
+<text x="440.0" y="432" font-size="13" text-anchor="middle" fill="#111">pass most laws</text>
+<line x1="205" y1="80" x2="130" y2="184" stroke="#1f6b43" stroke-width="2" marker-end="url(#g)"/>
+<text x="108" y="122" font-size="13" text-anchor="middle" fill="#1f6b43" font-weight="600">advice, which is</text>
+<text x="108" y="138" font-size="13" text-anchor="middle" fill="#1f6b43" font-weight="600">usually obeyed</text>
+<line x1="90" y1="252" x2="90" y2="358" stroke="#1a6fb5" stroke-width="2" marker-end="url(#b)"/>
+<text x="82" y="300" font-size="13" text-anchor="end" fill="#1a6fb5" font-weight="600">propose</text>
+<line x1="150" y1="358" x2="150" y2="252" stroke="#1a6fb5" stroke-width="2" marker-end="url(#b)"/>
+<text x="158" y="316" font-size="13" text-anchor="start" fill="#1a6fb5" font-weight="600">elect</text>
+<line x1="410" y1="252" x2="410" y2="358" stroke="#a32c3d" stroke-width="2" marker-end="url(#r)"/>
+<text x="402" y="300" font-size="13" text-anchor="end" fill="#a32c3d" font-weight="600">propose</text>
+<line x1="470" y1="358" x2="470" y2="252" stroke="#a32c3d" stroke-width="2" marker-end="url(#r)"/>
+<text x="478" y="316" font-size="13" text-anchor="start" fill="#a32c3d" font-weight="600">elect</text>
+<line x1="338" y1="226" x2="224" y2="226" stroke="#a32c3d" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<text x="281" y="218" font-size="13" text-anchor="middle" fill="#a32c3d" font-weight="600">veto</text>
+<line x1="430" y1="184" x2="360" y2="80" stroke="#a32c3d" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<text x="410" y="122" font-size="13" text-anchor="start" fill="#a32c3d" font-weight="600">veto</text>
+</svg>

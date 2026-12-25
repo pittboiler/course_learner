@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 372" font-family="Helvetica, Arial, sans-serif"><title>People taken in five Roman campaigns according to ancient writers</title><rect width="560" height="372" fill="#fff"/>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#f3c9c2"/><line x1="0" y1="0" x2="0" y2="7" stroke="#c0392b" stroke-width="3"/></pattern></defs>
+<text x="14" y="24" font-size="15" font-weight="700" fill="#111">People taken in one campaign, as ancient writers report it</text>
+<rect x="173.2" y="44" width="23.2" height="266" fill="#1a6fb5" fill-opacity=".22"/>
+<text x="140" y="67" font-size="14" text-anchor="end" fill="#111" font-weight="700">Tarentum</text><text x="140" y="84" font-size="13" text-anchor="end" fill="#555">209 BC</text>
+<rect x="150" y="54" width="69.6" height="18" fill="#c0392b"/>
+<text x="225.6" y="68" font-size="14" fill="#111">30,000</text>
+<text x="205.9" y="89" font-size="13" fill="#555">Livy</text>
+<text x="140" y="118" font-size="14" text-anchor="end" fill="#111" font-weight="700">Istria</text><text x="140" y="135" font-size="13" text-anchor="end" fill="#555">177 BC</text>
+<rect x="150" y="105" width="13.1" height="18" fill="#c0392b"/>
+<text x="205.9" y="119" font-size="14" fill="#111">5,632</text>
+<text x="205.9" y="140" font-size="13" fill="#555">Livy</text>
+<text x="140" y="169" font-size="14" text-anchor="end" fill="#111" font-weight="700">Sardinia</text><text x="140" y="186" font-size="13" text-anchor="end" fill="#555">177&#8211;175 BC</text>
+<rect x="150" y="156" width="185.6" height="18" fill="url(#h)"/>
+<text x="341.6" y="170" font-size="14" fill="#111">80,000 killed or taken</text>
+<text x="205.9" y="191" font-size="13" fill="#555">a tablet quoted by Livy</text>
+<text x="140" y="220" font-size="14" text-anchor="end" fill="#111" font-weight="700">Epirus</text><text x="140" y="237" font-size="13" text-anchor="end" fill="#555">167 BC</text>
+<rect x="150" y="207" width="348.0" height="18" fill="#c0392b"/>
+<text x="490.0" y="221" font-size="14" text-anchor="end" fill="#fff" font-weight="700">150,000</text>
+<text x="205.9" y="242" font-size="13" fill="#555">Polybius</text>
+<text x="140" y="271" font-size="14" text-anchor="end" fill="#111" font-weight="700">Carthage</text><text x="140" y="288" font-size="13" text-anchor="end" fill="#555">146 BC</text>
+<rect x="150" y="258" width="116.0" height="18" fill="#c0392b"/>
+<text x="272.0" y="272" font-size="14" fill="#111">50,000 surrendered</text>
+<text x="205.9" y="293" font-size="13" fill="#555">Appian</text>
+<line x1="150" y1="44" x2="150" y2="310" stroke="#111" stroke-width="1.4"/>
+<rect x="14" y="326" width="14" height="14" fill="#1a6fb5" fill-opacity=".22" stroke="#1a6fb5" stroke-width=".8"/><text x="35" y="338" font-size="13" fill="#15588f">Blue band: average arrivals in Italy in a whole year, 10,000 to 20,000</text><text x="35" y="355" font-size="13" fill="#15588f">(from Scheidel&#8217;s estimate for the last two centuries BC)</text></svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" font-family="Helvetica, Arial, sans-serif"><title>Two kinds of Roman marriage compared</title><rect width="560" height="430" fill="#fff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
+<text x="14" y="26" font-size="15" text-anchor="start" fill="#111" font-weight="700" >With &#8220;hand&#8221; (manus)</text>
+<text x="14" y="44" font-size="13" text-anchor="start" fill="#555" font-weight="400" >Usual in early Rome</text>
+<rect x="14" y="56" width="210" height="122" rx="8" fill="#eaf2f9" stroke="#15588f" stroke-width="1.6"/>
+<rect x="336" y="56" width="210" height="122" rx="8" fill="#fbeeee" stroke="#a32c3d" stroke-width="1.6"/>
+<text x="119" y="75" font-size="14" text-anchor="middle" fill="#15588f" font-weight="700" >Her father&#8217;s family</text>
+<text x="441" y="75" font-size="14" text-anchor="middle" fill="#a32c3d" font-weight="700" >Her husband&#8217;s family</text>
+<text x="119" y="96" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >her father, then his heirs</text>
+<text x="441" y="96" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >her husband, or his father</text>
+<text x="441" y="120" font-size="13" text-anchor="middle" fill="#1f6b43" font-weight="700" >WIFE, like a daughter</text>
+<text x="441" y="139" font-size="13" text-anchor="middle" fill="#1f6b43" font-weight="700" >her property</text>
+<text x="441" y="162" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >children</text>
+<line x1="232" y1="126" x2="328" y2="126" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<text x="280" y="116" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >she and</text>
+<text x="280" y="146" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >all she owns</text>
+<text x="14" y="230" font-size="15" text-anchor="start" fill="#111" font-weight="700" >Without &#8220;hand&#8221;</text>
+<text x="14" y="248" font-size="13" text-anchor="start" fill="#555" font-weight="400" >Usual by the first century BC</text>
+<rect x="14" y="260" width="210" height="122" rx="8" fill="#eaf2f9" stroke="#15588f" stroke-width="1.6"/>
+<rect x="336" y="260" width="210" height="122" rx="8" fill="#fbeeee" stroke="#a32c3d" stroke-width="1.6"/>
+<text x="119" y="279" font-size="14" text-anchor="middle" fill="#15588f" font-weight="700" >Her father&#8217;s family</text>
+<text x="441" y="279" font-size="14" text-anchor="middle" fill="#a32c3d" font-weight="700" >Her husband&#8217;s family</text>
+<text x="119" y="300" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >her father, then his heirs</text>
+<text x="441" y="300" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >her husband, or his father</text>
+<text x="119" y="324" font-size="13" text-anchor="middle" fill="#1f6b43" font-weight="700" >WIFE, in law</text>
+<text x="119" y="343" font-size="13" text-anchor="middle" fill="#1f6b43" font-weight="700" >her own property</text>
+<text x="119" y="366" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >(once her father is dead)</text>
+<text x="441" y="324" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >the dowry</text>
+<text x="441" y="343" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >(back if they divorce)</text>
+<text x="441" y="366" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >children</text>
+<line x1="232" y1="330" x2="328" y2="330" stroke="#333" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="280" y="320" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >she lives</text>
+<text x="280" y="350" font-size="13" text-anchor="middle" fill="#111" font-weight="400" >there</text>
+<text x="14" y="416" font-size="13" text-anchor="start" fill="#111" font-weight="400" >In both, the children belong to the husband&#8217;s family.</text>
+</svg>

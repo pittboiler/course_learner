@@ -11,6 +11,311 @@
     }
   },
   "courses": {
+    "moral-theology": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "nuclear-particle-physics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "biochemistry": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "electrochemistry": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "polymer-chemistry": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "atmospheric-science": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "climate-science": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "oceanography": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "planetary-science": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "cosmology": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "genetics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "evolution-ecology": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "physiology": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "neuroscience": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "computational-biology": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "systems-biology": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "immunology": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "measure-theory": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "algebraic-topology": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "algebraic-geometry": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "category-theory": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "philosophical-method": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "ethics": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "fundamental-theology": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "political-institutions": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "history-of-debt": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "church-history": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "history-of-political-thought": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "social-theory": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "ancient-medieval-philosophy": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "modern-philosophy": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "epistemology": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "metaphysics": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "decision-theory": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "philosophy-of-religion": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "philosophy-of-mind": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "philosophy-of-science": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "philosophy-of-physics": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "philosophy-of-language-and-logic": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "phenomenology-and-personalism": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "philosophy-of-economics": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "philosophy-of-debt": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "comparative-politics": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "international-relations": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "constitutional-law": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "philosophy-of-law": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "social-choice": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "institutions-and-development": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "conflict-and-bargaining": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "empirical-political-economy": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "old-testament": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "new-testament": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "patristics": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "thomistic-synthesis": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "trinity-and-god": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "christology": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "creation-grace-last-things": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "economic-history": {
+      "status": "available",
+      "started": "2026-12-24",
+      "lessons": {}
+    },
+    "catholic-social-teaching": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "apologetics-foundations": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "theology-of-debt": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
     "calc-refresher": {
       "status": "available",
       "started": "2026-07-14",
@@ -271,12 +576,12 @@
       "started": "2026-08-04",
       "lessons": {}
     },
-    "mathematical-methods-physics": {
+    "geophysics": {
       "status": "available",
       "started": "2026-08-04",
       "lessons": {}
     },
-    "nuclear-particle-physics": {
+    "mathematical-methods-physics": {
       "status": "available",
       "started": "2026-08-04",
       "lessons": {}
@@ -286,22 +591,12 @@
       "started": "2026-08-04",
       "lessons": {}
     },
-    "general-biology": {
+    "international-economics": {
       "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "molecular-cell-biology": {
-      "status": "available",
-      "started": "2026-08-04",
+      "started": "2026-12-23",
       "lessons": {}
     },
     "plasma-physics": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "biophysics": {
       "status": "available",
       "started": "2026-08-04",
       "lessons": {}
@@ -566,289 +861,24 @@
       "started": "2026-08-04",
       "lessons": {}
     },
-    "biochemistry": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "electrochemistry": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "polymer-chemistry": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
     "geology": {
       "status": "available",
       "started": "2026-08-04",
       "lessons": {}
     },
-    "atmospheric-science": {
+    "bayesian-statistics": {
+      "status": "available",
+      "started": "2026-12-24",
+      "lessons": {}
+    },
+    "biophysics": {
       "status": "available",
       "started": "2026-08-04",
       "lessons": {}
     },
-    "geophysics": {
+    "roman-republic": {
       "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "climate-science": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "oceanography": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "planetary-science": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "cosmology": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "genetics": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "evolution-ecology": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "physiology": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "neuroscience": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "computational-biology": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "systems-biology": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "immunology": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "measure-theory": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "algebraic-topology": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "algebraic-geometry": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "category-theory": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "philosophical-method": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "ethics": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "fundamental-theology": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "political-institutions": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "history-of-debt": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "church-history": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "history-of-political-thought": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "social-theory": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "ancient-medieval-philosophy": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "modern-philosophy": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "epistemology": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "metaphysics": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "decision-theory": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "philosophy-of-religion": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "philosophy-of-mind": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "philosophy-of-science": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "philosophy-of-physics": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "philosophy-of-language-and-logic": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "phenomenology-and-personalism": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "philosophy-of-economics": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "philosophy-of-debt": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "comparative-politics": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "international-relations": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "constitutional-law": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "philosophy-of-law": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "social-choice": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "institutions-and-development": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "conflict-and-bargaining": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "empirical-political-economy": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "old-testament": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "new-testament": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "patristics": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "thomistic-synthesis": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "trinity-and-god": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "christology": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "creation-grace-last-things": {
-      "status": "available",
-      "started": "2026-09-15",
+      "started": "2026-12-24",
       "lessons": {}
     },
     "ecclesiology-and-mariology": {
@@ -861,24 +891,14 @@
       "started": "2026-09-15",
       "lessons": {}
     },
-    "moral-theology": {
+    "general-biology": {
       "status": "available",
-      "started": "2026-09-15",
+      "started": "2026-08-04",
       "lessons": {}
     },
-    "catholic-social-teaching": {
+    "molecular-cell-biology": {
       "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "apologetics-foundations": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "theology-of-debt": {
-      "status": "available",
-      "started": "2026-09-15",
+      "started": "2026-08-04",
       "lessons": {}
     },
     "public-economics": {
@@ -899,6 +919,31 @@
     "quantum-networking": {
       "status": "available",
       "started": "2026-10-06",
+      "lessons": {}
+    },
+    "macro-refresher": {
+      "status": "available",
+      "started": "2026-12-23",
+      "lessons": {}
+    },
+    "time-series": {
+      "status": "available",
+      "started": "2026-12-24",
+      "lessons": {}
+    },
+    "industrial-organization": {
+      "status": "available",
+      "started": "2026-12-24",
+      "lessons": {}
+    },
+    "accounting-and-finance": {
+      "status": "available",
+      "started": "2026-12-24",
+      "lessons": {}
+    },
+    "psychology": {
+      "status": "available",
+      "started": "2026-12-24",
       "lessons": {}
     }
   },
