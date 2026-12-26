@@ -167,4 +167,4 @@ You have also seen the habit fail. Young was sure that he knew the cause before 
 
 If you want to read on, three books will carry you a long way: Tocqueville's *The Old Regime and the Revolution*, short and still surprising; Jeremy Popkin's *A New World Begins* (2019), which keeps Saint-Domingue in the story all through; and Coignet's own notebooks, which you now know how to doubt.
 
-Three courses lead out of here. `nineteenth-century-europe` follows the kings, the workers and the nations after 1815. `atlantic-world` tells the story from the other shore, where Toussaint stood. `road-to-1914` asks how the peace of Vienna finally broke. Before any of them, write the essay.
+Three courses lead out of here. [`nineteenth-century-europe`](../../nineteenth-century-europe/syllabus.md) follows the kings, the workers and the nations after 1815. `atlantic-world` tells the story from the other shore, where Toussaint stood. `road-to-1914` asks how the peace of Vienna finally broke. Before any of them, write the essay.

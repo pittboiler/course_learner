@@ -100,4 +100,4 @@ Rent goes from 80 to $160 - 114 = 46$, down $42.5$ percent. By the formula: $(-0
 
 - **Backward:** Fewer hands and higher wages: the plague rule of [2.2](02-02-the-black-death.md), without the dead.
 - **Forward:** [7.3](07-03-the-great-leveling-and-after.md) asks what the closed door did for American equality.
-- **Sideways:** Brothers are a way of holding things constant, as fixed effects are in [`econometrics` 4.1](../../econometrics/lessons/04-01-panel-data-fixed-effects.md).
+- **Sideways:** Brothers are a way of holding things constant, as fixed effects are in [`econometrics` 4.1](../../econometrics/lessons/04-01-panel-data-fixed-effects.md). The famine that sent more than a million people out of Ireland is told in [`nineteenth-century-europe` 3.4](../../nineteenth-century-europe/lessons/03-04-the-great-hunger.md).

@@ -101,4 +101,4 @@ There are 9 pounds, or 180 shillings, for fuel: $180/15 = 12$ tons a year.
 
 - **Backward:** The output line is that of [4.1](04-01-how-big-was-it.md). Heights and lives come from [1.3](01-03-short-lives-and-short-people.md).
 - **Forward:** [7.3](07-03-the-great-leveling-and-after.md) watches the same two lines part again after 1980.
-- **Sideways:** Why more capital per worker lifts wages is the marginal product of [`macro-refresher` 2.1](../../macro-refresher/lessons/02-01-production-and-who-gets-what.md).
+- **Sideways:** Why more capital per worker lifts wages is the marginal product of [`macro-refresher` 2.1](../../macro-refresher/lessons/02-01-production-and-who-gets-what.md). What the same years felt like at a loom and in a mill, from people who testified, is in [`nineteenth-century-europe` 3.1](../../nineteenth-century-europe/lessons/03-01-the-mill-and-the-loom.md).

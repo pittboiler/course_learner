@@ -318,7 +318,7 @@ changes the brief lists) → roots (`ethics`, `fundamental-theology`,
 
 - [x] `public-economics` — Public Economics (2, 26) — syllabus ✓ (2026-09-15), built 2026-09-30 (26 lessons + reference card)
 - [x] `economics-of-debt` — Economics of Debt (2, 34) — syllabus ✓ (2026-09-15; revised 2026-09-28, 30 → 34) — **lessons ✓** (34 lessons + reference card, prepped 2026-09-29)
-### Phase 12 — History · 44 courses · ~1,262 lessons
+### Phase 12 — History · 44 courses · ~1,269 lessons
 
 Expanded at Jacob's request 2026-12-24: the thirty courses first proposed, plus Byzantium, Eastern Europe, Latin America
 (two courses), human prehistory, the nineteenth century (1815–1871 and 1871–1914), a separate Civil War course, and
@@ -334,7 +334,7 @@ and the remaining courses by region (27–44). Any course can jump the queue; on
 - [x] 3. `ancient-greece` — Ancient Greece & Macedon (39) — built 2026-12-25 (39 lessons + reference card)
 - [x] 4. `early-middle-ages` — The Early Middle Ages (35) — built 2026-12-25 (35 lessons + reference card)
 - [x] 5. `french-revolution` — The French Revolution & Napoleon (37) — built 2026-12-25 (37 lessons + reference card)
-- [ ] 6. `nineteenth-century-europe` — Europe 1815–1871: Revolution & Nation (30)
+- [x] 6. `nineteenth-century-europe` — Europe 1815–1871: Revolution & Nation (37) — built 2026-12-25 (37 lessons + reference card)
 - [ ] 7. `road-to-1914` — The Road to 1914 (28)
 - [ ] 8. `world-war-1` — World War I (26)
 - [ ] 9. `world-war-2` — World War II (36)

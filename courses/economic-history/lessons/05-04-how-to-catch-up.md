@@ -99,4 +99,4 @@ $0.8^{-0.5} = 1.118$: it rises by about 12 percent.
 
 - **Backward:** Sectors with different weights were the key to [4.1](04-01-how-big-was-it.md) too.
 - **Forward:** [5.5](05-05-japan-opens.md) watches a much poorer country do it. [7.6](07-06-the-golden-age-and-after.md) shows the great wave after 1950.
-- **Sideways:** Growth that is faster the farther you are behind is conditional convergence in [`macro-refresher` 2.4](../../macro-refresher/lessons/02-04-the-solow-model.md). Tariffs for young industries are weighed in [`international-economics` 3.5](../../international-economics/lessons/03-05-industrial-policy.md).
+- **Sideways:** Growth that is faster the farther you are behind is conditional convergence in [`macro-refresher` 2.4](../../macro-refresher/lessons/02-04-the-solow-model.md). Tariffs for young industries are weighed in [`international-economics` 3.5](../../international-economics/lessons/03-05-industrial-policy.md). How Prussia used the customs union to keep Austria out of Germany is in [`nineteenth-century-europe` 7.4](../../nineteenth-century-europe/lessons/07-04-blood-and-iron.md).

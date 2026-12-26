@@ -3358,7 +3358,7 @@ This course has no prerequisites. The lessons lean on a few things from outside 
 | **Haiti's bill.** What France charged for its freedom from 1825 | [`history-of-debt` 4.4](../history-of-debt/lessons/04-04-haitis-independence-debt.md) |
 | **The slave trade, the Caribbean and Haiti** in full | `atlantic-world` |
 | **How Spanish America left Spain** | `colonial-latin-america` |
-| **What came next:** kings, workers and nations after 1815 | `nineteenth-century-europe`, `road-to-1914` |
+| **What came next:** kings, workers and nations after 1815 | [`nineteenth-century-europe`](../nineteenth-century-europe/syllabus.md), `road-to-1914` |
 
 **Words from outside.** A *bond* is a loan that can be sold. *Bankruptcy* here means that a state stops or cuts its payments. *Grapeshot* is a load of small balls fired from a cannon.
 

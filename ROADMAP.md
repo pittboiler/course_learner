@@ -449,7 +449,7 @@ Four courses on debt, one in each new field plus one in Economics & Finance, as 
 
 ## History
 
-Human history from the first people to the present: 44 courses, about 1,262 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
+Human history from the first people to the present: 44 courses, about 1,269 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
 
 ### Ancient world
 
@@ -503,7 +503,7 @@ Human history from the first people to the present: 44 courses, about 1,262 less
 | `american-civil-war` | The American Civil War & Reconstruction | 1848–1877 | ~28 | american-history-1 | 11 | Why the Union broke, how the war was fought and won, emancipation, and how Reconstruction was made and unmade. |
 | `american-history-2` | American History II | 1877–today | ~34 | american-civil-war | 12 | The Gilded Age, Jim Crow, the Progressives, Depression and New Deal, world power, civil rights, Vietnam, and the country since. |
 | `french-revolution` | The French Revolution & Napoleon | 1789–1815 | 37 | — | 5 | Why the monarchy fell, 1789, the Terror, the Directory, and Napoleon's reforms and wars, to Waterloo and Vienna. |
-| `nineteenth-century-europe` | Europe 1815–1871: Revolution & Nation | 1815–1871 | ~30 | — | 6 | The Vienna order, 1830, the revolutions of 1848 and why they failed, the Crimean War, the unification of Italy and Germany, and the Paris Commune. |
+| `nineteenth-century-europe` | Europe 1815–1871: Revolution & Nation | 1815–1871 | 37 | — | 6 | The Vienna order, 1830, the revolutions of 1848 and why they failed, the Crimean War, the unification of Italy and Germany, and the Paris Commune. |
 | `road-to-1914` | The Road to 1914 | 1871–1914 | ~28 | nineteenth-century-europe | 7 | Bismarck's alliances and their collapse, mass politics and socialism, Dreyfus, the Scramble for Africa, the naval race, the Balkan crises, and July 1914. |
 | `british-empire` | The British Empire | 1600–1997 | ~32 | — | 36 | The East India Company, the loss of America, the Raj, settler colonies, famine and reform, and decolonization from India to Hong Kong. |
 | `modern-latin-america` | Modern Latin America | 1830–today | ~30 | colonial-latin-america | 23 | Caudillos and liberals, the Mexican Revolution, Peron and Vargas, Cuba, the coups and the disappeared, the return of democracy, and the drug wars. |

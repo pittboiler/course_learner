@@ -162,7 +162,7 @@ Run them from the course's own build folder, `.build/<course-id>/`.
 go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
 reviewer missed, so act on what it reports.
 
-**What went wrong in the first five courses, so check for it:**
+**What went wrong in the first six courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -184,3 +184,12 @@ reviewer missed, so act on what it reports.
   without). Write down what each one counts first.
 - Famous words. Say who reported them, when, and to whom they were spoken: often it was later, and to somebody else.
 - Parts (a) and (b) of a model answer in one paragraph. `mk.py` now warns.
+- A share with the wrong whole under it. Of the dead brigands of 1861–63, 30 percent were shot prisoners; of the men
+  taken alive, 27 percent were shot. Name the whole in the sentence.
+- A loss table with a column missing (the wounded among the prisoners at Königgrätz), or two counts of the dead that
+  cover different streets and different weeks. Say what each count includes.
+- An offer, a vote and a refusal given one date. Look for the day of each.
+- "Nobody", "everywhere", "the first time". Usually it is "hardly anybody", "in most places", "in this story".
+- A figure corrected in one lesson and left standing in another. After every correction, search all the lessons and
+  the anchors for the old number.
+- A closing lesson that goes from stop to stop. Put one question to every stop, and answer it there.

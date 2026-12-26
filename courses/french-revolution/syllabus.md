@@ -15,7 +15,7 @@ This course tells how the richest monarchy in Europe went broke, called an assem
 | Why revolutions happen in general | [`comparative-politics`](../comparative-politics/syllabus.md) [6.1](../comparative-politics/lessons/06-01-social-revolutions-the-structural-account.md) | One revolution, step by step |
 | Debts of kings, British war debt, Haiti's indemnity | [`history-of-debt`](../history-of-debt/syllabus.md) [2.4](../history-of-debt/lessons/02-04-lending-to-kings.md), [3.4](../history-of-debt/lessons/03-04-humes-prophecy-carrying-a-great-debt.md), [4.4](../history-of-debt/lessons/04-04-haitis-independence-debt.md) | The French crown's bankruptcy as a chain of events (1.2) |
 | The slave trade, Caribbean slavery, the Haitian Revolution in full | `atlantic-world` (planned) | One lesson, from both sides of the ocean (6.3) |
-| The Vienna order at work after 1815 | [`international-relations`](../international-relations/syllabus.md) [1.3](../international-relations/lessons/01-03-the-balance-of-power-and-the-concert-of-europe.md), `nineteenth-century-europe` (planned) | How the peace was made (7.6) |
+| The Vienna order at work after 1815 | [`international-relations`](../international-relations/syllabus.md) [1.3](../international-relations/lessons/01-03-the-balance-of-power-and-the-concert-of-europe.md), [`nineteenth-century-europe`](../nineteenth-century-europe/syllabus.md) | How the peace was made (7.6) |
 | Britain at war as a world power; Latin American independence | `british-empire`, `colonial-latin-america` (planned) | Named where Napoleon's war touches them (7.1, 7.2) |
 
 ## How practice works in this course
