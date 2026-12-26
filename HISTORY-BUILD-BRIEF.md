@@ -162,7 +162,7 @@ Run them from the course's own build folder, `.build/<course-id>/`.
 go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
 reviewer missed, so act on what it reports.
 
-**What went wrong in the first four courses, so check for it:**
+**What went wrong in the first five courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -179,3 +179,8 @@ reviewer missed, so act on what it reports.
   that somebody counted at the time.
 - A closing lesson that copies the frame of an earlier course's closing lesson.
 - An open `<summary>` tag, which shows the solution before the reader has clicked. `mk.py` now warns.
+- A quotation cut short where the missing half changes its meaning. Read the whole passage around every quotation.
+- A comparison of two numbers that count different things (French debt payments with repayments in them, British
+  without). Write down what each one counts first.
+- Famous words. Say who reported them, when, and to whom they were spoken: often it was later, and to somebody else.
+- Parts (a) and (b) of a model answer in one paragraph. `mk.py` now warns.
