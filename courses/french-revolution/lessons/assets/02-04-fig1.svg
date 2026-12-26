@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 400" width="540" height="400" font-family="Helvetica,Arial,sans-serif" font-size="14">
+<rect width="540" height="400" fill="#fff"/>
+<rect x="217.4" y="64" width="131.4" height="254" fill="#e9edf3"/>
+<text x="283" y="56" text-anchor="middle" fill="#445" font-size="13">night</text>
+<line x1="86" y1="64.0" x2="524" y2="64.0" stroke="#999" stroke-width="1"/><text x="78" y="69.0" text-anchor="end" font-weight="bold">Paris</text>
+<line x1="86" y1="191.0" x2="524" y2="191.0" stroke="#999" stroke-width="0.6"/><text x="78" y="196.0" text-anchor="end" font-weight="bold">S&#232;vres</text>
+<line x1="86" y1="318.0" x2="524" y2="318.0" stroke="#999" stroke-width="1"/><text x="78" y="323.0" text-anchor="end" font-weight="bold">Versailles</text>
+<line x1="107.9" y1="318" x2="107.9" y2="324" stroke="#333"/><text x="107.9" y="339" text-anchor="middle" font-size="13">8 am</text>
+<line x1="195.5" y1="318" x2="195.5" y2="324" stroke="#333"/><text x="195.5" y="339" text-anchor="middle" font-size="13">4 pm</text>
+<line x1="283.1" y1="318" x2="283.1" y2="324" stroke="#333"/><text x="283.1" y="339" text-anchor="middle" font-size="13">midnight</text>
+<line x1="348.8" y1="318" x2="348.8" y2="324" stroke="#333"/><text x="348.8" y="339" text-anchor="middle" font-size="13">6 am</text>
+<line x1="420.0" y1="318" x2="420.0" y2="324" stroke="#333"/><text x="420.0" y="339" text-anchor="middle" font-size="13">12:30</text>
+<line x1="502.1" y1="318" x2="502.1" y2="324" stroke="#333"/><text x="502.1" y="339" text-anchor="middle" font-size="13">8 pm</text>
+<text x="174" y="360" text-anchor="middle" font-size="13" fill="#444">Monday 5 October</text><text x="414" y="360" text-anchor="middle" font-size="13" fill="#444">Tuesday 6 October</text>
+<polyline points="107.9,64.0 142.9,64.0 173.6,191.0 198.8,318.0 420.0,318.0 502.1,64.0" fill="none" stroke="#c0392b" stroke-width="4" stroke-linejoin="round" />
+<polyline points="142.9,70.3 206.4,70.3 263.4,310.4 418.3,310.4 497.7,70.3" fill="none" stroke="#1a5fa8" stroke-width="4" stroke-linejoin="round" />
+<polyline points="175.8,272.3 186.7,301.5 416.7,301.5 493.3,75.4" fill="none" stroke="#111" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="153" y="171" fill="#c0392b" text-anchor="end" font-weight="bold" font-size="14">the women</text>
+<text x="246" y="171" fill="#1a5fa8" text-anchor="start" font-weight="bold" font-size="14">the National</text>
+<text x="246" y="208" fill="#1a5fa8" font-weight="bold">Guard</text>
+<text x="387" y="171" fill="#111" text-anchor="middle" font-weight="bold" font-size="14">all together,</text>
+<text x="387" y="208" text-anchor="middle" font-weight="bold">with the king</text>
+<text x="173" y="272" text-anchor="end" font-size="13">king, shooting</text>
+<text x="16" y="26" font-size="15" font-weight="bold">Two marches out, one march back, 5 and 6 October 1789</text>
+<text x="16" y="386" font-size="13" fill="#444">Red: the women. Blue: Lafayette and the Guard. Dashed: Louis XVI.</text></svg>

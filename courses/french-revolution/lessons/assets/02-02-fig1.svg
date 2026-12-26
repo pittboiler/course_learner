@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 392" font-family="Helvetica, Arial, sans-serif"><title>Paris, 12 to 14 July 1789</title><defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#c0392b"/></marker></defs><rect width="560" height="392" fill="#fff"/>
+<text x="14" y="24" font-size="16" fill="#111" text-anchor="start" font-weight="700">Paris, 12 to 14 July 1789</text>
+<polygon points="105,123 234,60 322,58 449,62 478,147 521,288 483,359 352,368 253,378 141,327 56,243 65,185" fill="#f4efe4" stroke="#8a7a5c" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="529,375 445,333 392,304 364,282 343,256 314,237 290,228 259,216 225,203 196,190 173,187 120,187 88,206 67,237 27,278" fill="none" stroke="#8fb8d8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="75" y="175" font-size="13" fill="#3a6f99" text-anchor="start" font-style="italic">Seine</text>
+<path d="M194,256 C230,292 320,300 399,260" fill="none" stroke="#c0392b" stroke-width="3.5" marker-end="url(#a)"/>
+<rect x="100" y="232" width="18" height="14" fill="#1f4e79"/>
+<text x="75" y="263" font-size="14" fill="#1f4e79" text-anchor="start" font-weight="700">Champ de Mars:</text>
+<text x="75" y="279" font-size="13" fill="#333" text-anchor="start" >royal troops</text>
+<circle cx="169" cy="233" r="6" fill="#c0392b"/>
+<text x="177" y="232" font-size="14" fill="#c0392b" text-anchor="start" font-weight="700">Invalides</text>
+<text x="177" y="247" font-size="13" fill="#333" text-anchor="start" >muskets, morning</text>
+<circle cx="407" cy="255" r="6" fill="#c0392b"/>
+<text x="417" y="253" font-size="14" fill="#c0392b" text-anchor="start" font-weight="700">Bastille</text>
+<text x="417" y="269" font-size="13" fill="#333" text-anchor="start" >powder,</text>
+<text x="417" y="285" font-size="13" fill="#333" text-anchor="start" >afternoon</text>
+<circle cx="272" cy="187" r="6" fill="#111"/>
+<text x="268" y="161" font-size="14" fill="#111" text-anchor="middle" font-weight="700">Palais-Royal</text>
+<text x="268" y="177" font-size="13" fill="#333" text-anchor="middle" >12 July</text>
+<circle cx="347" cy="103" r="6" fill="#111"/>
+<text x="356" y="103" font-size="14" fill="#111" text-anchor="start" font-weight="700">Saint-Lazare</text>
+<text x="356" y="119" font-size="13" fill="#333" text-anchor="start" >grain, 13 July</text>
+<circle cx="337" cy="229" r="6" fill="#111"/>
+<text x="345" y="222" font-size="14" fill="#111" text-anchor="start" font-weight="700">City hall</text>
+<text x="322" y="346" font-size="13" fill="#6d5d3f" text-anchor="middle" >customs wall: 40 posts burned, 12-13 July</text>
+</svg>

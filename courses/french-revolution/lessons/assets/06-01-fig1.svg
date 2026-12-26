@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" font-family="Helvetica, Arial, sans-serif"><title>Yes votes announced in 1793, 1795, 1800 and 1802, with the 1800 total split into real and added votes</title><rect width="560" height="330" fill="#fff"/>
+<text x="14" y="26" font-size="15" fill="#111" text-anchor="start" font-weight="700">Yes votes, in millions</text>
+<text x="14" y="62" font-size="15" fill="#111" text-anchor="start" font-weight="700">1793</text>
+<text x="14" y="78" font-size="13" fill="#444" text-anchor="start" >constitution</text>
+<rect x="150.0" y="48" width="194.6" height="30" fill="#7c8aa0"/>
+<text x="352" y="68" font-size="15" fill="#111" text-anchor="start" font-weight="700">1.80</text>
+<text x="14" y="114" font-size="15" fill="#111" text-anchor="start" font-weight="700">1795</text>
+<text x="14" y="130" font-size="13" fill="#444" text-anchor="start" >constitution</text>
+<rect x="150.0" y="100" width="114.2" height="30" fill="#7c8aa0"/>
+<text x="271" y="120" font-size="15" fill="#111" text-anchor="start" font-weight="700">1.06</text>
+<text x="14" y="166" font-size="15" fill="#111" text-anchor="start" font-weight="700">1800</text>
+<text x="14" y="182" font-size="13" fill="#444" text-anchor="start" >constitution</text>
+<rect x="150.0" y="152" width="167.2" height="30" fill="#2e8b57"/>
+<rect x="317.2" y="152" width="98.0" height="30" fill="#c0392b"/>
+<rect x="415.1" y="152" width="60.0" height="30" fill="#e08e45"/>
+<text x="482" y="172" font-size="15" fill="#111" text-anchor="start" font-weight="700">3.01</text>
+<text x="234" y="172" font-size="14" fill="#fff" text-anchor="middle" >1.55</text>
+<text x="366" y="172" font-size="14" fill="#fff" text-anchor="middle" >0.91</text>
+<text x="445" y="172" font-size="14" fill="#111" text-anchor="middle" >0.56</text>
+<text x="14" y="218" font-size="15" fill="#111" text-anchor="start" font-weight="700">1802</text>
+<text x="14" y="234" font-size="13" fill="#444" text-anchor="start" >consul for life</text>
+<rect x="150.0" y="204" width="385.5" height="30" fill="#7c8aa0"/>
+<text x="527" y="224" font-size="15" fill="#fff" text-anchor="end" font-weight="700">3.57</text>
+<line x1="150" y1="42" x2="150" y2="242" stroke="#111"/>
+<rect x="150" y="257" width="13" height="13" fill="#2e8b57"/>
+<text x="170" y="268" font-size="13" fill="#111" text-anchor="start" >counted: names in the registers</text>
+<rect x="150" y="277" width="13" height="13" fill="#c0392b"/>
+<text x="170" y="288" font-size="13" fill="#111" text-anchor="start" >added in the ministry of the interior</text>
+<rect x="150" y="297" width="13" height="13" fill="#e08e45"/>
+<text x="170" y="308" font-size="13" fill="#111" text-anchor="start" >army and navy, written in from head counts</text>
+</svg>

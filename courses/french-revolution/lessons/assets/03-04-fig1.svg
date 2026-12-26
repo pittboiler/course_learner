@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 348" width="540" height="348" font-family="Helvetica,Arial,sans-serif"><rect width="540" height="348" fill="#fff"/><text x="16" y="28" font-size="16" font-weight="700" fill="#111">Four votes on Louis XVI, January 1793</text>
+<text x="16" y="62" font-size="14" font-weight="700" fill="#111">15 January: is he guilty?</text>
+<rect x="16.0" y="70" width="489.6" height="28" fill="#a33022" stroke="#fff" stroke-width="1"/>
+<text x="260.8" y="89" font-size="13" text-anchor="middle" fill="#fff">yes 693</text>
+<rect x="505.6" y="70" width="18.4" height="28" fill="#c9c9c9" stroke="#fff" stroke-width="1"/>
+<text x="16" y="115" font-size="13" fill="#444">26 made statements; nobody said no</text>
+<text x="16" y="144" font-size="14" font-weight="700" fill="#111">15 January: shall the people have the last word?</text>
+<rect x="16.0" y="152" width="304.7" height="28" fill="#a33022" stroke="#fff" stroke-width="1"/>
+<text x="168.3" y="171" font-size="13" text-anchor="middle" fill="#fff">no 424</text>
+<rect x="320.7" y="152" width="203.3" height="28" fill="#33597a" stroke="#fff" stroke-width="1"/>
+<text x="422.3" y="171" font-size="13" text-anchor="middle" fill="#fff">yes 283</text>
+<text x="16" y="208" font-size="14" font-weight="700" fill="#111">16&#8211;17 January: what penalty?</text>
+<rect x="16.0" y="216" width="254.4" height="28" fill="#a33022" stroke="#fff" stroke-width="1"/>
+<text x="143.2" y="235" font-size="13" text-anchor="middle" fill="#fff">death 361</text>
+<rect x="270.4" y="216" width="18.3" height="28" fill="#d98270" stroke="#fff" stroke-width="1"/>
+<text x="279.5" y="235" font-size="13" text-anchor="middle" fill="#111">26</text>
+<rect x="288.7" y="216" width="32.4" height="28" fill="#f0cabd" stroke="#fff" stroke-width="1"/>
+<text x="304.9" y="235" font-size="13" text-anchor="middle" fill="#111">46</text>
+<rect x="321.1" y="216" width="202.9" height="28" fill="#33597a" stroke="#fff" stroke-width="1"/>
+<text x="422.5" y="235" font-size="13" text-anchor="middle" fill="#fff">prison or exile 288</text>
+<text x="16" y="261" font-size="13" fill="#444">26: death, but debate the date.   46: death, but only later.</text>
+<text x="16" y="290" font-size="14" font-weight="700" fill="#111">19 January: shall the execution wait?</text>
+<rect x="16.0" y="298" width="279.8" height="28" fill="#a33022" stroke="#fff" stroke-width="1"/>
+<text x="155.9" y="317" font-size="13" text-anchor="middle" fill="#fff">no 380</text>
+<rect x="295.8" y="298" width="228.2" height="28" fill="#33597a" stroke="#fff" stroke-width="1"/>
+<text x="409.9" y="317" font-size="13" text-anchor="middle" fill="#fff">yes 310</text></svg>

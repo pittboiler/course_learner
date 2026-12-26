@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" font-family="Helvetica, Arial, sans-serif"><title>War news and Paris decisions, February to June 1793</title><rect width="540" height="560" fill="#fff"/>
+<rect x="6" y="6" width="238" height="548" rx="4" fill="#d1495b" fill-opacity=".09"/><rect x="300" y="6" width="234" height="548" rx="4" fill="#1a6fb5" fill-opacity=".09"/>
+<text x="232" y="26" font-size="15" font-weight="700" fill="#a32c3d" text-anchor="end">War and unrest</text><text x="312" y="26" font-size="15" font-weight="700" fill="#15568c">What Paris decided</text>
+<line x1="272" y1="44" x2="272" y2="546" stroke="#111" stroke-width="1.5"/>
+<path d="M272 59.9L236 59.9" stroke="#a32c3d" stroke-width="1.3" fill="none"/><circle cx="272" cy="59.9" r="4" fill="#a32c3d"/>
+<text x="232" y="64.9" font-size="14" text-anchor="end" fill="#111">1 Feb: war with Britain</text>
+<text x="232" y="80.9" font-size="14" text-anchor="end" fill="#111">and the Dutch</text>
+<path d="M272 154.8L236 154.8" stroke="#a32c3d" stroke-width="1.3" fill="none"/><circle cx="272" cy="154.8" r="4" fill="#a32c3d"/>
+<text x="232" y="159.8" font-size="14" text-anchor="end" fill="#111">25 Feb: food riots in Paris</text>
+<path d="M272 206.1L236 204.1" stroke="#a32c3d" stroke-width="1.3" fill="none"/><circle cx="272" cy="206.1" r="4" fill="#a32c3d"/>
+<text x="232" y="209.1" font-size="14" text-anchor="end" fill="#111">10 March: rising in the west</text>
+<text x="232" y="225.1" font-size="14" text-anchor="end" fill="#111">over the levy</text>
+<path d="M272 237.7L236 241.7" stroke="#a32c3d" stroke-width="1.3" fill="none"/><circle cx="272" cy="237.7" r="4" fill="#a32c3d"/>
+<text x="232" y="246.7" font-size="14" text-anchor="end" fill="#111">18 March: defeat at Neerwinden</text>
+<path d="M272 308.9L236 308.9" stroke="#a32c3d" stroke-width="1.3" fill="none"/><circle cx="272" cy="308.9" r="4" fill="#a32c3d"/>
+<text x="232" y="313.9" font-size="14" text-anchor="end" fill="#111">5 April: Dumouriez deserts</text>
+<path d="M272 522.3L236 516.3" stroke="#a32c3d" stroke-width="1.3" fill="none"/><circle cx="272" cy="522.3" r="4" fill="#a32c3d"/>
+<text x="232" y="521.3" font-size="14" text-anchor="end" fill="#111">29 May: Lyon throws</text>
+<text x="232" y="537.3" font-size="14" text-anchor="end" fill="#111">out its Jacobins</text>
+<path d="M272 150.8L308 150.8" stroke="#15568c" stroke-width="1.3" fill="none"/><circle cx="272" cy="150.8" r="4" fill="#15568c"/>
+<text x="312" y="155.8" font-size="14" text-anchor="start" fill="#111">24 Feb: levy of 300,000 men</text>
+<path d="M272 206.1L308 206.1" stroke="#15568c" stroke-width="1.3" fill="none"/><circle cx="272" cy="206.1" r="4" fill="#15568c"/>
+<text x="312" y="211.1" font-size="14" text-anchor="start" fill="#111">10 March: a special court</text>
+<path d="M272 249.6L308 249.6" stroke="#15568c" stroke-width="1.3" fill="none"/><circle cx="272" cy="249.6" r="4" fill="#15568c"/>
+<text x="312" y="254.6" font-size="14" text-anchor="start" fill="#111">21 March: watch committees</text>
+<path d="M272 312.8L308 312.8" stroke="#15568c" stroke-width="1.3" fill="none"/><circle cx="272" cy="312.8" r="4" fill="#15568c"/>
+<text x="312" y="317.8" font-size="14" text-anchor="start" fill="#111">6 April: Committee of</text>
+<text x="312" y="333.8" font-size="14" text-anchor="start" fill="#111">Public Safety</text>
+<path d="M272 384.0L308 384.0" stroke="#15568c" stroke-width="1.3" fill="none"/><circle cx="272" cy="384.0" r="4" fill="#15568c"/>
+<text x="312" y="389.0" font-size="14" text-anchor="start" fill="#111">24 April: Marat acquitted</text>
+<path d="M272 478.8L308 478.8" stroke="#15568c" stroke-width="1.3" fill="none"/><circle cx="272" cy="478.8" r="4" fill="#15568c"/>
+<text x="312" y="483.8" font-size="14" text-anchor="start" fill="#111">18 May: Commission of Twelve</text>
+<path d="M272 538.1L308 538.1" stroke="#15568c" stroke-width="1.3" fill="none"/><circle cx="272" cy="538.1" r="4" fill="#15568c"/>
+<text x="312" y="543.1" font-size="14" text-anchor="start" fill="#111">2 June: 29 deputies arrested</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 322" font-family="Helvetica, Arial, sans-serif"><title>How a farm of 24 hectares is divided between two sons and a daughter under three laws</title><rect width="560" height="322" fill="#fff"/>
+<text x="14" y="26" font-size="15" fill="#111" text-anchor="start" font-weight="700">A farm of 24 hectares: who gets what</text>
+<defs><pattern id="h" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#4a6fa5"/><rect width="2" height="7" fill="#fff"/></pattern></defs>
+<text x="14" y="60" font-size="14" fill="#111" text-anchor="start" font-weight="700">Old custom of Normandy</text>
+<text x="14" y="77" font-size="12.8" fill="#444" text-anchor="start" >the daughter: a dowry at most</text>
+<rect x="196.0" y="46" width="170.4" height="34" fill="#4a6fa5" stroke="#fff" stroke-width="1.5"/>
+<text x="281" y="68" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">12</text>
+<rect x="366.4" y="46" width="170.4" height="34" fill="#8fb0d6" stroke="#fff" stroke-width="1.5"/>
+<text x="452" y="68" font-size="15" fill="#111" text-anchor="middle" font-weight="700">12</text>
+<text x="14" y="114" font-size="14" fill="#111" text-anchor="start" font-weight="700">Law of January 1794</text>
+<text x="14" y="131" font-size="12.8" fill="#444" text-anchor="start" >equal, whatever father wants</text>
+<rect x="196.0" y="100" width="113.6" height="34" fill="#4a6fa5" stroke="#fff" stroke-width="1.5"/>
+<text x="253" y="122" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">8</text>
+<rect x="309.6" y="100" width="113.6" height="34" fill="#8fb0d6" stroke="#fff" stroke-width="1.5"/>
+<text x="366" y="122" font-size="15" fill="#111" text-anchor="middle" font-weight="700">8</text>
+<rect x="423.2" y="100" width="113.6" height="34" fill="#c8553d" stroke="#fff" stroke-width="1.5"/>
+<text x="480" y="122" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">8</text>
+<text x="14" y="168" font-size="14" fill="#111" text-anchor="start" font-weight="700">Code, 1804: no will</text>
+<text x="14" y="185" font-size="12.8" fill="#444" text-anchor="start" >equal</text>
+<rect x="196.0" y="154" width="113.6" height="34" fill="#4a6fa5" stroke="#fff" stroke-width="1.5"/>
+<text x="253" y="176" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">8</text>
+<rect x="309.6" y="154" width="113.6" height="34" fill="#8fb0d6" stroke="#fff" stroke-width="1.5"/>
+<text x="366" y="176" font-size="15" fill="#111" text-anchor="middle" font-weight="700">8</text>
+<rect x="423.2" y="154" width="113.6" height="34" fill="#c8553d" stroke="#fff" stroke-width="1.5"/>
+<text x="480" y="176" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">8</text>
+<text x="14" y="222" font-size="14" fill="#111" text-anchor="start" font-weight="700">Code, 1804: with a will</text>
+<text x="14" y="239" font-size="12.8" fill="#444" text-anchor="start" >one child gets the free quarter</text>
+<rect x="196.0" y="208" width="85.2" height="34" fill="#4a6fa5" stroke="#fff" stroke-width="1.5"/>
+<text x="239" y="230" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<rect x="281.2" y="208" width="85.2" height="34" fill="url(#h)" stroke="#fff" stroke-width="1.5"/>
+<rect x="308.8" y="215" width="30" height="20" fill="#4a6fa5"/>
+<text x="324" y="230" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<rect x="366.4" y="208" width="85.2" height="34" fill="#8fb0d6" stroke="#fff" stroke-width="1.5"/>
+<text x="409" y="230" font-size="15" fill="#111" text-anchor="middle" font-weight="700">6</text>
+<rect x="451.6" y="208" width="85.2" height="34" fill="#c8553d" stroke="#fff" stroke-width="1.5"/>
+<text x="494" y="230" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">6</text>
+<rect x="196" y="266" width="13" height="13" fill="#4a6fa5"/>
+<text x="214" y="278" font-size="13" fill="#111" text-anchor="start" >one son</text>
+<rect x="284" y="266" width="13" height="13" fill="#8fb0d6"/>
+<text x="302" y="278" font-size="13" fill="#111" text-anchor="start" >other son</text>
+<rect x="386" y="266" width="13" height="13" fill="#c8553d"/>
+<text x="404" y="278" font-size="13" fill="#111" text-anchor="start" >daughter</text>
+<rect x="196" y="286" width="13" height="13" fill="url(#h)"/>
+<text x="214" y="298" font-size="13" fill="#111" text-anchor="start" >the quarter a father may leave as he likes</text>
+</svg>

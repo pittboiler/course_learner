@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 372" width="560" height="372" font-family="Helvetica,Arial,sans-serif">
+<rect width="560" height="372" fill="#fff"/>
+<text x="14" y="24" font-size="16" font-weight="bold" fill="#111">What lasted, 1789 to 1850</text>
+<rect x="283.9" y="44" width="63.6" height="278" fill="#eee"/>
+<text x="316.0" y="40" font-size="13" text-anchor="middle" fill="#555">Napoleon emperor</text>
+<line x1="201.5" y1="44" x2="201.5" y2="322" stroke="#ddd"/>
+<text x="201.5" y="340" font-size="13" text-anchor="middle" fill="#333">1790</text>
+<line x1="258.7" y1="44" x2="258.7" y2="322" stroke="#ddd"/>
+<text x="258.7" y="340" font-size="13" text-anchor="middle" fill="#333">1800</text>
+<line x1="316.0" y1="44" x2="316.0" y2="322" stroke="#ddd"/>
+<text x="316.0" y="340" font-size="13" text-anchor="middle" fill="#333">1810</text>
+<line x1="373.2" y1="44" x2="373.2" y2="322" stroke="#ddd"/>
+<text x="373.2" y="340" font-size="13" text-anchor="middle" fill="#333">1820</text>
+<line x1="430.5" y1="44" x2="430.5" y2="322" stroke="#ddd"/>
+<text x="430.5" y="340" font-size="13" text-anchor="middle" fill="#333">1830</text>
+<line x1="487.7" y1="44" x2="487.7" y2="322" stroke="#ddd"/>
+<text x="487.7" y="340" font-size="13" text-anchor="middle" fill="#333">1840</text>
+<line x1="545.0" y1="44" x2="545.0" y2="322" stroke="#ddd"/>
+<text x="540.0" y="340" font-size="13" text-anchor="middle" fill="#333">1850</text>
+<text x="180" y="67" font-size="13" text-anchor="end" fill="#111">Departments</text>
+<rect x="201.5" y="54" width="343.5" height="16" fill="#1a6fb5"/>
+<text x="180" y="97" font-size="13" text-anchor="end" fill="#111">No dues to a lord</text>
+<rect x="218.6" y="84" width="326.4" height="16" fill="#1a6fb5"/>
+<text x="180" y="127" font-size="13" text-anchor="end" fill="#111">Equal shares for children</text>
+<rect x="218.6" y="114" width="326.4" height="16" fill="#1a6fb5"/>
+<text x="180" y="157" font-size="13" text-anchor="end" fill="#111">Jews are citizens</text>
+<rect x="207.2" y="144" width="337.8" height="16" fill="#1a6fb5"/>
+<text x="180" y="187" font-size="13" text-anchor="end" fill="#111">A republic</text>
+<rect x="212.9" y="174" width="68.7" height="16" fill="#c0392b"/>
+<rect x="533.5" y="174" width="11.5" height="16" fill="#1a6fb5"/>
+<text x="180" y="217" font-size="13" text-anchor="end" fill="#111">Divorce</text>
+<rect x="212.9" y="204" width="137.4" height="16" fill="#c0392b"/>
+<text x="180" y="247" font-size="13" text-anchor="end" fill="#111">No slavery, colonies</text>
+<rect x="224.4" y="234" width="45.8" height="16" fill="#c0392b"/>
+<rect x="533.5" y="234" width="11.5" height="16" fill="#1a6fb5"/>
+<text x="180" y="277" font-size="13" text-anchor="end" fill="#111">No slavery, Haiti</text>
+<rect x="218.6" y="264" width="326.4" height="16" fill="#1a6fb5"/>
+<text x="180" y="307" font-size="13" text-anchor="end" fill="#111">Church land stays sold</text>
+<rect x="207.2" y="294" width="337.8" height="16" fill="#1a6fb5"/>
+<rect x="190" y="358" width="12" height="12" fill="#1a6fb5"/><text x="207" y="369" font-size="13">still there in 1850</text><rect x="345" y="358" width="12" height="12" fill="#c0392b"/><text x="362" y="369" font-size="13">taken back</text>
+</svg>
