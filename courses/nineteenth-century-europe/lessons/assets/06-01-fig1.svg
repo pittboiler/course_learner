@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" font-family="Helvetica, Arial, sans-serif"><title>Voters in France, 1848 to 1852, in millions of men</title><rect width="560" height="330" fill="#fff"/>
+<text x="20" y="26" font-size="14" font-weight="700" fill="#111">10 December 1848: election of a president</text>
+<rect x="20.0" y="34" width="271.7" height="28" fill="#1a6fb5" stroke="#fff"/>
+<text x="155.8" y="53" font-size="13" text-anchor="middle" fill="#fff">5.43 for him</text>
+<rect x="291.7" y="34" width="94.7" height="28" fill="#c0392b" stroke="#fff"/>
+<text x="339.0" y="53" font-size="13" text-anchor="middle" fill="#fff">1.89 others</text>
+<rect x="386.4" y="34" width="135.0" height="28" fill="#d5d5d5" stroke="#fff"/>
+<text x="453.9" y="53" font-size="13" text-anchor="middle" fill="#111">2.70 absent</text>
+<text x="20" y="100" font-size="14" font-weight="700" fill="#111">31 May 1850: law on residence</text>
+<rect x="20.0" y="108" width="340.4" height="28" fill="#7f9f7f" stroke="#fff"/>
+<text x="190.2" y="127" font-size="13" text-anchor="middle" fill="#fff">6.81 still on the roll</text>
+<rect x="360.4" y="108" width="140.5" height="28" fill="#8d6b1f" stroke="#fff"/>
+<text x="430.7" y="127" font-size="13" text-anchor="middle" fill="#fff">2.81 struck off</text>
+<text x="20" y="174" font-size="14" font-weight="700" fill="#111">20 December 1851: &#34;the authority of Louis-Napoleon&#34;</text>
+<rect x="20.0" y="182" width="374.1" height="28" fill="#1a6fb5" stroke="#fff"/>
+<text x="207.0" y="201" font-size="13" text-anchor="middle" fill="#fff">7.48 yes</text>
+<rect x="394.1" y="182" width="32.4" height="28" fill="#c0392b" stroke="#fff"/>
+<text x="410.2" y="224" font-size="13" text-anchor="middle" fill="#c0392b">0.65 no</text>
+<rect x="426.4" y="182" width="93.5" height="28" fill="#d5d5d5" stroke="#fff"/>
+<text x="473.2" y="201" font-size="13" text-anchor="middle" fill="#111">1.87 absent</text>
+<text x="20" y="248" font-size="14" font-weight="700" fill="#111">21 November 1852: an emperor</text>
+<rect x="20.0" y="256" width="391.2" height="28" fill="#1a6fb5" stroke="#fff"/>
+<text x="215.6" y="275" font-size="13" text-anchor="middle" fill="#fff">7.82 yes</text>
+<rect x="411.2" y="256" width="12.7" height="28" fill="#c0392b" stroke="#fff"/>
+<text x="417.5" y="298" font-size="13" text-anchor="middle" fill="#c0392b">0.25 no</text>
+<rect x="423.8" y="256" width="106.3" height="28" fill="#d5d5d5" stroke="#fff"/>
+<text x="477.0" y="275" font-size="13" text-anchor="middle" fill="#111">2.13 absent</text>
+<text x="20" y="320" font-size="13" fill="#555">Millions of men, official counts. Absent includes spoiled votes.</text></svg>

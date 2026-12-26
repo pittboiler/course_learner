@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="560" height="400" fill="#fff"/>
+<text x="14" y="24" font-size="15" font-weight="bold" fill="#222">Seven counts of the Commune&#8217;s dead, by who counted</text>
+<line x1="205.0" y1="46" x2="205.0" y2="350" stroke="#ddd"/><text x="205.0" y="368" text-anchor="middle" fill="#444">0</text>
+<line x1="308.1" y1="46" x2="308.1" y2="350" stroke="#ddd"/><text x="308.1" y="368" text-anchor="middle" fill="#444">10,000</text>
+<line x1="411.2" y1="46" x2="411.2" y2="350" stroke="#ddd"/><text x="411.2" y="368" text-anchor="middle" fill="#444">20,000</text>
+<line x1="514.4" y1="46" x2="514.4" y2="350" stroke="#ddd"/><text x="514.4" y="368" text-anchor="middle" fill="#444">30,000</text>
+<line x1="272.7" y1="46" x2="272.7" y2="350" stroke="#1565c0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="14" y="68" font-weight="bold" fill="#222">A deputy, 1871</text><text x="14" y="84" fill="#555">hearsay from a general</text>
+<circle cx="380.3" cy="70" r="7" fill="#777"/>
+<text x="393.3" y="75" fill="#777" font-weight="bold">17,000</text>
+<text x="14" y="110" font-weight="bold" fill="#222">Lissagaray, 1876</text><text x="14" y="126" fill="#555">fought for the Commune</text>
+<circle cx="411.2" cy="112" r="7" fill="#c62828"/>
+<text x="424.2" y="117" fill="#c62828" font-weight="bold">at least 20,000</text>
+<text x="14" y="152" font-weight="bold" fill="#222">Du Camp, 1879</text><text x="14" y="168" fill="#555">hated the Commune; registers</text>
+<circle cx="272.7" cy="154" r="7" fill="#1565c0"/>
+<text x="285.7" y="159" fill="#1565c0" font-weight="bold">6,562</text>
+<text x="14" y="194" font-weight="bold" fill="#222">Pelletan, 1880</text><text x="14" y="210" fill="#555">asked gravediggers</text>
+<circle cx="514.4" cy="196" r="7" fill="#c62828"/>
+<text x="501.4" y="201" text-anchor="end" fill="#c62828" font-weight="bold">about 30,000</text>
+<text x="14" y="236" font-weight="bold" fill="#222">Tombs, 2012</text><text x="14" y="252" fill="#555">registers and archives</text>
+<line x1="263.8" y1="238" x2="281.3" y2="238" stroke="#1565c0" stroke-width="8" stroke-linecap="round"/>
+<text x="294.3" y="243" fill="#1565c0" font-weight="bold">5,700 to 7,400</text>
+<text x="14" y="278" font-weight="bold" fill="#222">Rougerie, 2014</text><text x="14" y="294" fill="#555">adds hasty graves</text>
+<circle cx="308.1" cy="280" r="7" fill="#1565c0"/>
+<text x="321.1" y="285" fill="#1565c0" font-weight="bold">10,000</text>
+<text x="14" y="320" font-weight="bold" fill="#222">Audin, 2021</text><text x="14" y="336" fill="#555">registers, undertakers&#8217; bills</text>
+<line x1="308.1" y1="322" x2="359.7" y2="322" stroke="#1565c0" stroke-width="8" stroke-linecap="round"/>
+<text x="372.7" y="327" fill="#1565c0" font-weight="bold">10,000 to 15,000</text>
+<text x="14" y="388" fill="#444">Blue: worked mainly from written records. Red: from what people said. Gray: hearsay.</text></svg>

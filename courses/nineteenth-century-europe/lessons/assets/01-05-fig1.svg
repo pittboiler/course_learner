@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" font-family="Helvetica, Arial, sans-serif" role="img"><title>Senate Square in St Petersburg, 14 December 1825</title>
+<rect x="0" y="0" width="560" height="470" fill="#fbf8ef" stroke="none" stroke-width="0" />
+<rect x="0" y="42" width="560" height="84" fill="#dceaf6" stroke="none" stroke-width="0" />
+<text x="20" y="26" text-anchor="start" font-size="14" fill="#665f4a" font-weight="normal">Vasilievsky Island</text>
+<text x="470" y="90" text-anchor="middle" font-size="14" fill="#4b6d8c" font-weight="normal">NEVA (frozen)</text>
+<rect x="196" y="38" width="22" height="92" fill="#e9dfc4" stroke="#8a8370" stroke-width="1" />
+<rect x="200" y="66" width="14" height="8" fill="#444" stroke="#444" stroke-width="1" />
+<rect x="200" y="78" width="14" height="8" fill="#444" stroke="#444" stroke-width="1" />
+<rect x="200" y="90" width="14" height="8" fill="#444" stroke="#444" stroke-width="1" />
+<text x="188" y="78" text-anchor="end" font-size="14" fill="#222" font-weight="bold">Rosen halts</text>
+<text x="188" y="95" text-anchor="end" font-size="14" fill="#222" font-weight="bold">on the bridge</text>
+<rect x="40" y="146" width="110" height="60" fill="#ddd3b8" stroke="#8a8370" stroke-width="1" />
+<text x="95" y="181" text-anchor="middle" font-size="14" fill="#222" font-weight="normal">Senate</text>
+<rect x="40" y="234" width="110" height="64" fill="#ddd3b8" stroke="#8a8370" stroke-width="1" />
+<text x="95" y="225" text-anchor="middle" font-size="13" fill="#665f4a" font-weight="normal">side street</text>
+<rect x="404" y="146" width="140" height="112" fill="#ddd3b8" stroke="#8a8370" stroke-width="1" />
+<text x="474" y="206" text-anchor="middle" font-size="14" fill="#222" font-weight="normal">Admiralty</text>
+<rect x="190" y="352" width="150" height="62" fill="#efe7d0" stroke="#8a8370" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="265" y="378" text-anchor="middle" font-size="14" fill="#222" font-weight="normal">St Isaac's</text>
+<text x="265" y="396" text-anchor="middle" font-size="13" fill="#222" font-weight="normal">(being built)</text>
+<circle cx="222" cy="160" r="6" fill="#222"/>
+<text x="212" y="145" text-anchor="middle" font-size="13" fill="#222" font-weight="normal">statue of Peter</text>
+<rect x="206" y="184" width="92" height="48" fill="#c0392b" stroke="#7d1f14" stroke-width="1.5" />
+<text x="252" y="205" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">rebels</text>
+<text x="252" y="222" text-anchor="middle" font-size="14" fill="#fff" font-weight="bold">3,000</text>
+<rect x="372" y="168" width="14" height="66" fill="#1a6fb5" stroke="#0f4a7d" stroke-width="1" />
+<rect x="172" y="318" width="96" height="12" fill="#1a6fb5" stroke="#0f4a7d" stroke-width="1" />
+<rect x="20" y="206" width="14" height="28" fill="#1a6fb5" stroke="#0f4a7d" stroke-width="1" />
+<rect x="290" y="318" width="40" height="12" fill="#1a6fb5" stroke="#0f4a7d" stroke-width="1" />
+<rect x="420" y="272" width="110" height="12" fill="#1a6fb5" stroke="#0f4a7d" stroke-width="1" />
+<text x="435" y="304" text-anchor="start" font-size="14" fill="#1a6fb5" font-weight="bold">tsar's troops</text>
+<text x="435" y="321" text-anchor="start" font-size="14" fill="#1a6fb5" font-weight="bold">9,000</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#222"/></marker></defs>
+<rect x="368" y="270" width="26" height="14" fill="#222" stroke="#222" stroke-width="1" />
+<text x="398" y="342" text-anchor="middle" font-size="14" fill="#222" font-weight="bold">guns</text>
+<line x1="394" y1="329" x2="384" y2="288" stroke="#222" stroke-width="1"/>
+<line x1="364" y1="272" x2="306" y2="232" stroke="#222" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M280 180 C286 150 291 125 296 92" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="6 4"/>
+<path d="M202 214 C180 218 165 219 156 220" fill="none" stroke="#c0392b" stroke-width="2.4" stroke-dasharray="6 4"/>
+<text x="300" y="84" text-anchor="start" font-size="13" fill="#c0392b" font-weight="normal">flight over the ice</text>
+<text x="548" y="376" text-anchor="end" font-size="13" fill="#665f4a" font-weight="normal">to the Winter Palace</text>
+<line x1="430" y1="384" x2="546" y2="384" stroke="#665f4a" stroke-width="1.4" marker-end="url(#a)"/>
+<line x1="24" y1="392" x2="24" y2="352" stroke="#222" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="24" y="408" text-anchor="middle" font-size="14" fill="#222" font-weight="normal">N</text>
+<text x="12" y="456" text-anchor="start" font-size="14" fill="#222" font-weight="bold">Senate Square, 14 December 1825, about 3 pm</text>
+<text x="548" y="456" text-anchor="end" font-size="12" fill="#777" font-weight="normal">schematic</text>
+</svg>

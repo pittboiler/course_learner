@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" font-family="Helvetica, Arial, sans-serif"><title>Grain leaving and entering Ireland, 1844 to 1849</title><rect width="560" height="460" fill="#fff"/>
+<text x="12.0" y="22.0" font-size="16" text-anchor="start" fill="#111" font-weight="700">Grain leaving and entering Ireland (million quarters)</text>
+<rect x="60" y="34" width="14" height="12" fill="#c0392b"/><rect x="190" y="34" width="14" height="12" fill="#1d4e89"/>
+<text x="80.0" y="45.0" font-size="13" text-anchor="start" fill="#111">shipped out</text>
+<text x="210.0" y="45.0" font-size="13" text-anchor="start" fill="#111">shipped in</text>
+<line x1="44" y1="330.0" x2="550" y2="330.0" stroke="#111"/>
+<text x="36.0" y="334.5" font-size="13" text-anchor="end" fill="#444">0</text>
+<line x1="44" y1="276.8" x2="550" y2="276.8" stroke="#e4e4e4"/>
+<text x="36.0" y="281.3" font-size="13" text-anchor="end" fill="#444">1</text>
+<line x1="44" y1="223.6" x2="550" y2="223.6" stroke="#e4e4e4"/>
+<text x="36.0" y="228.1" font-size="13" text-anchor="end" fill="#444">2</text>
+<line x1="44" y1="170.4" x2="550" y2="170.4" stroke="#e4e4e4"/>
+<text x="36.0" y="174.9" font-size="13" text-anchor="end" fill="#444">3</text>
+<line x1="44" y1="117.2" x2="550" y2="117.2" stroke="#e4e4e4"/>
+<text x="36.0" y="121.7" font-size="13" text-anchor="end" fill="#444">4</text>
+<line x1="44" y1="64.0" x2="550" y2="64.0" stroke="#e4e4e4"/>
+<text x="36.0" y="68.5" font-size="13" text-anchor="end" fill="#444">5</text>
+<rect x="55.2" y="181.0" width="30" height="149.0" fill="#c0392b"/><rect x="87.2" y="322.0" width="30" height="8.0" fill="#1d4e89"/>
+<text x="70.2" y="176.0" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="700">2.8</text>
+<text x="102.2" y="317.0" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="700">0.15</text>
+<text x="86.2" y="349.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">1844</text>
+<text x="86.2" y="368.0" font-size="13" text-anchor="middle" fill="#444"></text>
+<rect x="139.5" y="157.0" width="30" height="173.0" fill="#c0392b"/><rect x="171.5" y="322.2" width="30" height="7.8" fill="#1d4e89"/>
+<text x="154.5" y="152.0" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="700">3.3</text>
+<text x="186.5" y="317.2" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="700">0.15</text>
+<text x="170.5" y="349.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">1845</text>
+<text x="170.5" y="368.0" font-size="13" text-anchor="middle" fill="#444">blight takes</text>
+<rect x="223.8" y="232.9" width="30" height="97.1" fill="#c0392b"/><rect x="255.8" y="277.5" width="30" height="52.5" fill="#1d4e89"/>
+<text x="238.8" y="227.9" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="700">1.8</text>
+<text x="270.8" y="272.5" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="700">1.0</text>
+<text x="254.8" y="349.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">1846</text>
+<text x="254.8" y="368.0" font-size="13" text-anchor="middle" fill="#444">blight takes</text>
+<rect x="308.2" y="278.4" width="30" height="51.6" fill="#c0392b"/><rect x="340.2" y="89.6" width="30" height="240.4" fill="#1d4e89"/>
+<text x="323.2" y="273.4" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="700">1.0</text>
+<text x="355.2" y="84.6" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="700">4.5</text>
+<text x="339.2" y="349.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">1847</text>
+<text x="339.2" y="368.0" font-size="13" text-anchor="middle" fill="#444">little blight,</text>
+<rect x="392.5" y="226.1" width="30" height="103.9" fill="#c0392b"/><rect x="424.5" y="213.7" width="30" height="116.3" fill="#1d4e89"/>
+<text x="407.5" y="221.1" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="700">2.0</text>
+<text x="439.5" y="208.7" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="700">2.2</text>
+<text x="423.5" y="349.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">1848</text>
+<text x="423.5" y="368.0" font-size="13" text-anchor="middle" fill="#444">blight again</text>
+<rect x="476.8" y="253.6" width="30" height="76.4" fill="#c0392b"/><rect x="508.8" y="175.3" width="30" height="154.7" fill="#1d4e89"/>
+<text x="491.8" y="248.6" font-size="13" text-anchor="middle" fill="#c0392b" font-weight="700">1.4</text>
+<text x="523.8" y="170.3" font-size="13" text-anchor="middle" fill="#1d4e89" font-weight="700">2.9</text>
+<text x="507.8" y="349.0" font-size="15" text-anchor="middle" fill="#111" font-weight="700">1849</text>
+<text x="507.8" y="368.0" font-size="13" text-anchor="middle" fill="#444">evictions</text>
+<text x="86.2" y="384.0" font-size="13" text-anchor="middle" fill="#444"></text>
+<text x="170.5" y="384.0" font-size="13" text-anchor="middle" fill="#444">a third</text>
+<text x="254.8" y="384.0" font-size="13" text-anchor="middle" fill="#444">nearly all</text>
+<text x="339.2" y="384.0" font-size="13" text-anchor="middle" fill="#444">few planted</text>
+<text x="423.5" y="384.0" font-size="13" text-anchor="middle" fill="#444"></text>
+<text x="507.8" y="384.0" font-size="13" text-anchor="middle" fill="#444"></text>
+<text x="12.0" y="430.0" font-size="13" text-anchor="start" fill="#444">A quarter is eight bushels. The deadliest months were the winter of 1846 and the</text>
+<text x="12.0" y="447.0" font-size="13" text-anchor="start" fill="#444">spring of 1847. Most of the big shiploads came as that winter ended.</text>
+</svg>

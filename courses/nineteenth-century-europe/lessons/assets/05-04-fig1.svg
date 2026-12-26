@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 430" font-family="Helvetica,Arial,sans-serif">
+<rect width="520" height="430" fill="#fffdf8"/>
+<line x1="118.0" y1="60" x2="118.0" y2="356" stroke="#d9d3c4" stroke-width="1"/><text x="118.0" y="54" font-size="12" text-anchor="middle" fill="#444">Jan 1848</text>
+<line x1="173.5" y1="60" x2="173.5" y2="356" stroke="#d9d3c4" stroke-width="1"/><text x="173.5" y="54" font-size="12" text-anchor="middle" fill="#444">Apr</text>
+<line x1="229.1" y1="60" x2="229.1" y2="356" stroke="#d9d3c4" stroke-width="1"/><text x="229.1" y="54" font-size="12" text-anchor="middle" fill="#444">Jul</text>
+<line x1="285.2" y1="60" x2="285.2" y2="356" stroke="#d9d3c4" stroke-width="1"/><text x="285.2" y="54" font-size="12" text-anchor="middle" fill="#444">Oct</text>
+<line x1="341.4" y1="60" x2="341.4" y2="356" stroke="#d9d3c4" stroke-width="1"/><text x="341.4" y="54" font-size="12" text-anchor="middle" fill="#444">Jan 1849</text>
+<line x1="396.3" y1="60" x2="396.3" y2="356" stroke="#d9d3c4" stroke-width="1"/><text x="396.3" y="54" font-size="12" text-anchor="middle" fill="#444">Apr</text>
+<line x1="451.8" y1="60" x2="451.8" y2="356" stroke="#d9d3c4" stroke-width="1"/><text x="451.8" y="54" font-size="12" text-anchor="middle" fill="#444">Jul</text>
+<text x="12" y="24" font-size="15" font-weight="bold" fill="#111">Ten risings, ten defeats</text>
+<text x="110" y="85" font-size="13" text-anchor="end" fill="#111">Prague</text><rect x="160.7" y="71" width="59.8" height="18" rx="2" fill="#333"/>
+<text x="225.5" y="85" font-size="12" fill="#111" stroke="#fffdf8" stroke-width="4" paint-order="stroke">17 Jun</text>
+<text x="110" y="114" font-size="13" text-anchor="end" fill="#111">Paris (workers)</text><rect x="151.0" y="100" width="75.1" height="18" rx="2" fill="#333"/>
+<text x="231.0" y="114" font-size="12" fill="#111" stroke="#fffdf8" stroke-width="4" paint-order="stroke">26 Jun</text>
+<text x="110" y="143" font-size="13" text-anchor="end" fill="#111">Milan</text><rect x="167.4" y="129" width="83.6" height="18" rx="2" fill="#333"/>
+<text x="256.1" y="143" font-size="12" fill="#111" stroke="#fffdf8" stroke-width="4" paint-order="stroke">6 Aug</text>
+<text x="110" y="172" font-size="13" text-anchor="end" fill="#111">Vienna</text><rect x="161.9" y="158" width="141.6" height="18" rx="2" fill="#333"/>
+<text x="308.5" y="172" font-size="12" fill="#111" stroke="#fffdf8" stroke-width="4" paint-order="stroke">31 Oct</text>
+<text x="110" y="201" font-size="13" text-anchor="end" fill="#111">Berlin</text><rect x="165.0" y="187" width="144.6" height="18" rx="2" fill="#333"/>
+<text x="314.6" y="201" font-size="12" fill="#111" stroke="#fffdf8" stroke-width="4" paint-order="stroke">10 Nov</text>
+<text x="110" y="230" font-size="13" text-anchor="end" fill="#111">Dresden</text><rect x="415.8" y="216" width="4.0" height="18" rx="2" fill="#c0392b"/>
+<text x="424.5" y="230" font-size="12" fill="#111" stroke="#fffdf8" stroke-width="4" paint-order="stroke">9 May</text>
+<text x="110" y="259" font-size="13" text-anchor="end" fill="#111">Rome</text><rect x="318.2" y="245" width="134.9" height="18" rx="2" fill="#c0392b"/>
+<text x="458.1" y="259" font-size="12" fill="#111" stroke="#fffdf8" stroke-width="4" paint-order="stroke">3 Jul</text>
+<text x="110" y="288" font-size="13" text-anchor="end" fill="#111">Baden</text><rect x="421.9" y="274" width="43.3" height="18" rx="2" fill="#c0392b"/>
+<text x="470.3" y="288" font-size="12" fill="#111" stroke="#fffdf8" stroke-width="4" paint-order="stroke">23 Jul</text>
+<text x="110" y="317" font-size="13" text-anchor="end" fill="#111">Hungary</text><rect x="179.6" y="303" width="298.5" height="18" rx="2" fill="#c0392b"/>
+<text x="473.1" y="317" font-size="12" text-anchor="end" fill="#fff">13 Aug</text>
+<text x="110" y="346" font-size="13" text-anchor="end" fill="#111">Venice</text><rect x="167.4" y="332" width="316.2" height="18" rx="2" fill="#333"/>
+<text x="478.6" y="346" font-size="12" text-anchor="end" fill="#fff">22 Aug</text>
+<rect x="118" y="378" width="16" height="13" fill="#333"/><text x="140" y="389" font-size="13" fill="#111">beaten by the government’s own army</text>
+<rect x="118" y="400" width="16" height="13" fill="#c0392b"/><text x="140" y="411" font-size="13" fill="#111">beaten with the help of another state’s army</text>
+</svg>

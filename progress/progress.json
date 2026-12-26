@@ -311,6 +311,11 @@
       "started": "2026-08-04",
       "lessons": {}
     },
+    "cosmology": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
     "international-economics": {
       "status": "available",
       "started": "2026-12-23",
@@ -621,11 +626,6 @@
       "started": "2026-08-04",
       "lessons": {}
     },
-    "cosmology": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
     "genetics": {
       "status": "available",
       "started": "2026-08-04",
@@ -864,6 +864,11 @@
     "apologetics-foundations": {
       "status": "available",
       "started": "2026-09-15",
+      "lessons": {}
+    },
+    "nineteenth-century-europe": {
+      "status": "available",
+      "started": "2026-12-25",
       "lessons": {}
     },
     "bayesian-statistics": {
