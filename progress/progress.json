@@ -980,6 +980,11 @@
       "status": "available",
       "started": "2026-12-25",
       "lessons": {}
+    },
+    "world-war-2": {
+      "status": "available",
+      "started": "2026-12-28",
+      "lessons": {}
     }
   },
   "review_queue": [],

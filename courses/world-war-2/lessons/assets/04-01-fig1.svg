@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 340" font-family="Helvetica, Arial, sans-serif" role="img"><title>Oil in store in Japan, plan and reality</title><rect width="520" height="340" fill="#fff"/>
+<path d="M56 266.0H506" stroke="#333" stroke-width="1"/><text x="49" y="271.0" font-size="13" text-anchor="end" fill="#444">0%</text>
+<path d="M56 213.0H506" stroke="#dddddd" stroke-width="1"/><text x="49" y="218.0" font-size="13" text-anchor="end" fill="#444">25%</text>
+<path d="M56 160.0H506" stroke="#dddddd" stroke-width="1"/><text x="49" y="165.0" font-size="13" text-anchor="end" fill="#444">50%</text>
+<path d="M56 107.0H506" stroke="#dddddd" stroke-width="1"/><text x="49" y="112.0" font-size="13" text-anchor="end" fill="#444">75%</text>
+<path d="M56 54.0H506" stroke="#dddddd" stroke-width="1"/><text x="49" y="59.0" font-size="13" text-anchor="end" fill="#444">100%</text>
+<text x="16" y="22" font-size="14" fill="#222">oil in store, December 1941 = 100</text>
+<rect x="76" y="54.0" width="38" height="212.0" fill="#b7791f"/><text x="95" y="48.0" font-size="14" font-weight="600" text-anchor="middle" fill="#b7791f">100</text>
+<rect x="118" y="54.0" width="38" height="212.0" fill="#1a5fa0"/><text x="137" y="48.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1a5fa0">100</text>
+<text x="116" y="285" font-size="13" text-anchor="middle" fill="#222">at the start</text>
+<rect x="189" y="201.6" width="38" height="64.4" fill="#b7791f"/><text x="208" y="195.6" font-size="14" font-weight="600" text-anchor="middle" fill="#b7791f">30</text>
+<rect x="231" y="126.7" width="38" height="139.3" fill="#1a5fa0"/><text x="250" y="120.7" font-size="14" font-weight="600" text-anchor="middle" fill="#1a5fa0">66</text>
+<text x="229" y="285" font-size="13" text-anchor="middle" fill="#222">after 1 year</text>
+<rect x="302" y="262.2" width="38" height="3.8" fill="#b7791f"/><text x="321" y="256.2" font-size="14" font-weight="600" text-anchor="middle" fill="#b7791f">2</text>
+<rect x="344" y="184.4" width="38" height="81.6" fill="#1a5fa0"/><text x="363" y="178.4" font-size="14" font-weight="600" text-anchor="middle" fill="#1a5fa0">38</text>
+<text x="342" y="285" font-size="13" text-anchor="middle" fill="#222">after 2 years</text>
+<rect x="415" y="248.3" width="38" height="17.7" fill="#b7791f"/><text x="434" y="242.3" font-size="14" font-weight="600" text-anchor="middle" fill="#b7791f">8</text>
+<rect x="457" y="234.1" width="38" height="31.9" fill="#1a5fa0"/><text x="476" y="228.1" font-size="14" font-weight="600" text-anchor="middle" fill="#1a5fa0">15</text>
+<text x="455" y="285" font-size="13" text-anchor="middle" fill="#222">after 3 years</text>
+<rect x="56" y="303" width="13" height="13" fill="#b7791f"/><text x="75" y="314" font-size="13" fill="#222">what the plan expected (1941)</text><rect x="278" y="303" width="13" height="13" fill="#1a5fa0"/><text x="297" y="314" font-size="13" fill="#222">what the books show (1946)</text></svg>

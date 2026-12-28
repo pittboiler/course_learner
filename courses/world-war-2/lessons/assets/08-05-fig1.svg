@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 330" width="540" height="330">
+<rect width="540" height="330" fill="#fff"/>
+<text x="16" y="26" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#111">How the trials ended</text>
+<rect x="16" y="40" width="13" height="13" fill="#a5281b" stroke="#666" stroke-width="0.5"/><text x="35" y="51.5" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#222">sentenced to death</text>
+<rect x="186.6" y="40" width="13" height="13" fill="#5b7fa3" stroke="#666" stroke-width="0.5"/><text x="205.6" y="51.5" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#222">prison</text>
+<rect x="270.8" y="40" width="13" height="13" fill="#d9d3c3" stroke="#666" stroke-width="0.5"/><text x="289.8" y="51.5" font-family="Helvetica, Arial, sans-serif" font-size="13.5" fill="#222">acquitted or no sentence</text>
+<text x="16" y="80" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#111"><tspan font-weight="bold">Nuremberg, leaders</tspan>, 22 people</text>
+<rect x="16.0" y="87" width="277.1" height="26" fill="#a5281b" stroke="#fff" stroke-width="1"/><text x="154.5" y="105" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">12</text>
+<rect x="293.1" y="87" width="161.6" height="26" fill="#5b7fa3" stroke="#fff" stroke-width="1"/><text x="373.9" y="105" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">7</text>
+<rect x="454.7" y="87" width="69.3" height="26" fill="#d9d3c3" stroke="#fff" stroke-width="1"/><text x="489.4" y="105" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">3</text>
+<text x="16" y="142" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#111"><tspan font-weight="bold">Twelve American trials</tspan>, 177 people</text>
+<rect x="16.0" y="149" width="68.9" height="26" fill="#a5281b" stroke="#fff" stroke-width="1"/><text x="50.4" y="167" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">24</text>
+<rect x="84.9" y="149" width="338.7" height="26" fill="#5b7fa3" stroke="#fff" stroke-width="1"/><text x="254.2" y="167" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">118</text>
+<rect x="423.5" y="149" width="100.5" height="26" fill="#d9d3c3" stroke="#fff" stroke-width="1"/><text x="473.8" y="167" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">35</text>
+<text x="16" y="204" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#111"><tspan font-weight="bold">Tokyo, leaders</tspan>, 25 people</text>
+<rect x="16.0" y="211" width="142.2" height="26" fill="#a5281b" stroke="#fff" stroke-width="1"/><text x="87.1" y="229" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">7</text>
+<rect x="158.2" y="211" width="365.8" height="26" fill="#5b7fa3" stroke="#fff" stroke-width="1"/><text x="341.1" y="229" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">18</text>
+<text x="16" y="266" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#111"><tspan font-weight="bold">Other trials of Japanese</tspan>, about 5,700 people</text>
+<rect x="16.0" y="273" width="87.7" height="26" fill="#a5281b" stroke="#fff" stroke-width="1"/><text x="59.8" y="291" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">984</text>
+<rect x="103.7" y="273" width="304.7" height="26" fill="#5b7fa3" stroke="#fff" stroke-width="1"/><text x="256.1" y="291" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">3,419</text>
+<rect x="408.4" y="273" width="115.6" height="26" fill="#d9d3c3" stroke="#fff" stroke-width="1"/><text x="466.2" y="291" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">1,297</text>
+</svg>

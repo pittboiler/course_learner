@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 330" font-family="Helvetica, Arial, sans-serif"><title>Seats in the Reichstag 1928 to 1932: Communists, all other parties, National Socialists</title><rect width="540" height="330" fill="#fff"/>
+<text x="128.0" y="24" font-size="14" text-anchor="start" fill="#a32c3d" font-weight="700">Communists</text>
+<text x="324.0" y="24" font-size="14" text-anchor="middle" fill="#444" font-weight="700">all other parties</text>
+<text x="520.0" y="24" font-size="14" text-anchor="end" fill="#5a3d1e" font-weight="700">Nazis</text>
+<rect x="128" y="40" width="43.1" height="40" fill="#d1495b"/><rect x="171.1" y="40" width="339.3" height="40" fill="#d9d9d9"/><rect x="510.4" y="40" width="9.6" height="40" fill="#8a5a2b"/>
+<text x="120.0" y="58" font-size="14" text-anchor="end" fill="#111" font-weight="700">May 1928</text>
+<text x="120.0" y="74" font-size="13" text-anchor="end" fill="#555">491 seats</text>
+<text x="149.6" y="66" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">54</text>
+<text x="340.8" y="66" font-size="14" text-anchor="middle" fill="#111" font-weight="700">425  =  87%</text>
+<text x="505.4" y="66" font-size="14" text-anchor="end" fill="#5a3d1e" font-weight="700">12</text>
+<rect x="128" y="98" width="52.3" height="40" fill="#d1495b"/><rect x="180.3" y="98" width="267.0" height="40" fill="#d9d9d9"/><rect x="447.3" y="98" width="72.7" height="40" fill="#8a5a2b"/>
+<text x="120.0" y="116" font-size="14" text-anchor="end" fill="#111" font-weight="700">September 1930</text>
+<text x="120.0" y="132" font-size="13" text-anchor="end" fill="#555">577 seats</text>
+<text x="154.2" y="124" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">77</text>
+<text x="313.8" y="124" font-size="14" text-anchor="middle" fill="#111" font-weight="700">393  =  68%</text>
+<text x="483.7" y="124" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">107</text>
+<rect x="128" y="156" width="57.4" height="40" fill="#d1495b"/><rect x="185.4" y="156" width="186.3" height="40" fill="#d9d9d9"/><rect x="371.7" y="156" width="148.3" height="40" fill="#8a5a2b"/>
+<text x="120.0" y="174" font-size="14" text-anchor="end" fill="#111" font-weight="700">July 1932</text>
+<text x="120.0" y="190" font-size="13" text-anchor="end" fill="#555">608 seats</text>
+<text x="156.7" y="182" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">89</text>
+<text x="278.5" y="182" font-size="14" text-anchor="middle" fill="#111" font-weight="700">289  =  48%</text>
+<text x="445.9" y="182" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">230</text>
+<rect x="128" y="214" width="67.1" height="40" fill="#d1495b"/><rect x="195.1" y="214" width="193.3" height="40" fill="#d9d9d9"/><rect x="388.4" y="214" width="131.6" height="40" fill="#8a5a2b"/>
+<text x="120.0" y="232" font-size="14" text-anchor="end" fill="#111" font-weight="700">November 1932</text>
+<text x="120.0" y="248" font-size="13" text-anchor="end" fill="#555">584 seats</text>
+<text x="161.6" y="240" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">100</text>
+<text x="291.8" y="240" font-size="14" text-anchor="middle" fill="#111" font-weight="700">288  =  49%</text>
+<text x="454.2" y="240" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">196</text>
+<line x1="128" y1="274" x2="520" y2="274" stroke="#111"/>
+<line x1="128.0" y1="274" x2="128.0" y2="279" stroke="#111"/>
+<text x="128.0" y="294" font-size="13" text-anchor="start" fill="#444">0%</text>
+<line x1="226.0" y1="274" x2="226.0" y2="279" stroke="#111"/>
+<text x="226.0" y="294" font-size="13" text-anchor="middle" fill="#444">25%</text>
+<line x1="324.0" y1="274" x2="324.0" y2="279" stroke="#111"/>
+<text x="324.0" y="294" font-size="13" text-anchor="middle" fill="#444">50%</text>
+<line x1="422.0" y1="274" x2="422.0" y2="279" stroke="#111"/>
+<text x="422.0" y="294" font-size="13" text-anchor="middle" fill="#444">75%</text>
+<line x1="520.0" y1="274" x2="520.0" y2="279" stroke="#111"/>
+<text x="520.0" y="294" font-size="13" text-anchor="end" fill="#444">100%</text>
+<text x="324.0" y="312" font-size="13" text-anchor="middle" fill="#444">share of the seats</text>
+</svg>

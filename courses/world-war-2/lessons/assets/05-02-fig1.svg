@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 560" width="540" height="560" font-family="Helvetica,Arial,sans-serif" role="img"><title>Leningrad: bread and deaths, September 1941 to December 1942</title><rect width="540" height="560" fill="#fff"/>
+<text x="52.0" y="22.0" font-size="15" text-anchor="start" fill="#222" font-weight="600">Bread per day, in grams</text>
+<line x1="52" x2="526" y1="230.0" y2="230.0" stroke="#ddd"/>
+<text x="46.0" y="234.0" font-size="13" text-anchor="end" fill="#555">0</text>
+<line x1="52" x2="526" y1="172.8" y2="172.8" stroke="#ddd"/>
+<text x="46.0" y="176.8" font-size="13" text-anchor="end" fill="#555">200</text>
+<line x1="52" x2="526" y1="115.5" y2="115.5" stroke="#ddd"/>
+<text x="46.0" y="119.5" font-size="13" text-anchor="end" fill="#555">400</text>
+<line x1="52" x2="526" y1="58.3" y2="58.3" stroke="#ddd"/>
+<text x="46.0" y="62.3" font-size="13" text-anchor="end" fill="#555">600</text>
+<path d="M52.0 58.3H61.9V86.9H81.6V115.5H123.1V144.2H130.0V158.5H163.8V129.8H192.5V115.5H210.7V86.9H526" fill="none" stroke="#1a6fb5" stroke-width="3"/>
+<path d="M52.0 144.2H61.9V158.5H81.6V172.8H123.1V187.1H130.0V194.2H163.8V172.8H192.5V158.5H210.7V144.2H526" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="318.6" y="78.9" font-size="14" text-anchor="start" fill="#1a6fb5" font-weight="600">workers: 500</text>
+<text x="318.6" y="136.2" font-size="14" text-anchor="start" fill="#c0392b" font-weight="600">dependents: 300</text>
+<text x="137.9" y="149.5" font-size="13" text-anchor="start" fill="#1a6fb5">250</text>
+<text x="137.9" y="212.2" font-size="13" text-anchor="start" fill="#c0392b">125</text>
+<text x="52.0" y="278.0" font-size="15" text-anchor="start" fill="#222" font-weight="600">Registered deaths per month, in thousands</text>
+<line x1="52" x2="526" y1="500.0" y2="500.0" stroke="#ddd"/>
+<text x="46.0" y="504.0" font-size="13" text-anchor="end" fill="#555">0</text>
+<line x1="52" x2="526" y1="413.0" y2="413.0" stroke="#ddd"/>
+<text x="46.0" y="417.0" font-size="13" text-anchor="end" fill="#555">50</text>
+<line x1="52" x2="526" y1="326.1" y2="326.1" stroke="#ddd"/>
+<text x="46.0" y="330.1" font-size="13" text-anchor="end" fill="#555">100</text>
+<rect x="55.0" y="488.2" width="23.6" height="11.8" fill="#555"/>
+<text x="66.8" y="483.2" font-size="13" text-anchor="middle" fill="#222">7</text>
+<text x="66.8" y="518.0" font-size="13" text-anchor="middle" fill="#222">S</text>
+<text x="66.8" y="248.0" font-size="13" text-anchor="middle" fill="#222">S</text>
+<rect x="84.6" y="487.2" width="23.6" height="12.8" fill="#555"/>
+<text x="96.4" y="482.2" font-size="13" text-anchor="middle" fill="#222">7</text>
+<text x="96.4" y="518.0" font-size="13" text-anchor="middle" fill="#222">O</text>
+<text x="96.4" y="248.0" font-size="13" text-anchor="middle" fill="#222">O</text>
+<rect x="114.2" y="480.7" width="23.6" height="19.3" fill="#555"/>
+<text x="126.1" y="475.7" font-size="13" text-anchor="middle" fill="#222">11</text>
+<text x="126.1" y="518.0" font-size="13" text-anchor="middle" fill="#222">N</text>
+<text x="126.1" y="248.0" font-size="13" text-anchor="middle" fill="#222">N</text>
+<rect x="143.9" y="408.0" width="23.6" height="92.0" fill="#555"/>
+<text x="155.7" y="403.0" font-size="13" text-anchor="middle" fill="#222">53</text>
+<text x="155.7" y="518.0" font-size="13" text-anchor="middle" fill="#222">D</text>
+<text x="155.7" y="248.0" font-size="13" text-anchor="middle" fill="#222">D</text>
+<rect x="173.5" y="323.3" width="23.6" height="176.7" fill="#555"/>
+<text x="185.3" y="318.3" font-size="13" text-anchor="middle" fill="#222">102</text>
+<text x="185.3" y="518.0" font-size="13" text-anchor="middle" fill="#222">J</text>
+<text x="185.3" y="248.0" font-size="13" text-anchor="middle" fill="#222">J</text>
+<rect x="203.1" y="313.0" width="23.6" height="187.0" fill="#555"/>
+<text x="214.9" y="308.0" font-size="13" text-anchor="middle" fill="#222">108</text>
+<text x="214.9" y="518.0" font-size="13" text-anchor="middle" fill="#222">F</text>
+<text x="214.9" y="248.0" font-size="13" text-anchor="middle" fill="#222">F</text>
+<rect x="232.8" y="327.9" width="23.6" height="172.1" fill="#555"/>
+<text x="244.6" y="322.9" font-size="13" text-anchor="middle" fill="#222">99</text>
+<text x="244.6" y="518.0" font-size="13" text-anchor="middle" fill="#222">M</text>
+<text x="244.6" y="248.0" font-size="13" text-anchor="middle" fill="#222">M</text>
+<rect x="262.4" y="361.3" width="23.6" height="138.7" fill="#555"/>
+<text x="274.2" y="356.3" font-size="13" text-anchor="middle" fill="#222">80</text>
+<text x="274.2" y="518.0" font-size="13" text-anchor="middle" fill="#222">A</text>
+<text x="274.2" y="248.0" font-size="13" text-anchor="middle" fill="#222">A</text>
+<rect x="292.0" y="407.5" width="23.6" height="92.5" fill="#555"/>
+<text x="303.8" y="402.5" font-size="13" text-anchor="middle" fill="#222">53</text>
+<text x="303.8" y="518.0" font-size="13" text-anchor="middle" fill="#222">M</text>
+<text x="303.8" y="248.0" font-size="13" text-anchor="middle" fill="#222">M</text>
+<rect x="321.6" y="441.3" width="23.6" height="58.7" fill="#555"/>
+<text x="333.4" y="436.3" font-size="13" text-anchor="middle" fill="#222">34</text>
+<text x="333.4" y="518.0" font-size="13" text-anchor="middle" fill="#222">J</text>
+<text x="333.4" y="248.0" font-size="13" text-anchor="middle" fill="#222">J</text>
+<rect x="351.2" y="469.2" width="23.6" height="30.8" fill="#555"/>
+<text x="363.1" y="464.2" font-size="13" text-anchor="middle" fill="#222">18</text>
+<text x="363.1" y="518.0" font-size="13" text-anchor="middle" fill="#222">J</text>
+<text x="363.1" y="248.0" font-size="13" text-anchor="middle" fill="#222">J</text>
+<rect x="380.9" y="484.4" width="23.6" height="15.6" fill="#555"/>
+<text x="392.7" y="479.4" font-size="13" text-anchor="middle" fill="#222">9</text>
+<text x="392.7" y="518.0" font-size="13" text-anchor="middle" fill="#222">A</text>
+<text x="392.7" y="248.0" font-size="13" text-anchor="middle" fill="#222">A</text>
+<rect x="410.5" y="491.9" width="23.6" height="8.1" fill="#555"/>
+<text x="422.3" y="486.9" font-size="13" text-anchor="middle" fill="#222">5</text>
+<text x="422.3" y="518.0" font-size="13" text-anchor="middle" fill="#222">S</text>
+<text x="422.3" y="248.0" font-size="13" text-anchor="middle" fill="#222">S</text>
+<rect x="440.1" y="493.6" width="23.6" height="6.4" fill="#555"/>
+<text x="451.9" y="488.6" font-size="13" text-anchor="middle" fill="#222">4</text>
+<text x="451.9" y="518.0" font-size="13" text-anchor="middle" fill="#222">O</text>
+<text x="451.9" y="248.0" font-size="13" text-anchor="middle" fill="#222">O</text>
+<rect x="469.8" y="494.4" width="23.6" height="5.6" fill="#555"/>
+<text x="481.6" y="489.4" font-size="13" text-anchor="middle" fill="#222">3</text>
+<text x="481.6" y="518.0" font-size="13" text-anchor="middle" fill="#222">N</text>
+<text x="481.6" y="248.0" font-size="13" text-anchor="middle" fill="#222">N</text>
+<rect x="499.4" y="493.9" width="23.6" height="6.1" fill="#555"/>
+<text x="511.2" y="488.9" font-size="13" text-anchor="middle" fill="#222">3</text>
+<text x="511.2" y="518.0" font-size="13" text-anchor="middle" fill="#222">D</text>
+<text x="511.2" y="248.0" font-size="13" text-anchor="middle" fill="#222">D</text>
+<text x="111.2" y="540.0" font-size="14" text-anchor="middle" fill="#222">1941</text>
+<text x="348.2" y="540.0" font-size="14" text-anchor="middle" fill="#222">1942</text>
+<line x1="170.5" x2="170.5" y1="44" y2="230" stroke="#999" stroke-dasharray="4 4"/>
+<line x1="170.5" x2="170.5" y1="300" y2="544" stroke="#999" stroke-dasharray="4 4"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350" font-family="Helvetica, Arial, sans-serif" role="img"><title>Carrier planes if Midway had been lost</title><rect width="520" height="350" fill="#fff"/>
+<text x="14" y="22" font-size="14" fill="#222">planes that the fast carriers could carry, if Midway had been lost</text>
+<path d="M60 278.0H506" stroke="#333"/><text x="53" y="283.0" font-size="13" text-anchor="end" fill="#444">0</text>
+<path d="M60 222.5H506" stroke="#dddddd"/><text x="53" y="227.5" font-size="13" text-anchor="end" fill="#444">300</text>
+<path d="M60 167.0H506" stroke="#dddddd"/><text x="53" y="172.0" font-size="13" text-anchor="end" fill="#444">600</text>
+<path d="M60 111.5H506" stroke="#dddddd"/><text x="53" y="116.5" font-size="13" text-anchor="end" fill="#444">900</text>
+<path d="M60 56.0H506" stroke="#dddddd"/><text x="53" y="61.0" font-size="13" text-anchor="end" fill="#444">1,200</text>
+<path d="M110 174.2L226 174.2L342 174.2L458 163.1" fill="none" stroke="#b42318" stroke-width="3"/>
+<circle cx="110" cy="174.2" r="4.5" fill="#b42318"/>
+<text x="110" y="163.2" font-size="14" font-weight="600" text-anchor="middle" fill="#b42318">561</text>
+<circle cx="226" cy="174.2" r="4.5" fill="#b42318"/>
+<text x="226" y="163.2" font-size="14" font-weight="600" text-anchor="middle" fill="#b42318">561</text>
+<circle cx="342" cy="174.2" r="4.5" fill="#b42318"/>
+<text x="342" y="194.2" font-size="14" font-weight="600" text-anchor="middle" fill="#b42318">561</text>
+<circle cx="458" cy="163.1" r="4.5" fill="#b42318"/>
+<text x="458" y="183.1" font-size="14" font-weight="600" text-anchor="middle" fill="#b42318">621</text>
+<path d="M110 247.7L226 218.6L342 120.8L458 58.0" fill="none" stroke="#1a5fa0" stroke-width="3"/>
+<circle cx="110" cy="247.7" r="4.5" fill="#1a5fa0"/>
+<text x="110" y="267.7" font-size="14" font-weight="600" text-anchor="middle" fill="#1a5fa0">164</text>
+<circle cx="226" cy="218.6" r="4.5" fill="#1a5fa0"/>
+<text x="226" y="238.6" font-size="14" font-weight="600" text-anchor="middle" fill="#1a5fa0">321</text>
+<circle cx="342" cy="120.8" r="4.5" fill="#1a5fa0"/>
+<text x="342" y="109.8" font-size="14" font-weight="600" text-anchor="middle" fill="#1a5fa0">850</text>
+<circle cx="458" cy="58.0" r="4.5" fill="#1a5fa0"/>
+<text x="444" y="47.0" font-size="14" font-weight="600" text-anchor="middle" fill="#1a5fa0">1,189</text>
+<text x="110" y="297" font-size="13" text-anchor="middle" fill="#222">July&#8211;Dec 1942</text>
+<text x="226" y="297" font-size="13" text-anchor="middle" fill="#222">Jan&#8211;June 1943</text>
+<text x="342" y="297" font-size="13" text-anchor="middle" fill="#222">July&#8211;Dec 1943</text>
+<text x="458" y="297" font-size="13" text-anchor="middle" fill="#222">Jan&#8211;June 1944</text>
+<path d="M60 323h22" stroke="#b42318" stroke-width="3"/><text x="89" y="328" font-size="13" fill="#222">Japan, no carrier lost</text><path d="M272 323h22" stroke="#1a5fa0" stroke-width="3"/><text x="301" y="328" font-size="13" fill="#222">United States, three lost</text></svg>

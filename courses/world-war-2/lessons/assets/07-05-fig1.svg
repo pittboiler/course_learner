@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 370" width="560" height="370" font-family="Helvetica, Arial, sans-serif">
+<rect width="560" height="370" fill="#ffffff"/>
+<text x="12" y="24" font-size="16" font-weight="700" fill="#111">German soldiers who died, month by month</text>
+<text x="12" y="44" font-size="13" fill="#444">January 1943 to May 1945, all fronts, thousands</text>
+<line x1="62" x2="546" y1="324.0" y2="324.0" stroke="#333" stroke-width="1"/>
+<text x="54" y="328.5" font-size="13" text-anchor="end" fill="#333">0</text>
+<line x1="62" x2="546" y1="271.6" y2="271.6" stroke="#ddd" stroke-width="1"/>
+<text x="54" y="276.1" font-size="13" text-anchor="end" fill="#333">100</text>
+<line x1="62" x2="546" y1="219.2" y2="219.2" stroke="#ddd" stroke-width="1"/>
+<text x="54" y="223.7" font-size="13" text-anchor="end" fill="#333">200</text>
+<line x1="62" x2="546" y1="166.8" y2="166.8" stroke="#ddd" stroke-width="1"/>
+<text x="54" y="171.3" font-size="13" text-anchor="end" fill="#333">300</text>
+<line x1="62" x2="546" y1="114.4" y2="114.4" stroke="#ddd" stroke-width="1"/>
+<text x="54" y="118.9" font-size="13" text-anchor="end" fill="#333">400</text>
+<line x1="62" x2="546" y1="62.0" y2="62.0" stroke="#ddd" stroke-width="1"/>
+<text x="54" y="66.5" font-size="13" text-anchor="end" fill="#333">500</text>
+<rect x="63.5" y="226.9" width="13.7" height="97.1" fill="#8a8f98"/>
+<rect x="80.2" y="285.0" width="13.7" height="39.0" fill="#8a8f98"/>
+<rect x="96.9" y="293.0" width="13.7" height="31.0" fill="#8a8f98"/>
+<rect x="113.6" y="313.0" width="13.7" height="11.0" fill="#8a8f98"/>
+<rect x="130.3" y="307.7" width="13.7" height="16.3" fill="#8a8f98"/>
+<rect x="146.9" y="313.0" width="13.7" height="11.0" fill="#8a8f98"/>
+<rect x="163.6" y="282.5" width="13.7" height="41.5" fill="#8a8f98"/>
+<rect x="180.3" y="289.3" width="13.7" height="34.7" fill="#8a8f98"/>
+<rect x="197.0" y="287.6" width="13.7" height="36.4" fill="#8a8f98"/>
+<rect x="213.7" y="291.9" width="13.7" height="32.1" fill="#8a8f98"/>
+<rect x="230.4" y="283.4" width="13.7" height="40.6" fill="#8a8f98"/>
+<rect x="247.1" y="289.2" width="13.7" height="34.8" fill="#8a8f98"/>
+<rect x="263.8" y="281.4" width="13.7" height="42.6" fill="#8a8f98"/>
+<rect x="280.5" y="276.1" width="13.7" height="47.9" fill="#8a8f98"/>
+<rect x="297.2" y="264.9" width="13.7" height="59.1" fill="#8a8f98"/>
+<rect x="313.8" y="275.6" width="13.7" height="48.4" fill="#8a8f98"/>
+<rect x="330.5" y="282.9" width="13.7" height="41.1" fill="#8a8f98"/>
+<rect x="347.2" y="228.5" width="13.7" height="95.5" fill="#8a8f98"/>
+<rect x="363.9" y="211.3" width="13.7" height="112.7" fill="#8a8f98"/>
+<rect x="380.6" y="141.1" width="13.7" height="182.9" fill="#b3261e"/>
+<rect x="397.3" y="244.4" width="13.7" height="79.6" fill="#b3261e"/>
+<rect x="414.0" y="227.5" width="13.7" height="96.5" fill="#b3261e"/>
+<rect x="430.7" y="269.7" width="13.7" height="54.3" fill="#b3261e"/>
+<rect x="447.4" y="240.5" width="13.7" height="83.5" fill="#b3261e"/>
+<rect x="464.1" y="87.3" width="13.7" height="236.7" fill="#b3261e"/>
+<rect x="480.7" y="169.5" width="13.7" height="154.5" fill="#b3261e"/>
+<rect x="497.4" y="175.0" width="13.7" height="149.0" fill="#b3261e"/>
+<rect x="514.1" y="176.3" width="13.7" height="147.7" fill="#b3261e"/>
+<rect x="530.8" y="274.5" width="13.7" height="49.5" fill="#b3261e"/>
+<line x1="62.0" x2="62.0" y1="324.0" y2="346.0" stroke="#333" stroke-width="1"/>
+<text x="68.0" y="343.0" font-size="14" fill="#111">1943</text>
+<line x1="262.3" x2="262.3" y1="324.0" y2="346.0" stroke="#333" stroke-width="1"/>
+<text x="268.3" y="343.0" font-size="14" fill="#111">1944</text>
+<line x1="462.6" x2="462.6" y1="324.0" y2="346.0" stroke="#333" stroke-width="1"/>
+<text x="468.6" y="343.0" font-size="14" fill="#111">1945</text>
+<text x="64.3" y="219.862976" font-size="13" text-anchor="start" fill="#111">Stalingrad</text>
+<text x="397.4" y="133.14496" font-size="13" text-anchor="end" fill="#111">August 1944: 349</text>
+<text x="480.9" y="79.287192" font-size="13" text-anchor="end" fill="#111">January 1945: 452</text>
+<rect x="84" y="96" width="12" height="12" fill="#b3261e"/><text x="102" y="107" font-size="13" fill="#111">after the bomb plot of 20 July</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 400" width="540" height="400" font-family="Helvetica,Arial,sans-serif">
+<rect width="540" height="400" fill="#fff"/>
+<text x="14" y="22" font-size="15" font-weight="bold" fill="#222">Crews still flying, of every 100 that began</text>
+<line x1="62" y1="338.0" x2="520" y2="338.0" stroke="#ddd"/><text x="54" y="343.0" font-size="13" text-anchor="end" fill="#333">0</text>
+<line x1="62" y1="265.0" x2="520" y2="265.0" stroke="#ddd"/><text x="54" y="270.0" font-size="13" text-anchor="end" fill="#333">25</text>
+<line x1="62" y1="192.0" x2="520" y2="192.0" stroke="#ddd"/><text x="54" y="197.0" font-size="13" text-anchor="end" fill="#333">50</text>
+<line x1="62" y1="119.0" x2="520" y2="119.0" stroke="#ddd"/><text x="54" y="124.0" font-size="13" text-anchor="end" fill="#333">75</text>
+<line x1="62" y1="46.0" x2="520" y2="46.0" stroke="#ddd"/><text x="54" y="51.0" font-size="13" text-anchor="end" fill="#333">100</text>
+<line x1="62.0" y1="338.0" x2="62.0" y2="343.0" stroke="#555"/><text x="62.0" y="358.0" font-size="13" text-anchor="middle" fill="#333">0</text>
+<line x1="138.3" y1="338.0" x2="138.3" y2="343.0" stroke="#555"/><text x="138.3" y="358.0" font-size="13" text-anchor="middle" fill="#333">5</text>
+<line x1="214.7" y1="338.0" x2="214.7" y2="343.0" stroke="#555"/><text x="214.7" y="358.0" font-size="13" text-anchor="middle" fill="#333">10</text>
+<line x1="291.0" y1="338.0" x2="291.0" y2="343.0" stroke="#555"/><text x="291.0" y="358.0" font-size="13" text-anchor="middle" fill="#333">15</text>
+<line x1="367.3" y1="338.0" x2="367.3" y2="343.0" stroke="#555"/><text x="367.3" y="358.0" font-size="13" text-anchor="middle" fill="#333">20</text>
+<line x1="443.7" y1="338.0" x2="443.7" y2="343.0" stroke="#555"/><text x="443.7" y="358.0" font-size="13" text-anchor="middle" fill="#333">25</text>
+<line x1="520.0" y1="338.0" x2="520.0" y2="343.0" stroke="#555"/><text x="520.0" y="358.0" font-size="13" text-anchor="middle" fill="#333">30</text>
+<text x="291" y="386" font-size="14" text-anchor="middle" fill="#333">missions flown (a British tour was 30)</text>
+<polyline points="62.0,46.0 77.3,54.2 92.5,62.2 107.8,69.9 123.1,77.5 138.3,84.8 153.6,91.9 168.9,98.8 184.1,105.6 199.4,112.1 214.7,118.4 229.9,124.6 245.2,130.6 260.5,136.4 275.7,142.1 291.0,147.6 306.3,153.0 321.5,158.2 336.8,163.2 352.1,168.1 367.3,172.9 382.6,177.5 397.9,182.1 413.1,186.4 428.4,190.7 443.7,194.8 458.9,198.9 474.2,202.8 489.5,206.6 504.7,210.3 520.0,213.9" fill="none" stroke="#1f6fb2" stroke-width="3"/>
+<circle cx="520.0" cy="213.9" r="4.5" fill="#1f6fb2"/><text x="514.0" y="202.9" font-size="15" font-weight="bold" text-anchor="end" fill="#1f6fb2">43</text>
+<polyline points="62.0,46.0 77.3,61.8 92.5,76.7 107.8,90.8 123.1,104.1 138.3,116.8 153.6,128.7 168.9,140.0 184.1,150.7 199.4,160.8 214.7,170.4 229.9,179.4 245.2,188.0 260.5,196.1 275.7,203.8 291.0,211.0 306.3,217.9 321.5,224.4 336.8,230.5 352.1,236.3 367.3,241.8 382.6,247.0 397.9,251.9 413.1,256.6 428.4,261.0 443.7,265.1 458.9,269.0 474.2,272.8 489.5,276.3 504.7,279.6 520.0,282.8" fill="none" stroke="#b36b00" stroke-width="3"/>
+<circle cx="520.0" cy="282.8" r="4.5" fill="#b36b00"/><text x="514.0" y="271.8" font-size="15" font-weight="bold" text-anchor="end" fill="#b36b00">19</text>
+<polyline points="62.0,46.0 77.3,106.2 92.5,154.0 107.8,191.9 123.1,222.1 138.3,246.0 153.6,264.9 168.9,280.0 184.1,292.0 199.4,301.5 214.7,309.0 229.9,315.0 245.2,319.7 260.5,323.5 275.7,326.5 291.0,328.9 306.3,330.7 321.5,332.2 336.8,333.4 352.1,334.4 367.3,335.1 382.6,335.7 397.9,336.2 413.1,336.6 428.4,336.9 443.7,337.1 458.9,337.3 474.2,337.4 489.5,337.5 504.7,337.6 520.0,337.7" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="248.3" y="110.2" font-size="14" fill="#1f6fb2">Hamburg, 1943: 2.8 lost per 100</text>
+<text x="284.9" y="259.2" font-size="14" text-anchor="middle" fill="#b36b00">Berlin, winter 1943&#8211;44: 5.4</text>
+<text x="236.0" y="303.0" font-size="14" fill="#c0392b">Schweinfurt, 14 October 1943: 21</text>
+</svg>
