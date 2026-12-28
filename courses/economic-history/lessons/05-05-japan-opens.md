@@ -94,4 +94,4 @@ From $3.5$ to $0.6 + 3.5 = 4.1$, by 17 percent.
 
 - **Backward:** Wheat closed a gap in [5.2](05-02-cheap-wheat.md). Here a gap of two centuries closed within a few years.
 - **Forward:** [5.6](05-06-the-account-books-of-empire.md) shows countries that were opened and *ruled*.
-- **Sideways:** The theory is [`international-economics` 1.1](../../international-economics/lessons/01-01-comparative-advantage.md). Why such gains come out small in most models is the question of [`international-economics` 2.4](../../international-economics/lessons/02-04-how-big-are-the-gains.md).
+- **Sideways:** The theory is [`international-economics` 1.1](../../international-economics/lessons/01-01-comparative-advantage.md). Why such gains come out small in most models is the question of [`international-economics` 2.4](../../international-economics/lessons/02-04-how-big-are-the-gains.md). How the country that had been opened in 1854 beat Russia fifty years later is told in [`road-to-1914` 4.3](../../road-to-1914/lessons/04-03-the-year-the-tsar-nearly-fell.md).

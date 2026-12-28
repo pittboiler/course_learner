@@ -155,14 +155,15 @@ Between History courses, where two could claim a subject:
 7. Return links from related lessons in other courses, then register the course (pull, add, push).
 
 The briefs and scripts are in `.build/history-kit/` (local, not in git): `BUILD.md`, `REVIEW.md`, `CARD.md`,
-`mk.py`, `card.py`, `src.py`, `sheet.py` (all figures on one page), `uplinks.py` (return links) and `APPCHECK.md`.
+`mk.py`, `card.py`, `src.py`, `sheet.py` (all figures on one page), `uplinks.py` (return links), `planlinks.py` (turns
+mentions of a planned course into links once it exists) and `APPCHECK.md`.
 Run them from the course's own build folder, `.build/<course-id>/`.
 
 **Working with agents.** Run at most about nine at once: fourteen used up a five-hour allowance. Agents save as they
 go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
 reviewer missed, so act on what it reports.
 
-**What went wrong in the first six courses, so check for it:**
+**What went wrong in the first eight courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -193,3 +194,25 @@ reviewer missed, so act on what it reports.
 - A figure corrected in one lesson and left standing in another. After every correction, search all the lessons and
   the anchors for the old number.
 - A closing lesson that goes from stop to stop. Put one question to every stop, and answer it there.
+- An old translation that is wrong. The British Blue Book of 1918 turned the last line of Samuel Maharero's order into its
+  opposite. When a point hangs on one sentence, read it in the original language too.
+- One episode told in full in two lessons, because two writers each thought it was theirs (the Dogger Bank, 1904). The
+  course notes should give every shared episode to one lesson.
+- A lesson with too many rulers, treaties or towns. When the reviewer names the weakest lesson, lighten it at once: at
+  most eight names, and one scene told properly instead of four mentioned.
+- "As 1.1 showed", when 1.1 doesn't. Open the lesson that is cited.
+- A story by the clock in which somebody knows a thing before the telegram came. Make one table of hours first, with the
+  sender's and the receiver's time, and write every lesson from it.
+- A timeline with four events in a row. One event, one row, one date.
+- A famous number that counts something else. The "1.2 million" Greeks moved by the exchange of 1923 are a census of all
+  refugees in 1928; the convention itself moved 189,916. Find the table the number comes from and read its title.
+- A chart whose bars come from different counters. Name the counter of every bar, or draw a range.
+- A sample told as the whole. Figures on wounds came from men who had reached a clearing station, not from all who were hit.
+- A small model whose two clocks start at different moments, or a loss on a round trip set beside a loss one way. Write
+  down when each count starts and where it ends.
+- A finished flashback that leans on a passage which another reviewer then rewrites. Tell the reviewer which passages are
+  in use, and reread the flashback after every change.
+- A card link without words, which shows the reader `john-chilembwe`. `mk.py` now warns.
+- Problems labeled "Problem 1." instead of `**P1 (🟢)**`. The app finds a problem by that label, so five lessons had no
+  answer boxes. `mk.py` now warns.
+- A site that refuses automated reading. Leave it and use another source; don't fetch it some other way.

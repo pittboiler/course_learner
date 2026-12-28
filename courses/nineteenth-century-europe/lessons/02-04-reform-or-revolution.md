@@ -169,5 +169,5 @@ He went on to name great men, Pitt and Burke among them, who had first sat for s
 ## Connections
 
 - **Backward:** the crowd at Manchester in 1819 had asked for this and been ridden down ([1.2](01-02-keeping-the-lid-on.md)). In 1830 the news from Paris ([2.1](02-01-three-days-in-july.md)) told reformers that a change of rulers could be quick, and it told rulers the same.
-- **Forward:** the new Parliament turned to the factories ([3.1](03-01-the-mill-and-the-loom.md)). The workers who had been left out wrote their own demands in 1838, and Francis Place helped to draft them ([3.2](03-02-what-the-workers-asked-for.md)). Later acts, in 1867 and 1884, gave most men the vote: `road-to-1914`.
+- **Forward:** the new Parliament turned to the factories ([3.1](03-01-the-mill-and-the-loom.md)). The workers who had been left out wrote their own demands in 1838, and Francis Place helped to draft them ([3.2](03-02-what-the-workers-asked-for.md)). Later acts, in 1867 and 1884, gave most men the vote: [`road-to-1914`](../../road-to-1914/syllabus.md).
 - **Sideways:** [`institutions-and-development` 2.2](../../institutions-and-development/lessons/02-02-why-promises-fail-and-the-franchise-does-not.md) asks why rulers who fear a revolution give away votes and not simply bread. Britain in 1832 is a test for it.

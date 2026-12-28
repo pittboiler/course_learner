@@ -2727,7 +2727,7 @@ The government of the new French republic, proclaimed on 4 September 1870 after 
 
 The French land that Germany took in 1871: nearly all of Alsace and part of Lorraine, with Strasbourg and Metz and over a million and a half people. Many of them spoke German. The deputies they had elected wanted to stay French, and protested. Anyone who wished to remain French had until 1 October 1872 to say so and move out.
 
-*See* [8.2](lessons/08-02-the-siege-of-paris.md), [8.5](lessons/08-05-the-same-road-by-rail.md), `road-to-1914`
+*See* [8.2](lessons/08-02-the-siege-of-paris.md), [8.5](lessons/08-05-the-same-road-by-rail.md), [`road-to-1914`](../road-to-1914/syllabus.md)
 
 ### German Empire
 
@@ -3833,7 +3833,7 @@ In August 1914 the German army killed civilians in Belgium. Had it learned that 
 
 **Crux:** does 1870 stand out? **What would help:** the same count for other armies of the time, and the training books of the forty years between.
 
-*See* [8.2](lessons/08-02-the-siege-of-paris.md), `road-to-1914`
+*See* [8.2](lessons/08-02-the-siege-of-paris.md), [`road-to-1914`](../road-to-1914/syllabus.md)
 
 ### Was the Commune a workers' government
 
@@ -3960,7 +3960,7 @@ The lessons lean on a few things from outside this course without explaining the
 | **Comparing two rates properly** | [`bayesian-statistics` 2.3](../bayesian-statistics/lessons/02-03-counts-and-rates.md) |
 | **A companion cause.** Two things rise together, and a third is behind both | [`psychology` 1.3](../psychology/lessons/01-03-cause-or-company.md) |
 
-**What comes next:** `road-to-1914`, `russia-and-the-soviet-union`, `british-empire`, `ottoman-empire`, `eastern-europe`, `american-civil-war`.
+**What comes next:** [`road-to-1914`](../road-to-1914/syllabus.md), `russia-and-the-soviet-union`, `british-empire`, `ottoman-empire`, `eastern-europe`, `american-civil-war`.
 
 **Arithmetic.** The worked examples use multiplication, division, percentages, averages, and deaths per 1,000. Two use a square or a square root ([6.4](lessons/06-04-counting-the-dead-at-scutari.md)). A loan with interest needs a calculator.
 

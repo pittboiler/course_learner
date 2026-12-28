@@ -187,4 +187,4 @@ You began with a blind man at Calais who couldn't see frontiers and never missed
 
 Keep one habit from this course. When somebody tells you that a people "got" a parliament, a nation or its freedom, ask to see the paper. Who asked for it, who signed it, and who isn't mentioned?
 
-Three courses lead on. `road-to-1914` takes up the peace of 1871 and what became of it, with votes, strikes and alliances. `russia-and-the-soviet-union` follows the freed serfs and their debt. `british-empire` goes where this road doesn't, to the people whom Europe ruled overseas while it argued about its own freedom.
+Three courses lead on. [`road-to-1914`](../../road-to-1914/syllabus.md) takes up the peace of 1871 and what became of it, with votes, strikes and alliances. `russia-and-the-soviet-union` follows the freed serfs and their debt. `british-empire` goes where this road doesn't, to the people whom Europe ruled overseas while it argued about its own freedom.

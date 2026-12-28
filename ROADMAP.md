@@ -449,7 +449,7 @@ Four courses on debt, one in each new field plus one in Economics & Finance, as 
 
 ## History
 
-Human history from the first people to the present: 44 courses, about 1,269 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
+Human history from the first people to the present: 44 courses, about 1,282 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
 
 ### Ancient world
 
@@ -504,11 +504,11 @@ Human history from the first people to the present: 44 courses, about 1,269 less
 | `american-history-2` | American History II | 1877–today | ~34 | american-civil-war | 12 | The Gilded Age, Jim Crow, the Progressives, Depression and New Deal, world power, civil rights, Vietnam, and the country since. |
 | `french-revolution` | The French Revolution & Napoleon | 1789–1815 | 37 | — | 5 | Why the monarchy fell, 1789, the Terror, the Directory, and Napoleon's reforms and wars, to Waterloo and Vienna. |
 | `nineteenth-century-europe` | Europe 1815–1871: Revolution & Nation | 1815–1871 | 37 | — | 6 | The Vienna order, 1830, the revolutions of 1848 and why they failed, the Crimean War, the unification of Italy and Germany, and the Paris Commune. |
-| `road-to-1914` | The Road to 1914 | 1871–1914 | ~28 | nineteenth-century-europe | 7 | Bismarck's alliances and their collapse, mass politics and socialism, Dreyfus, the Scramble for Africa, the naval race, the Balkan crises, and July 1914. |
+| `road-to-1914` | The Road to 1914 | 1871–1914 | 35 | nineteenth-century-europe | 7 | Bismarck's alliances and their collapse, mass politics and socialism, Dreyfus, the Scramble for Africa, the naval race, the Balkan crises, and July 1914. |
 | `british-empire` | The British Empire | 1600–1997 | ~32 | — | 36 | The East India Company, the loss of America, the Raj, settler colonies, famine and reform, and decolonization from India to Hong Kong. |
 | `modern-latin-america` | Modern Latin America | 1830–today | ~30 | colonial-latin-america | 23 | Caudillos and liberals, the Mexican Revolution, Peron and Vargas, Cuba, the coups and the disappeared, the return of democracy, and the drug wars. |
 | `russia-and-the-soviet-union` | Russia & the Soviet Union | 1547–1991 | ~34 | — | 24 | Ivan and Peter, serfdom and its end, 1905 and 1917, civil war, Stalin, the war, and the long decline to 1991. |
-| `world-war-1` | World War I | 1914–1923 | ~26 | — | 8 | From the first battles to the settlement: the trenches, the global war, the home fronts, the collapse of four empires, and a failed peace. |
+| `world-war-1` | World War I | 1914–1923 | 32 | — | 8 | From the first battles to the settlement: the trenches, the global war, the home fronts, the collapse of four empires, and a failed peace. |
 | `world-war-2` | World War II | 1931–1945 | ~36 | world-war-1 | 9 | The rise of the dictators, Asia's war from 1931, the fall of France, the Eastern Front, the Pacific, bombing, occupation, and the end. |
 | `holocaust` | The Holocaust | 1933–1945 | ~22 | world-war-2 | 26 | From exclusion to mass murder: the perpetrators, the ghettos, the shootings, the camps, resistance, bystanders, the trials, and the denial. |
 | `cold-war` | The Cold War | 1945–1991 | ~32 | — | 25 | Two blocs and everyone between them: Berlin, Korea, Cuba, Vietnam, decolonization and the proxy wars, detente, and 1989. |

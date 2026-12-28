@@ -17,7 +17,7 @@ In 1815 the kings who had beaten Napoleon put Europe back in order and set out t
 | Theories of nationalism; why uprisings spread and when they win | [`comparative-politics`](../comparative-politics/syllabus.md) [5.1](../comparative-politics/lessons/05-01-theories-of-nationalism.md), [6.2](../comparative-politics/lessons/06-02-why-revolutions-surprise-grievance-expectation-and-cascades.md), [6.5](../comparative-politics/lessons/06-05-when-uprisings-win-nonviolence-defection-and-2011.md) | The songs, dictionaries and maps, and the risings (3.3, 4.2, 5.4) |
 | Pius IX, the Syllabus, the Vatican Council, the fall of papal Rome as Church history | [`church-history`](../church-history/syllabus.md) [8.2](../church-history/lessons/08-02-pius-ix-vatican-i-and-the-fall-of-rome.md) | The Roman Republic and the Italian state (5.3, 7.3) |
 | Russia, the Ottoman Empire, the Balkans and the British Empire in full | `russia-and-the-soviet-union`, `ottoman-empire`, `eastern-europe`, `british-empire` (planned) | Where their story is also Europe's (1.4, 1.5, 3.4, 6.3, 6.5) |
-| Europe after the peace of 1871; votes for the many; empire in Africa | `road-to-1914` (planned) | Named at the end (8.5) |
+| Europe after the peace of 1871; votes for the many; empire in Africa | [`road-to-1914`](../road-to-1914/syllabus.md) | Named at the end (8.5) |
 
 ## How practice works in this course
 

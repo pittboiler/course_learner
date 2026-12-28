@@ -116,7 +116,7 @@ What would you write about her in an encyclopedia, and why? Say what each source
 
 (a) Belgium gets to exist, within fixed borders, and five great powers stand behind that. In return it can never join one side against another. It is a country on condition of good behavior.
 
-(b) Britain, I think. Its safety rests on the sea, and whoever holds Antwerp has a harbor pointed at London. Prussia and France would each lose a shield as well, because Belgium is the flat road between them. The treaty was put to the test in 1914: `road-to-1914`.
+(b) Britain, I think. Its safety rests on the sea, and whoever holds Antwerp has a harbor pointed at London. Prussia and France would each lose a shield as well, because Belgium is the flat road between them. The treaty was put to the test in 1914: [`road-to-1914`](../../road-to-1914/syllabus.md).
 
 ---
 
