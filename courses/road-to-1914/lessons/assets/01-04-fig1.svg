@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420" font-family="Helvetica, Arial, sans-serif">
+<title>The treaties in force at the end of 1887: which powers had promised to fight, to stay neutral, or to consult</title>
+<rect width="520" height="420" fill="white"/>
+<line x1="260" y1="60" x2="330" y2="205" stroke="#b3261e" stroke-width="4"/>
+<line x1="260" y1="60" x2="190" y2="300" stroke="#b3261e" stroke-width="4"/>
+<line x1="190" y1="306" x2="330" y2="211" stroke="#b3261e" stroke-width="4"/>
+<line x1="330" y1="205" x2="455" y2="265" stroke="#b3261e" stroke-width="4"/>
+<line x1="260" y1="60" x2="445" y2="60" stroke="#1a5fb4" stroke-width="3.5" stroke-dasharray="10 6"/>
+<line x1="330" y1="205" x2="400" y2="345" stroke="#1a5fb4" stroke-width="3.5" stroke-dasharray="10 6"/>
+<line x1="75" y1="60" x2="190" y2="300" stroke="#2e7d32" stroke-width="3.5" stroke-dasharray="2 6"/>
+<line x1="75" y1="60" x2="330" y2="205" stroke="#2e7d32" stroke-width="3.5" stroke-dasharray="2 6"/>
+<rect x="280.2" y="123.5" width="37.6" height="18" fill="white"/>
+<text x="299" y="137.5" font-size="14" text-anchor="middle" fill="#b3261e">1879</text>
+<rect x="216" y="137.4" width="37.6" height="18" fill="white"/>
+<text x="234.8" y="151.4" font-size="14" text-anchor="middle" fill="#b3261e">1882</text>
+<rect x="240.2" y="268.25" width="37.6" height="18" fill="white"/>
+<text x="259" y="282.25" font-size="14" text-anchor="middle" fill="#b3261e">1882</text>
+<rect x="377.7" y="226" width="37.6" height="18" fill="white"/>
+<text x="396.5" y="240" font-size="14" text-anchor="middle" fill="#b3261e">1883</text>
+<rect x="321.2" y="37" width="74.6" height="18" fill="white"/>
+<text x="358.5" y="51" font-size="14" text-anchor="middle" fill="#1a5fb4">June 1887</text>
+<rect x="342.2" y="270" width="37.6" height="18" fill="white"/>
+<text x="361" y="284" font-size="14" text-anchor="middle" fill="#1a5fb4">1881</text>
+<rect x="96.45" y="135" width="37.6" height="18" fill="white"/>
+<text x="115.25" y="149" font-size="14" text-anchor="middle" fill="#2e7d32">1887</text>
+<rect x="132.7" y="94.5" width="37.6" height="18" fill="white"/>
+<text x="151.5" y="108.5" font-size="14" text-anchor="middle" fill="#2e7d32">1887</text>
+<rect x="38.4" y="45" width="73.2" height="30" rx="6" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
+<text x="75" y="65" font-size="15" text-anchor="middle" fill="#111">Britain</text>
+<rect x="217.8" y="45" width="84.4" height="30" rx="6" fill="#fff3cd" stroke="#333" stroke-width="2"/>
+<text x="260" y="65" font-size="15" text-anchor="middle" fill="#111" font-weight="bold">GERMANY</text>
+<rect x="412.2" y="45" width="65.6" height="30" rx="6" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
+<text x="445" y="65" font-size="15" text-anchor="middle" fill="#111">Russia</text>
+<rect x="42.2" y="220" width="65.6" height="30" rx="6" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
+<text x="75" y="240" font-size="15" text-anchor="middle" fill="#111">France</text>
+<rect x="161" y="285" width="58" height="30" rx="6" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
+<text x="190" y="305" font-size="15" text-anchor="middle" fill="#111">Italy</text>
+<rect x="263" y="190" width="134" height="30" rx="6" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
+<text x="330" y="210" font-size="15" text-anchor="middle" fill="#111">Austria-Hungary</text>
+<rect x="418.4" y="250" width="73.2" height="30" rx="6" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
+<text x="455" y="270" font-size="15" text-anchor="middle" fill="#111">Romania</text>
+<rect x="367.2" y="330" width="65.6" height="30" rx="6" fill="#f7f7f7" stroke="#333" stroke-width="1.3"/>
+<text x="400" y="350" font-size="15" text-anchor="middle" fill="#111">Serbia</text>
+<text x="75" y="268" font-size="13" text-anchor="middle" fill="#555">no treaty</text>
+<line x1="16" y1="358" x2="56" y2="358" stroke="#b3261e" stroke-width="4"/>
+<text x="64" y="363" font-size="14" fill="#222">fight together, in named cases</text>
+<line x1="16" y1="380" x2="56" y2="380" stroke="#1a5fb4" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="64" y="385" font-size="14" fill="#222">stay out of the other&#8217;s way</text>
+<line x1="16" y1="402" x2="56" y2="402" stroke="#2e7d32" stroke-width="4" stroke-dasharray="2 6"/>
+<text x="64" y="407" font-size="14" fill="#222">consult, and keep things as they are</text>
+</svg>

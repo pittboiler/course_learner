@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 452" font-family="Helvetica, Arial, sans-serif"><title>Two clocks after an attack begins: the model, and 10 March 1915</title><rect width="560" height="452" fill="#fff"/>
+<text x="28.0" y="22" font-size="14" text-anchor="start" fill="#111" font-weight="700">The model: a hole 1.5 km wide, hours after the attack begins</text>
+<text x="28.0" y="48" font-size="13" text-anchor="start" fill="#111">Attacker: fresh men arrive after 7.5 hours</text>
+<rect x="28.0" y="56" width="46.5" height="30" fill="#1a6fb5" stroke="#fff" stroke-width="1.5"/>
+<text x="51.3" y="76" font-size="13" text-anchor="middle" fill="#fff">take</text>
+<rect x="74.5" y="56" width="116.4" height="30" fill="#b7791f" stroke="#fff" stroke-width="1.5"/>
+<text x="132.7" y="76" font-size="13" text-anchor="middle" fill="#fff">news</text>
+<rect x="190.9" y="56" width="46.5" height="30" fill="#7fb0d8" stroke="#fff" stroke-width="1.5"/>
+<text x="214.2" y="76" font-size="13" text-anchor="middle" fill="#111">orders</text>
+<rect x="237.5" y="56" width="139.6" height="30" fill="#2e8b57" stroke="#fff" stroke-width="1.5"/>
+<text x="307.3" y="76" font-size="13" text-anchor="middle" fill="#fff">walk 6 km</text>
+<text x="28.0" y="112" font-size="13" text-anchor="start" fill="#111">Defender: full after 4.5 hours</text>
+<rect x="28.0" y="120" width="69.8" height="30" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<text x="62.9" y="140" font-size="13" text-anchor="middle" fill="#fff">500 men</text>
+<rect x="97.8" y="120" width="69.8" height="30" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<text x="132.7" y="140" font-size="13" text-anchor="middle" fill="#fff">1,000 men</text>
+<rect x="167.6" y="120" width="69.8" height="30" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<text x="202.5" y="140" font-size="13" text-anchor="middle" fill="#fff">1,500 men</text>
+<line x1="237.5" y1="52" x2="237.5" y2="166" stroke="#111" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="245.5" y="140" font-size="13" text-anchor="start" fill="#111">closed, three hours too soon</text>
+<line x1="28" y1="166" x2="540" y2="166" stroke="#333"/>
+<line x1="28.0" y1="166" x2="28.0" y2="171" stroke="#333"/>
+<text x="28.0" y="185" font-size="13" text-anchor="middle" fill="#111">0</text>
+<line x1="74.5" y1="166" x2="74.5" y2="171" stroke="#333"/>
+<text x="74.5" y="185" font-size="13" text-anchor="middle" fill="#111">1</text>
+<line x1="121.1" y1="166" x2="121.1" y2="171" stroke="#333"/>
+<text x="121.1" y="185" font-size="13" text-anchor="middle" fill="#111">2</text>
+<line x1="167.6" y1="166" x2="167.6" y2="171" stroke="#333"/>
+<text x="167.6" y="185" font-size="13" text-anchor="middle" fill="#111">3</text>
+<line x1="214.2" y1="166" x2="214.2" y2="171" stroke="#333"/>
+<text x="214.2" y="185" font-size="13" text-anchor="middle" fill="#111">4</text>
+<line x1="260.7" y1="166" x2="260.7" y2="171" stroke="#333"/>
+<text x="260.7" y="185" font-size="13" text-anchor="middle" fill="#111">5</text>
+<line x1="307.3" y1="166" x2="307.3" y2="171" stroke="#333"/>
+<text x="307.3" y="185" font-size="13" text-anchor="middle" fill="#111">6</text>
+<line x1="353.8" y1="166" x2="353.8" y2="171" stroke="#333"/>
+<text x="353.8" y="185" font-size="13" text-anchor="middle" fill="#111">7</text>
+<line x1="400.4" y1="166" x2="400.4" y2="171" stroke="#333"/>
+<text x="400.4" y="185" font-size="13" text-anchor="middle" fill="#111">8</text>
+<line x1="446.9" y1="166" x2="446.9" y2="171" stroke="#333"/>
+<text x="446.9" y="185" font-size="13" text-anchor="middle" fill="#111">9</text>
+<line x1="493.5" y1="166" x2="493.5" y2="171" stroke="#333"/>
+<text x="493.5" y="185" font-size="13" text-anchor="middle" fill="#111">10</text>
+<line x1="540.0" y1="166" x2="540.0" y2="171" stroke="#333"/>
+<text x="540.0" y="185" font-size="13" text-anchor="middle" fill="#111">11</text>
+<text x="28.0" y="224" font-size="14" text-anchor="start" fill="#111" font-weight="700">10 March 1915: hours after 8:05 a.m.</text>
+<text x="28.0" y="250" font-size="13" text-anchor="start" fill="#111">British</text>
+<rect x="28.0" y="258" width="89.2" height="30" fill="#1a6fb5" stroke="#fff" stroke-width="1.5"/>
+<text x="72.6" y="278" font-size="13" text-anchor="middle" fill="#fff">take, 8:05&#8211;10</text>
+<rect x="117.2" y="258" width="228.8" height="30" fill="#b7791f" stroke="#fff" stroke-width="1.5"/>
+<text x="231.6" y="278" font-size="13" text-anchor="middle" fill="#fff">late news, then waiting, to 2:55 p.m.</text>
+<rect x="346.1" y="258" width="131.9" height="30" fill="#7fb0d8" stroke="#fff" stroke-width="1.5"/>
+<text x="412.0" y="278" font-size="13" text-anchor="middle" fill="#111">orders travel</text>
+<path d="M477.9 258 l16 15 l-16 15 z" fill="#2e8b57"/>
+<text x="28.0" y="314" font-size="13" text-anchor="start" fill="#111">Germans</text>
+<rect x="28.0" y="322" width="65.9" height="30" fill="#bbb" stroke="#fff" stroke-width="1.5"/>
+<text x="61.0" y="342" font-size="13" text-anchor="middle" fill="#111">stunned</text>
+<rect x="93.9" y="322" width="395.6" height="30" fill="#e39a90" stroke="#fff" stroke-width="1.5"/>
+<text x="291.8" y="342" font-size="13" text-anchor="middle" fill="#111">a few hundred men with machine guns</text>
+<rect x="489.6" y="322" width="50.4" height="30" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<line x1="28" y1="368" x2="540" y2="368" stroke="#333"/>
+<line x1="28.0" y1="368" x2="28.0" y2="373" stroke="#333"/>
+<text x="28.0" y="387" font-size="13" text-anchor="middle" fill="#111">0</text>
+<line x1="74.5" y1="368" x2="74.5" y2="373" stroke="#333"/>
+<text x="74.5" y="387" font-size="13" text-anchor="middle" fill="#111">1</text>
+<line x1="121.1" y1="368" x2="121.1" y2="373" stroke="#333"/>
+<text x="121.1" y="387" font-size="13" text-anchor="middle" fill="#111">2</text>
+<line x1="167.6" y1="368" x2="167.6" y2="373" stroke="#333"/>
+<text x="167.6" y="387" font-size="13" text-anchor="middle" fill="#111">3</text>
+<line x1="214.2" y1="368" x2="214.2" y2="373" stroke="#333"/>
+<text x="214.2" y="387" font-size="13" text-anchor="middle" fill="#111">4</text>
+<line x1="260.7" y1="368" x2="260.7" y2="373" stroke="#333"/>
+<text x="260.7" y="387" font-size="13" text-anchor="middle" fill="#111">5</text>
+<line x1="307.3" y1="368" x2="307.3" y2="373" stroke="#333"/>
+<text x="307.3" y="387" font-size="13" text-anchor="middle" fill="#111">6</text>
+<line x1="353.8" y1="368" x2="353.8" y2="373" stroke="#333"/>
+<text x="353.8" y="387" font-size="13" text-anchor="middle" fill="#111">7</text>
+<line x1="400.4" y1="368" x2="400.4" y2="373" stroke="#333"/>
+<text x="400.4" y="387" font-size="13" text-anchor="middle" fill="#111">8</text>
+<line x1="446.9" y1="368" x2="446.9" y2="373" stroke="#333"/>
+<text x="446.9" y="387" font-size="13" text-anchor="middle" fill="#111">9</text>
+<line x1="493.5" y1="368" x2="493.5" y2="373" stroke="#333"/>
+<text x="493.5" y="387" font-size="13" text-anchor="middle" fill="#111">10</text>
+<line x1="540.0" y1="368" x2="540.0" y2="373" stroke="#333"/>
+<text x="540.0" y="387" font-size="13" text-anchor="middle" fill="#111">11</text>
+<text x="28.0" y="414" font-size="13" text-anchor="start" fill="#555">Green arrow: the general advance, about 5:45 p.m. Dark red: two fresh</text>
+<text x="28.0" y="432" font-size="13" text-anchor="start" fill="#555">battalions in the last gap, about 6. Times from the British official history.</text>
+</svg>

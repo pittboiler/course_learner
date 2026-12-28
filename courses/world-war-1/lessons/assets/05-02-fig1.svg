@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 430" font-family="Helvetica, Arial, sans-serif"><title>Twenty ships alone and twenty ships in convoy crossing a lane 200 miles wide</title><rect width="540" height="430" fill="#fff"/>
+<text x="30" y="25" font-size="15" font-weight="700" fill="#111">Twenty ships, each alone</text>
+<rect x="30" y="34" width="480" height="118" fill="#e8f1f8" stroke="#8aa6bd"/>
+<rect x="246.0" y="34" width="48.0" height="118" fill="#f6c9c2" opacity="0.6"/>
+<circle cx="270.0" cy="93.0" r="24.0" fill="#fff" fill-opacity="0.55" stroke="#c0392b" stroke-width="1.8"/><circle cx="270.0" cy="93.0" r="3.6" fill="#c0392b"/>
+<path d="M36.2 62.5 L36.2 55.6 L39.2 51.0 L42.2 55.6 L42.2 62.5 Z" fill="#1a4f8a"/>
+<path d="M61.9 67.1 L61.9 60.2 L64.9 55.6 L67.9 60.2 L67.9 67.1 Z" fill="#1a4f8a"/>
+<path d="M82.4 89.3 L82.4 82.4 L85.4 77.8 L88.4 82.4 L88.4 89.3 Z" fill="#1a4f8a"/>
+<path d="M115.4 125.2 L115.4 118.3 L118.4 113.7 L121.4 118.3 L121.4 125.2 Z" fill="#1a4f8a"/>
+<path d="M137.8 73.1 L137.8 66.2 L140.8 61.6 L143.8 66.2 L143.8 73.1 Z" fill="#1a4f8a"/>
+<path d="M159.4 78.1 L159.4 71.2 L162.4 66.6 L165.4 71.2 L165.4 78.1 Z" fill="#1a4f8a"/>
+<path d="M179.6 62.7 L179.6 55.8 L182.5 51.2 L185.5 55.8 L185.5 62.7 Z" fill="#1a4f8a"/>
+<path d="M204.0 136.6 L204.0 129.7 L207.0 125.1 L210.0 129.7 L210.0 136.6 Z" fill="#1a4f8a"/>
+<path d="M234.5 125.8 L234.5 118.9 L237.5 114.3 L240.5 118.9 L240.5 125.8 Z" fill="#1a4f8a"/>
+<path d="M258.2 59.2 L258.2 52.3 L261.2 47.7 L264.2 52.3 L264.2 59.2 Z" fill="#c0392b"/>
+<path d="M277.0 137.2 L277.0 130.3 L280.0 125.7 L283.0 130.3 L283.0 137.2 Z" fill="#c0392b"/>
+<path d="M305.5 130.1 L305.5 123.2 L308.4 118.6 L311.4 123.2 L311.4 130.1 Z" fill="#1a4f8a"/>
+<path d="M331.0 61.0 L331.0 54.1 L334.0 49.5 L337.0 54.1 L337.0 61.0 Z" fill="#1a4f8a"/>
+<path d="M352.1 113.6 L352.1 106.7 L355.1 102.1 L358.1 106.7 L358.1 113.6 Z" fill="#1a4f8a"/>
+<path d="M375.1 69.2 L375.1 62.3 L378.1 57.7 L381.1 62.3 L381.1 69.2 Z" fill="#1a4f8a"/>
+<path d="M398.7 61.2 L398.7 54.3 L401.7 49.7 L404.7 54.3 L404.7 61.2 Z" fill="#1a4f8a"/>
+<path d="M427.6 131.1 L427.6 124.2 L430.6 119.6 L433.6 124.2 L433.6 131.1 Z" fill="#1a4f8a"/>
+<path d="M447.5 80.2 L447.5 73.3 L450.5 68.7 L453.5 73.3 L453.5 80.2 Z" fill="#1a4f8a"/>
+<path d="M475.3 104.7 L475.3 97.8 L478.3 93.2 L481.3 97.8 L481.3 104.7 Z" fill="#1a4f8a"/>
+<path d="M499.0 129.5 L499.0 122.6 L502.0 118.0 L505.0 122.6 L505.0 129.5 Z" fill="#1a4f8a"/>
+<text x="30" y="203" font-size="15" font-weight="700" fill="#111">The same twenty ships in one convoy</text>
+<rect x="30" y="212" width="480" height="118" fill="#e8f1f8" stroke="#8aa6bd"/>
+<rect x="246.0" y="212" width="48.0" height="118" fill="#f6c9c2" opacity="0.6"/>
+<circle cx="270.0" cy="271.0" r="24.0" fill="#fff" fill-opacity="0.55" stroke="#c0392b" stroke-width="1.8"/><circle cx="270.0" cy="271.0" r="3.6" fill="#c0392b"/>
+<circle cx="387.6" cy="265.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="387.6" cy="268.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="387.6" cy="271.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="387.6" cy="274.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="387.6" cy="277.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="389.2" cy="265.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="389.2" cy="268.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="389.2" cy="271.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="389.2" cy="274.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="389.2" cy="277.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="390.8" cy="265.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="390.8" cy="268.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="390.8" cy="271.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="390.8" cy="274.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="390.8" cy="277.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="392.4" cy="265.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="392.4" cy="268.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="392.4" cy="271.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="392.4" cy="274.0" r="0.9" fill="#1a4f8a"/>
+<circle cx="392.4" cy="277.0" r="0.9" fill="#1a4f8a"/>
+<text x="400.0" y="276.0" font-size="13" fill="#1a4f8a">the convoy</text>
+<line x1="30" y1="352" x2="510" y2="352" stroke="#333"/><line x1="30" y1="347" x2="30" y2="357" stroke="#333"/><line x1="510" y1="347" x2="510" y2="357" stroke="#333"/>
+<text x="270.0" y="369" font-size="13" text-anchor="middle" fill="#333">200 miles</text>
+<circle cx="38" cy="389" r="3.6" fill="#c0392b"/><text x="49" y="394" font-size="13" fill="#333">U-boat. The ring is what it sees, 10 miles each way. It meets every ship</text><text x="49" y="411" font-size="13" fill="#333">whose path runs through the pink strip. All ships sail up the page.</text></svg>

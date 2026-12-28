@@ -26,281 +26,6 @@
       "started": "2026-07-22",
       "lessons": {}
     },
-    "creation-grace-last-things": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "economic-history": {
-      "status": "available",
-      "started": "2026-12-24",
-      "lessons": {}
-    },
-    "theology-of-debt": {
-      "status": "available",
-      "started": "2026-09-15",
-      "lessons": {}
-    },
-    "calc-refresher": {
-      "status": "available",
-      "started": "2026-07-14",
-      "lessons": {}
-    },
-    "proofs-primer": {
-      "status": "available",
-      "started": "2026-07-15",
-      "lessons": {}
-    },
-    "linalg-refresher": {
-      "status": "available",
-      "started": "2026-07-15",
-      "lessons": {}
-    },
-    "ode-refresher": {
-      "status": "available",
-      "started": "2026-07-15",
-      "lessons": {}
-    },
-    "prob-stat-refresher": {
-      "status": "available",
-      "started": "2026-07-15",
-      "lessons": {}
-    },
-    "mechanics-refresher": {
-      "status": "available",
-      "started": "2026-07-15",
-      "lessons": {}
-    },
-    "em-refresher": {
-      "status": "available",
-      "started": "2026-07-15",
-      "lessons": {}
-    },
-    "micro-refresher": {
-      "status": "available",
-      "started": "2026-07-15",
-      "lessons": {}
-    },
-    "game-theory-refresher": {
-      "status": "available",
-      "started": "2026-07-15",
-      "lessons": {}
-    },
-    "analytical-mechanics": {
-      "status": "available",
-      "started": "2026-07-15",
-      "lessons": {}
-    },
-    "real-analysis": {
-      "status": "available",
-      "started": "2026-07-16",
-      "lessons": {}
-    },
-    "complex-analysis": {
-      "status": "available",
-      "started": "2026-07-16",
-      "lessons": {}
-    },
-    "topology": {
-      "status": "available",
-      "started": "2026-07-16",
-      "lessons": {}
-    },
-    "probability-theory": {
-      "status": "available",
-      "started": "2026-07-16",
-      "lessons": {}
-    },
-    "quantum-mechanics": {
-      "status": "available",
-      "started": "2026-07-20",
-      "lessons": {}
-    },
-    "stat-mech": {
-      "status": "available",
-      "started": "2026-07-20",
-      "lessons": {}
-    },
-    "relativity": {
-      "status": "available",
-      "started": "2026-07-20",
-      "lessons": {}
-    },
-    "grad-game-theory": {
-      "status": "available",
-      "started": "2026-07-20",
-      "lessons": {}
-    },
-    "grad-micro": {
-      "status": "available",
-      "started": "2026-07-20",
-      "lessons": {}
-    },
-    "astrophysics": {
-      "status": "available",
-      "started": "2026-07-20",
-      "lessons": {}
-    },
-    "pdes": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "functional-analysis": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "differential-geometry": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "abstract-algebra": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "dynamical-systems": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "stochastic-calculus": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "information-theory": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "representation-theory": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "fluid-dynamics": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "grad-macro": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "econometrics": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "mathematical-finance": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "political-economy": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "statistical-learning": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "political-philosophy": {
-      "status": "available",
-      "started": "2026-07-22",
-      "lessons": {}
-    },
-    "arithmetic-number-sense": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "algebra-foundations": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "geometry": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "trigonometry": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "precalculus": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "discrete-math-intro": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "discrete-mathematics": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "number-theory": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "graph-theory": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "combinatorics": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "numerical-analysis": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "convex-optimization": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "fourier-analysis": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "mathematical-logic": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "waves-optics": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "thermodynamics-physics": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "geophysics": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
     "mathematical-methods-physics": {
       "status": "available",
       "started": "2026-08-04",
@@ -312,31 +37,6 @@
       "lessons": {}
     },
     "cosmology": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "international-economics": {
-      "status": "available",
-      "started": "2026-12-23",
-      "lessons": {}
-    },
-    "plasma-physics": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "photonics-quantum-optics": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "statics": {
-      "status": "available",
-      "started": "2026-08-04",
-      "lessons": {}
-    },
-    "engineering-dynamics": {
       "status": "available",
       "started": "2026-08-04",
       "lessons": {}
@@ -616,6 +316,11 @@
       "started": "2026-08-04",
       "lessons": {}
     },
+    "topology": {
+      "status": "available",
+      "started": "2026-07-16",
+      "lessons": {}
+    },
     "oceanography": {
       "status": "available",
       "started": "2026-08-04",
@@ -869,6 +574,311 @@
     "nineteenth-century-europe": {
       "status": "available",
       "started": "2026-12-25",
+      "lessons": {}
+    },
+    "road-to-1914": {
+      "status": "available",
+      "started": "2026-12-26",
+      "lessons": {}
+    },
+    "creation-grace-last-things": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "economic-history": {
+      "status": "available",
+      "started": "2026-12-24",
+      "lessons": {}
+    },
+    "theology-of-debt": {
+      "status": "available",
+      "started": "2026-09-15",
+      "lessons": {}
+    },
+    "calc-refresher": {
+      "status": "available",
+      "started": "2026-07-14",
+      "lessons": {}
+    },
+    "proofs-primer": {
+      "status": "available",
+      "started": "2026-07-15",
+      "lessons": {}
+    },
+    "linalg-refresher": {
+      "status": "available",
+      "started": "2026-07-15",
+      "lessons": {}
+    },
+    "ode-refresher": {
+      "status": "available",
+      "started": "2026-07-15",
+      "lessons": {}
+    },
+    "prob-stat-refresher": {
+      "status": "available",
+      "started": "2026-07-15",
+      "lessons": {}
+    },
+    "mechanics-refresher": {
+      "status": "available",
+      "started": "2026-07-15",
+      "lessons": {}
+    },
+    "em-refresher": {
+      "status": "available",
+      "started": "2026-07-15",
+      "lessons": {}
+    },
+    "micro-refresher": {
+      "status": "available",
+      "started": "2026-07-15",
+      "lessons": {}
+    },
+    "game-theory-refresher": {
+      "status": "available",
+      "started": "2026-07-15",
+      "lessons": {}
+    },
+    "analytical-mechanics": {
+      "status": "available",
+      "started": "2026-07-15",
+      "lessons": {}
+    },
+    "real-analysis": {
+      "status": "available",
+      "started": "2026-07-16",
+      "lessons": {}
+    },
+    "complex-analysis": {
+      "status": "available",
+      "started": "2026-07-16",
+      "lessons": {}
+    },
+    "probability-theory": {
+      "status": "available",
+      "started": "2026-07-16",
+      "lessons": {}
+    },
+    "quantum-mechanics": {
+      "status": "available",
+      "started": "2026-07-20",
+      "lessons": {}
+    },
+    "stat-mech": {
+      "status": "available",
+      "started": "2026-07-20",
+      "lessons": {}
+    },
+    "relativity": {
+      "status": "available",
+      "started": "2026-07-20",
+      "lessons": {}
+    },
+    "grad-game-theory": {
+      "status": "available",
+      "started": "2026-07-20",
+      "lessons": {}
+    },
+    "grad-micro": {
+      "status": "available",
+      "started": "2026-07-20",
+      "lessons": {}
+    },
+    "astrophysics": {
+      "status": "available",
+      "started": "2026-07-20",
+      "lessons": {}
+    },
+    "pdes": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "functional-analysis": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "differential-geometry": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "abstract-algebra": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "dynamical-systems": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "stochastic-calculus": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "information-theory": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "representation-theory": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "fluid-dynamics": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "grad-macro": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "econometrics": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "mathematical-finance": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "political-economy": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "statistical-learning": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "political-philosophy": {
+      "status": "available",
+      "started": "2026-07-22",
+      "lessons": {}
+    },
+    "arithmetic-number-sense": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "algebra-foundations": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "geometry": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "trigonometry": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "precalculus": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "discrete-math-intro": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "discrete-mathematics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "number-theory": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "graph-theory": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "combinatorics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "numerical-analysis": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "convex-optimization": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "fourier-analysis": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "mathematical-logic": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "waves-optics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "thermodynamics-physics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "geophysics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "international-economics": {
+      "status": "available",
+      "started": "2026-12-23",
+      "lessons": {}
+    },
+    "plasma-physics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "photonics-quantum-optics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "statics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "engineering-dynamics": {
+      "status": "available",
+      "started": "2026-08-04",
+      "lessons": {}
+    },
+    "world-war-1": {
+      "status": "available",
+      "started": "2026-12-27",
       "lessons": {}
     },
     "bayesian-statistics": {

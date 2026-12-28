@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 388" font-family="Helvetica, Arial, sans-serif"><title>An invented district of mixed villages and its best border</title><rect width="520" height="388" fill="#fff"/>
+<text x="52" y="91.0" font-size="13" text-anchor="end" fill="#444">Row 1</text>
+<rect x="62" y="52" width="76" height="68" fill="#7eabd2" stroke="#fff" stroke-width="2"/>
+<text x="100.0" y="92.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">95</text>
+<rect x="138" y="52" width="76" height="68" fill="#90aec4" stroke="#fff" stroke-width="2"/>
+<text x="176.0" y="92.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">80</text>
+<rect x="214" y="52" width="76" height="68" fill="#a8b2b1" stroke="#fff" stroke-width="2"/>
+<text x="244" y="92.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">60</text>
+<rect x="290" y="52" width="76" height="68" fill="#ccb894" stroke="#fff" stroke-width="2"/>
+<text x="328.0" y="92.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">30</text>
+<rect x="366" y="52" width="76" height="68" fill="#e4bc82" stroke="#fff" stroke-width="2"/>
+<text x="404.0" y="92.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">10</text>
+<text x="452" y="91.0" font-size="13" fill="#8c1f16">W = 105</text>
+<text x="52" y="159.0" font-size="13" text-anchor="end" fill="#444">Row 2</text>
+<rect x="62" y="120" width="76" height="68" fill="#84acce" stroke="#fff" stroke-width="2"/>
+<text x="100.0" y="160.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">90</text>
+<rect x="138" y="120" width="76" height="68" fill="#d2b990" stroke="#fff" stroke-width="2"/>
+<circle cx="176.0" cy="154.0" r="29" fill="#fff" fill-opacity=".75" stroke="#444" stroke-width="1.5"/><text x="176.0" y="155.0" font-size="17" font-weight="700" text-anchor="middle" fill="#111">100</text><text x="176.0" y="170.0" font-size="12" text-anchor="middle" fill="#111">of 400</text>
+<rect x="214" y="120" width="76" height="68" fill="#9cb0ba" stroke="#fff" stroke-width="2"/>
+<text x="244" y="160.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">70</text>
+<rect x="290" y="120" width="76" height="68" fill="#c0b69e" stroke="#fff" stroke-width="2"/>
+<text x="328.0" y="160.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">40</text>
+<rect x="366" y="120" width="76" height="68" fill="#eabd7d" stroke="#fff" stroke-width="2"/>
+<text x="404.0" y="160.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">5</text>
+<text x="452" y="159.0" font-size="13" fill="#8c1f16">W = 225</text>
+<text x="52" y="227.0" font-size="13" text-anchor="end" fill="#444">Row 3</text>
+<rect x="62" y="188" width="76" height="68" fill="#8aadc9" stroke="#fff" stroke-width="2"/>
+<text x="100.0" y="228.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">85</text>
+<rect x="138" y="188" width="76" height="68" fill="#96afbf" stroke="#fff" stroke-width="2"/>
+<text x="176.0" y="228.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">75</text>
+<rect x="214" y="188" width="76" height="68" fill="#ccb894" stroke="#fff" stroke-width="2"/>
+<text x="244" y="228.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">30</text>
+<rect x="290" y="188" width="76" height="68" fill="#a8b2b1" stroke="#fff" stroke-width="2"/>
+<text x="328.0" y="228.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">60</text>
+<rect x="366" y="188" width="76" height="68" fill="#d8ba8b" stroke="#fff" stroke-width="2"/>
+<text x="404.0" y="228.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">20</text>
+<text x="452" y="227.0" font-size="13" fill="#8c1f16">W = 150</text>
+<text x="52" y="295.0" font-size="13" text-anchor="end" fill="#444">Row 4</text>
+<rect x="62" y="256" width="76" height="68" fill="#9cb0ba" stroke="#fff" stroke-width="2"/>
+<text x="100.0" y="296.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">70</text>
+<rect x="138" y="256" width="76" height="68" fill="#aeb3ac" stroke="#fff" stroke-width="2"/>
+<text x="176.0" y="296.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">55</text>
+<rect x="214" y="256" width="76" height="68" fill="#bab5a3" stroke="#fff" stroke-width="2"/>
+<text x="244" y="296.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">45</text>
+<rect x="290" y="256" width="76" height="68" fill="#d8ba8b" stroke="#fff" stroke-width="2"/>
+<text x="328.0" y="296.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">20</text>
+<rect x="366" y="256" width="76" height="68" fill="#f0be78" stroke="#fff" stroke-width="2"/>
+<text x="404.0" y="296.0" font-size="17" font-weight="600" text-anchor="middle" fill="#111">0</text>
+<text x="452" y="295.0" font-size="13" fill="#8c1f16">W = 140</text>
+<line x1="272" y1="44" x2="272" y2="332" stroke="#333" stroke-width="2"/><line x1="266" y1="48" x2="278" y2="48" stroke="#333" stroke-width="2"/><line x1="266" y1="59" x2="278" y2="59" stroke="#333" stroke-width="2"/><line x1="266" y1="70" x2="278" y2="70" stroke="#333" stroke-width="2"/><line x1="266" y1="81" x2="278" y2="81" stroke="#333" stroke-width="2"/><line x1="266" y1="92" x2="278" y2="92" stroke="#333" stroke-width="2"/><line x1="266" y1="103" x2="278" y2="103" stroke="#333" stroke-width="2"/><line x1="266" y1="114" x2="278" y2="114" stroke="#333" stroke-width="2"/><line x1="266" y1="125" x2="278" y2="125" stroke="#333" stroke-width="2"/><line x1="266" y1="136" x2="278" y2="136" stroke="#333" stroke-width="2"/><line x1="266" y1="147" x2="278" y2="147" stroke="#333" stroke-width="2"/><line x1="266" y1="158" x2="278" y2="158" stroke="#333" stroke-width="2"/><line x1="266" y1="169" x2="278" y2="169" stroke="#333" stroke-width="2"/><line x1="266" y1="180" x2="278" y2="180" stroke="#333" stroke-width="2"/><line x1="266" y1="191" x2="278" y2="191" stroke="#333" stroke-width="2"/><line x1="266" y1="202" x2="278" y2="202" stroke="#333" stroke-width="2"/><line x1="266" y1="213" x2="278" y2="213" stroke="#333" stroke-width="2"/><line x1="266" y1="224" x2="278" y2="224" stroke="#333" stroke-width="2"/><line x1="266" y1="235" x2="278" y2="235" stroke="#333" stroke-width="2"/><line x1="266" y1="246" x2="278" y2="246" stroke="#333" stroke-width="2"/><line x1="266" y1="257" x2="278" y2="257" stroke="#333" stroke-width="2"/><line x1="266" y1="268" x2="278" y2="268" stroke="#333" stroke-width="2"/><line x1="266" y1="279" x2="278" y2="279" stroke="#333" stroke-width="2"/><line x1="266" y1="290" x2="278" y2="290" stroke="#333" stroke-width="2"/><line x1="266" y1="301" x2="278" y2="301" stroke="#333" stroke-width="2"/><line x1="266" y1="312" x2="278" y2="312" stroke="#333" stroke-width="2"/><line x1="266" y1="323" x2="278" y2="323" stroke="#333" stroke-width="2"/>
+<path d="M290 42V52H290V120V120H138V188V188H214V256V256H214V324v10" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="M290 42V52H290V120V120H138V188V188H214V256V256H214V324v10" fill="none" stroke="#a5261b" stroke-width="5" stroke-linejoin="round"/>
+<text x="66" y="24" font-size="14" font-weight="700" fill="#14507f">WEST: speaks A</text><text x="438" y="24" font-size="14" font-weight="700" fill="#8a5200" text-anchor="end">EAST: speaks B</text><text x="282" y="342" font-size="12.5" fill="#333">railroad</text>
+<text x="62" y="366" font-size="13" fill="#111">Number = families that speak A, of 100. Heavy line = best border.</text><text x="62" y="383" font-size="13" fill="#8c1f16">W = families on the wrong side in that row: 620 in all, of 2,300.</text></svg>

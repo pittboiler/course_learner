@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 330" font-family="Helvetica, Arial, sans-serif" role="img"><title>Soldiers in peacetime in five countries, 1899, 1907 and 1914</title><rect width="540" height="330" fill="#fff"/>
+<line x1="50" y1="195.3" x2="530" y2="195.3" stroke="#ddd"/><text x="44" y="199.3" font-size="13" text-anchor="end" fill="#555">500</text>
+<line x1="50" y1="128.7" x2="530" y2="128.7" stroke="#ddd"/><text x="44" y="132.7" font-size="13" text-anchor="end" fill="#555">1,000</text>
+<line x1="50" y1="62.0" x2="530" y2="62.0" stroke="#ddd"/><text x="44" y="66.0" font-size="13" text-anchor="end" fill="#555">1,500</text>
+<text x="10" y="22" font-size="14" font-weight="700" fill="#111">Soldiers in peacetime, in thousands</text>
+<rect x="62" y="142.5" width="23" height="119.5" fill="#c9d6df"/>
+
+<rect x="87" y="94.8" width="23" height="167.2" fill="#7da0b8"/>
+
+<rect x="112" y="69.3" width="23" height="192.7" fill="#1f4e6b"/>
+<text x="123.5" y="64.3" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" text-anchor="middle" fill="#111" font-weight="700">1,445</text>
+<text x="99" y="280" font-size="14" text-anchor="middle" fill="#111">Russia</text>
+<rect x="158" y="185.5" width="23" height="76.5" fill="#c9d6df"/>
+
+<rect x="183" y="187.5" width="23" height="74.5" fill="#7da0b8"/>
+
+<rect x="208" y="156.1" width="23" height="105.9" fill="#1f4e6b"/>
+<text x="219.5" y="151.1" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" text-anchor="middle" fill="#111" font-weight="700">794</text>
+<text x="195" y="280" font-size="14" text-anchor="middle" fill="#111">France</text>
+<rect x="254" y="181.5" width="23" height="80.5" fill="#c9d6df"/>
+
+<rect x="279" y="178.1" width="23" height="83.9" fill="#7da0b8"/>
+
+<rect x="304" y="160.5" width="23" height="101.5" fill="#1f4e6b"/>
+<text x="315.5" y="155.5" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" text-anchor="middle" fill="#111" font-weight="700">761</text>
+<text x="291" y="280" font-size="14" text-anchor="middle" fill="#111">Germany</text>
+<rect x="350" y="215.9" width="23" height="46.1" fill="#c9d6df"/>
+
+<rect x="375" y="211.1" width="23" height="50.9" fill="#7da0b8"/>
+
+<rect x="400" y="198.3" width="23" height="63.7" fill="#1f4e6b"/>
+<text x="411.5" y="193.3" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" text-anchor="middle" fill="#111" font-weight="700">478</text>
+<text x="387" y="280" font-size="14" text-anchor="middle" fill="#111">Austria-</text>
+<text x="387" y="296" font-size="14" text-anchor="middle" fill="#111">Hungary</text>
+<rect x="446" y="227.6" width="23" height="34.4" fill="#c9d6df"/>
+
+<rect x="471" y="224.1" width="23" height="37.9" fill="#7da0b8"/>
+
+<rect x="496" y="225.6" width="23" height="36.4" fill="#1f4e6b"/>
+<text x="507.5" y="220.6" font-size="13" stroke="#fff" stroke-width="4" paint-order="stroke" text-anchor="middle" fill="#111" font-weight="700">273</text>
+<text x="483" y="280" font-size="14" text-anchor="middle" fill="#111">Italy</text>
+<line x1="50" y1="262" x2="530" y2="262" stroke="#111" stroke-width="1.5"/>
+<rect x="290" y="40" width="14" height="14" fill="#c9d6df"/><text x="309" y="52" font-size="13" fill="#111">1899</text>
+<rect x="356" y="40" width="14" height="14" fill="#7da0b8"/><text x="375" y="52" font-size="13" fill="#111">1907</text>
+<rect x="422" y="40" width="14" height="14" fill="#1f4e6b"/><text x="441" y="52" font-size="13" fill="#111">summer 1914</text>
+<text x="10" y="322" font-size="13" fill="#555">Montgelas (1925), one author for all fifteen figures</text></svg>

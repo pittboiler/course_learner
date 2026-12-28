@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" font-family="Helvetica,Arial,sans-serif">
+<rect width="560" height="330" fill="#fff"/>
+<text x="16" y="24" font-size="16" font-weight="bold" fill="#111">Votes and seats of the German Social Democrats</text>
+<rect x="16" y="36" width="12" height="12" fill="#c0392b"/><text x="33" y="47" font-size="13" fill="#111">share of votes</text>
+<rect x="140" y="36" width="12" height="12" fill="#33506b"/><text x="157" y="47" font-size="13" fill="#111">share of the 397 seats in the Reichstag</text>
+<line x1="48" x2="540" y1="282.0" y2="282.0" stroke="#444" stroke-width="1"/><text x="41" y="286.5" font-size="13" text-anchor="end" fill="#444">0%</text>
+<line x1="48" x2="540" y1="227.5" y2="227.5" stroke="#ddd" stroke-width="1"/><text x="41" y="232.0" font-size="13" text-anchor="end" fill="#444">10%</text>
+<line x1="48" x2="540" y1="173.0" y2="173.0" stroke="#ddd" stroke-width="1"/><text x="41" y="177.5" font-size="13" text-anchor="end" fill="#444">20%</text>
+<line x1="48" x2="540" y1="118.5" y2="118.5" stroke="#ddd" stroke-width="1"/><text x="41" y="123.0" font-size="13" text-anchor="end" fill="#444">30%</text>
+<line x1="48" x2="540" y1="64.0" y2="64.0" stroke="#ddd" stroke-width="1"/><text x="41" y="68.5" font-size="13" text-anchor="end" fill="#444">40%</text>
+<rect x="60.2" y="155.0" width="36" height="127.0" fill="#c0392b"/><text x="78.2" y="150.0" font-size="13" text-anchor="middle" fill="#111">23</text>
+<rect x="98.2" y="221.6" width="36" height="60.4" fill="#33506b"/><text x="116.2" y="216.6" font-size="13" text-anchor="middle" fill="#111">11</text>
+<text x="97.2" y="300" font-size="14" text-anchor="middle" fill="#111">1893</text><text x="97.2" y="318" font-size="13" text-anchor="middle" fill="#555">44 seats</text>
+<rect x="158.6" y="133.8" width="36" height="148.2" fill="#c0392b"/><text x="176.6" y="128.8" font-size="13" text-anchor="middle" fill="#111">27</text>
+<rect x="196.6" y="205.1" width="36" height="76.9" fill="#33506b"/><text x="214.6" y="200.1" font-size="13" text-anchor="middle" fill="#111">14</text>
+<text x="195.6" y="300" font-size="14" text-anchor="middle" fill="#111">1898</text><text x="195.6" y="318" font-size="13" text-anchor="middle" fill="#555">56 seats</text>
+<rect x="257.0" y="109.2" width="36" height="172.8" fill="#c0392b"/><text x="275.0" y="104.2" font-size="13" text-anchor="middle" fill="#111">32</text>
+<rect x="295.0" y="170.8" width="36" height="111.2" fill="#33506b"/><text x="313.0" y="165.8" font-size="13" text-anchor="middle" fill="#111">20</text>
+<text x="294.0" y="300" font-size="14" text-anchor="middle" fill="#111">1903</text><text x="294.0" y="318" font-size="13" text-anchor="middle" fill="#555">81 seats</text>
+<rect x="355.4" y="124.5" width="36" height="157.5" fill="#c0392b"/><text x="373.4" y="119.5" font-size="13" text-anchor="middle" fill="#111">29</text>
+<rect x="393.4" y="223.0" width="36" height="59.0" fill="#33506b"/><text x="411.4" y="218.0" font-size="13" text-anchor="middle" fill="#111">11</text>
+<text x="392.4" y="300" font-size="14" text-anchor="middle" fill="#111">1907</text><text x="392.4" y="318" font-size="13" text-anchor="middle" fill="#555">43 seats</text>
+<rect x="453.8" y="92.3" width="36" height="189.7" fill="#c0392b"/><text x="471.8" y="87.3" font-size="13" text-anchor="middle" fill="#111">35</text>
+<rect x="491.8" y="131.0" width="36" height="151.0" fill="#33506b"/><text x="509.8" y="126.0" font-size="13" text-anchor="middle" fill="#111">28</text>
+<text x="490.8" y="300" font-size="14" text-anchor="middle" fill="#111">1912</text><text x="490.8" y="318" font-size="13" text-anchor="middle" fill="#555">110 seats</text>
+</svg>

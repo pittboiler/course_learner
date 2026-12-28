@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 372" width="560" height="372" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="#b9770e"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7z" fill="#1f4e79"/></marker></defs>
+<rect width="560" height="372" fill="#fff"/>
+<rect x="6" y="30" width="270" height="300" fill="#f6f1e2" stroke="#999"/>
+<rect x="284" y="30" width="270" height="300" fill="#f6f1e2" stroke="#999"/>
+<text x="141" y="20" fill="#222" text-anchor="middle" font-weight="bold" font-size="14">Adwa, 1 March 1896</text>
+<text x="419" y="20" fill="#222" text-anchor="middle" font-weight="bold" font-size="14">Omdurman, 2 September 1898</text>
+<path d="M84 255.6L92 243.6L100 255.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M110 267.6L118 255.6L126 267.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M132 241.6L140 229.6L148 241.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M152 255.6L160 243.6L168 255.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M142 201.6L150 189.6L158 201.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M188 195.6L196 183.6L204 195.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M198 165.6L206 153.6L214 165.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M170 133.6L178 121.6L186 133.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M142 115.6L150 103.6L158 115.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M120 89.6L128 77.6L136 89.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M188 97.6L196 85.6L204 97.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M214 117.6L222 105.6L230 117.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M228 155.6L236 143.6L244 155.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M110 165.6L118 153.6L126 165.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M90 135.6L98 123.6L106 135.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M92 211.6L100 199.6L108 211.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M196 261.6L204 249.6L212 261.6z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M56 237.6L64 225.6L72 237.6z" fill="#d8cfae" stroke="#8a8468"/>
+<circle cx="34" cy="170" r="4" fill="#222"/>
+<text x="34" y="190" fill="#222" text-anchor="middle" font-weight="normal" font-size="13">Adwa</text>
+<rect x="100.0" y="220.5" width="24" height="11" fill="#1f4e79" transform="rotate(0 112 226)"/>
+<text x="112" y="284" fill="#1f4e79" text-anchor="middle" font-weight="normal" font-size="13">Albertone 4,076</text>
+<path d="M112 270V234" stroke="#1f4e79" stroke-width="1"/>
+<rect x="138.0" y="64.5" width="24" height="11" fill="#1f4e79" transform="rotate(0 150 70)"/>
+<text x="150" y="56" fill="#1f4e79" text-anchor="middle" font-weight="normal" font-size="13">Dabormida 3,800</text>
+<rect x="200.0" y="166.5" width="24" height="11" fill="#1f4e79" transform="rotate(0 212 172)"/>
+<rect x="226.0" y="170.5" width="24" height="11" fill="#1f4e79" transform="rotate(0 238 176)"/>
+<text x="214" y="206" fill="#1f4e79" text-anchor="middle" font-weight="normal" font-size="13">Arimondi 2,493</text>
+<text x="214" y="222" fill="#1f4e79" text-anchor="middle" font-weight="normal" font-size="13">Ellena 4,150</text>
+<path d="M44 196C60 236 74 262 96 240" fill="none" stroke="#b9770e" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M46 178C70 184 80 200 96 218" fill="none" stroke="#b9770e" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M58 156C90 146 126 176 126 212" fill="none" stroke="#b9770e" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M48 150C74 110 98 82 132 74" fill="none" stroke="#b9770e" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M66 150C110 134 160 146 196 164" fill="none" stroke="#b9770e" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="72" y="304" fill="#b9770e" text-anchor="middle" font-weight="bold" font-size="13">70,000</text>
+<text x="72" y="320" fill="#b9770e" text-anchor="middle" font-weight="normal" font-size="13">rifles or more</text>
+<path d="M514 30C500 90 506 140 512 176C518 220 494 270 470 330L520 330C540 280 548 220 542 170C538 120 538 80 546 30z" fill="#bcd9ee" stroke="#7fb0d0"/>
+<text x="526" y="60" fill="#2b6a94" text-anchor="middle" font-weight="normal" font-size="13">Nile</text>
+<path d="M497.0 234.3A63.3 63.3 0 0 1 499.2 109.4" fill="none" stroke="#777" stroke-dasharray="4 3"/>
+<path d="M505.4 202.0A30.1 30.1 0 0 1 503.8 142.2" fill="none" stroke="#777" stroke-dasharray="4 3"/>
+<path d="M508 190A18 18 0 0 1 508 154" fill="none" stroke="#1f4e79" stroke-width="7"/>
+<rect x="514" y="140" width="8" height="16" fill="#1f4e79"/>
+<rect x="514" y="204" width="8" height="16" fill="#1f4e79"/>
+<text x="470" y="140" fill="#555" text-anchor="end" font-weight="normal" font-size="13">3,000 yards</text>
+<path d="M473 137L484 128" stroke="#777"/>
+<text x="481" y="112" fill="#1f4e79" text-anchor="middle" font-weight="normal" font-size="13">Kitchener 25,800</text>
+<path d="M459 67.7L470 51.2L481 67.7z" fill="#d8cfae" stroke="#8a8468"/>
+<path d="M436 63.0L446 48.0L456 63.0z" fill="#d8cfae" stroke="#8a8468"/>
+<text x="424" y="82" fill="#6b6440" text-anchor="middle" font-weight="normal" font-size="13">Kerreri hills</text>
+<path d="M460 247.0L470 232.0L480 247.0z" fill="#d8cfae" stroke="#8a8468"/>
+<text x="440" y="268" fill="#6b6440" text-anchor="middle" font-weight="normal" font-size="13">Surgham hill</text>
+<path d="M322 176C370 170 420 168 472 171" fill="none" stroke="#b9770e" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M330 230C376 218 410 204 448 192" fill="none" stroke="#b9770e" stroke-width="2.4" marker-end="url(#a)"/>
+<path d="M330 130C370 110 400 100 432 96" fill="none" stroke="#b9770e" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="330" y="196" fill="#b9770e" text-anchor="middle" font-weight="bold" font-size="13">52,000</text>
+<text x="400" y="318" fill="#222" text-anchor="middle" font-weight="normal" font-size="13">city of Omdurman, 8 km south</text>
+<text x="548" y="240" fill="#1f4e79" text-anchor="end" font-weight="normal" font-size="13">gunboats</text>
+<rect x="12.0" y="344.5" width="24" height="11" fill="#1f4e79" transform="rotate(0 24 350)"/>
+<text x="42" y="354" fill="#1f4e79" text-anchor="start" font-weight="normal" font-size="13">European-led brigade (number of rifles)</text>
+<path d="M300 350H330" fill="none" stroke="#b9770e" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="338" y="354" fill="#b9770e" text-anchor="start" font-weight="normal" font-size="13">African army</text>
+<path d="M452 350H518M452 346V354M518 346V354" stroke="#222" fill="none"/>
+<text x="524.0" y="354" fill="#222" text-anchor="start" font-weight="normal" font-size="13">4 km</text>
+</svg>

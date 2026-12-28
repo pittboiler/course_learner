@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" font-family="Helvetica, Arial, sans-serif" role="img"><title>Money voted for new warships, 1904 to 1912</title>
+<rect width="540" height="360" fill="#fff"/>
+<text x="12" y="22" font-size="15" font-weight="700" fill="#111">Money voted for new warships, million pounds a year</text>
+<line x1="52" y1="314.0" x2="448" y2="314.0" stroke="#ddd"/><text x="44" y="319.0" font-size="13" text-anchor="end" fill="#444">0</text>
+<line x1="52" y1="247.0" x2="448" y2="247.0" stroke="#ddd"/><text x="44" y="252.0" font-size="13" text-anchor="end" fill="#444">5</text>
+<line x1="52" y1="180.0" x2="448" y2="180.0" stroke="#ddd"/><text x="44" y="185.0" font-size="13" text-anchor="end" fill="#444">10</text>
+<line x1="52" y1="113.0" x2="448" y2="113.0" stroke="#ddd"/><text x="44" y="118.0" font-size="13" text-anchor="end" fill="#444">15</text>
+<line x1="52" y1="46.0" x2="448" y2="46.0" stroke="#ddd"/><text x="44" y="51.0" font-size="13" text-anchor="end" fill="#444">20</text>
+<text x="52.0" y="334" font-size="13" text-anchor="middle" fill="#444">1904</text>
+<text x="101.5" y="334" font-size="13" text-anchor="middle" fill="#444">1905</text>
+<text x="151.0" y="334" font-size="13" text-anchor="middle" fill="#444">1906</text>
+<text x="200.5" y="334" font-size="13" text-anchor="middle" fill="#444">1907</text>
+<text x="250.0" y="334" font-size="13" text-anchor="middle" fill="#444">1908</text>
+<text x="299.5" y="334" font-size="13" text-anchor="middle" fill="#444">1909</text>
+<text x="349.0" y="334" font-size="13" text-anchor="middle" fill="#444">1910</text>
+<text x="398.5" y="334" font-size="13" text-anchor="middle" fill="#444">1911</text>
+<text x="448.0" y="334" font-size="13" text-anchor="middle" fill="#444">1912</text>
+<line x1="151.0" y1="50" x2="151.0" y2="314" stroke="#999" stroke-dasharray="4 4"/><text x="151.0" y="44" font-size="13" text-anchor="middle" fill="#555">Dreadnought</text>
+<line x1="299.5" y1="50" x2="299.5" y2="314" stroke="#999" stroke-dasharray="4 4"/><text x="299.5" y="44" font-size="13" text-anchor="middle" fill="#555">scare</text>
+<polyline fill="none" stroke="#1a6fb5" stroke-width="3" points="52.0,133.0 101.5,162.7 151.0,168.5 200.5,190.4 250.0,197.9 299.5,163.6 349.0,113.6 398.5,78.6 448.0,82.6"/>
+<circle cx="52.0" cy="133.0" r="4" fill="#1a6fb5"/>
+<circle cx="101.5" cy="162.7" r="4" fill="#1a6fb5"/>
+<circle cx="151.0" cy="168.5" r="4" fill="#1a6fb5"/>
+<circle cx="200.5" cy="190.4" r="4" fill="#1a6fb5"/>
+<circle cx="250.0" cy="197.9" r="4" fill="#1a6fb5"/>
+<circle cx="299.5" cy="163.6" r="4" fill="#1a6fb5"/>
+<circle cx="349.0" cy="113.6" r="4" fill="#1a6fb5"/>
+<circle cx="398.5" cy="78.6" r="4" fill="#1a6fb5"/>
+<circle cx="448.0" cy="82.6" r="4" fill="#1a6fb5"/>
+<text x="458.0" y="87.6" font-size="14" font-weight="700" fill="#1a6fb5">Britain</text>
+<polyline fill="none" stroke="#c0392b" stroke-width="3" points="52.0,256.7 101.5,250.8 151.0,244.8 200.5,234.8 250.0,209.5 299.5,177.6 349.0,161.3 398.5,157.1 448.0,160.0"/>
+<circle cx="52.0" cy="256.7" r="4" fill="#c0392b"/>
+<circle cx="101.5" cy="250.8" r="4" fill="#c0392b"/>
+<circle cx="151.0" cy="244.8" r="4" fill="#c0392b"/>
+<circle cx="200.5" cy="234.8" r="4" fill="#c0392b"/>
+<circle cx="250.0" cy="209.5" r="4" fill="#c0392b"/>
+<circle cx="299.5" cy="177.6" r="4" fill="#c0392b"/>
+<circle cx="349.0" cy="161.3" r="4" fill="#c0392b"/>
+<circle cx="398.5" cy="157.1" r="4" fill="#c0392b"/>
+<circle cx="448.0" cy="160.0" r="4" fill="#c0392b"/>
+<text x="458.0" y="165.0" font-size="14" font-weight="700" fill="#c0392b">Germany</text>
+<text x="59.4" y="123.0" font-size="13" text-anchor="middle" fill="#1a6fb5" stroke="#fff" stroke-width="3" paint-order="stroke">13.5</text>
+<text x="250.0" y="186.9" font-size="13" text-anchor="middle" fill="#1a6fb5" stroke="#fff" stroke-width="3" paint-order="stroke">8.7</text>
+<text x="448.0" y="71.6" font-size="13" text-anchor="middle" fill="#1a6fb5" stroke="#fff" stroke-width="3" paint-order="stroke">17.3</text>
+<text x="59.4" y="276.7" font-size="13" text-anchor="middle" fill="#c0392b" stroke="#fff" stroke-width="3" paint-order="stroke">4.3</text>
+<text x="250.0" y="230.5" font-size="13" text-anchor="middle" fill="#c0392b" stroke="#fff" stroke-width="3" paint-order="stroke">7.8</text>
+<text x="448.0" y="181.0" font-size="13" text-anchor="middle" fill="#c0392b" stroke="#fff" stroke-width="3" paint-order="stroke">11.5</text>
+<text x="52" y="353" font-size="12" fill="#666">Source: Naval Annual, 1913 and 1914</text></svg>

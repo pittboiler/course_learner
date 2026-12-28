@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" font-family="Helvetica,Arial,sans-serif"><rect width="560" height="340" fill="#fff"/>
+<text x="14" y="24" font-size="16" font-weight="bold" fill="#111">Three votes in the House of Commons on votes for women</text>
+<rect x="128" y="36" width="12" height="12" fill="#2e7d4f"/><text x="145" y="47" font-size="13" fill="#111">for the bill</text><rect x="238" y="36" width="12" height="12" fill="#8a4b6b"/><text x="255" y="47" font-size="13" fill="#111">against</text>
+<text x="118" y="89" font-size="14" text-anchor="end" fill="#111">12 July 1910</text>
+<rect x="128" y="62" width="382.7" height="21" fill="#2e7d4f"/><text x="516.7" y="78" font-size="14" fill="#111">299</text>
+<rect x="128" y="85" width="243.2" height="21" fill="#8a4b6b"/><text x="377.2" y="101" font-size="14" fill="#111">190</text>
+<text x="118" y="183" font-size="14" text-anchor="end" fill="#111">5 May 1911</text>
+<rect x="128" y="156" width="326.4" height="21" fill="#2e7d4f"/><text x="460.4" y="172" font-size="14" fill="#111">255</text>
+<rect x="128" y="179" width="112.6" height="21" fill="#8a4b6b"/><text x="246.6" y="195" font-size="14" fill="#111">88</text>
+<text x="118" y="277" font-size="14" text-anchor="end" fill="#111">28 March 1912</text>
+<rect x="128" y="250" width="266.2" height="21" fill="#2e7d4f"/><text x="400.2" y="266" font-size="14" fill="#111">208</text>
+<rect x="128" y="273" width="284.2" height="21" fill="#8a4b6b"/><text x="418.2" y="289" font-size="14" fill="#111">222</text>
+<path d="M14 128H120" stroke="#999" stroke-width="1.2" stroke-dasharray="4 4"/><text x="128" y="132" font-size="13" font-style="italic" fill="#444">18 November 1910: Black Friday</text>
+<path d="M14 222H120" stroke="#999" stroke-width="1.2" stroke-dasharray="4 4"/><text x="128" y="226" font-size="13" font-style="italic" fill="#444">November 1911 and early March 1912: windows broken</text>
+<text x="14" y="326" font-size="13" fill="#555">None of the three became law.</text></svg>

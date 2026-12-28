@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 372" font-family="Helvetica, Arial, sans-serif"><title>Four clues in the Dreyfus Affair and when officers and the public knew them</title><rect width="560" height="372" fill="#fff"/>
+<rect x="24" y="12" width="13" height="13" fill="#24364f"/><text x="43" y="23" font-size="13" fill="#111">officers only</text>
+<rect x="150" y="12" width="13" height="13" fill="#d9a441"/><text x="169" y="23" font-size="13" fill="#111">a rumor</text>
+<rect x="240" y="12" width="13" height="13" fill="#9cc3e6"/><text x="259" y="23" font-size="13" fill="#111">public</text>
+<line x1="71.3" y1="40" x2="71.3" y2="318" stroke="#ddd"/>
+<line x1="165.0" y1="40" x2="165.0" y2="318" stroke="#ddd"/>
+<line x1="259.0" y1="40" x2="259.0" y2="318" stroke="#ddd"/>
+<line x1="352.8" y1="40" x2="352.8" y2="318" stroke="#ddd"/>
+<line x1="446.5" y1="40" x2="446.5" y2="318" stroke="#ddd"/>
+<text x="117.7" y="334" font-size="13" text-anchor="middle" fill="#333">1895</text>
+<text x="211.8" y="334" font-size="13" text-anchor="middle" fill="#333">1896</text>
+<text x="305.5" y="334" font-size="13" text-anchor="middle" fill="#333">1897</text>
+<text x="399.2" y="334" font-size="13" text-anchor="middle" fill="#333">1898</text>
+<text x="493.0" y="334" font-size="13" text-anchor="middle" fill="#333">1899</text>
+<line x1="68.7" y1="40" x2="68.7" y2="318" stroke="#b23a48" stroke-dasharray="4 3" stroke-width="1.4"/><text x="68.7" y="352" font-size="13" text-anchor="middle" fill="#7c1f2c">guilty</text>
+<line x1="355.8" y1="40" x2="355.8" y2="318" stroke="#b23a48" stroke-dasharray="4 3" stroke-width="1.4"/><text x="355.8" y="352" font-size="13" text-anchor="middle" fill="#7c1f2c">J&#8217;accuse</text>
+<line x1="511.0" y1="40" x2="511.0" y2="318" stroke="#b23a48" stroke-dasharray="4 3" stroke-width="1.4"/><text x="511.0" y="352" font-size="13" text-anchor="middle" fill="#7c1f2c">Rennes</text>
+<text x="24" y="63" font-size="14" font-weight="700" stroke="#fff" stroke-width="5" paint-order="stroke" fill="#111">1. The torn letter</text>
+<rect x="46.3" y="70" width="199.3" height="22" fill="#24364f"/>
+<rect x="245.7" y="70" width="294.3" height="22" fill="#9cc3e6"/>
+<text x="24" y="129" font-size="14" font-weight="700" stroke="#fff" stroke-width="5" paint-order="stroke" fill="#111">2. The secret file shown to the judges</text>
+<rect x="68.2" y="136" width="15.9" height="22" fill="#24364f"/>
+<rect x="84.1" y="136" width="146.9" height="22" fill="#d9a441"/>
+<rect x="231.0" y="136" width="309.0" height="22" fill="#9cc3e6"/>
+<text x="24" y="195" font-size="14" font-weight="700" stroke="#fff" stroke-width="5" paint-order="stroke" fill="#111">3. Esterhazy's handwriting</text>
+<rect x="225.9" y="202" width="115.1" height="22" fill="#24364f"/>
+<rect x="340.9" y="202" width="199.1" height="22" fill="#9cc3e6"/>
+<text x="24" y="261" font-size="14" font-weight="700" stroke="#fff" stroke-width="5" paint-order="stroke" fill="#111">4. The letter that names Dreyfus</text>
+<rect x="243.6" y="268" width="121.2" height="22" fill="#24364f"/>
+<rect x="364.8" y="268" width="175.2" height="22" fill="#9cc3e6"/>
+<line x1="414.7" y1="264" x2="414.7" y2="294" stroke="#b23a48" stroke-width="3"/><text x="410.7" y="260" font-size="13" stroke="#fff" stroke-width="5" paint-order="stroke" fill="#7c1f2c">forgery confessed</text>
+</svg>
