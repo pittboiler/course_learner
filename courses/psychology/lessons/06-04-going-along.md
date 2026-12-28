@@ -110,4 +110,4 @@ The ratio is $1.5$, and the odds are $1.5$ to 1: 60 percent. The act said little
 
 - **Backward:** Counting independent voices is what averaging many estimates did in [4.5](04-05-experts-and-formulas.md).
 - **Forward:** What happens when "we" and "they" are added is [6.5](06-05-us-and-them.md).
-- **Sideways:** Whether such studies show that nobody has a firm character is argued in [`ethics` 4.3](../../ethics/lessons/04-03-modern-virtue-ethics.md). Weber's question, why people take an order as *rightful*, is [`social-theory` 4.3](../../social-theory/lessons/04-03-domination-and-the-three-types-of-authority.md).
+- **Sideways:** Whether such studies show that nobody has a firm character is argued in [`ethics` 4.3](../../ethics/lessons/04-03-modern-virtue-ethics.md). Weber's question, why people take an order as *rightful*, is [`social-theory` 4.3](../../social-theory/lessons/04-03-domination-and-the-three-types-of-authority.md). What historians have made of a police battalion that was ordered to shoot civilians in 1942, and of the few who stepped out, is in [`world-war-2` 6.2](../../world-war-2/lessons/06-02-the-shootings.md).

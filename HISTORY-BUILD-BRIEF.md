@@ -94,7 +94,8 @@ Never ask for a date or a name by itself. Everything is open book.
 ## Maps and figures
 
 Maps are the field's main figure. They come from one shared base-map tool,
-[tools/histmap.py](tools/histmap.py), so every course uses the same coastlines and style. A map answers
+[tools/histmap.py](tools/histmap.py), so every course uses the same coastlines and style. It covers Europe, the
+Mediterranean, and Asia from India to Hawaii (`base='east'`, picked by itself for maps east of about 60°E). A map answers
 one question, carries at most about a dozen labels, and is marked "schematic". Dates go on arrows. Use
 Mermaid for family trees and cause chains, and a plain SVG timeline when the order of events is the point.
 
@@ -163,7 +164,7 @@ Run them from the course's own build folder, `.build/<course-id>/`.
 go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
 reviewer missed, so act on what it reports.
 
-**What went wrong in the first eight courses, so check for it:**
+**What went wrong in the first nine courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -216,3 +217,13 @@ reviewer missed, so act on what it reports.
 - Problems labeled "Problem 1." instead of `**P1 (🟢)**`. The app finds a problem by that label, so five lessons had no
   answer boxes. `mk.py` now warns.
 - A site that refuses automated reading. Leave it and use another source; don't fetch it some other way.
+- Our own reader calling itself a browser. `src.py` now says that it is `study-notes/1.0`, so that a site can say no.
+- Two counts set up as rivals that measure different things. At Imphal one Japanese figure adds the men in hospital to
+  the dead, and the other covers three divisions only. Write down for each count who, where, when and what is in it.
+- A true quotation about something else. Himmler's "It appalled everyone" is about June 1934, and Jodl's "God of War"
+  is a warning, not praise. Read the sentences before and after.
+- A scene that comes from a short story, told as testimony (Singapore, 1942). Ask what kind of text the source is.
+- A sum that the source itself doesn't vouch for (the profit on Bengal's rice). Quote the doubt with the number.
+- A number that nobody seems to have given. No source we could open has 20,000 resistance fighters in Paris; 20,000 is
+  what one table gives for the German garrison. If a figure can't be found again, replace it.
+- "Nobody could have", "only after the war", "no ally ever". Such words are nearly always too strong; look for the exception.

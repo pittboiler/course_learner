@@ -109,4 +109,4 @@ $1 + 0.06 - 0.12 = 0.94$ and $1 + 0.12 - 0.04 = 1.08$.
 
 - **Backward:** Fewer children ([4.6](04-06-fewer-children.md)) and more paid work went together, and each made the other easier. That the record misses what women did was a warning of [1.4](01-04-how-do-we-know.md).
 - **Forward:** [7.3](07-03-the-great-leveling-and-after.md) turns to inequality between households.
-- **Sideways:** Paid hours against time at home is the choice under a budget of [`micro-refresher` 1.2](../../micro-refresher/lessons/01-02-utility-maximization-marshallian-demand.md), with time as the thing being spent.
+- **Sideways:** Paid hours against time at home is the choice under a budget of [`micro-refresher` 1.2](../../micro-refresher/lessons/01-02-utility-maximization-marshallian-demand.md), with time as the thing being spent. Which countries drafted women for war work, and which never did, is in [`world-war-2` 5.3](../../world-war-2/lessons/05-03-arsenals.md).

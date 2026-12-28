@@ -116,4 +116,4 @@ Each unit of gold carries 4 units of money, so by 16: from 200 to 184.
 
 - **Backward:** The lever is that of [6.1](06-01-money-made-of-gold.md).
 - **Forward:** [6.3](06-03-leaving-gold.md) uses the countries that let go of it.
-- **Sideways:** Why sound banks can be run on is [`economics-of-debt` 3.1](../../economics-of-debt/lessons/03-01-diamond-dybvig.md). How falling prices and debts feed each other is [`economics-of-debt` 4.1](../../economics-of-debt/lessons/04-01-fishers-debt-deflation-formalized.md).
+- **Sideways:** Why sound banks can be run on is [`economics-of-debt` 3.1](../../economics-of-debt/lessons/03-01-diamond-dybvig.md). How falling prices and debts feed each other is [`economics-of-debt` 4.1](../../economics-of-debt/lessons/04-01-fishers-debt-deflation-formalized.md). What the Depression did to the German parliament, seat by seat, is counted in [`world-war-2` 1.1](../../world-war-2/lessons/01-01-january-1933.md).

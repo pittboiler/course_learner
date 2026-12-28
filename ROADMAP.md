@@ -449,7 +449,7 @@ Four courses on debt, one in each new field plus one in Economics & Finance, as 
 
 ## History
 
-Human history from the first people to the present: 44 courses, about 1,282 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
+Human history from the first people to the present: 44 courses, about 1,284 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
 
 ### Ancient world
 
@@ -509,7 +509,7 @@ Human history from the first people to the present: 44 courses, about 1,282 less
 | `modern-latin-america` | Modern Latin America | 1830–today | ~30 | colonial-latin-america | 23 | Caudillos and liberals, the Mexican Revolution, Peron and Vargas, Cuba, the coups and the disappeared, the return of democracy, and the drug wars. |
 | `russia-and-the-soviet-union` | Russia & the Soviet Union | 1547–1991 | ~34 | — | 24 | Ivan and Peter, serfdom and its end, 1905 and 1917, civil war, Stalin, the war, and the long decline to 1991. |
 | `world-war-1` | World War I | 1914–1923 | 32 | — | 8 | From the first battles to the settlement: the trenches, the global war, the home fronts, the collapse of four empires, and a failed peace. |
-| `world-war-2` | World War II | 1931–1945 | ~36 | world-war-1 | 9 | The rise of the dictators, Asia's war from 1931, the fall of France, the Eastern Front, the Pacific, bombing, occupation, and the end. |
+| `world-war-2` | World War II | 1931–1945 | 38 | world-war-1 | 9 | The rise of the dictators, Asia's war from 1931, the fall of France, the Eastern Front, the Pacific, bombing, occupation, and the end. |
 | `holocaust` | The Holocaust | 1933–1945 | ~22 | world-war-2 | 26 | From exclusion to mass murder: the perpetrators, the ghettos, the shootings, the camps, resistance, bystanders, the trials, and the denial. |
 | `cold-war` | The Cold War | 1945–1991 | ~32 | — | 25 | Two blocs and everyone between them: Berlin, Korea, Cuba, Vietnam, decolonization and the proxy wars, detente, and 1989. |
 | `modern-china` | Modern China | 1839–today | ~30 | — | 32 | The Opium Wars and the Taiping, 1911, the warlords, Japan's invasion, Mao, the famine and the Cultural Revolution, and reform and rise. |

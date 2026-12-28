@@ -4,7 +4,7 @@
 
 ## Goal
 
-In August 1914 every army marched with a plan for a short war. By Christmas every plan had failed, about a million men were dead, and nobody had won. The war then went on for four more years, on three continents and every ocean. It killed some ten million soldiers and millions of other people, and it brought down the rulers of Russia, Germany, Austria-Hungary and the Ottoman Empire. This course follows it from the burning of Louvain to the last treaty in 1923. It goes into the trenches, and also into kitchens and shell factories, along carriers' paths in East Africa, and on the roads on which the Armenians were killed. One question runs through it. When the plans had failed, why did it take four more years to stop, and did the peace that followed end it? You will finish able to tell the story in order, to test famous claims about it with numbers and documents, and to argue your own answer. The course leaves the causes of the war to `road-to-1914`, the theory of failed peace to `international-relations`, and the rise of Hitler to `world-war-2`.
+In August 1914 every army marched with a plan for a short war. By Christmas every plan had failed, about a million men were dead, and nobody had won. The war then went on for four more years, on three continents and every ocean. It killed some ten million soldiers and millions of other people, and it brought down the rulers of Russia, Germany, Austria-Hungary and the Ottoman Empire. This course follows it from the burning of Louvain to the last treaty in 1923. It goes into the trenches, and also into kitchens and shell factories, along carriers' paths in East Africa, and on the roads on which the Armenians were killed. One question runs through it. When the plans had failed, why did it take four more years to stop, and did the peace that followed end it? You will finish able to tell the story in order, to test famous claims about it with numbers and documents, and to argue your own answer. The course leaves the causes of the war to `road-to-1914`, the theory of failed peace to `international-relations`, and the rise of Hitler to [`world-war-2`](../world-war-2/syllabus.md).
 
 **Scope discipline.**
 
@@ -17,7 +17,7 @@ In August 1914 every army marched with a plan for a short war. By Christmas ever
 | Speech in wartime America as law | [`constitutional-law`](../constitutional-law/syllabus.md) [6.1](../constitutional-law/lessons/06-01-incitement-from-clear-and-present-danger-to-brandenburg.md) | What governments forbade, and who said no (4.4) |
 | The gold standard and its end | [`economic-history`](../economic-history/syllabus.md) [6.1](../economic-history/lessons/06-01-money-made-of-gold.md) | A sentence and a link (4.1) |
 | 1917 inside Russia, the civil war; the Ottoman state; China after 1919 | `russia-and-the-soviet-union`, `ottoman-empire`, `modern-china` (planned) | What each did to the war and to the peace (5.1, 6.1, 7.1, 7.4) |
-| The rise of Hitler, and the war that came after | `world-war-2`, `holocaust` (planned) | The lie about a "stab in the back", when it was new (6.3) |
+| The rise of Hitler, and the war that came after | [`world-war-2`](../world-war-2/syllabus.md), `holocaust` (planned) | The lie about a "stab in the back", when it was new (6.3) |
 
 ## How practice works in this course
 

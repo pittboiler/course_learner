@@ -3407,7 +3407,7 @@ Lesson [1.1](lessons/01-01-louvain.md) tells it in one paragraph. The whole stor
 | **Percentages, shares and rates** | [`arithmetic-number-sense` 2.3](../arithmetic-number-sense/lessons/02-03-ratios-proportions-percents.md) |
 | **An average over many voyages:** expected value | [`prob-stat-refresher` 2.1](../prob-stat-refresher/lessons/02-01-expectation-variance-moments.md) |
 
-**What comes next:** `world-war-2`, `holocaust`, `russia-and-the-soviet-union`, `ottoman-empire`, `modern-middle-east`, `modern-china`.
+**What comes next:** [`world-war-2`](../world-war-2/syllabus.md), `holocaust`, `russia-and-the-soviet-union`, `ottoman-empire`, `modern-middle-east`, `modern-china`.
 
 **Arithmetic.** The worked examples use multiplication, division and percentages. Two small models turn up: the two clocks of an attack ([2.2](lessons/02-02-why-attacks-failed.md)) and the carrier who eats his own load ([3.4](lessons/03-04-the-carriers.md)). Two lessons take one yearly total from another to find [excess deaths](#excess-deaths) ([4.3](lessons/04-03-the-turnip-winter.md), [6.4](lessons/06-04-the-other-killer.md)).
 
