@@ -1017,28 +1017,41 @@ function wireAnswerForm(idPrefix, onSubmit, storageKey) {
 }
 
 /* Inject a collapsible Apple-Pencil workspace right under each problem (P1/P2/P3
-   and the Flashback), each wired to grade that specific problem. Built lazily on
+   and the Flashback), each wired to grade that specific problem. A problem is everything
+   from its label to the next label, the solutions, or the next section: quoted sources,
+   tables and (a)/(b) parts included, so the box never splits a problem. Built lazily on
    first open so the canvas sizes to a visible width. Returns how many it added. */
 function attachProblemWorkspaces(mdEl, gradeOne, keyFor) {
   if (!mdEl) return 0;
   const spots = [];
   let inProblems = false;
-  for (const el of [...mdEl.children]) {
-    if (el.tagName === "H2") inProblems = /problem/i.test(el.textContent);
+  let seenFlashback = false;
+  let current = null; // the problem being read; `after` moves on to its latest block
+  for (const el of mdEl.children) {
+    if (el.tagName === "H2") {
+      inProblems = /problem/i.test(el.textContent);
+      current = null;
+      if (!seenFlashback && /flashback/i.test(el.textContent)) {
+        seenFlashback = true;
+        current = { label: "Flashback", after: null };
+        spots.push(current);
+      }
+      continue;
+    }
+    if (el.tagName === "DETAILS") { current = null; continue; } // the solutions
     if (inProblems && el.tagName === "P") {
       const strong = el.querySelector("strong");
       const m = strong && strong.textContent.trim().match(/^P(\d)\b/);
-      if (m) spots.push({ label: "P" + m[1], after: el });
+      if (m) {
+        current = { label: "P" + m[1], after: el };
+        spots.push(current);
+        continue;
+      }
     }
+    if (current && el.tagName !== "HR") current.after = el;
   }
-  // The Flashback retrieval problem: first paragraph under the Flashback heading.
-  const fbH = [...mdEl.querySelectorAll("h2")].find((h) => /flashback/i.test(h.textContent));
-  if (fbH) {
-    let n = fbH.nextElementSibling;
-    while (n && n.tagName !== "P") n = n.nextElementSibling;
-    if (n) spots.push({ label: "Flashback", after: n });
-  }
-  for (const { label, after } of spots) {
+  const placed = spots.filter((s) => s.after); // an empty Flashback section gets no box
+  for (const { label, after } of placed) {
     const d = document.createElement("details");
     d.className = "work-drawer";
     const idPrefix = "work-" + label;
@@ -1054,7 +1067,7 @@ function attachProblemWorkspaces(mdEl, gradeOne, keyFor) {
       wireAnswerForm(idPrefix, gradeOne(label), keyFor ? keyFor(label) : null);
     });
   }
-  return spots.length;
+  return placed.length;
 }
 
 function feedbackHTML(result, extraMd = "") {
