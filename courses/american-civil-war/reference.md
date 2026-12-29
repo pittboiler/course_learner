@@ -3211,7 +3211,7 @@ That voters were frightened with murder isn't in dispute. Even James Garner gran
 - **Hardly.** Allan Peskin (1973): the railroad never came, and Hayes had already meant to do the rest.
 - **An informal understanding.** Michael Les Benedict accepts one, but Congress already had the votes to finish the count.
 
-**Crux:** would Hayes have kept the two guards if nobody had met at Wormley's hotel? **What would help:** what he wrote before 26 February. On 4 February he wanted "an end to all that", except in emergencies that he couldn't think of.
+**Crux:** would Hayes have kept the two guards if nobody had met at Wormley's hotel? **What would help:** what he wrote before 26 February. On 4 February he wanted "an end of all that", except in emergencies that he couldn't think of.
 
 *See* [9.3](lessons/09-03-1877.md), [Compromise of 1877](#compromise-of-1877)
 
@@ -3317,7 +3317,7 @@ This course comes after [`american-history-1`](../american-history-1/reference.m
 | **Names on stone:** how another war counted and buried its dead | [`world-war-1` 7.5](../world-war-1/lessons/07-05-names-on-stone.md) |
 | **A city under siege, bombers over cities, and the count of a far greater war** | [`world-war-2` 5.2](../world-war-2/lessons/05-02-leningrad.md), [`world-war-2` 7.2](../world-war-2/lessons/07-02-the-bombers.md), [`world-war-2` 8.6](../world-war-2/lessons/08-06-counting.md) |
 
-**What comes next:** `american-history-2` for the years after 1877, the loss of the vote, and the wars on the Plains. `british-empire` for London's side of the cotton story.
+**What comes next:** [`american-history-2`](../american-history-2/syllabus.md) for the years after 1877, the loss of the vote, and the wars on the Plains. `british-empire` for London's side of the cotton story.
 
 **Arithmetic.** The worked examples use multiplication, division, percentages and an index with a base of 100, all in [`arithmetic-number-sense` 2.3](../arithmetic-number-sense/lessons/02-03-ratios-proportions-percents.md). See also [price index](#price-index).
 

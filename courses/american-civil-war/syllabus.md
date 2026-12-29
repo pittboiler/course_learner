@@ -15,7 +15,7 @@ In 1860 nearly four million people in the United States were slaves, and their p
 | Debt peonage, the crop lien and convict leasing | [`history-of-debt`](../history-of-debt/syllabus.md) [4.3](../history-of-debt/lessons/04-03-debt-peonage-after-slavery.md) | How sharecropping began, and one family's year (7.4) |
 | What slavery earned, and for whom | [`economic-history`](../economic-history/syllabus.md) [3.2](../economic-history/lessons/03-02-slavery-and-the-atlantic-economy.md) | Who owned whom in 1860, and what they had to lose (1.3) |
 | Why the planters kept their power after emancipation, as theory | [`institutions-and-development`](../institutions-and-development/syllabus.md) [2.4](../institutions-and-development/lessons/02-04-de-jure-and-de-facto-power.md) | How it was done, county by county (9.1–9.3) |
-| Jim Crow, the later wars on the plains, the Gilded Age | `american-history-2` (planned) | A look ahead in the last lesson (9.4) |
+| Jim Crow, the later wars on the plains, the Gilded Age | [`american-history-2`](../american-history-2/syllabus.md) | A look ahead in the last lesson (9.4) |
 | Britain's empire and its cotton | `british-empire` (planned) | Why London stayed out (3.2) |
 
 ## How practice works in this course

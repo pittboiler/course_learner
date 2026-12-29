@@ -110,4 +110,4 @@ $210 - 0.2\times350 = 140$. Check: the quota is 140, the harvest 280, and $280 -
 
 - **Backward:** This is the last bend of the line that began in [1.1](01-01-a-thousand-years-in-one-line.md).
 - **Forward:** [7.7](07-07-do-roman-roads-still-matter.md) asks how to tell a real pattern from a lucky one.
-- **Sideways:** Convergence among similar countries is predicted by [`macro-refresher` 2.4](../../macro-refresher/lessons/02-04-the-solow-model.md). Selecting on the outcome is treated in [`econometrics` 3.1](../../econometrics/lessons/03-01-potential-outcomes-identification.md).
+- **Sideways:** Convergence among similar countries is predicted by [`macro-refresher` 2.4](../../macro-refresher/lessons/02-04-the-solow-model.md). Selecting on the outcome is treated in [`econometrics` 3.1](../../econometrics/lessons/03-01-potential-outcomes-identification.md). What the end of the good years did to a steel town in Ohio is told in [`american-history-2` 9.3](../../american-history-2/lessons/09-03-rust.md).

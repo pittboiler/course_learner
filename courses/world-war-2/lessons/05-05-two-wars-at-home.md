@@ -166,4 +166,4 @@ Question 28 asked for "unqualified allegiance to the United States" and also ask
 
 - **Backward:** [5.3](05-03-arsenals.md) showed who worked in the war plants. Here you see who had to fight to get in. [4.1](04-01-pearl-harbor.md) is the attack that set off the fear.
 - **Forward:** [8.6](08-06-counting.md) comes back to counts like the one for Sétif. Who counted, and what was the number for?
-- **Sideways:** [`constitutional-law` 5.2](../../constitutional-law/lessons/05-02-the-tiers-of-scrutiny.md) takes Korematsu's case as law. It asks how closely a court should look when a government sorts people by race.
+- **Sideways:** [`constitutional-law` 5.2](../../constitutional-law/lessons/05-02-the-tiers-of-scrutiny.md) takes Korematsu's case as law. It asks how closely a court should look when a government sorts people by race. The same war at home in America, from the pay envelopes to the GI Bill, is told in [`american-history-2` 5.4](../../american-history-2/lessons/05-04-the-war-at-home.md).

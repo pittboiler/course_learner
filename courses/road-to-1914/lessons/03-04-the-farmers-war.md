@@ -189,4 +189,4 @@ Campbell-Bannerman, at Southampton in July, said that he objected "not merely on
 
 - **Backward:** in [3.3](03-03-adwa-and-omdurman.md) modern rifles stood on one side of the plain. Here both sides had them, and the men who attacked over open ground were British.
 - **Forward:** [3.5](03-05-the-order-of-2-october.md) goes next door, to a war in which the order to drive a people into the desert was written down and read aloud.
-- **Sideways:** `british-empire` will take up what came of article eight in the Union of South Africa.
+- **Sideways:** `british-empire` will take up what came of article eight in the Union of South Africa. America's own colonial war of the same years, in the Philippines, is told in [`american-history-2` 3.1](../../american-history-2/lessons/03-01-manila.md).

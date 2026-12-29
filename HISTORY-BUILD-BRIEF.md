@@ -166,7 +166,7 @@ Run them from the course's own build folder, `.build/<course-id>/`.
 go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
 reviewer missed, so act on what it reports.
 
-**What went wrong in the first eleven courses, so check for it:**
+**What went wrong in the first twelve courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -255,3 +255,14 @@ reviewer missed, so act on what it reports.
 - A memoir read against its author. General Howard himself reports how the freed people on Edisto Island resisted him.
   Read the whole passage before writing that a man hides something.
 - A quotation that has lost the clause which changes its meaning (Grant's dispatch before Shiloh). Read to the full stop.
+- "Nobody spoke for them", "it was hardly mentioned". A famous article counted one mention of the army tests in the
+  debate of 1924; at least five congressmen raised them. Search the printed record before saying what isn't in it.
+- A rise that is partly a longer list. Murder seems to soar after 1920 because more states joined the count. Work it out
+  again for the places that were counted all along.
+- Two figures on different bases in one comparison (soldiers abroad with and without the fleet). Say what each includes.
+- An old series where the official one has been revised. The war of 1941 to 1945 cost 364 billion dollars by the old
+  Treasury books and 353 by today's budget tables. Name the table.
+- The recent past. Set a last day for the course and tell nothing after it. Date every statement that a court or a count
+  can still change. Give presidents of both parties the same kind of entry: laws and acts as well as scandals, at the
+  same length. Mark what only the press reported.
+- A site that refuses is left alone altogether. An archived copy, a cache or a second address gets around the refusal too.

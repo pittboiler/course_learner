@@ -176,5 +176,5 @@ The treaty of 1868, which he had signed, says that the Lakota "withdraw all pret
 
 - **Builds on:** [5.3](05-03-two-home-fronts.md), where the Homestead Act was part of the war at home, and [8.2](08-02-the-klan.md), where the same army did the opposite work.
 - **Backward:** [`american-history-1` 8.6](../../american-history-1/lessons/08-06-from-sea-to-sea.md) shows how the United States got this country on paper in 1848, and who wasn't asked.
-- **Forward:** in [9.1](09-01-colfax.md) a bank falls because it had bet on a second railroad, across the northern plains. `american-history-2` follows the nations after 1877.
+- **Forward:** in [9.1](09-01-colfax.md) a bank falls because it had bet on a second railroad, across the northern plains. [`american-history-2` 1.4](../../american-history-2/lessons/01-04-the-end-of-the-free-plains.md) follows the nations after 1877.
 - **Sideways:** [`economic-history` 5.2](../../economic-history/lessons/05-02-cheap-wheat.md) tells what the railroads and the new farms did next: cheap wheat, and trouble for farmers in Europe.

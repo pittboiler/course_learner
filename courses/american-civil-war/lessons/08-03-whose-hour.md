@@ -173,5 +173,5 @@ The facts: in Kansas 10,483 voted for it and 19,421 against. Train spoke there f
 
 - **Builds on:** [7.3](07-03-the-amendment-and-the-trial.md), where "male" entered the Constitution, and [8.2](08-02-the-klan.md), which shows what Douglass meant by urgency.
 - **Forward:** [9.2](09-02-mississippi.md) shows what the Fifteenth Amendment was worth in a state where nobody would enforce it.
-- **Forward:** the two societies joined in 1890, and `american-history-2` follows their amendment to 1920.
+- **Forward:** the two societies joined in 1890, and [`american-history-2` 3.4](../../american-history-2/lessons/03-04-votes-for-women.md) follows their amendment to 1920.
 - **Sideways:** [`american-history-1` 8.3](../../american-history-1/lessons/08-03-seneca-falls.md) has Stanton and Douglass at the start of their friendship, on the same side of a vote.

@@ -163,5 +163,5 @@ The list has 716 monuments, and 672 of them have a date. In the twenty years fro
 ## Connections
 
 - **Builds on:** [9.3](09-03-1877.md), for the men who had won in 1877; [9.2](09-02-mississippi.md), for Lynch and Garner on the same autumn; [5.4](05-04-the-dead.md), for the graves.
-- **Forward:** `american-history-2` can start from an open question. In the 1880s Black men still voted in many parts of the South. By 1910 few could, and no army had marched. How do you take away a vote with a pen?
+- **Forward:** [`american-history-2` 2.1](../../american-history-2/lessons/02-01-the-pen.md) starts from an open question. In the 1880s Black men still voted in many parts of the South. By 1910 few could, and no army had marched. How do you take away a vote with a pen?
 - **Sideways:** in 1919 a German field marshal also explained that his army hadn't really been beaten. [`world-war-1` 6.3](../../world-war-1/lessons/06-03-four-thrones.md) takes his story apart, date by date. Set it beside Early's sentence about Lee.

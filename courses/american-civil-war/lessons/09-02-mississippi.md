@@ -163,4 +163,4 @@ That makes $4+6+5=15$ days, which leaves six to move soldiers and to calm more t
 
 - **Builds on:** [8.2](08-02-the-klan.md), the last time that Washington used its full power; [9.1](09-01-colfax.md), where men in Louisiana learned that nobody would be punished; [3.1](03-01-bull-run.md), for the young officer at the guns.
 - **Forward:** in [9.3](09-03-1877.md) the plan travels to South Carolina, and the governor whom Ohio elected that October becomes president.
-- **Sideways:** [`comparative-politics` 4.6](../../comparative-politics/lessons/04-06-democratic-breakdown.md) asks how elected governments fall, and who might have stopped it. Test its answers on the year between the Vicksburg killings and Caldwell's.
+- **Sideways:** [`comparative-politics` 4.6](../../comparative-politics/lessons/04-06-democratic-breakdown.md) asks how elected governments fall, and who might have stopped it. Test its answers on the year between the Vicksburg killings and Caldwell's. How Mississippi wrote the result into its constitution in 1890 is told in [`american-history-2` 2.1](../../american-history-2/lessons/02-01-the-pen.md).
