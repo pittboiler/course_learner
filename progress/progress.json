@@ -985,6 +985,11 @@
       "status": "available",
       "started": "2026-12-28",
       "lessons": {}
+    },
+    "american-history-1": {
+      "status": "available",
+      "started": "2026-12-28",
+      "lessons": {}
     }
   },
   "review_queue": [],

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" font-family="Helvetica, Arial, sans-serif" font-size="14">
+<title>The vote of 16 July 1787 counted by states and by people</title>
+<rect width="560" height="250" fill="white"/>
+<text x="20.0" y="24" text-anchor="start" font-weight="bold" fill="#222" font-size="15">Equal votes for the states in the Senate: 16 July 1787</text>
+<text x="20.0" y="56" text-anchor="start" font-weight="normal" fill="#222" font-size="14">Counted by states (one vote each)</text>
+<rect x="20.0" y="64" width="260.0" height="44" fill="#1a6fb5" stroke="white" stroke-width="2"/>
+<text x="150.0" y="91" text-anchor="middle" font-weight="bold" fill="white" font-size="14">yes: 5 states</text>
+<rect x="280.0" y="64" width="52.0" height="44" fill="#b9b9b9" stroke="white" stroke-width="2"/>
+<text x="306.0" y="91" text-anchor="middle" font-weight="bold" fill="#222" font-size="14">split</text>
+<rect x="332.0" y="64" width="208.0" height="44" fill="#c0392b" stroke="white" stroke-width="2"/>
+<text x="436.0" y="91" text-anchor="middle" font-weight="bold" fill="white" font-size="14">no: 4 states</text>
+<text x="20.0" y="142" text-anchor="start" font-weight="normal" fill="#222" font-size="14">Counted by inhabitants of those ten states</text>
+<rect x="20.0" y="150" width="194.3" height="44" fill="#1a6fb5" stroke="white" stroke-width="2"/>
+<text x="117.1" y="177" text-anchor="middle" font-weight="bold" fill="white" font-size="14">yes: 37%</text>
+<rect x="214.3" y="150" width="75.1" height="44" fill="#b9b9b9" stroke="white" stroke-width="2"/>
+<text x="251.8" y="177" text-anchor="middle" font-weight="bold" fill="#222" font-size="14">split: 14%</text>
+<rect x="289.3" y="150" width="250.7" height="44" fill="#c0392b" stroke="white" stroke-width="2"/>
+<text x="414.7" y="177" text-anchor="middle" font-weight="bold" fill="white" font-size="14">no: 48%</text>
+<text x="20.0" y="218" text-anchor="start" font-weight="normal" fill="#222" font-size="13">Yes: Conn., N.J., Del., Md., N.C.   Split: Mass.   No: Pa., Va., S.C., Ga.</text>
+<text x="20.0" y="237" text-anchor="start" font-weight="normal" fill="#555" font-size="13">Not in the room: New York, New Hampshire, Rhode Island</text>
+</svg>

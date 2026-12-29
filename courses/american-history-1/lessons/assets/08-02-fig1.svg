@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 372" font-family="Helvetica, Arial, sans-serif"><title>Local antislavery societies in the United States, May 1835 to May 1838, with attacks on the movement</title><rect width="540" height="372" fill="#fff"/>
+<text x="20.0" y="24.0" font-size="15" text-anchor="start" fill="#111" font-weight="700">Local antislavery societies, counted each May</text>
+<rect x="40" y="230.2" width="60" height="31.8" fill="#2b6cb0"/>
+<text x="70.0" y="223.2" font-size="14" text-anchor="middle" fill="#111" font-weight="700">225</text>
+<text x="70.0" y="282.0" font-size="14" text-anchor="middle" fill="#111" font-weight="700">1835</text>
+<rect x="175" y="187.6" width="60" height="74.4" fill="#2b6cb0"/>
+<text x="205.0" y="180.6" font-size="14" text-anchor="middle" fill="#111" font-weight="700">527</text>
+<text x="205.0" y="282.0" font-size="14" text-anchor="middle" fill="#111" font-weight="700">1836</text>
+<rect x="310" y="120.0" width="60" height="142.0" fill="#2b6cb0"/>
+<text x="340.0" y="113.0" font-size="14" text-anchor="middle" fill="#111" font-weight="700">1,006</text>
+<text x="340.0" y="282.0" font-size="14" text-anchor="middle" fill="#111" font-weight="700">1837</text>
+<rect x="445" y="72.0" width="60" height="190.0" fill="#2b6cb0"/>
+<text x="475.0" y="65.0" font-size="14" text-anchor="middle" fill="#111" font-weight="700">1,346</text>
+<text x="475.0" y="282.0" font-size="14" text-anchor="middle" fill="#111" font-weight="700">1838</text>
+<line x1="20" y1="262" x2="525" y2="262" stroke="#111"/>
+<path d="M137.5 266 l-6 11 h12 z" fill="#b3261e"/><line x1="137.5" y1="277" x2="137.5" y2="296" stroke="#b3261e" stroke-width="2"/>
+<text x="137.5" y="312.0" font-size="14" text-anchor="middle" fill="#b3261e">mail burned,</text>
+<text x="137.5" y="329.0" font-size="14" text-anchor="middle" fill="#b3261e">Boston mob</text>
+<path d="M272.5 266 l-6 11 h12 z" fill="#b3261e"/><line x1="272.5" y1="277" x2="272.5" y2="296" stroke="#b3261e" stroke-width="2"/>
+<text x="272.5" y="312.0" font-size="14" text-anchor="middle" fill="#b3261e">gag rule</text>
+<path d="M407.5 266 l-6 11 h12 z" fill="#b3261e"/><line x1="407.5" y1="277" x2="407.5" y2="296" stroke="#b3261e" stroke-width="2"/>
+<text x="407.5" y="312.0" font-size="14" text-anchor="middle" fill="#b3261e">Lovejoy</text>
+<text x="407.5" y="329.0" font-size="14" text-anchor="middle" fill="#b3261e">killed</text>
+<path d="M505.0 266 l-6 11 h12 z" fill="#b3261e"/><line x1="505.0" y1="277" x2="505.0" y2="296" stroke="#b3261e" stroke-width="2"/>
+<text x="526.0" y="312.0" font-size="14" text-anchor="end" fill="#b3261e">Hall burned</text>
+<text x="20.0" y="360.0" font-size="13" text-anchor="start" fill="#b3261e">Red: attacks on the movement, 1835 to 1838</text>
+</svg>

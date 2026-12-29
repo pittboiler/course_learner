@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 318" font-family="Helvetica, Arial, sans-serif"><title>How the assumed loss decides the population of 1492</title><rect width="560" height="318" fill="#fff"/>
+<text x="16" y="26" font-size="15" font-weight="700" fill="#111">People north of Mexico in 1492, worked back from 403,000</text>
+<rect x="232.2" y="50" width="205.6" height="212" fill="#2f6f9f" fill-opacity=".14"/>
+<text x="335.0" y="45" font-size="13" text-anchor="middle" fill="#1d4e73">most estimates today</text>
+<line x1="150.0" y1="50" x2="150.0" y2="262" stroke="#999" stroke-width=".7"/><text x="150.0" y="279" font-size="13" text-anchor="middle" fill="#333">0</text>
+<line x1="232.2" y1="50" x2="232.2" y2="262" stroke="#999" stroke-width=".7"/><text x="232.2" y="279" font-size="13" text-anchor="middle" fill="#333">2</text>
+<line x1="314.4" y1="50" x2="314.4" y2="262" stroke="#999" stroke-width=".7"/><text x="314.4" y="279" font-size="13" text-anchor="middle" fill="#333">4</text>
+<line x1="396.7" y1="50" x2="396.7" y2="262" stroke="#999" stroke-width=".7"/><text x="396.7" y="279" font-size="13" text-anchor="middle" fill="#333">6</text>
+<line x1="478.9" y1="50" x2="478.9" y2="262" stroke="#999" stroke-width=".7"/><text x="478.9" y="279" font-size="13" text-anchor="middle" fill="#333">8</text>
+<text x="335.0" y="298" font-size="13" text-anchor="middle" fill="#333">millions of people</text>
+<rect x="150.0" y="62" width="47.3" height="28" fill="#b5442e"/>
+<text x="140" y="74" font-size="13" text-anchor="end" fill="#111" font-weight="700">if 65% were lost</text>
+<text x="140" y="89" font-size="13" text-anchor="end" fill="#444">Mooney, 1910</text>
+<text x="203.3" y="81" font-size="14" font-weight="700" fill="#111">1.15</text>
+<rect x="150.0" y="112" width="82.8" height="28" fill="#b5442e"/>
+<text x="140" y="131" font-size="13" text-anchor="end" fill="#111" font-weight="700">if 80% were lost</text>
+<text x="238.8" y="131" font-size="14" font-weight="700" fill="#111">2.0</text>
+<rect x="150.0" y="162" width="165.7" height="28" fill="#b5442e"/>
+<text x="140" y="181" font-size="13" text-anchor="end" fill="#111" font-weight="700">if 90% were lost</text>
+<text x="321.7" y="181" font-size="14" font-weight="700" fill="#111">4.0</text>
+<rect x="150.0" y="212" width="331.4" height="28" fill="#b5442e"/>
+<text x="140" y="224" font-size="13" text-anchor="end" fill="#111" font-weight="700">if 95% were lost</text>
+<text x="140" y="239" font-size="13" text-anchor="end" fill="#444">Dobyns&#8217;s share</text>
+<text x="487.4" y="231" font-size="14" font-weight="700" fill="#111">8.1</text>
+</svg>

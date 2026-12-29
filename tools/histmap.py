@@ -1,4 +1,4 @@
-"""Shared base map for the History field: schematic SVG maps of Europe, the Mediterranean, the Near East, Iran and India, and (since 2026-12-27) of East Asia and the Pacific.
+"""Shared base map for the History field: schematic SVG maps of Europe, the Mediterranean, the Near East, Iran and India, and (since December 2026) of East Asia, the Pacific and North America.
 
     from histmap import Map
     m = Map(6, 20, 36, 47)      # width=520; the app shows figures 460 px wide, so stay under 600; lon0, lon1, lat0, lat1
@@ -13,7 +13,9 @@
 Coordinates are longitude, latitude in degrees (east and north positive). The coastline was entered by hand
 from known capes and ports: good for "where is it", not for measuring. Every map carries the word schematic.
 Region covered: lon -25..90, lat 5..65; and, chosen by itself when lon0 >= 60 and lon1 > 92 (or with base='east'), a second coastline from India to Hawaii,
-lon 62..205, lat -38..62. East of the date line go on counting (Midway 182.6, Pearl Harbor 202). Small islands: m.isle(144.8, 13.4, 'Guam'). Rivers and ranges: the keys of RIVERS and RANGES below, passed as rivers=('rhine','danube')."""
+lon 62..205, lat -38..62. East of the date line go on counting (Midway 182.6, Pearl Harbor 202). Small islands: m.isle(144.8, 13.4, 'Guam').
+North America (lon -141..-50, lat 7..70, with the Caribbean and the Great Lakes) is chosen by itself when lon1 <= -45 (or with base='west').
+base='atlantic' draws both sides of the ocean, with Africa and South America to the Cape and no outline on the coasts. Rivers and ranges: the keys of RIVERS and RANGES below, passed as rivers=('rhine','danube')."""
 import math, re
 from xml.sax.saxutils import escape
 def P(s): 
@@ -96,10 +98,38 @@ P('''113.7 -22.5 114.1 -21.8 116.8 -20.6 119 -20 121.5 -19 122.3 -17.2 123.6 -17
 143.6 -14.2 145.3 -15 146.2 -18.8 149 -20.4 150.8 -23.2 153 -25.2 153.5 -28.5 152.5 -32.3 151 -34.2 150 -37.3 147 -38 144.8 -38 143.5 -38.8 140.5 -38 138.5 -35.6 136 -35 134 -32.8 131 -31.5 126 -32.3 123.7 -33.9 120 -34 118 -35 115 -34.3 115.7 -32 113.5 -26'''),
 P('79.8 8 80 9.7 81.2 8.7 81.8 7.3 80.6 6'), P('204.1 19.9 204.2 20.2 205.2 19.6 204.4 18.9'), P('201.7 21.6 202 21.7 202.35 21.3 201.9 21.3'), P('203.3 20.9 204 20.8 203.6 20.6'), P('200.2 22.1 200.6 22.2 200.6 21.9')]
 _OWN=(LAND,LAND[0])   # a script that puts in its own coastline (histmap.LAND=...) keeps it
+# --- The west: North America and the Caribbean; then South America and the south of Africa for base='atlantic'
+WEST=[P('''-141 70 -141 60 -139 59.7 -136.5 58.3 -134 56.5 -131 55 -130 54 -128.5 52.5 -127.5 51 -125 50 -123.5 49.3 -122.8 49 -122.4 48 -122.4 47.3 -123 47.1 -122.8 48.1 -124.7 48.4 -124.2 46.9 -124 46.2 -124.1 44.6 -124.5 42.8 -124.1 41
+-124.4 40.4 -123.8 39.2 -123 38.2 -122.5 37.8 -122.4 37.2 -121.9 36.6 -121.3 35.7 -120.6 34.6 -119.2 34.1 -118.4 33.8 -117.3 33 -117.1 32.5 -116.6 31.7 -115.9 30.3 -115 29 -114.2 28.2 -115 27.7 -113.8 26.8 -112.3 26 -112.1 24.7 -110.9 23.8
+-109.9 22.9 -109.4 23.3 -110.3 24.3 -111 25.7 -111.9 27 -112.8 28.2 -113.7 29.5 -114.6 30.6 -114.8 31.8 -113.5 31.3 -112.4 29.8 -110.9 27.9 -109.5 26.7 -109.3 25.7 -108 24.8 -106.4 23.2 -105.5 21.7 -105.7 20.4 -104.4 19.1 -102.2 18 -101 17.3
+-99.9 16.8 -97.5 15.9 -95.2 16.1 -94.2 16.2 -92.3 14.6 -91 13.9 -89.5 13.5 -87.6 13 -85.8 11.2 -85.7 10 -83.7 8.6 -82.8 8.2 -81 7.4 -80 7.6 -79.5 8.9 -78.3 8.2 -77.9 7.2 -77.4 8.6 -79.6 9.5 -81 8.8 -82.6 9.4 -83.6 10.9 -83.5 12.5
+-83.2 14.9 -85 15.9 -87.9 15.8 -88.3 16.8 -87.8 18.3 -87.5 20 -86.8 21.3 -88.2 21.6 -90.3 21 -90.7 19.6 -91.8 18.5 -94.3 18.2 -96.1 19.2 -97.2 20.8 -97.8 22.3 -97.7 24 -97.2 25.9 -97.4 27.3 -97 28 -95.4 28.9 -94.7 29.4 -93.8 29.7
+-92.3 29.5 -91.3 29.3 -90.2 29.1 -89.2 29 -89.4 29.8 -89.6 30.2 -88.1 30.3 -88 30.7 -87.9 30.3 -86.5 30.4 -85.3 29.7 -84.2 30.1 -83.2 29.2 -82.7 28 -82.1 26.8 -81.8 26 -81.1 25.1 -80.4 25.2 -80 26.7 -80.5 28.4 -81.2 29.8 -81.4 30.7
+-80.9 32 -79.9 32.7 -79.2 33.2 -78 33.9 -77 34.6 -76.5 34.7 -75.5 35.2 -75.8 36.2 -76 36.9 -76.35 36.95 -76.8 37.15 -76.35 37.1 -76.3 37.6 -76.35 37.95 -77 38.3 -76.4 38.2 -76.45 39.1 -76.1 39.5 -76.2 38.6 -75.9 37.9 -76 37.2 -75.6 37.6
+-75.1 38.4 -75.1 38.8 -75.45 39.3 -75.55 39.6 -75.2 39.25 -74.9 38.95 -74.2 39.6 -74 40.4 -74.2 40.6 -74 40.75 -73.6 41 -72.9 41.25 -71.9 41.3 -71.45 41.45 -71.4 41.8 -71.2 41.5 -70.7 41.6 -70 41.6 -69.95 41.85 -70.1 42.07 -70.05 41.8
+-70.5 41.78 -70.7 42 -71 42.3 -70.6 42.65 -70.8 42.9 -70.6 43.2 -70.2 43.6 -69 44 -68.2 44.3 -67 44.8 -66 45.2 -64.8 45.6 -64.3 45.3 -65.7 44.7 -66.2 44.3 -65.6 43.5 -64.3 44.3 -63.5 44.6 -61.4 45.1 -60 45.9 -60.4 47 -61.4 46.3 -61.9 45.8
+-64 46 -64.8 46.8 -65 47.7 -66.3 48 -64.3 48.8 -66.5 49.2 -68.5 48.5 -70.3 47.2 -71.2 46.8 -70.2 47.6 -69.5 48.2 -68 49.3 -66.5 50.2 -64 50.3 -60 50.3 -57.5 51.4 -55.7 52.2 -57 54 -60 55.3 -61.8 57 -64.5 60.3 -67 58.5 -69.5 58.8 -70 61
+-74 62.3 -78 62.5 -77.5 60 -78.5 58.7 -76.6 57.2 -76.8 55.7 -79.5 54.7 -79 52.5 -79 51.4 -80.5 51.3 -82.2 53 -82.3 55.1 -87.5 56 -92.5 57 -94.5 58.8 -94.5 60.5 -90 63.5 -86 66.5 -90 69 -110 68 -130 70'''),
+P('-74 40.6 -73.7 40.88 -72.4 41.1 -71.9 41.07 -72.6 40.8 -73.6 40.58'),P('-59.3 47.7 -57.3 50.6 -55.6 51.6 -56 50 -53.6 49.4 -53 48.3 -53 46.7 -55.8 46.9 -57 47.6'),P('-64.4 46.7 -62 46.45 -62.6 46'),
+P('-84.9 21.9 -83 23 -81.5 23.2 -79.5 22.7 -77 21.6 -74.2 20.2 -75.2 19.9 -77.7 19.9 -77.2 20.7 -78.5 21.1 -81.8 22.2 -83.5 22.1'),P('-74.4 18.4 -72.5 18.5 -72.8 19.2 -73.4 19.8 -71.7 19.9 -69.9 19.7 -69.2 19.1 -68.4 18.6 -70 18.3 -71.6 17.7 -72.5 18.15 -73.9 18.1'),
+P('-78.3 18.4 -77.3 18.5 -76.3 18.1 -76.9 17.85 -77.9 17.9'),P('-67.2 18.45 -65.7 18.4 -65.8 18 -67.2 17.95'),P('-78.4 24.2 -77.9 25.1 -77.7 24.2'),P('-128.3 50.7 -125.2 50.1 -123.4 48.5 -124.8 48.6 -127 49.9')]
+LAKES=[P('-92 46.7 -90.4 47.6 -89.3 48.2 -88.3 48.6 -86.4 48.7 -84.9 47.8 -84.6 46.5 -86.6 46.5 -87.5 46.5 -88.2 47.35 -88.5 46.9 -90.5 46.7'),P('-87.6 41.7 -87.9 43 -87.5 44.5 -88 44.6 -87 45.6 -85.5 46.05 -84.8 45.8 -85.5 45 -86.3 44.4 -86.4 43.3 -86.3 42.3 -87 41.7'),
+P('-84.7 45.9 -83.5 45.3 -83.4 44.3 -83.9 43.7 -82.9 44 -82.4 43 -81.7 43.4 -81.3 44.6 -81.6 45.2 -80.9 44.6 -80 44.5 -80.1 45.4 -81.3 46 -83.5 46.1'),P('-83.4 41.8 -83.1 42.05 -81.7 42.4 -80.2 42.65 -79 42.85 -79.4 42.4 -80.2 42.1 -81.7 41.5 -82.7 41.45'),
+P('-79.8 43.3 -79.3 43.65 -77.6 44 -76.4 44.2 -76.2 43.5 -77.5 43.25 -79 43.25'),P('-112.9 41.5 -112.2 41.3 -112.2 40.8 -112.8 40.9')]
+SOUTH=[P('''-77.4 8.6 -75.5 10.6 -74 11.2 -71.7 12.3 -71.5 11 -70 12 -68 10.6 -64.5 10.2 -62 10.7 -61 9.5 -57 6 -52 4.6 -50 1.5 -48.5 -.5 -44 -2.6 -40 -2.9 -37 -4.8 -35.2 -5.5 -34.8 -8 -37 -11 -38.5 -13 -39 -17 -41 -22 -44 -23 -48.5 -26 -50 -29.5
+-53.5 -34 -57 -35 -57.5 -38 -62 -39 -65 -41 -67.5 -46 -69 -52 -75 -50 -73 -38 -70.3 -18.3 -76.2 -14 -81.2 -6 -80 -2 -78.9 1.5 -77.4 4 -77.9 7.2'''),
+P('-7.5 4.4 -4 5.2 -2 4.7 1.2 6 4.4 6.3 6 4.3 8.5 4.5 9.6 3.5 9.4 1 8.8 -.7 11.8 -4.6 12.3 -6 13.2 -8.8 13.8 -11 12.3 -14 11.8 -17.5 14.5 -22.9 16.5 -28.6 18.4 -34 20 -34.8 27 -33.5 32.8 -28 35.5 -24 34.9 -19.8 40.6 -15 40.5 -10.5 39 -6 41.6 -1.8 47 4.5 45 9 -7 9')]
+RIVERS.update(james=P('-79.5 37.6 -78.5 37.7 -77.45 37.53 -76.8 37.15'),potomac=P('-78.5 39.6 -77.7 39.3 -77.05 38.85 -77.2 38.4 -76.9 38.27'),hudson=P('-73.9 43.3 -73.75 42.65 -73.95 41.7 -74 40.7'),connecticut=P('-71.5 44.6 -72.3 43.6 -72.55 42.3 -72.65 41.75 -72.35 41.28'),
+delaware=P('-75.3 41.9 -74.7 41.35 -75.2 40.7 -74.77 40.2 -75.15 39.93 -75.55 39.6'),susquehanna=P('-75.9 42.1 -75.9 41.25 -76.9 40.5 -76.1 39.5'),ohio=P('-80 40.44 -80.7 39.9 -82.1 38.8 -84.5 39.1 -85.76 38.26 -87.55 37.95 -89.15 37'),
+mississippi=P('-95 47.2 -93.2 45 -91.2 43.5 -90.6 41.5 -91.4 40 -90.2 38.63 -89.15 37 -90.05 35.15 -91.1 33.5 -91.4 31.55 -90.07 29.95 -89.3 29.1'),missouri=P('-111.5 45.9 -111.3 47.5 -106 48 -103.5 48 -100.8 46.8 -100.3 44.4 -96.4 42.5 -95.9 41.25 -94.6 39.1 -92.2 38.6 -90.2 38.8'),
+tennessee=P('-83.9 35.95 -85.3 35.05 -86.6 34.55 -88.1 34.9 -88.1 36 -88.6 37.05'),stlawrence=P('-76.4 44.2 -75 44.9 -73.55 45.5 -71.2 46.8'),riogrande=P('-106.8 37.7 -106 35.7 -106.5 31.75 -104.4 29.6 -102.5 29.8 -100.5 28.7 -99.5 27.5 -97.2 25.95'),nueces=P('-100 29.5 -99 28.2 -97.6 27.85'),
+arkansas=P('-105.5 38.5 -102.6 38.1 -97.4 37.7 -94.4 35.4 -92.3 34.75 -91.1 33.8'),red=P('-100 34.4 -97 33.85 -94 33.6 -92.4 31.3 -91.6 31'),columbia=P('-117.6 49 -119.3 46.3 -121.2 45.6 -122.7 45.6 -124 46.2'),snake=P('-111 43.5 -116.9 43.8 -117 46.4 -119 46.2'),platte=P('-104.5 41.5 -100.7 41.1 -98.3 40.7 -95.9 41.05'),
+colorado=P('-109.5 38.5 -112.1 36.1 -114.7 35.1 -114.6 32.7 -114.8 31.8'),sacramento=P('-122.3 40.6 -121.5 38.6 -122.2 38'),savannah=P('-83 34.5 -81.95 33.45 -80.9 32'),chattahoochee=P('-84.5 33.9 -85 32.4 -84.9 30.7 -85 29.7'))
+RANGES.update(appalachians=P('-84.3 34.6 -82.5 35.7 -81 37 -79.5 38.3 -78 39.8 -76.5 41 -75 41.7'),rockies=P('-105.5 36 -106.3 39 -107.5 41.5 -109.8 43.5 -112 45.5 -113.8 48'),sierra=P('-118.3 36 -119.3 38 -121 40'))
 INK='#111'; COL=dict(red='#c0392b',blue='#1a6fb5',green='#2e8b57',gold='#b7791f',purple='#7d3c98',grey='#666')
 class Map:
     def __init__(s,lon0,lon1,lat0,lat1,width=520,rivers=(),ranges=(),title=None,base=None):
-        s.east=(base=='east') or (base is None and lon0>=60 and lon1>92)
+        s.east=(base=='east') or (base is None and lon0>=60 and lon1>92); s.west='atlantic' if base=='atlantic' else (base=='west') or (base is None and lon1<=-45)
         k=math.cos(math.radians((lat0+lat1)/2)); s.b=(lon0,lon1,lat0,lat1); s.W=width; s.sx=width/(lon1-lon0); s.sy=s.sx/k
         s.H=round((lat1-lat0)*s.sy); s.areas=[]; s.under=[]; s.over=[]; s.lab=[]; s.k=[]; s.title=title or 'Schematic map'
         for r in rivers: s.under.append(f'<path d="{s._d(RIVERS[r])}" fill="none" stroke="#7fb0d6" stroke-width="1.6"/>')
@@ -144,10 +174,10 @@ class Map:
         x,y=s.xy(lon,lat); s._t(x,y,t,size or (12 if kind=="sea" else 14),anchor,{'sea':'#4a7fa5','land':'#5b5130'}.get(kind,kind),'font-style="italic" letter-spacing="1"' if kind=='sea' else 'letter-spacing="1"')
     def key(s,items,corner='bl'): s.k=(items,corner)
     def svg(s):
-        L,W,I=(EAST,[],[]) if s.east and LAND is _OWN[0] and LAND[0] is _OWN[1] else (LAND,WATER,ISLES)
+        own=not(LAND is _OWN[0] and LAND[0] is _OWN[1]); L,W,I=(LAND,WATER,ISLES) if own else (EAST,[],[]) if s.east else (WEST+SOUTH+LAND,LAKES+WATER,ISLES) if s.west=='atlantic' else (WEST,LAKES,[]) if s.west else (LAND,WATER,ISLES); K='#f4efe1' if s.west=='atlantic' and not own else '#8a8468'
         o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {s.W} {s.H}" font-family="Helvetica, Arial, sans-serif" role="img"><title>{escape(s.title)}</title>',f'<rect width="{s.W}" height="{s.H}" fill="#fff"/>',
            f'<clipPath id="land"><path d="{"".join(s._d(p,True) for p in L)}"/></clipPath><clipPath id="c"><rect width="{s.W}" height="{s.H}" rx="4"/></clipPath><g clip-path="url(#c)"><rect width="{s.W}" height="{s.H}" fill="#dcebf5"/>']
-        o+=[f'<path d="{s._d(p,True)}" fill="#f4efe1" stroke="#8a8468" stroke-width="1" stroke-linejoin="round"/>' for p in L]+s.areas
+        o+=[f'<path d="{s._d(p,True)}" fill="#f4efe1" stroke="{K}" stroke-width="1" stroke-linejoin="round"/>' for p in L]+s.areas
         o+=[f'<path d="{s._d(p,True)}" fill="#dcebf5" stroke="#8a8468" stroke-width="1" stroke-linejoin="round"/>' for p in W]
         o+=[f'<path d="{s._d(p,True)}" fill="#f4efe1" stroke="#8a8468" stroke-width="1" stroke-linejoin="round"/>' for p in I]
         o+=s.under+s.over
