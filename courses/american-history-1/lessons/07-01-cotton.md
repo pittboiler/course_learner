@@ -184,4 +184,4 @@ What else had changed? The place, the soil and the plant. Two men on two farms c
 
 - **Backward:** [2.1](02-01-how-slavery-became-law.md) showed how the law made people into property that could be inherited, pledged and sold. [6.2](06-02-tecumsehs-war.md) told how the Creek lost the first great piece of cotton land.
 - **Forward:** [7.2](07-02-canal-and-mill.md) follows the bale to a mill in Massachusetts. [7.4](07-04-removal.md) tells how the rest of the land was cleared of its nations. [8.2](08-02-abolition.md) meets Frederick Douglass.
-- **Sideways:** [`economic-history` 3.2](../../economic-history/lessons/03-02-slavery-and-the-atlantic-economy.md) asks how much slavery paid, and whom. Our question here was what it did to the people in it.
+- **Sideways:** [`economic-history` 3.2](../../economic-history/lessons/03-02-slavery-and-the-atlantic-economy.md) asks how much slavery paid, and whom. Our question here was what it did to the people in it. Who owned whom by 1860 is counted in [`american-civil-war` 1.3](../../american-civil-war/lessons/01-03-who-owned-whom.md).

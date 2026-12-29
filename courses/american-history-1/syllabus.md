@@ -19,7 +19,7 @@ In the spring of 1607 about a hundred Englishmen landed on a river that belonged
 | May one generation bind the next? | [`philosophy-of-debt`](../philosophy-of-debt/syllabus.md) [6.1](../philosophy-of-debt/lessons/06-01-the-earth-belongs-to-the-living.md) | A sentence and a link |
 | How to divide seats among states | [`social-choice`](../social-choice/syllabus.md) [7.1](../social-choice/lessons/07-01-quotas-hamilton-and-the-paradoxes.md), [7.2](../social-choice/lessons/07-02-divisor-methods-and-balinski-young.md) | The three-fifths clause as a bargain about power (5.2) |
 | The British side: Parliament, India, the empire | `british-empire` (planned) | Why London taxed, and why it lost (3.1, 4.4) |
-| The road to secession after 1850, the war, Reconstruction | `american-civil-war` (planned) | Everything up to the gold rush (8.6) |
+| The road to secession after 1850, the war, Reconstruction | [`american-civil-war`](../american-civil-war/syllabus.md) | Everything up to the gold rush (8.6) |
 
 ## How practice works in this course
 

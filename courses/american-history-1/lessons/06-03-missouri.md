@@ -182,4 +182,4 @@ The rowboat still needed the warship. And France had told Britain eight weeks be
 
 - **Backward:** the count of senators goes back to the bargain between large and small states in [5.2](05-02-the-convention.md). The land that was divided is the purchase of [6.1](06-01-louisiana.md).
 - **Forward:** another rising, and another confession made in a jail, come in [7.5](07-05-nat-turner.md). Texas, which Adams wanted to keep open, comes in [8.4](08-04-texas.md).
-- **Sideways:** a warning that costs nothing to give, and leaves out what you will do, is the puzzle of [`conflict-and-bargaining` 2.1](../../conflict-and-bargaining/lessons/02-01-costly-signals-tying-hands-and-sinking-costs.md): what makes a threat believable?
+- **Sideways:** a warning that costs nothing to give, and leaves out what you will do, is the puzzle of [`conflict-and-bargaining` 2.1](../../conflict-and-bargaining/lessons/02-01-costly-signals-tying-hands-and-sinking-costs.md): what makes a threat believable? The line of 1820 was wiped out in 1854: see [`american-civil-war` 1.4](../../american-civil-war/lessons/01-04-kansas.md).

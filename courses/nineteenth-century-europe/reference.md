@@ -3960,7 +3960,7 @@ The lessons lean on a few things from outside this course without explaining the
 | **Comparing two rates properly** | [`bayesian-statistics` 2.3](../bayesian-statistics/lessons/02-03-counts-and-rates.md) |
 | **A companion cause.** Two things rise together, and a third is behind both | [`psychology` 1.3](../psychology/lessons/01-03-cause-or-company.md) |
 
-**What comes next:** [`road-to-1914`](../road-to-1914/syllabus.md), `russia-and-the-soviet-union`, `british-empire`, `ottoman-empire`, `eastern-europe`, `american-civil-war`.
+**What comes next:** [`road-to-1914`](../road-to-1914/syllabus.md), `russia-and-the-soviet-union`, `british-empire`, `ottoman-empire`, `eastern-europe`, [`american-civil-war`](../american-civil-war/syllabus.md).
 
 **Arithmetic.** The worked examples use multiplication, division, percentages, averages, and deaths per 1,000. Two use a square or a square root ([6.4](lessons/06-04-counting-the-dead-at-scutari.md)). A loan with interest needs a calculator.
 

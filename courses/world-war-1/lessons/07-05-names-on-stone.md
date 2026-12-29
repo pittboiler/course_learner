@@ -179,7 +179,7 @@ So both are true: the Commission treated a general and a private alike, which wa
 
 - **Backward:** [1.4](01-04-the-line-and-the-truce.md) has Peter Kollwitz's autumn, [2.3](02-03-verdun.md) has the ground at Douaumont, and [3.4](03-04-the-carriers.md) has the carriers. [7.4](07-04-the-war-after-the-war.md) ends the last war of the war.
 - **Forward:** what came next belongs to [`world-war-2`](../../world-war-2/syllabus.md).
-- **Sideways:** doctors argued over whether shell shock was an illness at all. [`psychology` 7.1](../../psychology/lessons/07-01-what-counts-as-a-disorder.md) asks what kind of thing such a name is.
+- **Sideways:** doctors argued over whether shell shock was an illness at all. [`psychology` 7.1](../../psychology/lessons/07-01-what-counts-as-a-disorder.md) asks what kind of thing such a name is. An earlier war's statues, and the quarrel about what they say, are in [`american-civil-war` 9.4](../../american-civil-war/lessons/09-04-what-was-remembered.md).
 
 ## Closing the course
 

@@ -172,5 +172,5 @@ The plan went wrong at the first step. People go where the crop pays, whatever t
 ## Connections
 
 - **Builds on:** [7.1](07-01-cotton.md) tells how the cotton lands filled with slaves, and how people were sold there. In [8.2](08-02-abolition.md) the same years bring the first loud fight against slavery.
-- **Forward:** [8.5](08-05-mexico.md) begins with Texas's unsettled border. The new balance of slave and free states runs on into `american-civil-war`.
+- **Forward:** [8.5](08-05-mexico.md) begins with Texas's unsettled border. The new balance of slave and free states runs on into [`american-civil-war`](../../american-civil-war/syllabus.md).
 - **Sideways:** [`conflict-and-bargaining` 1.1](../../conflict-and-bargaining/lessons/01-01-the-puzzle-of-costly-war-and-the-bargaining-range.md) asks why two sides fight when both would gain from a bargain. Mexico City and the settlers had one for fourteen years.

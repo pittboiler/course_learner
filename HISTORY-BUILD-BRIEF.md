@@ -166,7 +166,7 @@ Run them from the course's own build folder, `.build/<course-id>/`.
 go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
 reviewer missed, so act on what it reports.
 
-**What went wrong in the first ten courses, so check for it:**
+**What went wrong in the first eleven courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -241,3 +241,17 @@ reviewer missed, so act on what it reports.
   that Gabriel planned). Put it in, and let the reader judge.
 - A law's contents taken from a textbook. Read the act: the South Carolina act of 1740 has no clause on freeing slaves.
 - Round numbers in one lesson that don't add up. Say whose each number is.
+- Two witnesses treated as independent when one had heard the other. Caldwell sat in court the day Rosy Williams testified.
+  Ask what each witness knew of the others before calling their agreement proof.
+- A committee's summary quoted instead of the testimony behind it. The report on Colfax swapped the wounds of two men.
+  Open the sworn page.
+- A list of votes that includes men who were only paired. Voteview's lists for 1850 run one to three names over the
+  printed totals. Count the votes that were cast.
+- A product of two rates printed as a count of the dead (Fort Pillow). Give the published rate, or somebody's count.
+- A misprint copied for a century. The census of 1860 lists 1,149 slaveholders for Arkansas in one table and 11,481 in
+  another. When two official totals differ, look for the row that explains it.
+- A story moved to the more famous place. The best-known account of people left behind at Ebenezer Creek describes
+  another creek, six days earlier.
+- A memoir read against its author. General Howard himself reports how the freed people on Edisto Island resisted him.
+  Read the whole passage before writing that a man hides something.
+- A quotation that has lost the clause which changes its meaning (Grant's dispatch before Shiloh). Read to the full stop.

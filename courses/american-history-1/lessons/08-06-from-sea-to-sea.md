@@ -155,5 +155,5 @@ Take the high estimate for the Mexicans, 100,000. Set beside them only the Nativ
 ## Connections
 
 - **Builds on:** [8.5](08-05-mexico.md), the war that brought the land; [6.3](06-03-missouri.md), where the tie in the Senate was made; [7.1](07-01-cotton.md), where Solomon Northup was last seen at the cotton scales.
-- **Forward:** the course ends with the tie broken and the question open. If Congress may not say whether new land is slave or free, who may? `american-civil-war` begins there.
-- **Sideways:** [`comparative-politics` 2.1](../../comparative-politics/lessons/02-01-what-a-state-is-and-state-capacity.md) asks what a state can do, and counts how many of its people it has on paper. Butler's motion shows that a state may also choose not to know.
+- **Forward:** the course ends with the tie broken and the question open. If Congress may not say whether new land is slave or free, who may? [`american-civil-war`](../../american-civil-war/syllabus.md) begins there.
+- **Sideways:** [`comparative-politics` 2.1](../../comparative-politics/lessons/02-01-what-a-state-is-and-state-capacity.md) asks what a state can do, and counts how many of its people it has on paper. Butler's motion shows that a state may also choose not to know. The bargain that California forced on Congress is taken up in [`american-civil-war` 1.1](../../american-civil-war/lessons/01-01-the-bargain-of-1850.md).

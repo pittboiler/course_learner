@@ -65,7 +65,7 @@ Just before this he had said that he had "not at present the intention" of endin
 - "The tsar gave the serfs their land." He made them buy it. The lord was paid, and the debt ran on until the revolution of 1905 got it cancelled, with effect from 1 January 1907.
 - "Nothing really changed." Ask someone who could be sold on Monday and not on Tuesday. Kropotkin's father, a kind master by the standards of the day, had sent a man to the police with a note ordering a hundred lashes.
 - Russian dates run twelve days behind in this century. Russians speak of the law of 19 February, and that is 3 March in the West.
-- The United States freed its slaves in the same years, in the middle of a war, with no land and no debt (`american-civil-war`).
+- The United States freed its slaves in the same years, in the middle of a war, with no land and no debt ([`american-civil-war`](../../american-civil-war/syllabus.md)).
 
 ## One-liner
 
@@ -178,4 +178,4 @@ The doctor's figure was written down by an officer on the governor's staff. Many
 
 - **Backward:** The officers of December 1825 had wanted this too ([1.5](01-05-the-fourteenth-of-december.md)), and the Poles of 1831 had put off the question of land ([2.2](02-02-belgium-and-poland.md)).
 - **Forward:** A government that shoots at poor villagers who trust the king comes back in southern Italy ([7.3](07-03-making-italians.md)).
-- **Sideways:** Why lords bind workers when land is plentiful is in [`economic-history` 2.4](../../economic-history/lessons/02-04-free-or-bound.md). What became of freed people who started with a debt in the American South is in [`history-of-debt` 4.3](../../history-of-debt/lessons/04-03-debt-peonage-after-slavery.md).
+- **Sideways:** Why lords bind workers when land is plentiful is in [`economic-history` 2.4](../../economic-history/lessons/02-04-free-or-bound.md). What became of freed people who started with a debt in the American South is in [`history-of-debt` 4.3](../../history-of-debt/lessons/04-03-debt-peonage-after-slavery.md). What four million people freed in America got instead of land is worked out in [`american-civil-war` 7.4](../../american-civil-war/lessons/07-04-the-contract.md).

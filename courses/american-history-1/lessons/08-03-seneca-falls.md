@@ -186,5 +186,5 @@ Where in Lesson 8.1 were people asked to choose in public? Take one case and say
 ## Connections
 
 - **Builds on:** [7.2](07-02-canal-and-mill.md) has the mill girls, who had wages and petitions of their own. In [8.2](08-02-abolition.md) women learned to speak, and to be shouted at.
-- **Forward:** [8.6](08-06-from-sea-to-sea.md) counts the country two years later. The movement's next chapters belong to `american-civil-war`.
+- **Forward:** [8.6](08-06-from-sea-to-sea.md) counts the country two years later. The movement's next chapters belong to [`american-civil-war`](../../american-civil-war/syllabus.md).
 - **Sideways:** [Who got the vote](../../empirical-political-economy/lessons/03-06-who-got-the-vote-womens-suffrage-and-the-voting-rights-act.md) measures what changed in budgets and in children's lives once women voted.
