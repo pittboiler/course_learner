@@ -4,7 +4,7 @@
 
 ## Goal
 
-This course tells how one family's rule over the Mediterranean became the way a quarter of humanity was governed, how it nearly broke in the third century, how it was rebuilt as a different kind of state, and how its western half came apart while the east carried on. It runs from the settlement of 27 BC to the death of Justinian in AD 565. You will finish able to tell the story in order, explain what held some sixty million people together without a police force or a railway, describe the lives of soldiers, slaves, traders and wives as well as emperors, and argue about the fall with the evidence in front of you. It deliberately skips most emperors who lasted a few months, Roman law as law, Latin literature as literature, and Christian doctrine. The West after 476 belongs to [The Early Middle Ages](../early-middle-ages/syllabus.md), and the East after 565 to `byzantium`.
+This course tells how one family's rule over the Mediterranean became the way a quarter of humanity was governed, how it nearly broke in the third century, how it was rebuilt as a different kind of state, and how its western half came apart while the east carried on. It runs from the settlement of 27 BC to the death of Justinian in AD 565. You will finish able to tell the story in order, explain what held some sixty million people together without a police force or a railway, describe the lives of soldiers, slaves, traders and wives as well as emperors, and argue about the fall with the evidence in front of you. It deliberately skips most emperors who lasted a few months, Roman law as law, Latin literature as literature, and Christian doctrine. The West after 476 belongs to [The Early Middle Ages](../early-middle-ages/syllabus.md), and the East after 565 to [`byzantium`](../byzantium/syllabus.md).
 
 **Scope discipline.**
 
@@ -16,7 +16,7 @@ This course tells how one family's rule over the Mediterranean became the way a 
 | Augustine, Ambrose and Leo as thinkers | [`patristics`](../patristics/syllabus.md) | Bishops as powerful men (5.5, 6.3) |
 | Whether Roman roads still shape incomes today | [`economic-history`](../economic-history/syllabus.md) [7.7](../economic-history/lessons/07-07-do-roman-roads-still-matter.md) | The roads in use (2.5) |
 | The Ostrogoths, Franks and Anglo-Saxons after 476 | [`early-middle-ages`](../early-middle-ages/syllabus.md) | Named where the story needs them (6.4, 7.3) |
-| Byzantine society; Persia and the Arab conquests | `byzantium`, `rise-of-islam` (planned) | Persia as Rome's rival (3.1, 4.3, 5.3, 7.3) |
+| Byzantine society; Persia and the Arab conquests | [`byzantium`](../byzantium/syllabus.md), `rise-of-islam` (planned) | Persia as Rome's rival (3.1, 4.3, 5.3, 7.3) |
 
 ## How practice works in this course
 

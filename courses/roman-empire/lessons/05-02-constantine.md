@@ -154,4 +154,4 @@ Albrecht Berger (2020) concludes that Constantine set up a cult of himself there
 
 - **Backward:** he is the son who was passed over in [5.1](05-01-diocletian-divides-the-job.md), and he kept Diocletian's provinces, taxes and court while throwing out the sharing.
 - **Forward:** [5.3](05-03-julian-the-last-pagan.md) is about his heirs, and about the one who tried to undo his religion. [5.5](05-05-officials-bishops-and-landlords.md) shows what bishops could do with the position he gave them. [6.5](06-05-why-did-the-west-fall.md) asks why the half of the empire that had his city was the half that lasted.
-- **Sideways:** [`church-history` 1.4](../../church-history/lessons/01-04-constantine.md) weighs the dream, the vision and the conversion.
+- **Sideways:** [`church-history` 1.4](../../church-history/lessons/01-04-constantine.md) weighs the dream, the vision and the conversion. What it took to keep Constantine's new city alive is worked out in [`byzantium` 1.2](../../byzantium/lessons/01-02-the-city-on-the-water.md).

@@ -3027,7 +3027,7 @@ This course has no prerequisites. The lessons lean on a few things from outside 
 |---|---|
 | **How the western empire came apart,** 376 to 476, and why | [`roman-empire` 6.1](../roman-empire/lessons/06-01-alaric-and-the-sack-of-rome.md), [`roman-empire` 6.4](../roman-empire/lessons/06-04-the-last-emperors-of-the-west.md), [`roman-empire` 6.5](../roman-empire/lessons/06-05-why-did-the-west-fall.md) |
 | **The Vandals took Carthage in 439,** and with it Rome's grain and tax | [`roman-empire` 6.2](../roman-empire/lessons/06-02-losing-africa.md) |
-| **The empire in the East never stopped.** It was ruled from Constantinople | [`roman-empire` 7.1](../roman-empire/lessons/07-01-why-the-east-survived.md), `byzantium` |
+| **The empire in the East never stopped.** It was ruled from Constantinople | [`roman-empire` 7.1](../roman-empire/lessons/07-01-why-the-east-survived.md), [`byzantium`](../byzantium/syllabus.md) |
 | **Justinian's reconquest.** Twenty years of war took Italy from the Goths and ruined it | [`roman-empire` 7.3](../roman-empire/lessons/07-03-the-reconquest.md) |
 | **The plague of 541** and its return for two centuries | [`roman-empire` 7.4](../roman-empire/lessons/07-04-the-plague-of-541.md) |
 | **How Rome governed and taxed,** with forty governors and paid clerks | [`roman-empire` 2.5](../roman-empire/lessons/02-05-governing-sixty-million-people.md) |

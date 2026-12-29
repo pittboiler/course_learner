@@ -449,7 +449,7 @@ Four courses on debt, one in each new field plus one in Economics & Finance, as 
 
 ## History
 
-Human history from the first people to the present: 44 courses, about 1,305 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
+Human history from the first people to the present: 44 courses, about 1,312 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
 
 ### Ancient world
 
@@ -469,7 +469,7 @@ Human history from the first people to the present: 44 courses, about 1,305 less
 | id | Course | Years | Lessons | Prereqs | Build | Notes |
 |---|---|---|---|---|---|---|
 | `early-middle-ages` | The Early Middle Ages | 400–1000 | 35 | — | 4 | The so-called Dark Ages, and how dark they were: the successor kingdoms, monks and missionaries, Charlemagne, the Anglo-Saxons, and the breakup of his empire. |
-| `byzantium` | Byzantium | 330–1453 | ~30 | roman-empire | 13 | The Rome that did not fall: Justinian's heirs, the war with Persia and the Arab conquests, iconoclasm, the Macedonian emperors, 1071, 1204, and the last siege. |
+| `byzantium` | Byzantium | 330–1453 | 37 | roman-empire | 13 | The Rome that did not fall: Justinian's heirs, the war with Persia and the Arab conquests, iconoclasm, the Macedonian emperors, 1071, 1204, and the last siege. |
 | `rise-of-islam` | The Rise of Islam & the Caliphates | 570–1258 | ~28 | — | 14 | Arabia and Muhammad, the conquests, the Sunni-Shia split, Damascus and Baghdad, the translators, the Fatimids and Seljuks, and the Mongol sack. |
 | `vikings` | The Vikings | 750–1100 | ~22 | — | 41 | Raiders, traders and settlers: ships and silver, the Danelaw, the Rus rivers, Iceland and Vinland, conversion, and Cnut's empire. |
 | `crusades` | The Crusades | 1095–1291 | ~24 | — | 15 | The campaigns, the crusader states, Zengi, Saladin and Baybars, the sack of Constantinople, and the crusades in Europe, seen from every side. |

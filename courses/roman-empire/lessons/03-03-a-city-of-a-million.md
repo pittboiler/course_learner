@@ -173,4 +173,4 @@ So the claim is false as it stands, and nobody should be comforted. Most of thes
 
 - **Backward:** the grain dole began under the Republic, as cheap grain in [`roman-republic` 5.2](../../roman-republic/lessons/05-02-gaius-gracchus.md) and free grain in [`roman-republic` 6.4](../../roman-republic/lessons/06-04-the-alliance-of-three.md); the great fire is in [1.5](01-05-nero.md).
 - **Forward:** who these people were, and how long they lived, is [3.4](03-04-slaves-freedmen-wives-and-children.md); the rest of the empire's trade is [3.5](03-05-pepper-silk-and-olive-oil.md).
-- **Sideways:** how far a market could reach before machines, and what it cost to move grain by land and by water, is in [`economic-history` 2.5](../../economic-history/lessons/02-05-markets-before-machines.md).
+- **Sideways:** how far a market could reach before machines, and what it cost to move grain by land and by water, is in [`economic-history` 2.5](../../economic-history/lessons/02-05-markets-before-machines.md). How the second capital was fed, watered and walled, and what became of its bread, is worked out in [`byzantium` 1.2](../../byzantium/lessons/01-02-the-city-on-the-water.md).

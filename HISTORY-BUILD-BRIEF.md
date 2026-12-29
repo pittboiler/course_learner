@@ -166,7 +166,7 @@ Run them from the course's own build folder, `.build/<course-id>/`.
 go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
 reviewer missed, so act on what it reports.
 
-**What went wrong in the first twelve courses, so check for it:**
+**What went wrong in the first thirteen courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -266,3 +266,12 @@ reviewer missed, so act on what it reports.
   can still change. Give presidents of both parties the same kind of entry: laws and acts as well as scandals, at the
   same length. Mark what only the press reported.
 - A site that refuses is left alone altogether. An archived copy, a cache or a second address gets around the refusal too.
+- The old Latin beside a Greek text can be wrong: it named the wrong man on the last night of 1204, and gave the wrong
+  share of gold in a coin. Where a name or a number carries the lesson, check the Greek.
+- A chronicle that exists in a true and a forged version (Sphrantzes on 1453). Older books quote the forgery. Say which
+  version a number comes from.
+- A ceiling in a contract told as a head count (the 700 Greeks of 1438). Ask what the document was for.
+- Two old writers who seem to confirm each other may tell of different things. Skylitzes has 15,000 men blinded in 1014;
+  Kekaumenos has 14,000 taken prisoner and no blinding.
+- A duty, a rate or a privilege without its limits. Pisa's four percent held only for goods from abroad.
+- An editor's footnote that says "omitted in the other version" changes a sum. Read the notes under a list before adding it.

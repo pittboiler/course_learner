@@ -3388,7 +3388,7 @@ The one real prerequisite is `roman-republic`. The other rows are things from ou
 | **Aristotle's citizen.** A person who shares in judging and ruling | [`history-of-political-thought` 1.4](../history-of-political-thought/lessons/01-04-aristotle-constitutions-citizens-and-the-polity.md) |
 | **Who the Goths were** | [`early-middle-ages` 1.2](../early-middle-ages/lessons/01-02-who-were-the-barbarians.md) |
 | **Theoderic's Italy, the Lombards, the emperor of 800,** and the forged gift of Constantine | [`early-middle-ages` 1.3](../early-middle-ages/lessons/01-03-theodorics-italy.md), [`early-middle-ages` 2.2](../early-middle-ages/lessons/02-02-the-lombards-and-a-broken-italy.md), [`early-middle-ages` 4.4](../early-middle-ages/lessons/04-04-christmas-day-800.md), [`early-middle-ages` 4.2](../early-middle-ages/lessons/04-02-a-king-made-by-a-pope.md) |
-| **The eastern empire after 565** | `byzantium` |
+| **The eastern empire after 565** | [`byzantium`](../byzantium/syllabus.md) |
 | **Life expectancy.** Why an average of 25 does not mean old at thirty | [`economic-history` 1.3](../economic-history/lessons/01-03-short-lives-and-short-people.md) |
 | **Real wages.** How to compare pay across centuries | [`economic-history` 1.2](../economic-history/lessons/01-02-what-a-wage-could-buy.md) |
 | **Error bands** on a number built from fragments | [`economic-history` 1.4](../economic-history/lessons/01-04-how-do-we-know.md) |

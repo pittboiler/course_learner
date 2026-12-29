@@ -1,6 +1,6 @@
 # The Roman Empire · Lesson 7.5: Did Rome fall?
 
-> ⏱ ~15 min · Module 7: The empire that stayed · Builds on: [6.4 The last emperors of the West](06-04-the-last-emperors-of-the-west.md), [6.5 Why did the West fall?](06-05-why-did-the-west-fall.md), [7.1 Why the East survived](07-01-why-the-east-survived.md), [7.4 The plague of 541](07-04-the-plague-of-541.md) · Unlocks: [`early-middle-ages`](../../early-middle-ages/syllabus.md), `byzantium`
+> ⏱ ~15 min · Module 7: The empire that stayed · Builds on: [6.4 The last emperors of the West](06-04-the-last-emperors-of-the-west.md), [6.5 Why did the West fall?](06-05-why-did-the-west-fall.md), [7.1 Why the East survived](07-01-why-the-east-survived.md), [7.4 The plague of 541](07-04-the-plague-of-541.md) · Unlocks: [`early-middle-ages`](../../early-middle-ages/syllabus.md), [`byzantium`](../../byzantium/syllabus.md)
 
 ## Why this matters
 
@@ -184,4 +184,4 @@ Three habits are worth keeping. When a source gives a number, do the sum. When t
 
 If you want to read on, begin with the Romans. Procopius's *Secret History* takes two evenings and should be read with one eyebrow raised. Tacitus's *Annals* is the best book any of them wrote. Mary Beard's *Emperor of Rome* (2023) asks what the job was like from day to day. Then read Peter Brown's *The World of Late Antiquity* and Bryan Ward-Perkins's *The Fall of Rome and the End of Civilization* one after the other. Both are short, and they will not leave you in peace.
 
-Two roads lead out. [`early-middle-ages`](../../early-middle-ages/syllabus.md) stays in the West, with the Goths, the Franks and the monks. `byzantium` stays with the people who went on calling themselves Romans for another nine hundred years. Before you take either, write the essay in boss problem 7: did the Roman Empire fall? You have what you need, and nobody can look up the answer.
+Two roads lead out. [`early-middle-ages`](../../early-middle-ages/syllabus.md) stays in the West, with the Goths, the Franks and the monks. [`byzantium`](../../byzantium/syllabus.md) stays with the people who went on calling themselves Romans for another nine hundred years. Before you take either, write the essay in boss problem 7: did the Roman Empire fall? You have what you need, and nobody can look up the answer.
