@@ -990,6 +990,11 @@
       "status": "available",
       "started": "2026-12-28",
       "lessons": {}
+    },
+    "american-civil-war": {
+      "status": "available",
+      "started": "2026-12-28",
+      "lessons": {}
     }
   },
   "review_queue": [],

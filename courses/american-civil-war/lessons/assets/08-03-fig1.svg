@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="Helvetica, Arial, sans-serif" role="img"><title>Who could vote by law in four places, 1866 and 1871</title><rect width="560" height="400" fill="#ffffff"/>
+<text x="14" y="26" font-size="16" text-anchor="start" fill="#222" font-weight="bold">Who could vote, by law</text>
+<rect x="156" y="44" width="196" height="300" rx="6" fill="#f6f6f3"/>
+<text x="254" y="64" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">1866</text>
+<text x="182" y="86" font-size="13" text-anchor="middle" fill="#222">white</text>
+<text x="182" y="102" font-size="13" text-anchor="middle" fill="#222">man</text>
+<text x="230" y="86" font-size="13" text-anchor="middle" fill="#222">Black</text>
+<text x="230" y="102" font-size="13" text-anchor="middle" fill="#222">man</text>
+<text x="278" y="86" font-size="13" text-anchor="middle" fill="#222">white</text>
+<text x="278" y="102" font-size="13" text-anchor="middle" fill="#222">woman</text>
+<text x="326" y="86" font-size="13" text-anchor="middle" fill="#222">Black</text>
+<text x="326" y="102" font-size="13" text-anchor="middle" fill="#222">woman</text>
+<rect x="356" y="44" width="196" height="300" rx="6" fill="#f6f6f3"/>
+<text x="454" y="64" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">1871</text>
+<text x="382" y="86" font-size="13" text-anchor="middle" fill="#222">white</text>
+<text x="382" y="102" font-size="13" text-anchor="middle" fill="#222">man</text>
+<text x="430" y="86" font-size="13" text-anchor="middle" fill="#222">Black</text>
+<text x="430" y="102" font-size="13" text-anchor="middle" fill="#222">man</text>
+<text x="478" y="86" font-size="13" text-anchor="middle" fill="#222">white</text>
+<text x="478" y="102" font-size="13" text-anchor="middle" fill="#222">woman</text>
+<text x="526" y="86" font-size="13" text-anchor="middle" fill="#222">Black</text>
+<text x="526" y="102" font-size="13" text-anchor="middle" fill="#222">woman</text>
+<text x="14" y="141" font-size="14" text-anchor="start" fill="#222" font-weight="bold">South Carolina</text>
+<circle cx="182" cy="136" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="230" cy="136" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="278" cy="136" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="326" cy="136" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="382" cy="136" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="430" cy="136" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="478" cy="136" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="526" cy="136" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<text x="14" y="197" font-size="14" text-anchor="start" fill="#222" font-weight="bold">New York</text>
+<circle cx="182" cy="192" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="230" cy="192" r="13" fill="#ffffff" stroke="#2f6296" stroke-width="2"/>
+<path d="M230 179 A13 13 0 0 0 230 205 Z" fill="#2f6296"/>
+<circle cx="278" cy="192" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="326" cy="192" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="382" cy="192" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="430" cy="192" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="478" cy="192" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="526" cy="192" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<text x="14" y="253" font-size="14" text-anchor="start" fill="#222" font-weight="bold">Kansas</text>
+<circle cx="182" cy="248" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="230" cy="248" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="278" cy="248" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="326" cy="248" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="382" cy="248" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="430" cy="248" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="478" cy="248" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="526" cy="248" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<text x="14" y="304" font-size="14" text-anchor="start" fill="#222" font-weight="bold">Wyoming</text>
+<text x="14" y="321" font-size="13" text-anchor="start" fill="#222">(1866: Dakota)</text>
+<circle cx="182" cy="304" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="230" cy="304" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="278" cy="304" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="326" cy="304" r="13" fill="#ffffff" stroke="#aaaaaa" stroke-width="2"/>
+<circle cx="382" cy="304" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="430" cy="304" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="478" cy="304" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="526" cy="304" r="13" fill="#2f6296" stroke="#2f6296" stroke-width="2"/>
+<circle cx="24" cy="367" r="9" fill="#2f6296"/>
+<text x="40" y="372" font-size="13" text-anchor="start" fill="#222">could vote</text>
+<circle cx="136" cy="367" r="9" fill="#fff" stroke="#2f6296" stroke-width="2"/><path d="M136 358 A9 9 0 0 0 136 376 Z" fill="#2f6296"/>
+<text x="152" y="372" font-size="13" text-anchor="start" fill="#222">only with 250 dollars of property</text>
+<circle cx="376" cy="367" r="9" fill="#fff" stroke="#aaaaaa" stroke-width="2"/>
+<text x="392" y="372" font-size="13" text-anchor="start" fill="#222">could not vote</text>
+</svg>

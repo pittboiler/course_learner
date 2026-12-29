@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 272" width="540" height="272" font-family="Helvetica, Arial, sans-serif" role="img">
+<title>Fort Pillow, 12 April 1864: of every hundred soldiers, how many died, Black and white</title>
+<rect width="540" height="272" fill="#ffffff"/>
+<text x="20" y="26" font-size="16" font-weight="bold" fill="#222">Fort Pillow, 12 April 1864: who died, of every hundred</text>
+<text x="20" y="58" font-size="15" fill="#222">Black soldiers</text>
+<rect x="20" y="66" width="320.0" height="38" fill="#a33327"/>
+<rect x="340.0" y="66" width="180.0" height="38" fill="#d9dde2"/>
+<text x="180.0" y="90" font-size="15" fill="#fff" text-anchor="middle">64 died</text>
+<text x="430.0" y="90" font-size="15" fill="#222" text-anchor="middle">36 lived</text>
+<text x="20" y="140" font-size="15" fill="#222">White soldiers</text>
+<rect x="20" y="148" width="155.0" height="38" fill="#a33327"/>
+<rect x="175.0" y="148" width="15.0" height="38" fill="#d99a92"/>
+<rect x="190.0" y="148" width="330.0" height="38" fill="#d9dde2"/>
+<text x="97.5" y="172" font-size="15" fill="#fff" text-anchor="middle">31 to 34 died</text>
+<text x="390.0" y="172" font-size="15" fill="#222" text-anchor="middle">66 to 69 lived</text>
+<line x1="260.0" y1="60" x2="260.0" y2="206" stroke="#222" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="260.0" y="223" font-size="13.5" fill="#222" text-anchor="middle">the whole garrison: about 48</text>
+<text x="20" y="254" font-size="13" fill="#555">Count from the service records: John Cimprich and Robert Mainfort, 1989.</text>
+</svg>

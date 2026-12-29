@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" font-family="Helvetica, Arial, sans-serif" role="img"><title>Harpers Ferry, October 1859: schematic plan</title><rect width="560" height="430" fill="#fff"/>
+<clipPath id="c"><rect width="560" height="430" rx="4"/></clipPath><g clip-path="url(#c)"><rect width="560" height="430" fill="#f4efe1"/>
+<path d="M-10 60 C90 75 170 120 260 165 C320 195 360 212 405 235" fill="none" stroke="#a9cfe8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-10 400 C90 392 170 372 240 330 C300 295 350 268 405 235" fill="none" stroke="#a9cfe8" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M405 235 C450 252 500 262 580 262" fill="none" stroke="#a9cfe8" stroke-width="40" stroke-linecap="round" stroke-linejoin="round" />
+<text x="62" y="92" font-size="14" text-anchor="middle" fill="#2f6f98" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-style="italic" transform="rotate(16 62 92)">Potomac River</text>
+<text x="92" y="392" font-size="14" text-anchor="middle" fill="#2f6f98" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-style="italic" transform="rotate(-9 92 392)">Shenandoah River</text>
+<path d="M443 157L452 142L461 157" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M465 147L474 132L483 147" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M487 157L496 142L505 157" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M509 145L518 130L527 145" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M421 352L430 337L439 352" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M446 359L455 344L464 359" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M471 349L480 334L489 349" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M496 359L505 344L514 359" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M51 242L60 227L69 242" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M73 232L82 217L91 232" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M95 242L104 227L113 242" fill="#d9cfb8" stroke="#8a7a55"/>
+<path d="M366 236 L408 178" fill="none" stroke="#555" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M366 236 L408 178" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M312 262 L336 304" fill="none" stroke="#555" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M312 262 L336 304" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="228" y="176" width="58" height="16" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<rect x="300" y="214" width="18" height="16" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<rect x="292" y="246" width="16" height="14" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<rect x="188" y="322" width="34" height="14" fill="#c0392b" stroke="#fff" stroke-width="1.5"/>
+<text x="220" y="212" font-size="14" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Armory</text>
+<text x="290" y="232" font-size="14" text-anchor="end" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Engine house</text>
+<text x="284" y="260" font-size="14" text-anchor="end" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Arsenal</text>
+<text x="200" y="314" font-size="14" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Rifle factory</text>
+<text x="402" y="176" font-size="14" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Railroad bridge</text>
+<text x="344" y="322" font-size="14" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Shenandoah bridge</text>
+<text x="150" y="264" font-size="14" text-anchor="middle" fill="#5b5130" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" letter-spacing="1">HARPERS FERRY</text>
+<text x="300" y="38" font-size="14" text-anchor="middle" fill="#5b5130" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" letter-spacing="1">MARYLAND (slave state)</text>
+<text x="150" y="420" font-size="14" text-anchor="middle" fill="#5b5130" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" letter-spacing="1">VIRGINIA (slave state)</text>
+<rect x="470" y="28" width="14" height="12" fill="#1a6fb5" stroke="#fff" stroke-width="1.5"/>
+<text x="492" y="40" font-size="14" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Farm</text>
+<text x="546" y="56" font-size="13" text-anchor="end" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >(5 miles)</text>
+<rect x="440" y="82" width="14" height="12" fill="#1a6fb5" stroke="#fff" stroke-width="1.5"/>
+<text x="462" y="94" font-size="14" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >Schoolhouse</text>
+<path d="M474 44 C462 60 455 70 450 80 M440 96 C428 120 418 140 408 160" fill="none" stroke="#1a6fb5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-11 -5L-11 5Z" transform="translate(407 163) rotate(118)" fill="#1a6fb5"/>
+<path d="M150 160 L34 178" fill="none" stroke="#1a6fb5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-11 -5L-11 5Z" transform="translate(28 179) rotate(171)" fill="#1a6fb5"/>
+<text x="100" y="152" font-size="13" text-anchor="middle" fill="#1a6fb5" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" >to the masters&#39; farms</text>
+<text x="552" y="423" font-size="11" text-anchor="end" fill="#777">schematic, not to scale</text></g><rect x=".5" y=".5" width="559" height="429" rx="4" fill="none" stroke="#999"/></svg>

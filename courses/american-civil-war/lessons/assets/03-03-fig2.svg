@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 495" font-family="Helvetica, Arial, sans-serif" role="img"><title>The field of Shiloh, 6 and 7 April 1862: schematic plan</title>
+<rect width="560" height="495" fill="#fff"/>
+<path d="M508.7 551.7Q490.5 421.0 485.1 399.5Q479.6 377.9 463.3 354.1Q447.0 330.4 419.7 302.8Q392.5 275.2 394.6 240.3Q396.7 205.4 397.4 166.5Q398.2 127.5 393.3 96.7Q388.4 65.9 395.6 -50.7" fill="none" stroke="#7fb0d6" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M398.2 123.7Q366.6 65.3 333.7 61.2Q300.7 57.1 251.5 61.2Q202.2 65.3 119.3 38.0" fill="none" stroke="#7fb0d6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M269.6 60.2Q245.3 119.8 215.4 151.9Q185.6 183.9 104.7 240.3Q23.9 296.8 -36.3 342.4" fill="none" stroke="#7fb0d6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M471.3 391.9Q401.9 378.6 356.5 401.7Q311.1 424.8 223.0 481.9" fill="none" stroke="#7fb0d6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M383.7 208.6Q295.6 234.6 246.3 270.4Q197.0 306.3 168.5 341.8Q140.0 377.3 36.3 500.9" fill="none" stroke="#b9ab90" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M158.1 263.2Q194.4 323.4 216.5 337.7Q238.5 351.9 261.9 355.1Q285.2 358.3 368.1 345.6" fill="none" stroke="#1a5fa5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 8"/>
+<path d="M235.9 250.5Q273.3 277.7 280.0 289.5Q286.7 301.2 297.6 308.5Q308.5 315.8 350.0 313.9" fill="none" stroke="#1a5fa5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 7"/>
+<path d="M381.1 223.2Q331.9 214.3 309.8 202.3Q287.8 190.2 282.6 163.3Q277.4 136.3 282.6 79.3" fill="none" stroke="#1a5fa5" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41.5 421.7Q98.5 371.0 137.4 332.9" fill="none" stroke="#b03a2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M146.7 323.8L142.7 338.3L132.2 327.5Z" fill="#b03a2e"/>
+<path d="M165.9 469.2Q212.6 424.8 241.1 386.8" fill="none" stroke="#b03a2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M248.9 376.4L247.1 391.3L235.1 382.3Z" fill="#b03a2e"/>
+<path d="M264.4 475.6Q295.6 424.8 311.1 383.6" fill="none" stroke="#b03a2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M315.7 371.5L318.1 386.3L304.1 381.0Z" fill="#b03a2e"/>
+<path d="M547.0 161.7Q482.2 187.1 417.4 204.8" fill="none" stroke="#1a5fa5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M404.9 208.3L415.4 197.6L419.4 212.1Z" fill="#1a5fa5"/>
+<circle cx="197.0" cy="306.3" r="4" fill="#222"/>
+<text x="189.0" y="300.3" font-size="13" fill="#222" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke">Shiloh church</text>
+<circle cx="385.8" cy="208.6" r="4" fill="#222"/>
+<text x="397.8" y="225.6" font-size="13" fill="#222" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-weight="bold">Pittsburg</text>
+<text x="397.8" y="241.6" font-size="13" fill="#222" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-weight="bold">Landing</text>
+<path d="M311.3 323.7l12 12m0 -12l-12 12" stroke="#b03a2e" stroke-width="3" fill="none"/>
+<text x="328.3" y="335.7" font-size="13" fill="#b03a2e" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">Johnston killed</text>
+<circle cx="121.9" cy="402.7" r="11" fill="#b03a2e" stroke="#fff" stroke-width="1.5"/><text x="121.9" y="407.7" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="137.9" y="404.7" font-size="13" fill="#b03a2e" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">before dawn:</text>
+<text x="137.9" y="420.7" font-size="13" fill="#b03a2e" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">the patrol</text>
+<circle cx="344.8" cy="356.4" r="11" fill="#1a5fa5" stroke="#fff" stroke-width="1.5"/><text x="344.8" y="361.4" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="360.8" y="362.4" font-size="13" fill="#1a5fa5" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">camps at sunrise</text>
+<circle cx="282.6" cy="291.7" r="11" fill="#1a5fa5" stroke="#fff" stroke-width="1.5"/><text x="282.6" y="296.7" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="297.6" y="292.7" font-size="13" fill="#1a5fa5" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">held for hours</text>
+<circle cx="279.0" cy="145.8" r="11" fill="#1a5fa5" stroke="#fff" stroke-width="1.5"/><text x="279.0" y="150.8" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="296.0" y="145.8" font-size="13" fill="#1a5fa5" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-weight="bold">the last line,</text>
+<text x="296.0" y="161.8" font-size="13" fill="#1a5fa5" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-weight="bold">evening</text>
+<circle cx="515.9" cy="173.7" r="11" fill="#1a5fa5" stroke="#fff" stroke-width="1.5"/><text x="515.9" y="178.7" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">5</text>
+<text x="523.9" y="141.7" font-size="13" fill="#1a5fa5" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke">Buell's army</text>
+<text x="523.9" y="157.7" font-size="13" fill="#1a5fa5" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke">in the night</text>
+<text x="119.3" y="199.7" font-size="13" fill="#3f78a0" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-style="italic">Owl Creek</text>
+<text x="412.2" y="41.2" font-size="13" fill="#3f78a0" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-style="italic">Tennessee River</text>
+<text x="412.2" y="57.2" font-size="13" fill="#3f78a0" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-style="italic">(flows north)</text>
+<text x="35.1" y="474.1" font-size="13" fill="#222" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-style="italic">to Corinth</text>
+<path d="M330 478h91.8m0 -4v8m-91.8 -8v8" stroke="#222" stroke-width="1.6" fill="none"/><text x="375.9" y="471" font-size="13" text-anchor="middle" fill="#222">1 mile</text>
+<path d="M30 60V34m-5 9l5 -10l5 10" stroke="#222" stroke-width="1.8" fill="none"/><text x="30" y="28" font-size="13" text-anchor="middle" fill="#222">N</text>
+<text x="552" y="20" font-size="13" text-anchor="end" fill="#666">schematic</text>
+</svg>

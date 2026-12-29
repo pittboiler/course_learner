@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" font-family="Helvetica, Arial, sans-serif" role="img"><title>Slaveholding in 1860, counted three ways</title><rect width="560" height="330" fill="#ffffff"/>
+<text x="14" y="24" font-size="16" font-weight="bold" fill="#222">Who owned whom in 1860</text>
+<text x="14" y="50" font-size="14" fill="#222">Of 100 free families in the slave states</text>
+<rect x="14.0" y="58" width="392.2" height="34" fill="#d9d4c7" stroke="#ffffff" stroke-width="1.5"/>
+<text x="210.1" y="80" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">74</text>
+<rect x="406.2" y="58" width="68.9" height="34" fill="#e0a458" stroke="#ffffff" stroke-width="1.5"/>
+<text x="440.6" y="80" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">13</text>
+<rect x="475.1" y="58" width="53.0" height="34" fill="#c46a3a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="501.6" y="80" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">10</text>
+<rect x="528.1" y="58" width="15.9" height="34" fill="#7a2e1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="536.0" y="80" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+<text x="14" y="124" font-size="14" fill="#222">Of 100 owners</text>
+<rect x="14.0" y="132" width="259.7" height="34" fill="#e0a458" stroke="#ffffff" stroke-width="1.5"/>
+<text x="143.8" y="154" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">49</text>
+<rect x="273.7" y="132" width="206.7" height="34" fill="#c46a3a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="377.0" y="154" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">39</text>
+<rect x="480.4" y="132" width="63.6" height="34" fill="#7a2e1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="512.2" y="154" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">12</text>
+<text x="14" y="198" font-size="14" fill="#222">Of 100 enslaved people</text>
+<rect x="14.0" y="206" width="53.0" height="34" fill="#e0a458" stroke="#ffffff" stroke-width="1.5"/>
+<text x="40.5" y="228" font-size="14" font-weight="bold" text-anchor="middle" fill="#222">10</text>
+<rect x="67.0" y="206" width="196.1" height="34" fill="#c46a3a" stroke="#ffffff" stroke-width="1.5"/>
+<text x="165.1" y="228" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">37</text>
+<rect x="263.1" y="206" width="280.9" height="34" fill="#7a2e1d" stroke="#ffffff" stroke-width="1.5"/>
+<text x="403.6" y="228" font-size="14" font-weight="bold" text-anchor="middle" fill="#ffffff">53</text>
+<rect x="14" y="280" width="14" height="14" fill="#d9d4c7"/><text x="33" y="292" font-size="13" fill="#222">own nobody</text>
+<rect x="126" y="280" width="14" height="14" fill="#e0a458"/><text x="145" y="292" font-size="13" fill="#222">own 1 to 4</text>
+<rect x="234" y="280" width="14" height="14" fill="#c46a3a"/><text x="253" y="292" font-size="13" fill="#222">own 5 to 19</text>
+<rect x="350" y="280" width="14" height="14" fill="#7a2e1d"/><text x="369" y="292" font-size="13" fill="#222">own 20 or more (planters)</text>
+<text x="14" y="318" font-size="13" fill="#555">In the third row: the size of the place where they were held.</text></svg>

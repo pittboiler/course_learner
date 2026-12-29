@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 330" width="560" height="330" font-family="Helvetica, Arial, sans-serif" role="img"><title>Edgefield County: votes counted and men of voting age, 1874 to 1880</title><rect width="560" height="330" fill="#ffffff"/>
+<text x="12" y="24" font-size="15" font-weight="bold" fill="#222">Edgefield County, South Carolina: more votes than men</text>
+<text x="222" y="67" font-size="14" text-anchor="end" fill="#222">Votes counted</text><text x="222" y="84" font-size="13" text-anchor="end" fill="#555">November 1874</text>
+<rect x="232" y="55" width="188.9" height="32" fill="#c0392b" fill-opacity="0.9"/>
+<text x="412.9" y="77" font-size="15" font-weight="bold" text-anchor="end" fill="#ffffff">6,298</text>
+<text x="222" y="119" font-size="14" text-anchor="end" fill="#222">Men over 21</text><text x="222" y="136" font-size="13" text-anchor="end" fill="#555">state census, 1875</text>
+<rect x="232" y="107" width="213.7" height="32" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="437.7" y="129" font-size="15" font-weight="bold" text-anchor="end" fill="#ffffff">7,122</text>
+<text x="222" y="171" font-size="14" text-anchor="end" fill="#222">Votes counted</text><text x="222" y="188" font-size="13" text-anchor="end" fill="#555">7 November 1876</text>
+<rect x="232" y="159" width="281.2" height="32" fill="#c0392b" fill-opacity="0.9"/>
+<text x="505.2" y="181" font-size="15" font-weight="bold" text-anchor="end" fill="#ffffff">9,374</text>
+<text x="222" y="223" font-size="14" text-anchor="end" fill="#222">Men over 21</text><text x="222" y="240" font-size="13" text-anchor="end" fill="#555">federal census, June 1880</text>
+<rect x="232" y="211" width="277.1" height="32" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="501.1" y="233" font-size="15" font-weight="bold" text-anchor="end" fill="#ffffff">9,238</text>
+<line x1="513.2" y1="46" x2="513.2" y2="254" stroke="#c0392b" stroke-width="1.5" stroke-dasharray="4 4"/>
+<line x1="232" y1="46" x2="232" y2="254" stroke="#444" stroke-width="1.5"/>
+<text x="14" y="280" font-size="13" fill="#222">On top of that, Lawrence Cain listed more than 900 men who said that they</text>
+<text x="14" y="298" font-size="13" fill="#222">had not voted in 1876. Dashed line: the vote of 1876.</text>
+</svg>

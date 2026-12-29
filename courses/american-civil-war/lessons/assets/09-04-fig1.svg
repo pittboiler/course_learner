@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 366" width="560" height="366" font-family="Helvetica, Arial, sans-serif" role="img"><title>Confederate monuments on public ground, by decade of dedication</title><rect width="560" height="366" fill="#ffffff"/>
+<text x="12" y="24" font-size="15" font-weight="bold" fill="#222">New Confederate monuments in each decade</text>
+<rect x="22" y="278.2" width="26" height="7.8" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="35.0" y="273.2" font-size="13" text-anchor="middle" fill="#222">7</text>
+<text x="35.0" y="304" font-size="13" text-anchor="middle" fill="#444">1860s</text>
+<rect x="55" y="269.2" width="26" height="16.8" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="68.0" y="264.2" font-size="13" text-anchor="middle" fill="#222">15</text>
+<rect x="88" y="265.8" width="26" height="20.2" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="101.0" y="260.8" font-size="13" text-anchor="middle" fill="#222">18</text>
+<text x="101.0" y="304" font-size="13" text-anchor="middle" fill="#444">1880s</text>
+<rect x="121" y="244.6" width="26" height="41.4" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="134.0" y="239.6" font-size="13" text-anchor="middle" fill="#222">37</text>
+<rect x="154" y="83.3" width="26" height="202.7" fill="#c0392b" fill-opacity="0.9"/>
+<text x="167.0" y="78.3" font-size="13" text-anchor="middle" fill="#222">181</text>
+<text x="167.0" y="304" font-size="13" text-anchor="middle" fill="#444">1900s</text>
+<rect x="187" y="85.5" width="26" height="200.5" fill="#c0392b" fill-opacity="0.9"/>
+<text x="200.0" y="80.5" font-size="13" text-anchor="middle" fill="#222">179</text>
+<rect x="220" y="224.4" width="26" height="61.6" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="233.0" y="219.4" font-size="13" text-anchor="middle" fill="#222">55</text>
+<text x="233.0" y="304" font-size="13" text-anchor="middle" fill="#444">1920s</text>
+<rect x="253" y="235.6" width="26" height="50.4" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="266.0" y="230.6" font-size="13" text-anchor="middle" fill="#222">45</text>
+<rect x="286" y="273.7" width="26" height="12.3" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="299.0" y="268.7" font-size="13" text-anchor="middle" fill="#222">11</text>
+<text x="299.0" y="304" font-size="13" text-anchor="middle" fill="#444">1940s</text>
+<rect x="319" y="273.7" width="26" height="12.3" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="332.0" y="268.7" font-size="13" text-anchor="middle" fill="#222">11</text>
+<rect x="352" y="247.9" width="26" height="38.1" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="365.0" y="242.9" font-size="13" text-anchor="middle" fill="#222">34</text>
+<text x="365.0" y="304" font-size="13" text-anchor="middle" fill="#444">1960s</text>
+<rect x="385" y="269.2" width="26" height="16.8" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="398.0" y="264.2" font-size="13" text-anchor="middle" fill="#222">15</text>
+<rect x="418" y="273.7" width="26" height="12.3" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="431.0" y="268.7" font-size="13" text-anchor="middle" fill="#222">11</text>
+<text x="431.0" y="304" font-size="13" text-anchor="middle" fill="#444">1980s</text>
+<rect x="451" y="260.2" width="26" height="25.8" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="464.0" y="255.2" font-size="13" text-anchor="middle" fill="#222">23</text>
+<rect x="484" y="258.0" width="26" height="28.0" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="497.0" y="253.0" font-size="13" text-anchor="middle" fill="#222">25</text>
+<text x="497.0" y="304" font-size="13" text-anchor="middle" fill="#444">2000s</text>
+<rect x="517" y="280.4" width="26" height="5.6" fill="#4a7bab" fill-opacity="0.9"/>
+<text x="530.0" y="275.4" font-size="13" text-anchor="middle" fill="#222">5</text>
+<line x1="16" y1="286" x2="552" y2="286" stroke="#444" stroke-width="1.5"/>
+<text x="232" y="92" font-size="14" fill="#c0392b">1900 to 1919: 360 of the 672</text><text x="232" y="110" font-size="14" fill="#c0392b">monuments that have a date</text>
+<text x="14" y="332" font-size="13" fill="#222">Counted from the Southern Poverty Law Center&#8217;s list of 2016. Another 44</text>
+<text x="14" y="350" font-size="13" fill="#222">have no date. The list leaves out most cemeteries and battlefields.</text>
+</svg>

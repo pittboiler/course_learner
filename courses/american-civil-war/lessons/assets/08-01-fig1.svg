@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 318" width="560" height="318" font-family="Helvetica, Arial, sans-serif" role="img"><title>State, county and town taxes in South Carolina and in the whole country, 1860 and 1870</title><rect width="560" height="318" fill="#ffffff"/>
+<text x="12.0" y="23.0" font-size="15" text-anchor="start" fill="#222" font-weight="bold">State, county and town taxes, in dollars</text>
+<text x="140.0" y="52.0" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">for each person</text>
+<text x="140.0" y="69.0" font-size="13" text-anchor="middle" fill="#555"></text>
+<line x1="18" y1="246" x2="262" y2="246" stroke="#222" stroke-width="1.2"/>
+<rect x="32" y="208.5" width="44" height="37.5" fill="#c0392b"/>
+<text x="54.0" y="202.5" font-size="13" text-anchor="middle" fill="#222">1.82</text>
+<rect x="82" y="184.2" width="44" height="61.8" fill="#4a7bab"/>
+<text x="104.0" y="178.2" font-size="13" text-anchor="middle" fill="#222">3.00</text>
+<text x="79.0" y="265.0" font-size="14" text-anchor="middle" fill="#222">1860</text>
+<rect x="154" y="165.2" width="44" height="80.8" fill="#c0392b"/>
+<text x="176.0" y="159.2" font-size="13" text-anchor="middle" fill="#222">3.92</text>
+<rect x="204" y="96.0" width="44" height="150.0" fill="#4a7bab"/>
+<text x="226.0" y="90.0" font-size="13" text-anchor="middle" fill="#222">7.28</text>
+<text x="201.0" y="265.0" font-size="14" text-anchor="middle" fill="#222">1870</text>
+<text x="420.0" y="52.0" font-size="14" text-anchor="middle" fill="#222" font-weight="bold">for each 100 dollars</text>
+<text x="420.0" y="69.0" font-size="13" text-anchor="middle" fill="#555">of property</text>
+<line x1="298" y1="246" x2="542" y2="246" stroke="#222" stroke-width="1.2"/>
+<rect x="312" y="220.1" width="44" height="25.9" fill="#c0392b"/>
+<text x="334.0" y="214.1" font-size="13" text-anchor="middle" fill="#222">0.23</text>
+<rect x="362" y="180.6" width="44" height="65.4" fill="#4a7bab"/>
+<text x="384.0" y="174.6" font-size="13" text-anchor="middle" fill="#222">0.58</text>
+<text x="359.0" y="265.0" font-size="14" text-anchor="middle" fill="#222">1860</text>
+<rect x="434" y="96.0" width="44" height="150.0" fill="#c0392b"/>
+<text x="456.0" y="90.0" font-size="13" text-anchor="middle" fill="#222">1.33</text>
+<rect x="484" y="141.1" width="44" height="104.9" fill="#4a7bab"/>
+<text x="506.0" y="135.1" font-size="13" text-anchor="middle" fill="#222">0.93</text>
+<text x="481.0" y="265.0" font-size="14" text-anchor="middle" fill="#222">1870</text>
+<rect x="120" y="288" width="14" height="14" fill="#c0392b"/>
+<text x="140.0" y="300.0" font-size="13" text-anchor="start" fill="#222">South Carolina</text>
+<rect x="290" y="288" width="14" height="14" fill="#4a7bab"/>
+<text x="310.0" y="300.0" font-size="13" text-anchor="start" fill="#222">the whole country</text>
+</svg>

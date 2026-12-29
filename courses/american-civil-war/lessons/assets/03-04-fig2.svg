@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 505" font-family="Helvetica, Arial, sans-serif" role="img"><title>The field of Antietam, 17 September 1862: schematic plan</title>
+<rect width="560" height="505" fill="#fff"/>
+<path d="M-90.0 48.6Q105.5 64.1 169.5 45.0Q233.5 25.9 156.3 83.5Q79.0 141.2 127.3 198.8Q175.5 256.5 122.7 266.8Q70.0 277.2 97.7 330.3Q125.5 383.4 97.0 412.9Q68.5 442.3 92.3 455.9Q116.0 469.5 159.3 472.1Q202.5 474.7 246.2 486.4Q290.0 498.0 330.0 563.4" fill="none" stroke="#7fb0d6" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M525.0 -29.1Q491.5 74.5 474.2 117.2Q457.0 160.0 444.8 203.4Q432.5 246.8 419.3 301.8Q406.0 356.8 391.7 392.8Q377.5 428.7 399.0 521.3" fill="none" stroke="#7fb0d6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.5 283.7Q328.5 195.6 317.0 144.1Q305.5 92.6 295.0 -19.4" fill="none" stroke="#b9ab90" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M316.5 283.7Q235.0 336.8 190.0 369.2Q145.0 401.5 77.5 424.2" fill="none" stroke="#b9ab90" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M312.5 113.3L347.5 117.9L351.0 138.6L316.5 135.4Z" fill="#f0c94a" fill-opacity="0.8" stroke="none"/>
+<path d="M295.0 142.5Q315.0 165.1 327.5 179.7Q340.0 194.3 351.2 196.9Q362.5 199.5 371.0 206.6Q379.5 213.7 373.5 239.6Q367.5 265.5 372.5 291.4Q377.5 317.3 367.5 349.7" fill="none" stroke="#b03a2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 7"/>
+<path d="M329.0 35.6Q331.0 71.2 332.5 99.7" fill="none" stroke="#1a5fa5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M333.2 112.7L325.0 100.1L340.0 99.3Z" fill="#1a5fa5"/>
+<path d="M427.5 142.5Q402.5 165.1 380.0 184.6" fill="none" stroke="#1a5fa5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M370.2 193.1L375.1 178.9L384.9 190.3Z" fill="#1a5fa5"/>
+<path d="M447.5 349.7Q405.0 335.5 342.5 307.6" fill="none" stroke="#1a5fa5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M330.6 302.3L345.5 300.8L339.4 314.5Z" fill="#1a5fa5"/>
+<path d="M110.0 443.6Q200.0 401.5 315.0 343.2" fill="none" stroke="#b03a2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M326.6 337.4L318.4 349.9L311.6 336.6Z" fill="#b03a2e"/>
+<circle cx="316.5" cy="283.7" r="6" fill="#222"/>
+<text x="305.5" y="288.7" font-size="14" fill="#222" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-weight="bold">Sharpsburg</text>
+<circle cx="329.0" cy="35.6" r="11" fill="#1a5fa5" stroke="#fff" stroke-width="1.5"/><text x="329.0" y="40.6" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">1</text>
+<text x="345.0" y="40.6" font-size="13" fill="#1a5fa5" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">dawn</text>
+<circle cx="427.5" cy="142.5" r="11" fill="#1a5fa5" stroke="#fff" stroke-width="1.5"/><text x="427.5" y="147.5" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">2</text>
+<text x="425.5" y="125.5" font-size="13" fill="#1a5fa5" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke">mid-morning</text>
+<circle cx="447.5" cy="349.7" r="11" fill="#1a5fa5" stroke="#fff" stroke-width="1.5"/><text x="447.5" y="354.7" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">3</text>
+<text x="445.5" y="376.7" font-size="13" fill="#1a5fa5" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke">afternoon</text>
+<circle cx="150.0" cy="426.1" r="11" fill="#b03a2e" stroke="#fff" stroke-width="1.5"/><text x="150.0" y="431.1" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">4</text>
+<text x="172.0" y="442.1" font-size="13" fill="#b03a2e" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">late afternoon:</text>
+<text x="172.0" y="458.1" font-size="13" fill="#b03a2e" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">from Harpers Ferry</text>
+<text x="304.0" y="130.3" font-size="13" fill="#222" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke">cornfield</text>
+<text x="389.5" y="218.7" font-size="13" fill="#222" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">sunken</text>
+<text x="389.5" y="234.7" font-size="13" fill="#222" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">lane</text>
+<text x="406.0" y="323.5" font-size="13" fill="#222" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke">stone bridge</text>
+<text x="278.0" y="169.1" font-size="13" fill="#b03a2e" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke">Lee's line</text>
+<text x="171.0" y="207.2" font-size="13" fill="#3f78a0" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-style="italic">Potomac</text>
+<text x="485.5" y="113.1" font-size="13" fill="#3f78a0" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-style="italic">Antietam</text>
+<text x="485.5" y="129.1" font-size="13" fill="#3f78a0" text-anchor="start" stroke="#fff" stroke-width="3.5" paint-order="stroke" font-style="italic">Creek</text>
+<path d="M440 478h93.8m0 -4v8m-93.8 -8v8" stroke="#222" stroke-width="1.6" fill="none"/><text x="486.9" y="471" font-size="13" text-anchor="middle" fill="#222">1 mile</text>
+<path d="M30 60V34m-5 9l5 -10l5 10" stroke="#222" stroke-width="1.8" fill="none"/><text x="30" y="28" font-size="13" text-anchor="middle" fill="#222">N</text>
+<text x="12" y="487" font-size="13" fill="#666">schematic</text>
+</svg>
