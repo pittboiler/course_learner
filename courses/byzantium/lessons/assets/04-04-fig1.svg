@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 392" font-family="Helvetica, Arial, sans-serif" role="img"><title>Where the grain of one farm goes in three years</title><rect width="560" height="392" fill="#fff"/>
+<text x="20" y="26" font-size="15" text-anchor="start" fill="#111" font-weight="700">1. A good year: 240 modioi of wheat</text>
+<rect x="20.0" y="36" width="104.0" height="34" fill="#c9b27c" stroke="#fff" stroke-width="1.5"/>
+<text x="72.0" y="58" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<rect x="124.0" y="36" width="25.0" height="34" fill="#8a7f6a" stroke="#fff" stroke-width="1.5"/>
+<text x="136.48" y="58" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">12</text>
+<rect x="149.0" y="36" width="139.4" height="34" fill="#7fa36b" stroke="#fff" stroke-width="1.5"/>
+<text x="218.64000000000001" y="58" font-size="14" text-anchor="middle" fill="#111" font-weight="700">67</text>
+<rect x="288.3" y="36" width="114.4" height="34" fill="#9b2d30" stroke="#fff" stroke-width="1.5"/>
+<text x="345.52000000000004" y="58" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">55</text>
+<rect x="402.7" y="36" width="116.5" height="34" fill="#9fb8cf" stroke="#fff" stroke-width="1.5"/>
+<text x="460.96000000000004" y="58" font-size="14" text-anchor="middle" fill="#111" font-weight="700">56</text>
+<text x="20" y="108" font-size="15" text-anchor="start" fill="#111" font-weight="700">2. A bad year: 120 modioi, and 157 are needed</text>
+<rect x="20.0" y="118" width="104.0" height="34" fill="#c9b27c" stroke="#fff" stroke-width="1.5"/>
+<text x="72.0" y="140" font-size="14" text-anchor="middle" fill="#111" font-weight="700">50</text>
+<rect x="124.0" y="118" width="25.0" height="34" fill="#8a7f6a" stroke="#fff" stroke-width="1.5"/>
+<text x="136.48" y="140" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">12</text>
+<rect x="149.0" y="118" width="139.4" height="34" fill="#7fa36b" stroke="#fff" stroke-width="1.5"/>
+<text x="218.64000000000001" y="140" font-size="14" text-anchor="middle" fill="#111" font-weight="700">67</text>
+<rect x="288.3" y="118" width="58.2" height="34" fill="#9b2d30" stroke="#fff" stroke-width="1.5"/>
+<text x="317.44000000000005" y="140" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">28</text>
+<line x1="269.6" y1="112" x2="269.6" y2="166" stroke="#111" stroke-width="2.5" stroke-dasharray="5 3"/>
+<text x="269.6" y="182" font-size="14" text-anchor="middle" fill="#111" >harvest ends here: 37 short</text>
+<text x="20" y="222" font-size="15" text-anchor="start" fill="#111" font-weight="700">3. A good year, after selling 24 modioi of land</text>
+<rect x="20.0" y="232" width="72.8" height="34" fill="#c9b27c" stroke="#fff" stroke-width="1.5"/>
+<text x="56.4" y="254" font-size="14" text-anchor="middle" fill="#111" font-weight="700">35</text>
+<rect x="92.8" y="232" width="25.0" height="34" fill="#8a7f6a" stroke="#fff" stroke-width="1.5"/>
+<text x="105.28" y="254" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">12</text>
+<rect x="117.8" y="232" width="139.4" height="34" fill="#7fa36b" stroke="#fff" stroke-width="1.5"/>
+<text x="187.44" y="254" font-size="14" text-anchor="middle" fill="#111" font-weight="700">67</text>
+<rect x="257.1" y="232" width="89.4" height="34" fill="#9b2d30" stroke="#fff" stroke-width="1.5"/>
+<text x="301.84000000000003" y="254" font-size="14" text-anchor="middle" fill="#fff" font-weight="700">43</text>
+<rect x="346.6" y="232" width="22.9" height="34" fill="#9fb8cf" stroke="#fff" stroke-width="1.5"/>
+<text x="358.0" y="254" font-size="14" text-anchor="middle" fill="#111" font-weight="700">11</text>
+<rect x="20" y="300" width="16" height="16" fill="#c9b27c"/>
+<text x="43" y="313" font-size="14" text-anchor="start" fill="#111" >seed for next year</text>
+<rect x="200" y="300" width="16" height="16" fill="#8a7f6a"/>
+<text x="223" y="313" font-size="14" text-anchor="start" fill="#111" >oxen and tools</text>
+<rect x="380" y="300" width="16" height="16" fill="#7fa36b"/>
+<text x="403" y="313" font-size="14" text-anchor="start" fill="#111" >eaten by the family</text>
+<rect x="20" y="328" width="16" height="16" fill="#9b2d30"/>
+<text x="43" y="341" font-size="14" text-anchor="start" fill="#111" >taxes</text>
+<rect x="200" y="328" width="16" height="16" fill="#9fb8cf"/>
+<text x="223" y="341" font-size="14" text-anchor="start" fill="#111" >left over</text>
+<text x="20" y="376" font-size="13" text-anchor="start" fill="#555" >All amounts in modioi of wheat (1 modios is about 28 pounds)</text>
+<rect x=".5" y=".5" width="559" height="391" fill="none" stroke="#999"/></svg>

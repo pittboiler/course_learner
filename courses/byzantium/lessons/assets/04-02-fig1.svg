@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 430" font-family="Helvetica, Arial, sans-serif" role="img"><title>Schematic plan of the markets of Constantinople about 900</title><clipPath id="f"><rect width="540" height="430"/></clipPath><g clip-path="url(#f)"><rect width="540" height="430" fill="#dcebf5"/>
+<path d="M-173.1 439.1L-6.9 338.5L131.5 347.7L270.0 375.1L380.8 384.3L450.0 320.2L480.5 219.6L463.8 109.8L380.8 76.9L256.2 54.9L131.5 -27.4L34.6 -137.2L-173.1 -137.2Z" fill="#f4efe1" stroke="#8a8468"/>
+<path d="M159.2 -164.7L242.3 -27.4L325.4 9.1L450.0 -27.4L519.2 -164.7Z" fill="#eee8d6" stroke="#8a8468"/>
+<path d="M-173.1 201.3L52.6 186.6L159.2 194.0L258.9 226.9L347.5 234.2" fill="none" stroke="#c9b98a" stroke-width="9" stroke-linejoin="round"/>
+<path d="M347.5 234.2L380.8 278.1" stroke="#9b2d30" stroke-width="7" stroke-linecap="round"/>
+<circle cx="52.6" cy="186.6" r="7" fill="#9b2d30" stroke="#fff" stroke-width="1.5"/>
+<text x="52.6" y="156.6" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-weight="700">Amastrianos:</text>
+<text x="52.6" y="171.6" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">horses, mules</text>
+<circle cx="159.2" cy="194.0" r="7" fill="#9b2d30" stroke="#fff" stroke-width="1.5"/>
+<text x="163.2" y="218.0" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-weight="700">Tauros:</text>
+<text x="163.2" y="233.0" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">pigs, and lambs</text>
+<text x="163.2" y="248.0" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">after Easter</text>
+<circle cx="258.9" cy="226.9" r="7" fill="#9b2d30" stroke="#fff" stroke-width="1.5"/>
+<text x="252.9" y="198.9" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-weight="700">Forum:</text>
+<text x="252.9" y="213.9" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">raw silk</text>
+<circle cx="328.2" cy="131.7" r="7" fill="#9b2d30" stroke="#fff" stroke-width="1.5"/>
+<text x="341.2" y="130.7" font-size="13" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-weight="700">Strategion:</text>
+<text x="341.2" y="145.7" font-size="13" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">sheep</text>
+<circle cx="272.8" cy="80.5" r="7" fill="#fff" stroke="#9b2d30" stroke-width="2.5"/>
+<text x="259.8" y="82.5" font-size="13" text-anchor="end" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-weight="700">fish halls,</text>
+<text x="259.8" y="97.5" font-size="13" text-anchor="end" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">perhaps here</text>
+<rect x="379.1" y="213.2" width="20" height="20" fill="#3d4a57" stroke="#fff"/>
+<text x="404.1" y="224.2" font-size="13" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Hagia</text>
+<text x="404.1" y="239.2" font-size="13" text-anchor="start" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Sophia</text>
+<text x="303.2" y="252.6" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-weight="700">goldsmiths</text>
+<rect x="383.4" y="297.1" width="28" height="28" fill="#3d4a57" stroke="#fff"/>
+<text x="397.4" y="341.1" font-size="13" text-anchor="middle" fill="#111" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Palace</text>
+<text x="352.2" y="278.2" font-size="13" text-anchor="end" fill="#9b2d30" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-weight="700">perfumers</text>
+<text x="8.0" y="221.3" font-size="13" text-anchor="start" fill="#6d5f2e" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-style="italic">Mese, the</text>
+<text x="8.0" y="236.3" font-size="13" text-anchor="start" fill="#6d5f2e" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-style="italic">main street</text>
+<text x="480.0" y="36.6" font-size="12" text-anchor="middle" fill="#4a7fa5" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-style="italic">Bosporus</text>
+<text x="198.8" y="-3.7" font-size="12" text-anchor="middle" fill="#4a7fa5" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-style="italic">Golden Horn</text>
+<text x="150.0" y="408.0" font-size="13" text-anchor="middle" fill="#4a7fa5" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round" font-style="italic">Sea of Marmara</text>
+<text x="530.0" y="421.0" font-size="12" text-anchor="end" fill="#777" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">schematic, no scale</text>
+<rect x=".5" y=".5" width="539" height="429" fill="none" stroke="#999"/></g></svg>

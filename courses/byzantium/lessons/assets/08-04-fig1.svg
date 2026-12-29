@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 470" font-family="Helvetica, Arial, sans-serif" role="img"><title>Constantinople under siege, April and May 1453</title>
+<rect width="560" height="470" fill="#dcebf5"/>
+<path d="M0 0 L176 0 C180 30 186 52 196 74 C206 98 214 112 232 128 C268 158 320 178 372 194 C420 208 452 222 462 244 C466 262 446 280 420 296 C350 336 262 372 186 392 C124 408 60 416 0 420 Z" fill="#f4efe1" stroke="#8a8468"/>
+<path d="M204 0 C206 26 214 52 228 74 C244 98 276 120 318 136 C360 150 402 158 428 150 C448 142 462 118 478 92 C492 66 506 34 516 0 Z" fill="#f4efe1" stroke="#8a8468"/>
+<path d="M208 104 C214 114 222 120 232 128 C268 158 320 178 372 194 C420 208 452 222 462 244 C466 262 446 280 420 296 C350 336 262 372 186 392 C176 330 176 270 188 200 C192 164 196 130 208 104 Z" fill="#9b2d30" fill-opacity=".25" stroke="none"/>
+<path d="M186 392 C176 330 176 270 188 200 C192 164 196 130 208 104" fill="none" stroke="#222" stroke-width="5"/>
+<path d="M356 149 C370 128 396 124 414 132 L428 150 C404 158 380 156 356 149Z" fill="#cfd8c0" stroke="#222"/>
+<path d="M424 153 L434 212" stroke="#222" stroke-width="3" stroke-dasharray="3 3"/>
+<path d="M181 236 L179 268" stroke="#9b2d30" stroke-width="7"/>
+<circle cx="201" cy="128" r="6" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<path d="M126 236 L166 236" stroke="#8a5a00" stroke-width="2.4"/><polygon points="173,236 163,231.5 163,240.5" fill="#8a5a00"/>
+<path d="M126 252 L166 252" stroke="#8a5a00" stroke-width="2.4"/><polygon points="173,252 163,247.5 163,256.5" fill="#8a5a00"/>
+<path d="M126 268 L166 268" stroke="#8a5a00" stroke-width="2.4"/><polygon points="173,268 163,263.5 163,272.5" fill="#8a5a00"/>
+<path d="M118 170 L164 170" stroke="#8a5a00" stroke-width="1.6"/><polygon points="171,170 162,166 162,174" fill="#8a5a00"/>
+<path d="M112 330 L158 330" stroke="#8a5a00" stroke-width="1.6"/><polygon points="165,330 156,326 156,334" fill="#8a5a00"/>
+<path d="M110 360 L156 360" stroke="#8a5a00" stroke-width="1.6"/><polygon points="163,360 154,356 154,364" fill="#8a5a00"/>
+<path d="M96 266 L110 238 L124 266 Z" fill="#8a5a00" stroke="#222"/>
+<path d="M486 86 C440 66 380 74 330 92 C304 101 286 108 268 122" fill="none" stroke="#2c5d8a" stroke-width="2.8" stroke-dasharray="7 5"/><polygon points="262,127 275,122 269,113" fill="#2c5d8a"/>
+<ellipse cx="500" cy="104" rx="8" ry="3.4" fill="#2c5d8a"/>
+<ellipse cx="516" cy="90" rx="8" ry="3.4" fill="#2c5d8a"/>
+<ellipse cx="506" cy="122" rx="8" ry="3.4" fill="#2c5d8a"/>
+<text x="296" y="312" font-size="16" text-anchor="middle" fill="#9b2d30" font-weight="700" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">CONSTANTINOPLE</text>
+<text x="414" y="244" font-size="13" text-anchor="end" fill="#222" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Hagia Sophia</text>
+<rect x="420" y="234" width="9" height="9" fill="#222"/>
+<text x="388" y="120" font-size="13" text-anchor="middle" fill="#222" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Galata (Genoese)</text>
+<text x="446" y="186" font-size="13" text-anchor="start" fill="#222" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">chain</text>
+<text x="362" y="52" font-size="13" text-anchor="middle" fill="#2c5d8a" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">70 ships over the hill,</text>
+<text x="362" y="68" font-size="13" text-anchor="middle" fill="#2c5d8a" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">22 April</text>
+<text x="496" y="146" font-size="13" text-anchor="start" fill="#2c5d8a" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Turkish</text>
+<text x="496" y="161" font-size="13" text-anchor="start" fill="#2c5d8a" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">fleet</text>
+<text x="196" y="250" font-size="13" text-anchor="start" fill="#222" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">gate of St. Romanos</text>
+<text x="196" y="266" font-size="13" text-anchor="start" fill="#222" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">(the great gun, the breach)</text>
+<text x="192" y="124" font-size="13" text-anchor="end" fill="#222" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">little gate</text>
+<text x="88" y="262" font-size="13" text-anchor="end" fill="#222" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">sultan's</text>
+<text x="88" y="277" font-size="13" text-anchor="end" fill="#222" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">camp</text>
+<text x="100" y="178" font-size="13" text-anchor="end" fill="#8a5a00" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">guns</text>
+<text x="110" y="300" font-size="13" text-anchor="middle" fill="#222" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">land walls,</text>
+<text x="110" y="315" font-size="13" text-anchor="middle" fill="#222" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">about 4 miles</text>
+<text x="30" y="40" font-size="14" text-anchor="start" fill="#5b5130" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">THRACE</text>
+<text x="370" y="420" font-size="13" text-anchor="middle" fill="#4a7fa5" font-weight="400" font-style="italic" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">SEA OF MARMARA</text>
+<text x="552" y="250" font-size="13" text-anchor="end" fill="#4a7fa5" font-weight="400" font-style="italic" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">to the</text>
+<text x="552" y="265" font-size="13" text-anchor="end" fill="#4a7fa5" font-weight="400" font-style="italic" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">Bosporus</text>
+<text x="550" y="460" font-size="12" text-anchor="end" fill="#777" font-weight="400" font-style="normal" stroke="#fff" stroke-width="3" paint-order="stroke" stroke-linejoin="round">schematic</text>
+<rect x=".5" y=".5" width="559" height="469" rx="4" fill="none" stroke="#999"/></svg>
