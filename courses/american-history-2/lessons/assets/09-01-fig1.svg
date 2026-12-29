@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" font-family="Helvetica, Arial, sans-serif"><rect width="560" height="300" fill="#fff"/>
+<text x="24" y="24" font-size="15" font-weight="700" fill="#222">How long it stayed secret</text>
+<line x1="24.0" y1="54" x2="24.0" y2="262" stroke="#ccc" stroke-width="1"/><text x="88.3" y="48" font-size="13" text-anchor="middle" fill="#555">1971</text>
+<line x1="153.0" y1="54" x2="153.0" y2="262" stroke="#ccc" stroke-width="1"/><text x="217.5" y="48" font-size="13" text-anchor="middle" fill="#555">1972</text>
+<line x1="282.4" y1="54" x2="282.4" y2="262" stroke="#ccc" stroke-width="1"/><text x="346.7" y="48" font-size="13" text-anchor="middle" fill="#555">1973</text>
+<line x1="411.4" y1="54" x2="411.4" y2="262" stroke="#ccc" stroke-width="1"/><text x="475.7" y="48" font-size="13" text-anchor="middle" fill="#555">1974</text>
+<line x1="212.4" y1="62" x2="212.4" y2="262" stroke="#1a5fa5" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="208.4" y="280" font-size="13" text-anchor="end" fill="#1a5fa5" font-weight="700">burglary</text>
+<line x1="262.9" y1="62" x2="262.9" y2="262" stroke="#1a5fa5" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="262.9" y="280" font-size="13" text-anchor="middle" fill="#1a5fa5" font-weight="700">election</text>
+<line x1="385.6" y1="62" x2="385.6" y2="262" stroke="#1a5fa5" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="385.6" y="280" font-size="13" text-anchor="middle" fill="#1a5fa5" font-weight="700">Cox dismissed</text>
+<line x1="489.1" y1="62" x2="489.1" y2="262" stroke="#1a5fa5" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="493.1" y="280" font-size="13" text-anchor="middle" fill="#1a5fa5" font-weight="700">resigns</text>
+<rect x="40.3" y="92" width="311.4" height="22" fill="#7a7a7a"/>
+<text x="48.3" y="108" font-size="13" font-weight="700" fill="#fff">881 days</text>
+<rect x="40.3" y="73" width="251" height="17" fill="#fff"/><text x="41.3" y="86" font-size="13" fill="#222">Microphones in the president&#8217;s offices</text>
+<rect x="214.5" y="150" width="273.2" height="22" fill="#c0392b"/>
+<text x="222.5" y="166" font-size="13" font-weight="700" fill="#fff">773 days</text>
+<rect x="214.5" y="131" width="172" height="17" fill="#fff"/><text x="215.5" y="144" font-size="13" fill="#222">23 June 1972: stop the FBI</text>
+<rect x="310.3" y="208" width="143.1" height="22" fill="#c0392b"/>
+<text x="318.3" y="224" font-size="13" font-weight="700" fill="#fff">405 days</text>
+<rect x="310.3" y="189" width="224" height="17" fill="#fff"/><text x="311.3" y="202" font-size="13" fill="#222">21 March 1973: the million dollars</text>
+</svg>

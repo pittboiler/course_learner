@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 384" width="540" height="384" font-family="Helvetica, Arial, sans-serif"><rect width="540" height="384" fill="#fff"/>
+<text x="16" y="24" font-size="15" font-weight="700" fill="#222">Americans in uniform, millions, 1939 to 1960</text>
+<text x="16" y="43" font-size="13" fill="#444">30 June of each year</text>
+<line x1="36" y1="240.0" x2="528" y2="240.0" stroke="#ddd"/><text x="31" y="244.5" font-size="13" text-anchor="end" fill="#555">4</text>
+<line x1="36" y1="150.0" x2="528" y2="150.0" stroke="#ddd"/><text x="31" y="154.5" font-size="13" text-anchor="end" fill="#555">8</text>
+<line x1="36" y1="60.0" x2="528" y2="60.0" stroke="#ddd"/><text x="31" y="64.5" font-size="13" text-anchor="end" fill="#555">12</text>
+<rect x="40.0" y="322.5" width="17.2" height="7.5" fill="#b9a27a"/>
+<text x="48.6" y="316.5" font-size="14" font-weight="700" text-anchor="middle" fill="#222">0.3</text>
+<text x="48.6" y="348" font-size="13" text-anchor="middle" fill="#222">1939</text>
+<rect x="62.4" y="319.7" width="17.2" height="10.3" fill="#b9a27a"/>
+<rect x="84.8" y="289.5" width="17.2" height="40.5" fill="#b9a27a"/>
+<rect x="107.2" y="243.2" width="17.2" height="86.8" fill="#b9a27a"/>
+<rect x="129.6" y="126.5" width="17.2" height="203.5" fill="#b9a27a"/>
+<rect x="152.0" y="72.3" width="17.2" height="257.7" fill="#b9a27a"/>
+<rect x="174.4" y="57.2" width="17.2" height="272.8" fill="#b9a27a"/>
+<text x="183.0" y="51.2" font-size="14" font-weight="700" text-anchor="middle" fill="#222">12.1</text>
+<text x="183.0" y="348" font-size="13" text-anchor="middle" fill="#222">1945</text>
+<rect x="196.8" y="261.8" width="17.2" height="68.2" fill="#7fa3c4"/>
+<rect x="219.2" y="294.4" width="17.2" height="35.6" fill="#7fa3c4"/>
+<rect x="241.6" y="297.5" width="17.2" height="32.5" fill="#7fa3c4"/>
+<text x="250.2" y="291.5" font-size="14" font-weight="700" text-anchor="middle" fill="#222">1.4</text>
+<rect x="264.0" y="293.7" width="17.2" height="36.3" fill="#7fa3c4"/>
+<rect x="286.4" y="297.1" width="17.2" height="32.9" fill="#7fa3c4"/>
+<text x="295.0" y="291.1" font-size="14" font-weight="700" text-anchor="middle" fill="#222">1.5</text>
+<text x="295.0" y="348" font-size="13" text-anchor="middle" fill="#222">1950</text>
+<rect x="308.8" y="256.9" width="17.2" height="73.1" fill="#1f5f99"/>
+<rect x="331.2" y="248.2" width="17.2" height="81.8" fill="#1f5f99"/>
+<text x="339.8" y="242.2" font-size="14" font-weight="700" text-anchor="middle" fill="#222">3.6</text>
+<rect x="353.6" y="250.0" width="17.2" height="80.0" fill="#1f5f99"/>
+<rect x="376.0" y="255.7" width="17.2" height="74.3" fill="#7fa3c4"/>
+<rect x="398.4" y="264.0" width="17.2" height="66.0" fill="#7fa3c4"/>
+<text x="407.0" y="348" font-size="13" text-anchor="middle" fill="#222">1955</text>
+<rect x="420.8" y="266.8" width="17.2" height="63.2" fill="#7fa3c4"/>
+<rect x="443.2" y="266.0" width="17.2" height="64.0" fill="#7fa3c4"/>
+<rect x="465.6" y="270.9" width="17.2" height="59.1" fill="#7fa3c4"/>
+<rect x="488.0" y="273.2" width="17.2" height="56.8" fill="#7fa3c4"/>
+<rect x="510.4" y="273.8" width="17.2" height="56.2" fill="#7fa3c4"/>
+<text x="519.0" y="267.8" font-size="14" font-weight="700" text-anchor="middle" fill="#222">2.5</text>
+<text x="519.0" y="348" font-size="13" text-anchor="middle" fill="#222">1960</text>
+<line x1="36" y1="330" x2="528" y2="330" stroke="#333"/>
+<text x="339.8" y="204" font-size="14" text-anchor="middle" fill="#1f5f99" font-weight="700">Korea</text><text x="339.8" y="221" font-size="13" text-anchor="middle" fill="#1f5f99">1950 to 1953</text>
+<text x="231.8" y="120" font-size="14" fill="#555">nearly all go home</text><path d="M271.8 128 L231.8 268" stroke="#777" fill="none" stroke-width="1.4"/><path d="M231.8 268 l-1 -11 l9 3 z" fill="#777"/>
+<text x="492.6" y="250" font-size="13" text-anchor="middle" fill="#222">they stay</text>
+<text x="16" y="376" font-size="13" fill="#555">Army, Navy, Marines and Air Force. Census Bureau tables.</text></svg>

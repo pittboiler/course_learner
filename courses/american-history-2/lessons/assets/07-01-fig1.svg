@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 312" width="560" height="312" font-family="Helvetica, Arial, sans-serif">
+<rect width="560" height="312" fill="#ffffff"/>
+<line x1="52" y1="262.0" x2="546" y2="262.0" stroke="#444" stroke-width="1"/>
+<text x="46" y="266.5" font-size="13" text-anchor="end" fill="#333">0%</text>
+<line x1="52" y1="210.5" x2="546" y2="210.5" stroke="#d8d8d8" stroke-width="1"/>
+<text x="46" y="215.0" font-size="13" text-anchor="end" fill="#333">25%</text>
+<line x1="52" y1="159.0" x2="546" y2="159.0" stroke="#d8d8d8" stroke-width="1"/>
+<text x="46" y="163.5" font-size="13" text-anchor="end" fill="#333">50%</text>
+<line x1="52" y1="107.5" x2="546" y2="107.5" stroke="#d8d8d8" stroke-width="1"/>
+<text x="46" y="112.0" font-size="13" text-anchor="end" fill="#333">75%</text>
+<line x1="52" y1="56.0" x2="546" y2="56.0" stroke="#d8d8d8" stroke-width="1"/>
+<text x="46" y="60.5" font-size="13" text-anchor="end" fill="#333">100%</text>
+<rect x="57.0" y="262.00" width="28.0" height="0.00" fill="#2b5d9b"/>
+<text x="71.0" y="257.0" font-size="13" text-anchor="middle" fill="#17395f">0.001</text>
+<text x="71.0" y="279" font-size="13" text-anchor="middle" fill="#333">54</text>
+<rect x="95.0" y="261.75" width="28.0" height="0.25" fill="#2b5d9b"/>
+<text x="109.0" y="256.8" font-size="13" text-anchor="middle" fill="#17395f">0.12</text>
+<text x="109.0" y="279" font-size="13" text-anchor="middle" fill="#333">55</text>
+<rect x="133.0" y="261.71" width="28.0" height="0.29" fill="#2b5d9b"/>
+<text x="147.0" y="256.7" font-size="13" text-anchor="middle" fill="#17395f">0.14</text>
+<text x="147.0" y="279" font-size="13" text-anchor="middle" fill="#333">56</text>
+<rect x="171.0" y="261.69" width="28.0" height="0.31" fill="#2b5d9b"/>
+<text x="185.0" y="256.7" font-size="13" text-anchor="middle" fill="#17395f">0.15</text>
+<text x="185.0" y="279" font-size="13" text-anchor="middle" fill="#333">57</text>
+<rect x="209.0" y="261.73" width="28.0" height="0.27" fill="#2b5d9b"/>
+<text x="223.0" y="256.7" font-size="13" text-anchor="middle" fill="#17395f">0.13</text>
+<text x="223.0" y="279" font-size="13" text-anchor="middle" fill="#333">58</text>
+<rect x="247.0" y="261.67" width="28.0" height="0.33" fill="#2b5d9b"/>
+<text x="261.0" y="256.7" font-size="13" text-anchor="middle" fill="#17395f">0.16</text>
+<text x="261.0" y="279" font-size="13" text-anchor="middle" fill="#333">59</text>
+<rect x="285.0" y="261.67" width="28.0" height="0.33" fill="#2b5d9b"/>
+<text x="299.0" y="256.7" font-size="13" text-anchor="middle" fill="#17395f">0.16</text>
+<text x="299.0" y="279" font-size="13" text-anchor="middle" fill="#333">60</text>
+<rect x="323.0" y="261.51" width="28.0" height="0.49" fill="#2b5d9b"/>
+<text x="337.0" y="256.5" font-size="13" text-anchor="middle" fill="#17395f">0.24</text>
+<text x="337.0" y="279" font-size="13" text-anchor="middle" fill="#333">61</text>
+<rect x="361.0" y="261.07" width="28.0" height="0.93" fill="#2b5d9b"/>
+<text x="375.0" y="256.1" font-size="13" text-anchor="middle" fill="#17395f">0.45</text>
+<text x="375.0" y="279" font-size="13" text-anchor="middle" fill="#333">62</text>
+<rect x="399.0" y="259.53" width="28.0" height="2.47" fill="#2b5d9b"/>
+<text x="413.0" y="254.5" font-size="13" text-anchor="middle" fill="#17395f">1.2</text>
+<text x="413.0" y="279" font-size="13" text-anchor="middle" fill="#333">63</text>
+<rect x="437.0" y="257.26" width="28.0" height="4.74" fill="#2b5d9b"/>
+<text x="451.0" y="252.3" font-size="13" text-anchor="middle" fill="#17395f">2.3</text>
+<text x="451.0" y="279" font-size="13" text-anchor="middle" fill="#333">64</text>
+<rect x="475.0" y="249.64" width="28.0" height="12.36" fill="#2b5d9b"/>
+<text x="489.0" y="244.6" font-size="13" text-anchor="middle" fill="#17395f">6.0</text>
+<text x="489.0" y="279" font-size="13" text-anchor="middle" fill="#333">65</text>
+<rect x="513.0" y="229.25" width="28.0" height="32.75" fill="#2b5d9b"/>
+<text x="527.0" y="224.2" font-size="13" text-anchor="middle" fill="#17395f">15.9</text>
+<text x="527.0" y="279" font-size="13" text-anchor="middle" fill="#333">66</text>
+<line x1="90.0" y1="46" x2="90.0" y2="262" stroke="#8a2a1e" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="95.0" y="70" font-size="13" text-anchor="start" fill="#8a2a1e">May 1955: the Court</text>
+<text x="95.0" y="87" font-size="13" text-anchor="start" fill="#8a2a1e">orders the change</text>
+<line x1="432.0" y1="46" x2="432.0" y2="262" stroke="#8a2a1e" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="427.0" y="70" font-size="13" text-anchor="end" fill="#8a2a1e">July 1964: a law</text>
+<text x="427.0" y="87" font-size="13" text-anchor="end" fill="#8a2a1e">with money behind it</text>
+<text x="16" y="22" font-size="15" font-weight="bold" fill="#111">Black pupils in school with white pupils, 11 southern states</text>
+<text x="52" y="302" font-size="13" fill="#333">school year beginning in 19..  (percent of all Black pupils)</text>
+</svg>

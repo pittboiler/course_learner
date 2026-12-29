@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 330" width="540" height="330" font-family="Helvetica, Arial, sans-serif"><rect width="540" height="330" fill="#fff"/>
+<text x="16" y="24" font-size="15" font-weight="700" fill="#222">Birthdays called up in the lottery of 1969, percent by month</text>
+<line x1="46" y1="270.0" x2="520" y2="270.0" stroke="#ddd"/><text x="40" y="275.0" font-size="13" text-anchor="end" fill="#444">0</text>
+<line x1="46" y1="216.2" x2="520" y2="216.2" stroke="#ddd"/><text x="40" y="221.2" font-size="13" text-anchor="end" fill="#444">25</text>
+<line x1="46" y1="162.5" x2="520" y2="162.5" stroke="#ddd"/><text x="40" y="167.5" font-size="13" text-anchor="end" fill="#444">50</text>
+<line x1="46" y1="108.8" x2="520" y2="108.8" stroke="#ddd"/><text x="40" y="113.8" font-size="13" text-anchor="end" fill="#444">75</text>
+<line x1="46" y1="55.0" x2="520" y2="55.0" stroke="#ddd"/><text x="40" y="60.0" font-size="13" text-anchor="end" fill="#444">100</text>
+<rect x="52" y="172.9" width="30" height="97.1" fill="#1a5fa5"/><text x="67.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">45</text><text x="67.0" y="288" font-size="13" text-anchor="middle" fill="#444">Jan</text>
+<rect x="91" y="173.6" width="30" height="96.4" fill="#1a5fa5"/><text x="106.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">45</text><text x="106.0" y="288" font-size="13" text-anchor="middle" fill="#444">Feb</text>
+<rect x="130" y="200.6" width="30" height="69.4" fill="#1a5fa5"/><text x="145.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">32</text><text x="145.0" y="288" font-size="13" text-anchor="middle" fill="#444">Mar</text>
+<rect x="169" y="184.0" width="30" height="86.0" fill="#1a5fa5"/><text x="184.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">40</text><text x="184.0" y="288" font-size="13" text-anchor="middle" fill="#444">Apr</text>
+<rect x="208" y="172.9" width="30" height="97.1" fill="#1a5fa5"/><text x="223.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">45</text><text x="223.0" y="288" font-size="13" text-anchor="middle" fill="#444">May</text>
+<rect x="247" y="169.7" width="30" height="100.3" fill="#1a5fa5"/><text x="262.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">47</text><text x="262.0" y="288" font-size="13" text-anchor="middle" fill="#444">Jun</text>
+<rect x="286" y="145.2" width="30" height="124.8" fill="#c0392b"/><text x="301.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">58</text><text x="301.0" y="288" font-size="13" text-anchor="middle" fill="#444">Jul</text>
+<rect x="325" y="138.2" width="30" height="131.8" fill="#c0392b"/><text x="340.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">61</text><text x="340.0" y="288" font-size="13" text-anchor="middle" fill="#444">Aug</text>
+<rect x="364" y="133.8" width="30" height="136.2" fill="#c0392b"/><text x="379.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">63</text><text x="379.0" y="288" font-size="13" text-anchor="middle" fill="#444">Sep</text>
+<rect x="403" y="172.9" width="30" height="97.1" fill="#c0392b"/><text x="418.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">45</text><text x="418.0" y="288" font-size="13" text-anchor="middle" fill="#444">Oct</text>
+<rect x="442" y="112.3" width="30" height="157.7" fill="#c0392b"/><text x="457.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">73</text><text x="457.0" y="288" font-size="13" text-anchor="middle" fill="#444">Nov</text>
+<rect x="481" y="89.7" width="30" height="180.3" fill="#c0392b"/><text x="496.0" y="261.0" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">84</text><text x="496.0" y="288" font-size="13" text-anchor="middle" fill="#444">Dec</text>
+<line x1="46" y1="155.5" x2="520" y2="155.5" stroke="#111" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="46" y="312" font-size="13" fill="#222">Dashed line: 53 percent, the share if every month had been treated alike.</text></svg>

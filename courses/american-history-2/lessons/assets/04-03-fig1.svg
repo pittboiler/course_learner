@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 384" width="560" height="384" font-family="Helvetica, Arial, sans-serif"><rect width="560" height="384" fill="#fff"/>
+<text x="12" y="22" font-size="15" font-weight="bold" fill="#222">Shares for 4,000 dollars, three quarters of it borrowed</text>
+<text x="12" y="42" font-size="13" fill="#444">prices fall 13 percent on 28 October 1929 and 12 percent on the 29th</text>
+<line x1="60" y1="318.0" x2="540" y2="318.0" stroke="#444" stroke-width="1.5"/><text x="52" y="323.0" font-size="13" text-anchor="end" fill="#444">0</text>
+<line x1="60" y1="258.0" x2="540" y2="258.0" stroke="#ddd" stroke-width="1"/><text x="52" y="263.0" font-size="13" text-anchor="end" fill="#444">1,000</text>
+<line x1="60" y1="198.0" x2="540" y2="198.0" stroke="#ddd" stroke-width="1"/><text x="52" y="203.0" font-size="13" text-anchor="end" fill="#444">2,000</text>
+<line x1="60" y1="138.0" x2="540" y2="138.0" stroke="#ddd" stroke-width="1"/><text x="52" y="143.0" font-size="13" text-anchor="end" fill="#444">3,000</text>
+<line x1="60" y1="78.0" x2="540" y2="78.0" stroke="#ddd" stroke-width="1"/><text x="52" y="83.0" font-size="13" text-anchor="end" fill="#444">4,000</text>
+<rect x="94.0" y="138.0" width="92" height="180.0" fill="#2b5c8a"/>
+<rect x="94.0" y="78.0" width="92" height="60.0" fill="#b5452c"/>
+<text x="140.0" y="228.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">owed: 3,000</text>
+<text x="140.0" y="113.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">own: 1,000</text>
+<text x="140.0" y="338" font-size="14" text-anchor="middle" fill="#222">before</text>
+<rect x="254.0" y="138.0" width="92" height="180.0" fill="#2b5c8a"/>
+<rect x="254.0" y="109.2" width="92" height="28.8" fill="#b5452c"/>
+<text x="300.0" y="228.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">owed: 3,000</text>
+<text x="300.0" y="128.6" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">own: 480</text>
+<text x="300.0" y="338" font-size="14" text-anchor="middle" fill="#222">after Monday</text>
+<rect x="414.0" y="138.0" width="92" height="180.0" fill="#2b5c8a"/>
+<rect x="414.0" y="134.3" width="92" height="3.7" fill="#b5452c"/>
+<text x="460.0" y="228.0" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff">owed: 3,000</text>
+<text x="460.0" y="126.3" font-size="14" font-weight="bold" text-anchor="middle" fill="#8f2f1b">own: 62</text>
+<text x="460.0" y="338" font-size="14" text-anchor="middle" fill="#222">after Tuesday</text>
+<text x="12" y="372" font-size="13" fill="#222">Falls of the Dow Jones average from the Federal Reserve's history pages; account invented.</text></svg>

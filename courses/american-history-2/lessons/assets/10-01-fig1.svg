@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 430" width="540" height="430" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="540" height="430" fill="#fff"/>
+<rect x="92" y="32" width="194" height="360" fill="#f3efe2"/>
+<text x="70" y="40" fill="#1a5fa5" text-anchor="start" font-weight="bold" font-size="14">People in prison under sentence, per 100,000</text>
+<line x1="70" x2="500" y1="205.0" y2="205.0" stroke="#ccc" stroke-width="1"/>
+<text x="62" y="210" fill="#666" text-anchor="end" font-weight="normal" font-size="13">0</text>
+<line x1="70" x2="500" y1="153.3" y2="153.3" stroke="#ccc" stroke-width="1"/>
+<text x="62" y="158" fill="#666" text-anchor="end" font-weight="normal" font-size="13">200</text>
+<line x1="70" x2="500" y1="101.7" y2="101.7" stroke="#ccc" stroke-width="1"/>
+<text x="62" y="107" fill="#666" text-anchor="end" font-weight="normal" font-size="13">400</text>
+<line x1="70" x2="500" y1="50.0" y2="50.0" stroke="#ccc" stroke-width="1"/>
+<text x="62" y="55" fill="#666" text-anchor="end" font-weight="normal" font-size="13">600</text>
+<polyline points="70.0,129.6 177.5,98.8 242.0,85.9 263.5,82.0 285.0,81.5 306.5,83.6 328.0,82.0 371.0,79.5 392.5,78.2 414.0,75.6 435.5,74.3 457.0,74.8 478.5,75.3 500.0,75.8" fill="none" stroke="#1a5fa5" stroke-width="3"/>
+<circle cx="70.0" cy="129.6" r="3" fill="#1a5fa5"/>
+<circle cx="177.5" cy="98.8" r="3" fill="#1a5fa5"/>
+<circle cx="242.0" cy="85.9" r="3" fill="#1a5fa5"/>
+<circle cx="263.5" cy="82.0" r="3" fill="#1a5fa5"/>
+<circle cx="285.0" cy="81.5" r="3" fill="#1a5fa5"/>
+<circle cx="306.5" cy="83.6" r="3" fill="#1a5fa5"/>
+<circle cx="328.0" cy="82.0" r="3" fill="#1a5fa5"/>
+<circle cx="371.0" cy="79.5" r="3" fill="#1a5fa5"/>
+<circle cx="392.5" cy="78.2" r="3" fill="#1a5fa5"/>
+<circle cx="414.0" cy="75.6" r="3" fill="#1a5fa5"/>
+<circle cx="435.5" cy="74.3" r="3" fill="#1a5fa5"/>
+<circle cx="457.0" cy="74.8" r="3" fill="#1a5fa5"/>
+<circle cx="478.5" cy="75.3" r="3" fill="#1a5fa5"/>
+<circle cx="500.0" cy="75.8" r="3" fill="#1a5fa5"/>
+<text x="70" y="240" fill="#c0392b" text-anchor="start" font-weight="bold" font-size="14">Murders in a year, per 100,000</text>
+<line x1="70" x2="500" y1="392.0" y2="392.0" stroke="#ccc" stroke-width="1"/>
+<text x="62" y="397" fill="#666" text-anchor="end" font-weight="normal" font-size="13">0</text>
+<line x1="70" x2="500" y1="344.7" y2="344.7" stroke="#ccc" stroke-width="1"/>
+<text x="62" y="350" fill="#666" text-anchor="end" font-weight="normal" font-size="13">4</text>
+<line x1="70" x2="500" y1="297.3" y2="297.3" stroke="#ccc" stroke-width="1"/>
+<text x="62" y="302" fill="#666" text-anchor="end" font-weight="normal" font-size="13">8</text>
+<line x1="70" x2="500" y1="250.0" y2="250.0" stroke="#ccc" stroke-width="1"/>
+<text x="62" y="255" fill="#666" text-anchor="end" font-weight="normal" font-size="13">12</text>
+<polyline points="91.5,276.0 113.0,281.9 134.5,279.6 156.0,285.5 177.5,295.0 199.0,304.4 220.5,311.5 242.0,317.4 263.5,324.6 285.0,326.9 306.5,325.7 392.5,325.7 414.0,323.4 500.0,335.2" fill="none" stroke="#c0392b" stroke-width="3"/>
+<circle cx="91.5" cy="276.0" r="3" fill="#c0392b"/>
+<circle cx="113.0" cy="281.9" r="3" fill="#c0392b"/>
+<circle cx="134.5" cy="279.6" r="3" fill="#c0392b"/>
+<circle cx="156.0" cy="285.5" r="3" fill="#c0392b"/>
+<circle cx="177.5" cy="295.0" r="3" fill="#c0392b"/>
+<circle cx="199.0" cy="304.4" r="3" fill="#c0392b"/>
+<circle cx="220.5" cy="311.5" r="3" fill="#c0392b"/>
+<circle cx="242.0" cy="317.4" r="3" fill="#c0392b"/>
+<circle cx="263.5" cy="324.6" r="3" fill="#c0392b"/>
+<circle cx="285.0" cy="326.9" r="3" fill="#c0392b"/>
+<circle cx="306.5" cy="325.7" r="3" fill="#c0392b"/>
+<circle cx="392.5" cy="325.7" r="3" fill="#c0392b"/>
+<circle cx="414.0" cy="323.4" r="3" fill="#c0392b"/>
+<circle cx="500.0" cy="335.2" r="3" fill="#c0392b"/>
+<text x="74" y="150" fill="#1a5fa5" text-anchor="start" font-weight="bold" font-size="13">292</text>
+<text x="285" y="73" fill="#1a5fa5" text-anchor="middle" font-weight="bold" font-size="13">478</text>
+<text x="436" y="65" fill="#1a5fa5" text-anchor="middle" font-weight="bold" font-size="13">506</text>
+<text x="94" y="267" fill="#c0392b" text-anchor="middle" font-weight="bold" font-size="13">9.8</text>
+<text x="285" y="317" fill="#c0392b" text-anchor="middle" font-weight="bold" font-size="13">5.5</text>
+<text x="500" y="325" fill="#c0392b" text-anchor="middle" font-weight="bold" font-size="13">4.8</text>
+<text x="70" y="412" fill="#666" text-anchor="middle" font-weight="normal" font-size="13">1990</text>
+<text x="178" y="412" fill="#666" text-anchor="middle" font-weight="normal" font-size="13">1995</text>
+<text x="285" y="412" fill="#666" text-anchor="middle" font-weight="normal" font-size="13">2000</text>
+<text x="392" y="412" fill="#666" text-anchor="middle" font-weight="normal" font-size="13">2005</text>
+<text x="500" y="412" fill="#666" text-anchor="middle" font-weight="normal" font-size="13">2010</text>
+</svg>

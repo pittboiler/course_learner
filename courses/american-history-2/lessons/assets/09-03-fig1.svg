@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" width="560" height="340" font-family="Helvetica, Arial, sans-serif"><rect width="560" height="340" fill="#fff"/>
+<text x="12" y="22" font-size="15" font-weight="700" fill="#222">Prices and jobs, 1965&#8211;1985 (percent)</text>
+<line x1="44" y1="296.0" x2="540" y2="296.0" stroke="#ddd"/><text x="36" y="300.0" font-size="13" text-anchor="end" fill="#555">0</text>
+<line x1="44" y1="261.1" x2="540" y2="261.1" stroke="#ddd"/><text x="36" y="265.1" font-size="13" text-anchor="end" fill="#555">2</text>
+<line x1="44" y1="226.3" x2="540" y2="226.3" stroke="#ddd"/><text x="36" y="230.3" font-size="13" text-anchor="end" fill="#555">4</text>
+<line x1="44" y1="191.4" x2="540" y2="191.4" stroke="#ddd"/><text x="36" y="195.4" font-size="13" text-anchor="end" fill="#555">6</text>
+<line x1="44" y1="156.6" x2="540" y2="156.6" stroke="#ddd"/><text x="36" y="160.6" font-size="13" text-anchor="end" fill="#555">8</text>
+<line x1="44" y1="121.7" x2="540" y2="121.7" stroke="#ddd"/><text x="36" y="125.7" font-size="13" text-anchor="end" fill="#555">10</text>
+<line x1="44" y1="86.9" x2="540" y2="86.9" stroke="#ddd"/><text x="36" y="90.9" font-size="13" text-anchor="end" fill="#555">12</text>
+<line x1="44" y1="52.0" x2="540" y2="52.0" stroke="#ddd"/><text x="36" y="56.0" font-size="13" text-anchor="end" fill="#555">14</text>
+<text x="44.0" y="316" font-size="13" text-anchor="middle" fill="#555">1965</text>
+<text x="168.0" y="316" font-size="13" text-anchor="middle" fill="#555">1970</text>
+<text x="292.0" y="316" font-size="13" text-anchor="middle" fill="#555">1975</text>
+<text x="416.0" y="316" font-size="13" text-anchor="middle" fill="#555">1980</text>
+<text x="540.0" y="316" font-size="13" text-anchor="middle" fill="#555">1985</text>
+<line x1="262.2" y1="44" x2="262.2" y2="296" stroke="#888" stroke-dasharray="4 4"/><text x="262.2" y="40" font-size="13" text-anchor="middle" fill="#555">oil, 1973</text>
+<line x1="410.0" y1="44" x2="410.0" y2="296" stroke="#888" stroke-dasharray="4 4"/><text x="406.0" y="40" font-size="13" text-anchor="end" fill="#555">Volcker, 1979</text>
+<path d="M44.0 268.1L68.8 243.7L93.6 247.2L118.4 221.1L143.2 200.1L168.0 194.9L192.8 221.1L217.6 238.5L242.4 187.9L267.2 102.5L292.0 137.4L316.8 196.7L341.6 182.7L366.4 163.5L391.2 99.1L416.0 60.7L440.8 116.5L465.6 189.7L490.4 240.2L515.2 221.1L540.0 235.0" fill="none" stroke="#c0392b" stroke-width="3"/>
+<circle cx="44.0" cy="268.1" r="3" fill="#c0392b"/>
+<circle cx="68.8" cy="243.7" r="3" fill="#c0392b"/>
+<circle cx="93.6" cy="247.2" r="3" fill="#c0392b"/>
+<circle cx="118.4" cy="221.1" r="3" fill="#c0392b"/>
+<circle cx="143.2" cy="200.1" r="3" fill="#c0392b"/>
+<circle cx="168.0" cy="194.9" r="3" fill="#c0392b"/>
+<circle cx="192.8" cy="221.1" r="3" fill="#c0392b"/>
+<circle cx="217.6" cy="238.5" r="3" fill="#c0392b"/>
+<circle cx="242.4" cy="187.9" r="3" fill="#c0392b"/>
+<circle cx="267.2" cy="102.5" r="3" fill="#c0392b"/>
+<circle cx="292.0" cy="137.4" r="3" fill="#c0392b"/>
+<circle cx="316.8" cy="196.7" r="3" fill="#c0392b"/>
+<circle cx="341.6" cy="182.7" r="3" fill="#c0392b"/>
+<circle cx="366.4" cy="163.5" r="3" fill="#c0392b"/>
+<circle cx="391.2" cy="99.1" r="3" fill="#c0392b"/>
+<circle cx="416.0" cy="60.7" r="3" fill="#c0392b"/>
+<circle cx="440.8" cy="116.5" r="3" fill="#c0392b"/>
+<circle cx="465.6" cy="189.7" r="3" fill="#c0392b"/>
+<circle cx="490.4" cy="240.2" r="3" fill="#c0392b"/>
+<circle cx="515.2" cy="221.1" r="3" fill="#c0392b"/>
+<circle cx="540.0" cy="235.0" r="3" fill="#c0392b"/>
+<path d="M44.0 217.6L68.8 229.8L93.6 229.8L118.4 233.3L143.2 235.0L168.0 208.9L192.8 191.4L217.6 198.4L242.4 210.6L267.2 198.4L292.0 147.9L316.8 161.8L341.6 174.0L366.4 189.7L391.2 193.2L416.0 170.5L440.8 163.5L465.6 126.9L490.4 128.7L515.2 165.3L540.0 170.5" fill="none" stroke="#1a5fa5" stroke-width="3"/>
+<circle cx="44.0" cy="217.6" r="3" fill="#1a5fa5"/>
+<circle cx="68.8" cy="229.8" r="3" fill="#1a5fa5"/>
+<circle cx="93.6" cy="229.8" r="3" fill="#1a5fa5"/>
+<circle cx="118.4" cy="233.3" r="3" fill="#1a5fa5"/>
+<circle cx="143.2" cy="235.0" r="3" fill="#1a5fa5"/>
+<circle cx="168.0" cy="208.9" r="3" fill="#1a5fa5"/>
+<circle cx="192.8" cy="191.4" r="3" fill="#1a5fa5"/>
+<circle cx="217.6" cy="198.4" r="3" fill="#1a5fa5"/>
+<circle cx="242.4" cy="210.6" r="3" fill="#1a5fa5"/>
+<circle cx="267.2" cy="198.4" r="3" fill="#1a5fa5"/>
+<circle cx="292.0" cy="147.9" r="3" fill="#1a5fa5"/>
+<circle cx="316.8" cy="161.8" r="3" fill="#1a5fa5"/>
+<circle cx="341.6" cy="174.0" r="3" fill="#1a5fa5"/>
+<circle cx="366.4" cy="189.7" r="3" fill="#1a5fa5"/>
+<circle cx="391.2" cy="193.2" r="3" fill="#1a5fa5"/>
+<circle cx="416.0" cy="170.5" r="3" fill="#1a5fa5"/>
+<circle cx="440.8" cy="163.5" r="3" fill="#1a5fa5"/>
+<circle cx="465.6" cy="126.9" r="3" fill="#1a5fa5"/>
+<circle cx="490.4" cy="128.7" r="3" fill="#1a5fa5"/>
+<circle cx="515.2" cy="165.3" r="3" fill="#1a5fa5"/>
+<circle cx="540.0" cy="170.5" r="3" fill="#1a5fa5"/>
+<text x="283.2" y="93.5" font-size="13" font-weight="700" text-anchor="middle" fill="#c0392b">11.1</text>
+<text x="424.0" y="64.7" font-size="13" font-weight="700" text-anchor="start" fill="#c0392b">13.5</text>
+<text x="490.4" y="258.2" font-size="13" font-weight="700" text-anchor="middle" fill="#c0392b">3.2</text>
+<text x="143.2" y="253.0" font-size="13" font-weight="700" text-anchor="middle" fill="#1a5fa5">3.5</text>
+<text x="284.0" y="151.9" font-size="13" font-weight="700" text-anchor="end" fill="#1a5fa5">8.5</text>
+<text x="465.6" y="117.9" font-size="13" font-weight="700" text-anchor="start" fill="#1a5fa5">9.7</text>
+<text x="118.4" y="211.1" font-size="13" font-weight="700" text-anchor="end" fill="#c0392b">inflation</text>
+<text x="540.0" y="100.8" font-size="13" font-weight="700" text-anchor="end" fill="#1a5fa5">unemployment</text>
+</svg>

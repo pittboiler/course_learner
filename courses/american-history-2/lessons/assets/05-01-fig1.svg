@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 350" width="540" height="350" font-family="Helvetica, Arial, sans-serif"><rect width="540" height="350" fill="#fff"/>
+<text x="16" y="24" font-size="15" font-weight="700" fill="#222">Unemployed, percent of the labor force</text>
+<line x1="52" y1="300.0" x2="526" y2="300.0" stroke="#222" stroke-width="1"/>
+<text x="44" y="305.0" font-size="13" text-anchor="end" fill="#222">0</text>
+<line x1="52" y1="252.0" x2="526" y2="252.0" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="257.0" font-size="13" text-anchor="end" fill="#222">5</text>
+<line x1="52" y1="204.0" x2="526" y2="204.0" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="209.0" font-size="13" text-anchor="end" fill="#222">10</text>
+<line x1="52" y1="156.0" x2="526" y2="156.0" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="161.0" font-size="13" text-anchor="end" fill="#222">15</text>
+<line x1="52" y1="108.0" x2="526" y2="108.0" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="113.0" font-size="13" text-anchor="end" fill="#222">20</text>
+<line x1="52" y1="60.0" x2="526" y2="60.0" stroke="#ddd" stroke-width="1"/>
+<text x="44" y="65.0" font-size="13" text-anchor="end" fill="#222">25</text>
+<text x="70" y="320" font-size="13" text-anchor="middle" fill="#222">1930</text>
+<text x="154" y="320" font-size="13" text-anchor="middle" fill="#222">1932</text>
+<text x="238" y="320" font-size="13" text-anchor="middle" fill="#222">1934</text>
+<text x="322" y="320" font-size="13" text-anchor="middle" fill="#222">1936</text>
+<text x="406" y="320" font-size="13" text-anchor="middle" fill="#222">1938</text>
+<text x="490" y="320" font-size="13" text-anchor="middle" fill="#222">1940</text>
+<polygon points="196,61.0 238,91.7 280,107.0 322,137.8 364,162.7 406,117.6 448,134.9 490,159.8 490,208.8 448,191.5 406,180.0 364,212.6 322,205.0 280,163.7 238,146.4 196,102.2" fill="#f3e3b8"/>
+<polyline points="70,216.5 112,147.4 154,73.4 196,61.0 238,91.7 280,107.0 322,137.8 364,162.7 406,117.6 448,134.9 490,159.8" fill="none" stroke="#c0392b" stroke-width="3"/>
+<circle cx="70" cy="216.5" r="3.2" fill="#c0392b"/>
+<circle cx="112" cy="147.4" r="3.2" fill="#c0392b"/>
+<circle cx="154" cy="73.4" r="3.2" fill="#c0392b"/>
+<circle cx="196" cy="61.0" r="3.2" fill="#c0392b"/>
+<circle cx="238" cy="91.7" r="3.2" fill="#c0392b"/>
+<circle cx="280" cy="107.0" r="3.2" fill="#c0392b"/>
+<circle cx="322" cy="137.8" r="3.2" fill="#c0392b"/>
+<circle cx="364" cy="162.7" r="3.2" fill="#c0392b"/>
+<circle cx="406" cy="117.6" r="3.2" fill="#c0392b"/>
+<circle cx="448" cy="134.9" r="3.2" fill="#c0392b"/>
+<circle cx="490" cy="159.8" r="3.2" fill="#c0392b"/>
+<polyline points="196,102.2 238,146.4 280,163.7 322,205.0 364,212.6 406,180.0 448,191.5 490,208.8" fill="none" stroke="#1a5fa5" stroke-width="3"/>
+<circle cx="196" cy="102.2" r="3.2" fill="#1a5fa5"/>
+<circle cx="238" cy="146.4" r="3.2" fill="#1a5fa5"/>
+<circle cx="280" cy="163.7" r="3.2" fill="#1a5fa5"/>
+<circle cx="322" cy="205.0" r="3.2" fill="#1a5fa5"/>
+<circle cx="364" cy="212.6" r="3.2" fill="#1a5fa5"/>
+<circle cx="406" cy="180.0" r="3.2" fill="#1a5fa5"/>
+<circle cx="448" cy="191.5" r="3.2" fill="#1a5fa5"/>
+<circle cx="490" cy="208.8" r="3.2" fill="#1a5fa5"/>
+<text x="196" y="52.0" font-size="13" font-weight="700" text-anchor="middle" fill="#c0392b">24.9</text>
+<text x="326" y="128.8" font-size="13" font-weight="700" fill="#c0392b">16.9</text>
+<text x="186" y="107.2" font-size="13" font-weight="700" text-anchor="end" fill="#1a5fa5">20.6</text>
+<text x="322" y="225.0" font-size="13" font-weight="700" text-anchor="middle" fill="#1a5fa5">9.9</text>
+<text x="274" y="75.4" font-size="13.5" font-weight="700" fill="#c0392b">relief workers count as unemployed</text>
+<text x="184" y="245.3" font-size="13.5" font-weight="700" fill="#1a5fa5">relief workers count as employed</text>
+<text x="424" y="156.0" font-size="13" text-anchor="middle" fill="#6b5310">work programs</text>
+<text x="52" y="342" font-size="13" fill="#222">Sources: Lebergott (upper line), Darby (lower line)</text>
+</svg>

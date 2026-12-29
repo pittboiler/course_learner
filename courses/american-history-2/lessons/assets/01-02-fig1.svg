@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 300" width="540" height="300" font-family="Helvetica, Arial, sans-serif"><rect width="540" height="300" fill="#fff"/>
+<text x="16" y="26" font-size="15" font-weight="700" fill="#222">Plate mill at Homestead, 1889 = 100</text>
+<text x="230" y="79" font-size="13.5" text-anchor="end" fill="#222">Tons a month</text>
+<rect x="240" y="62" width="245.3" height="25" fill="#1a5fa5"/>
+<text x="492.3" y="80" font-size="14" font-weight="700" fill="#1a5fa5">152</text>
+<text x="230" y="121" font-size="13.5" text-anchor="end" fill="#222">Turns a day</text>
+<rect x="240" y="104" width="241.5" height="25" fill="#1a5fa5"/>
+<text x="488.5" y="122" font-size="14" font-weight="700" fill="#1a5fa5">150</text>
+<text x="230" y="163" font-size="13.5" text-anchor="end" fill="#222">Tons per turn</text>
+<rect x="240" y="146" width="163.5" height="25" fill="#1a5fa5"/>
+<text x="410.5" y="164" font-size="14" font-weight="700" fill="#1a5fa5">102</text>
+<text x="230" y="215" font-size="13.5" text-anchor="end" fill="#222">Rate per ton, offered</text>
+<rect x="240" y="198" width="128.8" height="25" fill="#c0392b"/>
+<text x="375.8" y="216" font-size="14" font-weight="700" fill="#c0392b">80</text>
+<text x="230" y="257" font-size="13.5" text-anchor="end" fill="#222">Tableman&#8217;s pay per turn, offered</text>
+<rect x="240" y="240" width="130.7" height="25" fill="#c0392b"/>
+<text x="377.7" y="258" font-size="14" font-weight="700" fill="#c0392b">81</text>
+<line x1="401.0" y1="50" x2="401.0" y2="276" stroke="#222" stroke-width="1.6" stroke-dasharray="5 4"/>
+<text x="401.0" y="292" font-size="13" text-anchor="middle" fill="#222">1889</text>
+<text x="395" y="26" font-size="13" fill="#1a5fa5" font-weight="700">May 1892</text><text x="465" y="26" font-size="13" fill="#c0392b" font-weight="700">the offer</text>
+</svg>

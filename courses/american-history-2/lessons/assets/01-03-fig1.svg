@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 372" width="560" height="372" font-family="Helvetica, Arial, sans-serif">
+<rect width="560" height="372" fill="#fff"/>
+<rect x="170" y="14" width="14" height="14" fill="#2b5c8a"/><text x="190" y="26" font-size="14" fill="#222">"old" immigration</text>
+<rect x="340" y="14" width="14" height="14" fill="#b5452c"/><text x="360" y="26" font-size="14" fill="#222">"new" immigration</text>
+<text x="160" y="69" font-size="14" text-anchor="end" fill="#222">Irish</text>
+<rect x="170" y="52" width="35.7" height="24" fill="#2b5c8a"/>
+<text x="212.7" y="69" font-size="14" font-weight="bold" fill="#222">7</text>
+<text x="160" y="103" font-size="14" text-anchor="end" fill="#222">Jewish</text>
+<rect x="170" y="86" width="40.8" height="24" fill="#b5452c"/>
+<text x="217.8" y="103" font-size="14" font-weight="bold" fill="#222">8</text>
+<text x="160" y="137" font-size="14" text-anchor="end" fill="#222">English</text>
+<rect x="170" y="120" width="61.2" height="24" fill="#2b5c8a"/>
+<text x="238.2" y="137" font-size="14" font-weight="bold" fill="#222">12</text>
+<text x="160" y="171" font-size="14" text-anchor="end" fill="#222">Scandinavian</text>
+<rect x="170" y="154" width="76.5" height="24" fill="#2b5c8a"/>
+<text x="253.5" y="171" font-size="14" font-weight="bold" fill="#222">15</text>
+<text x="160" y="205" font-size="14" text-anchor="end" fill="#222">German</text>
+<rect x="170" y="188" width="102.0" height="24" fill="#2b5c8a"/>
+<text x="279.0" y="205" font-size="14" font-weight="bold" fill="#222">20</text>
+<text x="160" y="239" font-size="14" text-anchor="end" fill="#222">Polish</text>
+<rect x="170" y="222" width="153.0" height="24" fill="#b5452c"/>
+<text x="299.0" y="239" font-size="14" font-weight="bold" fill="#fff">30</text>
+<text x="160" y="273" font-size="14" text-anchor="end" fill="#222">South Italian</text>
+<rect x="170" y="256" width="285.6" height="24" fill="#b5452c"/>
+<text x="462.6" y="273" font-size="14" font-weight="bold" fill="#222">56</text>
+<text x="160" y="307" font-size="14" text-anchor="end" fill="#222">Magyar (Hungarian)</text>
+<rect x="170" y="290" width="326.4" height="24" fill="#b5452c"/>
+<text x="503.4" y="307" font-size="14" font-weight="bold" fill="#222">64</text>
+<line x1="333.2" y1="44" x2="333.2" y2="324" stroke="#444" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="333.2" y="340" font-size="13" text-anchor="middle" fill="#444">all immigrants: 32</text>
+<text x="280.0" y="362" font-size="13" text-anchor="middle" fill="#222">people who left to live abroad, for every 100 let in, 1908 to 1910</text></svg>

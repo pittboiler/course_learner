@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 350" width="540" height="350" font-family="Helvetica, Arial, sans-serif"><rect width="540" height="350" fill="#fff"/>
+<text x="16" y="24" font-size="15" font-weight="700" fill="#222">Average week's pay in a factory, dollars</text>
+<line x1="48" y1="296.0" x2="526" y2="296.0" stroke="#222" stroke-width="1"/>
+<text x="40" y="301.0" font-size="13" text-anchor="end" fill="#222">0</text>
+<line x1="48" y1="250.0" x2="526" y2="250.0" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="255.0" font-size="13" text-anchor="end" fill="#222">10</text>
+<line x1="48" y1="204.0" x2="526" y2="204.0" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="209.0" font-size="13" text-anchor="end" fill="#222">20</text>
+<line x1="48" y1="158.0" x2="526" y2="158.0" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="163.0" font-size="13" text-anchor="end" fill="#222">30</text>
+<line x1="48" y1="112.0" x2="526" y2="112.0" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="117.0" font-size="13" text-anchor="end" fill="#222">40</text>
+<line x1="48" y1="66.0" x2="526" y2="66.0" stroke="#ddd" stroke-width="1"/>
+<text x="40" y="71.0" font-size="13" text-anchor="end" fill="#222">50</text>
+<text x="70" y="316" font-size="13" text-anchor="middle" fill="#222">1940</text>
+<text x="134" y="316" font-size="13" text-anchor="middle" fill="#222">1941</text>
+<text x="198" y="316" font-size="13" text-anchor="middle" fill="#222">1942</text>
+<text x="262" y="316" font-size="13" text-anchor="middle" fill="#222">1943</text>
+<text x="326" y="316" font-size="13" text-anchor="middle" fill="#222">1944</text>
+<text x="390" y="316" font-size="13" text-anchor="middle" fill="#222">1945</text>
+<text x="454" y="316" font-size="13" text-anchor="middle" fill="#222">1946</text>
+<text x="518" y="316" font-size="13" text-anchor="middle" fill="#222">1947</text>
+<polygon points="70,181.2 134,160.4 198,127.3 262,97.9 326,85.8 390,92.7 454,96.7 518,69.8 518,154.0 454,152.9 390,137.6 326,128.5 262,135.4 198,150.8 134,166.8 70,181.2" fill="#f3e3b8"/>
+<polyline points="70,181.2 134,160.4 198,127.3 262,97.9 326,85.8 390,92.7 454,96.7 518,69.8" fill="none" stroke="#c0392b" stroke-width="3"/>
+<circle cx="70" cy="181.2" r="3.2" fill="#c0392b"/>
+<circle cx="134" cy="160.4" r="3.2" fill="#c0392b"/>
+<circle cx="198" cy="127.3" r="3.2" fill="#c0392b"/>
+<circle cx="262" cy="97.9" r="3.2" fill="#c0392b"/>
+<circle cx="326" cy="85.8" r="3.2" fill="#c0392b"/>
+<circle cx="390" cy="92.7" r="3.2" fill="#c0392b"/>
+<circle cx="454" cy="96.7" r="3.2" fill="#c0392b"/>
+<circle cx="518" cy="69.8" r="3.2" fill="#c0392b"/>
+<polyline points="70,181.2 134,166.8 198,150.8 262,135.4 326,128.5 390,137.6 454,152.9 518,154.0" fill="none" stroke="#1a5fa5" stroke-width="3"/>
+<circle cx="70" cy="181.2" r="3.2" fill="#1a5fa5"/>
+<circle cx="134" cy="166.8" r="3.2" fill="#1a5fa5"/>
+<circle cx="198" cy="150.8" r="3.2" fill="#1a5fa5"/>
+<circle cx="262" cy="135.4" r="3.2" fill="#1a5fa5"/>
+<circle cx="326" cy="128.5" r="3.2" fill="#1a5fa5"/>
+<circle cx="390" cy="137.6" r="3.2" fill="#1a5fa5"/>
+<circle cx="454" cy="152.9" r="3.2" fill="#1a5fa5"/>
+<circle cx="518" cy="154.0" r="3.2" fill="#1a5fa5"/>
+<text x="326.0" y="75.8" font-size="13" font-weight="700" text-anchor="middle" fill="#c0392b">46</text>
+<text x="454.0" y="86.7" font-size="13" font-weight="700" text-anchor="middle" fill="#c0392b">43</text>
+<text x="518.0" y="59.8" font-size="13" font-weight="700" text-anchor="middle" fill="#c0392b">49</text>
+<text x="70.0" y="201.2" font-size="13" font-weight="700" text-anchor="middle" fill="#222">25</text>
+<text x="326.0" y="148.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1a5fa5">36</text>
+<text x="454.0" y="172.9" font-size="13" font-weight="700" text-anchor="middle" fill="#1a5fa5">31</text>
+<text x="518.0" y="174.0" font-size="13" font-weight="700" text-anchor="middle" fill="#1a5fa5">31</text>
+<text x="178.0" y="112.0" font-size="13.5" font-weight="700" text-anchor="end" fill="#c0392b">in the pay envelope</text>
+<text x="218.0" y="181.0" font-size="13.5" font-weight="700" text-anchor="start" fill="#1a5fa5">what it bought, at 1940 prices</text>
+<text x="48" y="342" font-size="13" fill="#222">Source: Bureau of Labor Statistics, before taxes</text></svg>

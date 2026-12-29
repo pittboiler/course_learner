@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 372" width="540" height="372" font-family="Helvetica, Arial, sans-serif"><rect width="540" height="372" fill="#fff"/>
+<text x="16" y="24" font-size="15" font-weight="700" fill="#222">Dollars for teachers, per child, Alabama 1912</text>
+<text x="16" y="46" font-size="13" fill="#444">Counties by share of Black people</text>
+<rect x="300" y="35" width="13" height="13" fill="#b9a27a"/><text x="319" y="46" font-size="13" fill="#222">white child</text><rect x="410" y="35" width="13" height="13" fill="#1f5f99"/><text x="429" y="46" font-size="13" fill="#222">Black child</text>
+<text x="108" y="91" font-size="14" text-anchor="end" fill="#222">under 10%</text>
+<rect x="118" y="62" width="77.2" height="22" fill="#b9a27a"/><text x="202.2" y="78" font-size="14" font-weight="700" fill="#222">5.08</text>
+<rect x="118" y="86" width="27.5" height="22" fill="#1f5f99"/><text x="152.5" y="102" font-size="14" font-weight="700" fill="#222">1.81</text>
+<text x="108" y="152" font-size="14" text-anchor="end" fill="#222">10 to 25%</text>
+<rect x="118" y="123" width="92.6" height="22" fill="#b9a27a"/><text x="217.6" y="139" font-size="14" font-weight="700" fill="#222">6.09</text>
+<rect x="118" y="147" width="27.7" height="22" fill="#1f5f99"/><text x="152.7" y="163" font-size="14" font-weight="700" fill="#222">1.82</text>
+<text x="108" y="213" font-size="14" text-anchor="end" fill="#222">25 to 50%</text>
+<rect x="118" y="184" width="160.4" height="22" fill="#b9a27a"/><text x="285.4" y="200" font-size="14" font-weight="700" fill="#222">10.55</text>
+<rect x="118" y="208" width="38.8" height="22" fill="#1f5f99"/><text x="163.8" y="224" font-size="14" font-weight="700" fill="#222">2.55</text>
+<text x="108" y="274" font-size="14" text-anchor="end" fill="#222">50 to 75%</text>
+<rect x="118" y="245" width="190.5" height="22" fill="#b9a27a"/><text x="315.5" y="261" font-size="14" font-weight="700" fill="#222">12.53</text>
+<rect x="118" y="269" width="23.7" height="22" fill="#1f5f99"/><text x="148.7" y="285" font-size="14" font-weight="700" fill="#222">1.56</text>
+<text x="108" y="335" font-size="14" text-anchor="end" fill="#222">over 75%</text>
+<rect x="118" y="306" width="356.0" height="22" fill="#b9a27a"/><text x="481.0" y="322" font-size="14" font-weight="700" fill="#222">23.42</text>
+<rect x="118" y="330" width="17.3" height="22" fill="#1f5f99"/><text x="142.3" y="346" font-size="14" font-weight="700" fill="#222">1.14</text>
+</svg>
