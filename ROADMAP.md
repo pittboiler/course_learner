@@ -449,7 +449,7 @@ Four courses on debt, one in each new field plus one in Economics & Finance, as 
 
 ## History
 
-Human history from the first people to the present: 44 courses, about 1,284 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
+Human history from the first people to the present: 44 courses, about 1,291 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
 
 ### Ancient world
 
@@ -499,7 +499,7 @@ Human history from the first people to the present: 44 courses, about 1,284 less
 
 | id | Course | Years | Lessons | Prereqs | Build | Notes |
 |---|---|---|---|---|---|---|
-| `american-history-1` | American History I | 1607–1848 | ~30 | — | 10 | Colonies, slavery, the Revolution, the founding, Jefferson and Jackson, removal, and the war with Mexico. |
+| `american-history-1` | American History I | 1607–1848 | 37 | — | 10 | Colonies, slavery, the Revolution, the founding, Jefferson and Jackson, removal, and the war with Mexico. |
 | `american-civil-war` | The American Civil War & Reconstruction | 1848–1877 | ~28 | american-history-1 | 11 | Why the Union broke, how the war was fought and won, emancipation, and how Reconstruction was made and unmade. |
 | `american-history-2` | American History II | 1877–today | ~34 | american-civil-war | 12 | The Gilded Age, Jim Crow, the Progressives, Depression and New Deal, world power, civil rights, Vietnam, and the country since. |
 | `french-revolution` | The French Revolution & Napoleon | 1789–1815 | 37 | — | 5 | Why the monarchy fell, 1789, the Terror, the Directory, and Napoleon's reforms and wars, to Waterloo and Vienna. |

@@ -95,7 +95,9 @@ Never ask for a date or a name by itself. Everything is open book.
 
 Maps are the field's main figure. They come from one shared base-map tool,
 [tools/histmap.py](tools/histmap.py), so every course uses the same coastlines and style. It covers Europe, the
-Mediterranean, and Asia from India to Hawaii (`base='east'`, picked by itself for maps east of about 60°E). A map answers
+Mediterranean, Asia from India to Hawaii (`base='east'`, picked by itself for maps east of about 60°E), and North
+America with the Caribbean and the Great Lakes (`base='west'`, picked by itself for maps west of about 45°W;
+`base='atlantic'` draws both sides of the ocean). For a single harbor or county its coast is too coarse. A map answers
 one question, carries at most about a dozen labels, and is marked "schematic". Dates go on arrows. Use
 Mermaid for family trees and cause chains, and a plain SVG timeline when the order of events is the point.
 
@@ -164,7 +166,7 @@ Run them from the course's own build folder, `.build/<course-id>/`.
 go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
 reviewer missed, so act on what it reports.
 
-**What went wrong in the first nine courses, so check for it:**
+**What went wrong in the first ten courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -227,3 +229,15 @@ reviewer missed, so act on what it reports.
 - A number that nobody seems to have given. No source we could open has 20,000 resistance fighters in Paris; 20,000 is
   what one table gives for the German garrison. If a figure can't be found again, replace it.
 - "Nobody could have", "only after the war", "no ally ever". Such words are nearly always too strong; look for the exception.
+- Money of different years added up and called the money of one year. The 2.6 billion dollars paid for land inside the
+  Louisiana Purchase is a sum of payments from 1804 to 2012. Say which year's money a figure is in before dividing it.
+- A count made by an interested party and credited to "historians". Virginia's missing settlers were added up in 1622
+  by an enemy of the Company's leaders. Name the counter, and what they wanted.
+- The same men on two lists. Washington's return of 22 December 1776 already includes Sullivan's 3,000.
+- People missing from a list, told as dead. Of the Cherokee, 1,645 more set out than were received; nobody counted graves.
+- A form filled in by the writer. An entry that somebody "must have" made is not a source. Quote the sheet, or say that
+  we haven't seen it.
+- A hard fact left out because it spoils a sympathetic story (Tecumseh's threat to the chiefs who sold, the killings
+  that Gabriel planned). Put it in, and let the reader judge.
+- A law's contents taken from a textbook. Read the act: the South Carolina act of 1740 has no clause on freeing slaves.
+- Round numbers in one lesson that don't add up. Say whose each number is.
