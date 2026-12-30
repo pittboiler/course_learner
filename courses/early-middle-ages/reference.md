@@ -3060,7 +3060,7 @@ This course has no prerequisites. The lessons lean on a few things from outside 
 | **How little makes an "us"** and a "them" | [`psychology` 6.5](../psychology/lessons/06-05-us-and-them.md) |
 | **Weighing a clue.** Would we see it if the rival story were true? | [`prob-stat-refresher` 1.2](../prob-stat-refresher/lessons/01-02-conditional-probability-bayes.md) |
 | **Testing early reports** about a famous life | [`new-testament` 3.2](../new-testament/lessons/03-02-sources-and-criteria.md) |
-| **The Muslim world and Spain** seen from inside | `rise-of-islam`, `medieval-iberia` |
+| **The Muslim world and Spain** seen from inside | [`rise-of-islam`](../rise-of-islam/syllabus.md), `medieval-iberia` |
 | **The Vikings at home** and in the East | `vikings` |
 | **What came next,** after 1000 | `medieval-europe`, `crusades` |
 

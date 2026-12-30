@@ -161,4 +161,4 @@ Edward Gibbon wrote about the scholars of Constantinople: "They held in their li
 
 - **Builds on:** [3.4](03-04-an-alphabet.md) for Photius; [7.2](07-02-the-open-gate.md) for the return to the city; [7.3](07-03-the-edge-gives-way.md) for what the same government was losing. Eustathios, who wrote the great commentary on Homer, is in [6.4](06-04-coming-apart.md).
 - **Forward:** Greek teachers in Italy, and Bessarion's gift of his books to Venice, come in [8.5](08-05-what-was-left.md).
-- **Sideways:** [`ancient-medieval-philosophy` 3.1](../../ancient-medieval-philosophy/lessons/03-01-predication-categories-and-the-syllogism.md) starts from Aristotle's logic. We can read it in Greek because these people went on copying it.
+- **Sideways:** [`ancient-medieval-philosophy` 3.1](../../ancient-medieval-philosophy/lessons/03-01-predication-categories-and-the-syllogism.md) starts from Aristotle's logic. We can read it in Greek because these people went on copying it. The Arabic side of the same traffic in Greek books, and who paid for it, is in [`rise-of-islam` 5.3](../../rise-of-islam/lessons/05-03-the-translators.md).

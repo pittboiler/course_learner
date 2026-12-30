@@ -166,7 +166,7 @@ Run them from the course's own build folder, `.build/<course-id>/`.
 go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
 reviewer missed, so act on what it reports.
 
-**What went wrong in the first thirteen courses, so check for it:**
+**What went wrong in the first fourteen courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -273,5 +273,17 @@ reviewer missed, so act on what it reports.
 - A ceiling in a contract told as a head count (the 700 Greeks of 1438). Ask what the document was for.
 - Two old writers who seem to confirm each other may tell of different things. Skylitzes has 15,000 men blinded in 1014;
   Kekaumenos has 14,000 taken prisoner and no blinding.
+- A misprint in a free online text. Gutenberg's copy of Rodwell's Quran has "trusteth away the orphan" for "thrusteth".
+  When a quoted word looks odd, compare a second copy.
+- A translator's own slip in a sum. Rosen's note cuts an estate into 964,080 parts; the manuscript has 4,680. Work every
+  sum through again, also the ones in the notes.
+- A page of accounts that "doesn't add up". See first whether the amount at its head belongs in the sum (Baghdad, 932).
+- An order of events that holds only by one writer's dates. Saladin "deposed a dead man" by Ibn al-Athir, not by Ibn Shaddad.
+- A number that modern books repeat and the letter itself doesn't have (Hulagu's 200,000 soldiers; he wrote two million).
+- A laboratory date told as the date of a text. It dates the skin, and laboratories have differed on the same leaves.
+- A verse or a last word quoted from memory. Find it in print, or tell it without quotation marks.
+- A rebel, a heretic or a lost sect described only by enemies. Look for their own words, and otherwise say who is talking.
+- The life of somebody whom millions revere. Two faults turn up: hard facts told softly, and a wink. State the fact flatly,
+  name who tells it and how late, and give each community a telling of the same length that its own people would sign.
 - A duty, a rate or a privilege without its limits. Pisa's four percent held only for goods from abroad.
 - An editor's footnote that says "omitted in the other version" changes a sum. Read the notes under a list before adding it.

@@ -174,7 +174,7 @@ Good choices: (i) 439, when the Vandals took Carthage and seized estates, or 533
 
 - **Backward:** the bundle was tied in [1.1](01-01-the-man-who-was-not-a-king.md) and [2.5](02-05-governing-sixty-million-people.md), and opened to everyone in [4.2](04-02-everyone-a-citizen.md). The end of the last western emperors is in [6.4](06-04-the-last-emperors-of-the-west.md), and the five explanations are in [6.5](06-05-why-did-the-west-fall.md).
 - **Forward:** [`early-middle-ages` 1.1](../../early-middle-ages/lessons/01-01-how-dark-were-the-dark-ages.md) starts in the West from here and asks how dark the next centuries were. This lesson is the ground for the essay in boss problem 7, which asks for your own answer.
-- **Sideways:** how the bishop of Rome sent Latin and Christianity to an island that the empire had lost is told in [`church-history` 3.1](../../church-history/lessons/03-01-gregory-the-great-and-the-conversion-of-the-peoples.md).
+- **Sideways:** how the bishop of Rome sent Latin and Christianity to an island that the empire had lost is told in [`church-history` 3.1](../../church-history/lessons/03-01-gregory-the-great-and-the-conversion-of-the-peoples.md). How Rome and Persia lost the East within ten years is told from the winners' side in [`rise-of-islam` 2.2](../../rise-of-islam/lessons/02-02-two-empires-in-ten-years.md).
 
 ## Closing the course
 
