@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 316" font-family="Helvetica, Arial, sans-serif"><rect width="520" height="316" rx="6" fill="#fffdf7" stroke="#bbb"/>
+<text x="20" y="26" font-size="16" font-weight="bold" fill="#222">People in Egypt, if the report is true (millions)</text>
+<line x1="20.0" x2="20.0" y1="42" y2="266" stroke="#e2ddcf"/><text x="20.0" y="284" font-size="14" text-anchor="middle" fill="#666">0</text>
+<line x1="126.8" x2="126.8" y1="42" y2="266" stroke="#e2ddcf"/><text x="126.8" y="284" font-size="14" text-anchor="middle" fill="#666">5</text>
+<line x1="233.6" x2="233.6" y1="42" y2="266" stroke="#e2ddcf"/><text x="233.6" y="284" font-size="14" text-anchor="middle" fill="#666">10</text>
+<line x1="340.5" x2="340.5" y1="42" y2="266" stroke="#e2ddcf"/><text x="340.5" y="284" font-size="14" text-anchor="middle" fill="#666">15</text>
+<line x1="447.3" x2="447.3" y1="42" y2="266" stroke="#e2ddcf"/><text x="447.3" y="284" font-size="14" text-anchor="middle" fill="#666">20</text>
+<rect x="20" y="67" width="71.2" height="17" rx="2" fill="#1f6f54"/>
+<rect x="20" y="121" width="35.6" height="17" rx="2" fill="#1f6f54"/>
+<rect x="20" y="175" width="71.2" height="17" rx="2" fill="#1f6f54"/>
+<rect x="20" y="229" width="427.3" height="17" rx="2" fill="#b8860b"/>
+<line x1="84.1" x2="84.1" y1="42" y2="266" stroke="#9b2d30" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="20" y="60" font-size="14" fill="#222" stroke="#fffdf7" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Amr: 2 million, at 2 dinars a man</text>
+<text x="99.2" y="81" font-size="14" font-weight="bold" text-anchor="start" fill="#222">3.3</text>
+<text x="20" y="114" font-size="14" fill="#222" stroke="#fffdf7" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Amr: 2 million, at 4 dinars a man</text>
+<text x="92.1" y="135" font-size="14" font-weight="bold" text-anchor="start" fill="#222">1.7</text>
+<text x="20" y="168" font-size="14" fill="#222" stroke="#fffdf7" stroke-width="5" paint-order="stroke" stroke-linejoin="round">His successor: 4 million, at 4</text>
+<text x="99.2" y="189" font-size="14" font-weight="bold" text-anchor="start" fill="#222">3.3</text>
+<text x="20" y="222" font-size="14" fill="#222" stroke="#fffdf7" stroke-width="5" paint-order="stroke" stroke-linejoin="round">Later books: 12 million, at 2</text>
+<text x="439.3" y="243" font-size="14" font-weight="bold" text-anchor="end" fill="#fff">20.0</text>
+<line x1="20" x2="46" y1="296" y2="296" stroke="#9b2d30" stroke-width="2" stroke-dasharray="5 4"/><text x="54" y="301" font-size="14" fill="#222">3 million: a modern estimate for the year 600</text></svg>

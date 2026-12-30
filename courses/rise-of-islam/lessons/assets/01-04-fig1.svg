@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" font-family="Helvetica, Arial, sans-serif" role="img"><title>The oasis of Medina, about 622 to 627</title><rect width="520" height="560" fill="#fbf7ec"/>
+<path d="M0 175 L70 170 L112 215 L120 290 L104 370 L118 450 L90 560 L0 560z" fill="#6f6a66" fill-opacity=".45"/>
+<path d="M520 150 L452 165 L404 215 L398 290 L418 360 L408 440 L436 560 L520 560z" fill="#6f6a66" fill-opacity=".45"/>
+<text x="52" y="330" font-size="14" text-anchor="middle" fill="#222"  paint-order="stroke" stroke="#fbf7ec" stroke-width="3">lava</text>
+<text x="470" y="330" font-size="14" text-anchor="middle" fill="#222"  paint-order="stroke" stroke="#fbf7ec" stroke-width="3">lava</text>
+<path d="M150 74 Q190 34 250 44 Q310 26 372 50 Q410 60 398 82 Q330 100 262 90 Q190 102 150 74z" fill="#c9b79a" stroke="#8a7657"/>
+<text x="272" y="72" font-size="14" text-anchor="middle" fill="#222"  paint-order="stroke" stroke="#fbf7ec" stroke-width="3">Uhud (hill)</text>
+<g stroke="#b3261e" stroke-width="2.4"><path d="M232 118l14 14M246 118l-14 14"/></g>
+<text x="254" y="130" font-size="13" text-anchor="start" fill="#b3261e"  paint-order="stroke" stroke="#fbf7ec" stroke-width="3">battle of 625</text>
+<path d="M108 222 Q150 196 206 206 T300 196 T406 214" fill="none" stroke="#8a4b00" stroke-width="6" stroke-dasharray="11 4"/>
+<text x="256" y="188" font-size="14" text-anchor="middle" fill="#8a4b00" font-weight="700" paint-order="stroke" stroke="#fbf7ec" stroke-width="3">trench of 627</text>
+<rect x="244" y="292" width="24" height="18" fill="#1f6f54"/>
+<text x="256" y="284" font-size="14" text-anchor="middle" fill="#1f6f54" font-weight="700" paint-order="stroke" stroke="#fbf7ec" stroke-width="3">mosque and house</text>
+<rect x="181" y="353" width="18" height="18" fill="#2a5d9f"/><path d="M181 353v-5h5v5h4v-5h5v5" fill="#2a5d9f"/>
+<text x="190" y="388" font-size="14" text-anchor="middle" fill="#2a5d9f" font-weight="700" paint-order="stroke" stroke="#fbf7ec" stroke-width="3">Qaynuqa</text>
+<text x="190" y="404" font-size="12.5" text-anchor="middle" fill="#2a5d9f"  paint-order="stroke" stroke="#fbf7ec" stroke-width="3">driven out 624</text>
+<rect x="235" y="443" width="18" height="18" fill="#2a5d9f"/><path d="M235 443v-5h5v5h4v-5h5v5" fill="#2a5d9f"/>
+<text x="244" y="478" font-size="14" text-anchor="middle" fill="#2a5d9f" font-weight="700" paint-order="stroke" stroke="#fbf7ec" stroke-width="3">Nadir</text>
+<text x="244" y="494" font-size="12.5" text-anchor="middle" fill="#2a5d9f"  paint-order="stroke" stroke="#fbf7ec" stroke-width="3">driven out 625</text>
+<rect x="341" y="411" width="18" height="18" fill="#2a5d9f"/><path d="M341 411v-5h5v5h4v-5h5v5" fill="#2a5d9f"/>
+<text x="350" y="446" font-size="14" text-anchor="middle" fill="#2a5d9f" font-weight="700" paint-order="stroke" stroke="#fbf7ec" stroke-width="3">Qurayza</text>
+<text x="350" y="462" font-size="12.5" text-anchor="middle" fill="#2a5d9f"  paint-order="stroke" stroke="#fbf7ec" stroke-width="3">destroyed 627</text>
+<path d="M486 60v-34M486 26l-5 9M486 26l5 9" stroke="#222" stroke-width="1.6" fill="none"/>
+<text x="486" y="76" font-size="13" text-anchor="middle" fill="#222"  paint-order="stroke" stroke="#fbf7ec" stroke-width="3">N</text>
+<text x="12" y="548" font-size="12.5" text-anchor="start" fill="#666"  paint-order="stroke" stroke="#fbf7ec" stroke-width="3">schematic, not to scale</text>
+<text x="256" y="548" font-size="13" text-anchor="middle" fill="#222"  paint-order="stroke" stroke="#fbf7ec" stroke-width="3">to Mecca, over 200 miles</text>
+<path d="M256 516v14l-4 -6M256 530l4 -6" stroke="#222" stroke-width="1.4" fill="none"/>
+</svg>

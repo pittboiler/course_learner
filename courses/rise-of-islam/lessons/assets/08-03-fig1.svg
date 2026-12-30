@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 262" width="560" height="262" font-family="Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="559" height="261" rx="8" fill="#fffdf8" stroke="#8a8a8a"/>
+<text x="20" y="30" font-size="16" font-weight="bold" fill="#222">Merv, 1221: dead and living</text>
+<text x="20" y="60" font-size="14" fill="#333">Dead, as told by Juvayni</text>
+<rect x="20" y="68" width="400.0" height="28" fill="#444444"/>
+<text x="428.0" y="88" font-size="15" font-weight="bold" fill="#444444">1,300,000</text>
+<text x="20" y="126" font-size="14" fill="#333">Dead, as told by Ibn al-Athir</text>
+<rect x="20" y="134" width="215.4" height="28" fill="#444444"/>
+<text x="243.4" y="154" font-size="15" font-weight="bold" fill="#444444">700,000</text>
+<text x="20" y="192" font-size="14" fill="#333">All inhabitants in the 1100s, lowest and highest modern estimate</text>
+<rect x="20" y="200" width="153.8" height="28" fill="#cfe5dc" stroke="#1f6f54"/>
+<rect x="20" y="200" width="46.2" height="28" fill="#1f6f54"/>
+<text x="181.8" y="220" font-size="15" font-weight="bold" fill="#1f6f54">150,000 to 500,000</text>
+</svg>

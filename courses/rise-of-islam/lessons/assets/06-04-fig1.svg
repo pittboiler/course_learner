@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" font-family="Helvetica, Arial, sans-serif"><title>Three forks in the family of Ali: Zaydis, Ismailis, Twelvers</title><rect width="560" height="560" fill="#fff"/>
+<path d="M300 40L300 150" stroke="#444" stroke-width="2.4" fill="none" />
+<rect x="205.0" y="12" width="190" height="29" rx="7" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="300" y="32" font-size="14" text-anchor="middle" fill="#111" font-weight="600">1 Ali, 2 Hasan, 3 Husayn</text>
+<rect x="205.0" y="66" width="190" height="29" rx="7" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="300" y="86" font-size="14" text-anchor="middle" fill="#111" font-weight="600">4 Ali Zayn al-Abidin</text>
+<path d="M300 95L105 140" stroke="#a35a00" stroke-width="2.4" fill="none" />
+<rect x="20.0" y="132" width="170" height="46" rx="7" fill="#fbf1e4" stroke="#a35a00" stroke-width="2" />
+<text x="105" y="152" font-size="14" text-anchor="middle" fill="#111" font-weight="600">Zayd, killed 740</text>
+<text x="105" y="169" font-size="14" text-anchor="middle" fill="#a35a00" font-weight="400">Zaydis: he who rises</text>
+<rect x="215.0" y="120" width="170" height="29" rx="7" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="300" y="140" font-size="14" text-anchor="middle" fill="#111" font-weight="600">5 Muhammad al-Baqir</text>
+<path d="M300 149L300 176" stroke="#444" stroke-width="2.4" fill="none" />
+<rect x="205.0" y="174" width="190" height="46" rx="7" fill="#fff" stroke="#444" stroke-width="2" />
+<text x="300" y="194" font-size="14" text-anchor="middle" fill="#111" font-weight="600">6 Jafar al-Sadiq</text>
+<text x="300" y="211" font-size="14" text-anchor="middle" fill="#444" font-weight="400">died 765</text>
+<path d="M300 220L150 262" stroke="#2a5d9f" stroke-width="2.4" fill="none" />
+<path d="M300 220L430 262" stroke="#1f6f54" stroke-width="2.4" fill="none" />
+<rect x="55.0" y="256" width="190" height="29" rx="7" fill="#eaf1f9" stroke="#2a5d9f" stroke-width="2" />
+<text x="150" y="276" font-size="14" text-anchor="middle" fill="#111" font-weight="600">Ismail, dies before him</text>
+<path d="M150 285L150 312" stroke="#2a5d9f" stroke-width="2.4" fill="none" />
+<rect x="55.0" y="310" width="190" height="46" rx="7" fill="#eaf1f9" stroke="#2a5d9f" stroke-width="2" stroke-dasharray='6 4'/>
+<text x="150" y="330" font-size="14" text-anchor="middle" fill="#111" font-weight="600">his son Muhammad</text>
+<text x="150" y="347" font-size="14" text-anchor="middle" fill="#2a5d9f" font-weight="400">hidden</text>
+<path d="M150 356L82 404" stroke="#2a5d9f" stroke-width="2.4" fill="none" />
+<path d="M150 356L222 404" stroke="#2a5d9f" stroke-width="2.4" fill="none" />
+<rect x="7.0" y="400" width="146" height="63" rx="7" fill="#eaf1f9" stroke="#2a5d9f" stroke-width="2" />
+<text x="80" y="420" font-size="14" text-anchor="middle" fill="#111" font-weight="600">Qarmatians</text>
+<text x="80" y="437" font-size="14" text-anchor="middle" fill="#2a5d9f" font-weight="400">go on waiting</text>
+<text x="80" y="454" font-size="14" text-anchor="middle" fill="#2a5d9f" font-weight="400">Mecca 930</text>
+<rect x="159.0" y="400" width="126" height="63" rx="7" fill="#eaf1f9" stroke="#2a5d9f" stroke-width="2" />
+<text x="222" y="420" font-size="14" text-anchor="middle" fill="#111" font-weight="600">about 899:</text>
+<text x="222" y="437" font-size="14" text-anchor="middle" fill="#2a5d9f" font-weight="400">"I am the imam"</text>
+<text x="222" y="454" font-size="14" text-anchor="middle" fill="#2a5d9f" font-weight="400">Cairo and after</text>
+<rect x="340.0" y="256" width="180" height="46" rx="7" fill="#e8f3ee" stroke="#1f6f54" stroke-width="2" />
+<text x="430" y="276" font-size="14" text-anchor="middle" fill="#111" font-weight="600">7 Musa</text>
+<text x="430" y="293" font-size="14" text-anchor="middle" fill="#1f6f54" font-weight="400">dies in prison 799</text>
+<path d="M430 302L430 328" stroke="#1f6f54" stroke-width="2.4" fill="none" />
+<rect x="340.0" y="326" width="180" height="46" rx="7" fill="#e8f3ee" stroke="#1f6f54" stroke-width="2" />
+<text x="430" y="346" font-size="14" text-anchor="middle" fill="#111" font-weight="600">8, 9, 10</text>
+<text x="430" y="363" font-size="14" text-anchor="middle" fill="#1f6f54" font-weight="400">the last in Samarra</text>
+<path d="M430 372L430 400" stroke="#1f6f54" stroke-width="2.4" fill="none" />
+<rect x="340.0" y="398" width="180" height="46" rx="7" fill="#e8f3ee" stroke="#1f6f54" stroke-width="2" />
+<text x="430" y="418" font-size="14" text-anchor="middle" fill="#111" font-weight="600">11 Hasan</text>
+<text x="430" y="435" font-size="14" text-anchor="middle" fill="#1f6f54" font-weight="400">died 1 January 874</text>
+<path d="M430 444L430 470" stroke="#1f6f54" stroke-width="2.4" fill="none" stroke-dasharray="6 4"/>
+<rect x="325.0" y="468" width="210" height="63" rx="7" fill="#e8f3ee" stroke="#1f6f54" stroke-width="2" stroke-dasharray='6 4'/>
+<text x="430" y="488" font-size="14" text-anchor="middle" fill="#111" font-weight="600">12 the hidden son</text>
+<text x="430" y="505" font-size="14" text-anchor="middle" fill="#1f6f54" font-weight="400">four agents to 941, then</text>
+<text x="430" y="522" font-size="14" text-anchor="middle" fill="#1f6f54" font-weight="400">Twelvers wait</text>
+<text x="105" y="122" font-size="16" text-anchor="middle" fill="#a35a00" font-weight="700">ZAYDIS</text>
+<text x="150" y="484" font-size="16" text-anchor="middle" fill="#2a5d9f" font-weight="700">ISMAILIS</text>
+<text x="500" y="248" font-size="16" text-anchor="middle" fill="#1f6f54" font-weight="700">TWELVERS</text>
+</svg>

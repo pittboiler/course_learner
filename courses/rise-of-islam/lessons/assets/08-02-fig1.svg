@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" font-family="Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="559" height="249" rx="8" fill="#fffdf8" stroke="#8a8a8a"/>
+<text x="20" y="30" font-size="16" font-weight="bold" fill="#222">Cairo, September 1171, by the dates of Ibn al-Athir</text>
+<rect x="20" y="100" width="62" height="40" fill="#2a5d9f" stroke="#777"/>
+<text x="51.0" y="125" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">Fri 10</text>
+<rect x="85" y="100" width="62" height="40" fill="#e9e4d8" stroke="#777"/>
+<text x="116.0" y="125" font-size="14" text-anchor="middle" font-weight="normal" fill="#444">Sat 11</text>
+<rect x="150" y="100" width="62" height="40" fill="#e9e4d8" stroke="#777"/>
+<text x="181.0" y="125" font-size="14" text-anchor="middle" font-weight="normal" fill="#444">Sun 12</text>
+<rect x="215" y="100" width="62" height="40" fill="#9b2d30" stroke="#777"/>
+<text x="246.0" y="125" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">Mon 13</text>
+<rect x="280" y="100" width="62" height="40" fill="#e9e4d8" stroke="#777"/>
+<text x="311.0" y="125" font-size="14" text-anchor="middle" font-weight="normal" fill="#444">Tue 14</text>
+<rect x="345" y="100" width="62" height="40" fill="#e9e4d8" stroke="#777"/>
+<text x="376.0" y="125" font-size="14" text-anchor="middle" font-weight="normal" fill="#444">Wed 15</text>
+<rect x="410" y="100" width="62" height="40" fill="#e9e4d8" stroke="#777"/>
+<text x="441.0" y="125" font-size="14" text-anchor="middle" font-weight="normal" fill="#444">Thu 16</text>
+<rect x="475" y="100" width="62" height="40" fill="#1f6f54" stroke="#777"/>
+<text x="506.0" y="125" font-size="14" text-anchor="middle" font-weight="bold" fill="#ffffff">Fri 17</text>
+<text x="20" y="66" font-size="14" fill="#2a5d9f" text-anchor="start">A stranger prays for</text>
+<text x="20" y="84" font-size="14" fill="#2a5d9f" text-anchor="start">Baghdad in one mosque</text>
+<text x="537" y="66" font-size="14" fill="#1f6f54" text-anchor="end">All preachers</text>
+<text x="537" y="84" font-size="14" fill="#1f6f54" text-anchor="end">pray for Baghdad</text>
+<line x1="246" y1="140" x2="246" y2="158" stroke="#9b2d30" stroke-width="2"/>
+<text x="246" y="176" font-size="14" fill="#9b2d30" text-anchor="middle">Al-Adid dies</text>
+<line x1="20" y1="205" x2="537" y2="205" stroke="#555" stroke-width="1.5"/><line x1="20" y1="199" x2="20" y2="211" stroke="#555" stroke-width="1.5"/><line x1="537" y1="199" x2="537" y2="211" stroke="#555" stroke-width="1.5"/><line x1="246" y1="199" x2="246" y2="211" stroke="#555" stroke-width="1.5"/>
+<text x="133" y="228" font-size="14" fill="#444" text-anchor="middle">3 days: what they hid</text>
+<text x="392" y="228" font-size="14" fill="#444" text-anchor="middle">4 days: no caliph in Cairo</text>
+</svg>

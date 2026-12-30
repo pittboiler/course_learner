@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 684" font-family="Helvetica, Arial, sans-serif"><title>Schematic plan of the Round City of Baghdad</title><rect width="560" height="684" fill="#fff"/>
+<path d="M210,0 C300,40 350,60 385,120 S430,240 470,300 S520,390 560,420" fill="none" stroke="#4a7fb0" stroke-opacity=".55" stroke-width="26"/>
+<path d="M0,388 C60,425 130,442 235,442 S450,436 520,384" fill="none" stroke="#4a7fb0" stroke-opacity=".6" stroke-width="7"/>
+<circle cx="235" cy="232" r="152" fill="none" stroke="#4a7fb0" stroke-width="5" stroke-opacity=".6"/>
+<circle cx="235" cy="232" r="142" fill="#fff" stroke="#a9793f" stroke-width="4"/>
+<circle cx="235" cy="232" r="126" fill="#a9793f" fill-opacity=".18" stroke="#a9793f" stroke-width="8"/>
+<circle cx="235" cy="232" r="78" fill="#fff" stroke="#a9793f" stroke-width="2.5"/>
+<line x1="278.8" y1="188.2" x2="353.8" y2="113.2" stroke="#fff" stroke-width="16"/>
+<line x1="263.3" y1="203.7" x2="363.7" y2="103.3" stroke="#222" stroke-width="2.2"/>
+<rect x="337.8" y="134.0" width="8" height="8" fill="#222" transform="rotate(-45 341.8 138.0)"/>
+<rect x="325.0" y="121.2" width="8" height="8" fill="#222" transform="rotate(-45 329.0 125.2)"/>
+<rect x="326.5" y="145.3" width="8" height="8" fill="#222" transform="rotate(-45 330.5 149.3)"/>
+<rect x="313.7" y="132.5" width="8" height="8" fill="#222" transform="rotate(-45 317.7 136.5)"/>
+<rect x="292.5" y="179.2" width="8" height="8" fill="#222" transform="rotate(-45 296.5 183.2)"/>
+<rect x="279.8" y="166.5" width="8" height="8" fill="#222" transform="rotate(-45 283.8 170.5)"/>
+<line x1="191.2" y1="188.2" x2="116.2" y2="113.2" stroke="#fff" stroke-width="16"/>
+<line x1="206.7" y1="203.7" x2="106.3" y2="103.3" stroke="#222" stroke-width="2.2"/>
+<rect x="137.0" y="121.2" width="8" height="8" fill="#222" transform="rotate(-135 141.0 125.2)"/>
+<rect x="124.2" y="134.0" width="8" height="8" fill="#222" transform="rotate(-135 128.2 138.0)"/>
+<rect x="148.3" y="132.5" width="8" height="8" fill="#222" transform="rotate(-135 152.3 136.5)"/>
+<rect x="135.5" y="145.3" width="8" height="8" fill="#222" transform="rotate(-135 139.5 149.3)"/>
+<rect x="182.2" y="166.5" width="8" height="8" fill="#222" transform="rotate(-135 186.2 170.5)"/>
+<rect x="169.5" y="179.2" width="8" height="8" fill="#222" transform="rotate(-135 173.5 183.2)"/>
+<line x1="191.2" y1="275.8" x2="116.2" y2="350.8" stroke="#fff" stroke-width="16"/>
+<line x1="206.7" y1="260.3" x2="106.3" y2="360.7" stroke="#222" stroke-width="2.2"/>
+<rect x="124.2" y="322.0" width="8" height="8" fill="#222" transform="rotate(-225 128.2 326.0)"/>
+<rect x="137.0" y="334.8" width="8" height="8" fill="#222" transform="rotate(-225 141.0 338.8)"/>
+<rect x="135.5" y="310.7" width="8" height="8" fill="#222" transform="rotate(-225 139.5 314.7)"/>
+<rect x="148.3" y="323.5" width="8" height="8" fill="#222" transform="rotate(-225 152.3 327.5)"/>
+<rect x="169.5" y="276.8" width="8" height="8" fill="#222" transform="rotate(-225 173.5 280.8)"/>
+<rect x="182.2" y="289.5" width="8" height="8" fill="#222" transform="rotate(-225 186.2 293.5)"/>
+<line x1="278.8" y1="275.8" x2="353.8" y2="350.8" stroke="#fff" stroke-width="16"/>
+<line x1="263.3" y1="260.3" x2="363.7" y2="360.7" stroke="#222" stroke-width="2.2"/>
+<rect x="325.0" y="334.8" width="8" height="8" fill="#222" transform="rotate(-315 329.0 338.8)"/>
+<rect x="337.8" y="322.0" width="8" height="8" fill="#222" transform="rotate(-315 341.8 326.0)"/>
+<rect x="313.7" y="323.5" width="8" height="8" fill="#222" transform="rotate(-315 317.7 327.5)"/>
+<rect x="326.5" y="310.7" width="8" height="8" fill="#222" transform="rotate(-315 330.5 314.7)"/>
+<rect x="279.8" y="289.5" width="8" height="8" fill="#222" transform="rotate(-315 283.8 293.5)"/>
+<rect x="292.5" y="276.8" width="8" height="8" fill="#222" transform="rotate(-315 296.5 280.8)"/>
+<line x1="360" y1="107" x2="398" y2="72" stroke="#222" stroke-width="5" stroke-dasharray="5 3"/>
+<rect x="209" y="208" width="36" height="36" fill="#1f6f54" transform="rotate(45 235 232)"/><rect x="245" y="226" width="18" height="18" fill="none" stroke="#1f6f54" stroke-width="2.5" transform="rotate(45 235 232)"/>
+<text x="233" y="192" font-size="13" text-anchor="middle" fill="#1f6f54" font-weight="700" >palace</text>
+<text x="249" y="282" font-size="13" text-anchor="middle" fill="#1f6f54" font-weight="400" >mosque</text>
+<text x="133" y="237" font-size="13" text-anchor="middle" fill="#222" font-weight="400" >houses</text>
+<text x="337" y="237" font-size="13" text-anchor="middle" fill="#222" font-weight="400" >houses</text>
+<text x="235" y="139" font-size="13" text-anchor="middle" fill="#222" font-weight="400" >houses</text>
+<text x="235" y="339" font-size="13" text-anchor="middle" fill="#222" font-weight="400" >houses</text>
+<text x="306" y="74" font-size="13" text-anchor="end" fill="#222" font-weight="700" >Khurasan Gate</text>
+<text x="84" y="92" font-size="13" text-anchor="middle" fill="#222" font-weight="700" >Syria Gate</text>
+<text x="98" y="372" font-size="13" text-anchor="end" fill="#222" font-weight="700" >Kufa Gate</text>
+<text x="372" y="372" font-size="13" text-anchor="start" fill="#222" font-weight="700" >Basra Gate</text>
+<text x="426" y="62" font-size="13" text-anchor="start" fill="#222" font-weight="400" >bridge of boats</text>
+<text x="494" y="268" font-size="14" text-anchor="start" fill="#4a7fb0" font-weight="700" >Tigris</text>
+<text x="12" y="452" font-size="13" text-anchor="start" fill="#4a7fb0" font-weight="700" >Sarat canal</text>
+<text x="235" y="466" font-size="14" text-anchor="middle" fill="#222" font-weight="700" >Karkh: the markets</text>
+<text x="12" y="20" font-size="13" text-anchor="start" fill="#222" font-weight="400" >soldiers from</text>
+<text x="12" y="36" font-size="13" text-anchor="start" fill="#222" font-weight="400" >Khurasan</text>
+<text x="470" y="150" font-size="13" text-anchor="start" fill="#222" font-weight="400" >the caliph&#8217;s</text>
+<text x="470" y="166" font-size="13" text-anchor="start" fill="#222" font-weight="400" >son&#8217;s palace</text>
+<text x="36" y="196" font-size="14" text-anchor="middle" fill="#222" font-weight="700" >N</text>
+<line x1="36" y1="232" x2="36" y2="208" stroke="#222" stroke-width="2"/><path d="M30,214 L36,204 L42,214 Z" fill="#222"/>
+<line x1="20" y1="484" x2="540" y2="484" stroke="#bbb"/>
+<text x="20" y="506" font-size="14" text-anchor="start" fill="#222" font-weight="700" >How big? Three answers, one scale</text>
+<circle cx="90" cy="582" r="56.0" fill="#a9793f" fill-opacity=".18" stroke="#a9793f" stroke-width="3"/>
+<text x="90" y="657" font-size="13" text-anchor="middle" fill="#222" font-weight="700" >al-Yaqubi</text>
+<text x="90" y="673" font-size="13" text-anchor="middle" fill="#222" font-weight="400" >1.8 miles across</text>
+<circle cx="275" cy="582" r="44.8" fill="#a9793f" fill-opacity=".18" stroke="#a9793f" stroke-width="3"/>
+<text x="275" y="657" font-size="13" text-anchor="middle" fill="#222" font-weight="700" >a builder</text>
+<text x="275" y="673" font-size="13" text-anchor="middle" fill="#222" font-weight="400" >1.45 miles</text>
+<circle cx="450" cy="582" r="19.4" fill="#a9793f" fill-opacity=".18" stroke="#a9793f" stroke-width="3"/>
+<text x="450" y="657" font-size="13" text-anchor="middle" fill="#222" font-weight="700" >another report</text>
+<text x="450" y="673" font-size="13" text-anchor="middle" fill="#222" font-weight="400" >0.6 miles</text>
+<text x="552" y="506" font-size="13" text-anchor="end" fill="#666" font-weight="400" >schematic</text>
+</svg>
