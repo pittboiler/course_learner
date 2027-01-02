@@ -15,7 +15,7 @@ About the year 610 a merchant of forty, in a dry valley in western Arabia, came 
 | Visigothic Spain and 711; the battle of 732; Ibn Fadlan and the silver of the North | [`early-middle-ages`](../early-middle-ages/syllabus.md) [2.4](../early-middle-ages/lessons/02-04-visigothic-spain-and-711.md), [4.1](../early-middle-ages/lessons/04-01-the-mayors-and-charles-martel.md), [5.4](../early-middle-ages/lessons/05-04-amber-swords-and-slaves.md) | Musa and Tariq as men of the caliph's empire (4.1); Cordoba from the inside (6.2) |
 | Churches under the caliphs; the martyrs of Cordoba; Pirenne | [`church-history`](../church-history/syllabus.md) [3.2](../church-history/lessons/03-02-the-rise-of-islam-and-the-christian-mediterranean.md) | Christians, Jews and Zoroastrians as neighbors and taxpayers (2.3, 6.3) |
 | The arguments of Avicenna, al-Ghazali, Averroes and Maimonides | [`ancient-medieval-philosophy`](../ancient-medieval-philosophy/syllabus.md) [6.2](../ancient-medieval-philosophy/lessons/06-02-avicenna-essence-existence-and-the-necessary-existent.md), [6.3](../ancient-medieval-philosophy/lessons/06-03-averroes-and-maimonides.md) | Their lives, their patrons and their enemies (7.3, 7.5, 8.1) |
-| The crusades and Saladin's wars | `crusades` (planned) | How Saladin ended the caliphate of Cairo (8.2) |
+| The crusades and Saladin's wars | [`crusades`](../crusades/syllabus.md) | How Saladin ended the caliphate of Cairo (8.2) |
 | The Mongol Empire; the Ottomans | `mongol-empire`, `ottoman-empire` (planned) | The Mongols as they reached the caliph (8.3, 8.4) |
 
 ## How practice works in this course

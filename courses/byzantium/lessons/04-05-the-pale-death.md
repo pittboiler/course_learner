@@ -162,4 +162,4 @@ Leo the Deacon says it was desire: she had lost her head over John. A Syriac chr
 
 - **Builds on:** [2.3](02-03-won-and-lost.md), how Syria was lost; [4.3](04-03-how-to-handle-foreigners.md), the art of not fighting; [4.4](04-04-the-village-and-the-powerful.md), the landed families that the generals came from.
 - **Forward:** [4.6](04-06-basil-and-samuel.md) shows what the two small boys had to do to rule on their own. In [5.2](05-02-manzikert.md) the border has moved, and the enemy is new. Antioch is taken again in [5.5](05-05-the-guests.md).
-- **Sideways:** [`early-middle-ages` 7.2](../../early-middle-ages/lessons/07-02-rome-in-the-tenth-century.md) follows Theophanu, a relative of John's, to the German court. `crusades` will ask the question about martyrs from the Latin side.
+- **Sideways:** [`early-middle-ages` 7.2](../../early-middle-ages/lessons/07-02-rome-in-the-tenth-century.md) follows Theophanu, a relative of John's, to the German court. [`crusades`](../../crusades/syllabus.md) will ask the question about martyrs from the Latin side.

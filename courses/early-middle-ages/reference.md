@@ -3062,7 +3062,7 @@ This course has no prerequisites. The lessons lean on a few things from outside 
 | **Testing early reports** about a famous life | [`new-testament` 3.2](../new-testament/lessons/03-02-sources-and-criteria.md) |
 | **The Muslim world and Spain** seen from inside | [`rise-of-islam`](../rise-of-islam/syllabus.md), `medieval-iberia` |
 | **The Vikings at home** and in the East | `vikings` |
-| **What came next,** after 1000 | `medieval-europe`, `crusades` |
+| **What came next,** after 1000 | `medieval-europe`, [`crusades`](../crusades/syllabus.md) |
 
 **Arithmetic.** The worked examples use multiplication, division, percentages and averages. One multiplies chances together ([4.5](lessons/04-05-how-to-run-an-empire-without-a-capital.md)), and one weighs a gamble ([2.3](lessons/02-03-the-price-of-a-life.md)). The units are in [land, weight and measure](#land-weight-and-measure).
 

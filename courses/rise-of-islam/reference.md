@@ -1215,7 +1215,7 @@ Died about 801, a freed slave, it is said, who lived in a bare room in Basra, th
 
 ### Saladin
 
-1137 or 1138 to 1193, a Kurdish officer of [Nur al-Din](#nur-al-din), ruler of Egypt and Syria, founder of the [Ayyubids](#ayyubids). He went to Egypt with his uncle [Shirkuh](#shirkuh) and against his will, as he told it. In March 1169 the last [Fatimid](#fatimids) caliph made him vizier at thirty-one. In August he broke the caliph's black infantry. His men burned the quarter where the families lived, and the soldiers who had been promised their lives were killed across the Nile. In September 1171 the prayers were said for Baghdad, and the dynasty was at an end. He founded colleges for the Sunni schools of law and a hospital in a hall of the palace. In 1187 he took Jerusalem (`crusades`). His treasury held forty-seven silver coins and one gold piece when he died.
+1137 or 1138 to 1193, a Kurdish officer of [Nur al-Din](#nur-al-din), ruler of Egypt and Syria, founder of the [Ayyubids](#ayyubids). He went to Egypt with his uncle [Shirkuh](#shirkuh) and against his will, as he told it. In March 1169 the last [Fatimid](#fatimids) caliph made him vizier at thirty-one. In August he broke the caliph's black infantry. His men burned the quarter where the families lived, and the soldiers who had been promised their lives were killed across the Nile. In September 1171 the prayers were said for Baghdad, and the dynasty was at an end. He founded colleges for the Sunni schools of law and a hospital in a hall of the palace. In 1187 he took Jerusalem ([`crusades`](../crusades/syllabus.md)). His treasury held forty-seven silver coins and one gold piece when he died.
 
 *See* [8.2](lessons/08-02-the-last-caliph-of-cairo.md), [8.1](lessons/08-01-the-far-west.md)
 
@@ -3716,7 +3716,7 @@ This course has no prerequisite. A few lessons lean on things that other courses
 | **Spartacus,** another great revolt of slaves | [`roman-republic` 6.1](../roman-republic/lessons/06-01-pompey-and-crassus.md) |
 | **The Black Death** as an economic event | [`economic-history` 2.2](../economic-history/lessons/02-02-the-black-death.md) |
 
-**What comes next.** `crusades` has Saladin's wars in Syria. `mongol-empire` follows the Mongols home. `ottoman-empire` takes over the title of caliph and gives it up. `african-kingdoms` and `india-to-the-mughals` go where Ibn Battuta went.
+**What comes next.** [`crusades`](../crusades/syllabus.md) has Saladin's wars in Syria. `mongol-empire` follows the Mongols home. `ottoman-empire` takes over the title of caliph and gives it up. `african-kingdoms` and `india-to-the-mughals` go where Ibn Battuta went.
 
 **Arithmetic and algebra.** The worked examples use multiplication, division, percentages and shares, all in [`arithmetic-number-sense` 2.3](../arithmetic-number-sense/lessons/02-03-ratios-proportions-percents.md). [5.4](lessons/05-04-the-sum-in-the-will.md) solves one equation with a square in it. The method, completing the square, is in [`algebra-foundations` 4.1](../algebra-foundations/lessons/04-01-quadratic-equations.md). [6.3](lessons/06-03-the-people-who-stayed.md) reads a curve shaped like an S: slow, then fast, then slow again. Why such curves arise is in [`dynamical-systems` 1.1](../dynamical-systems/lessons/01-01-flows-on-the-line.md).
 

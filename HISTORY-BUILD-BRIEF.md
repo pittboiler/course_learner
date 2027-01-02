@@ -166,7 +166,7 @@ Run them from the course's own build folder, `.build/<course-id>/`.
 go, so one that is stopped can be resumed. A card writer reads every lesson with fresh eyes and finds errors that the
 reviewer missed, so act on what it reports.
 
-**What went wrong in the first fourteen courses, so check for it:**
+**What went wrong in the first fifteen courses, so check for it:**
 
 - A modern historian placed on the wrong side, or credited with somebody else's argument. Confirm each position
   in a specialist review, a publisher's page or the work itself. A line seen only in an encyclopedia is cut or softened.
@@ -287,3 +287,18 @@ reviewer missed, so act on what it reports.
   name who tells it and how late, and give each community a telling of the same length that its own people would sign.
 - A duty, a rate or a privilege without its limits. Pisa's four percent held only for goods from abroad.
 - An editor's footnote that says "omitted in the other version" changes a sum. Read the notes under a list before adding it.
+- Silence told as a fact. "Nobody was punished" and "Acre refused" came out of chronicles that say nothing of it. Write
+  "we hear of no punishment", or leave it out.
+- The enemy's word for what was agreed. Only one side says that Acre gave itself up in 1191 without asking its sultan. When
+  a promise is broken, read what each side says was promised, and give both.
+- A head count that counts shares. The 7,000 ransomed at Jerusalem in 1187 are men's shares: two women made one, and ten
+  children. See how a chronicler counts before you divide.
+- A sum that "confirms" a witness. If a second set of assumptions fits as well (the ransom of 1250), it confirms nothing.
+- A printed translation with a wrong measure. Krey's fire is thirty feet long; the Latin has thirteen.
+- A saying or a scene moved to a better place in the story. The clergy spoke against a king before the assault on
+  Jerusalem, not after it. Check the order of events in the chronicle itself.
+- An opening scene that gives away a big problem. The Templar in the first draft said nearly what the witness in the
+  problem says. Compare every opening with the reserved sources.
+- One of our own guesses in the voice of an expert ("critics object"). If no printed criticism was found, say that the
+  question is the course's own.
+- An old controversy told as it stood twenty years ago. Read a recent review for what both schools now accept (the Cathars).

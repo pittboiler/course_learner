@@ -17,7 +17,7 @@ This course tells what happened in western Europe after Rome stopped governing i
 | The Vikings at home, at sea and in the east | `vikings` (planned) | The raids as the Franks and English met them (6.2, 6.4) |
 | Slavs, Bulgars, Kyivan Rus | `eastern-europe` (planned) | Neighbors of the Franks and Ottonians (4.3, 7.1) |
 | Free and unfree labor across the centuries | [`economic-history`](../economic-history/syllabus.md) [2.4](../economic-history/lessons/02-04-free-or-bound.md) | One estate in detail (5.1) |
-| Europe after 1000: the Normans, the reform popes, the crusades | `medieval-europe`, `crusades` (planned) | An ending (7.5) |
+| Europe after 1000: the Normans, the reform popes, the crusades | `medieval-europe`, [`crusades`](../crusades/syllabus.md) | An ending (7.5) |
 
 ## How practice works in this course
 

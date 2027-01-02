@@ -449,7 +449,7 @@ Four courses on debt, one in each new field plus one in Economics & Finance, as 
 
 ## History
 
-Human history from the first people to the present: 44 courses, about 1,321 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
+Human history from the first people to the present: 44 courses, about 1,332 lessons. Within each era the courses run in time order; **Build** is the rank in which they are built (the ranked queue and the reasons are in Phase 12 of [EXPANSION.md](EXPANSION.md)). Prerequisites are kept to direct sequels, so almost any course can be read alone. Built to [HISTORY-BUILD-BRIEF.md](HISTORY-BUILD-BRIEF.md).
 
 ### Ancient world
 
@@ -472,7 +472,7 @@ Human history from the first people to the present: 44 courses, about 1,321 less
 | `byzantium` | Byzantium | 330–1453 | 37 | roman-empire | 13 | The Rome that did not fall: Justinian's heirs, the war with Persia and the Arab conquests, iconoclasm, the Macedonian emperors, 1071, 1204, and the last siege. |
 | `rise-of-islam` | The Rise of Islam & the Caliphates | 570–1258 | 37 | — | 14 | Arabia and Muhammad, the conquests, the Sunni-Shia split, Damascus and Baghdad, the translators, the Fatimids and Seljuks, and the Mongol sack. |
 | `vikings` | The Vikings | 750–1100 | ~22 | — | 41 | Raiders, traders and settlers: ships and silver, the Danelaw, the Rus rivers, Iceland and Vinland, conversion, and Cnut's empire. |
-| `crusades` | The Crusades | 1095–1291 | ~24 | — | 15 | The campaigns, the crusader states, Zengi, Saladin and Baybars, the sack of Constantinople, and the crusades in Europe, seen from every side. |
+| `crusades` | The Crusades | 1095–1291 | 35 | — | 15 | The campaigns, the crusader states, Zengi, Saladin and Baybars, the sack of Constantinople, and the crusades in Europe, seen from every side. |
 | `medieval-iberia` | Medieval Iberia | 711–1492 | ~22 | — | 42 | Al-Andalus and the Christian kingdoms: Cordoba, El Cid, Toledo's translators, Granada, how three faiths lived together, and how that ended. |
 | `medieval-europe` | High & Late Medieval Europe | 1000–1500 | ~30 | — | 16 | The Normans, lords and peasants, kings and Magna Carta, towns and universities, the Hundred Years' War, and the making of the kingdoms. |
 | `black-death` | The Black Death | 1346–1353 and after | ~16 | — | 17 | Where the plague came from and how it spread, what doctors and priests made of it, the persecutions, the revolts, and the plagues that followed. |

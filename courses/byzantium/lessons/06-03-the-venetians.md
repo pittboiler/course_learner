@@ -162,4 +162,4 @@ Weigh four causes of the massacre. Ask of each what it explains, and what it doe
 
 - **Builds on:** [5.4](05-04-the-family-firm.md), where Alexios is so poor that he takes silver from the churches; [6.1](06-01-manuel.md), for Manuel and his coins.
 - **Forward:** [6.4](06-04-coming-apart.md) follows Andronikos into the palace. [6.5](06-05-from-the-wall.md) brings the blind old doge [Enrico Dandolo](../reference.md#enrico-dandolo), who knew the account to the last coin, to the walls.
-- **Sideways:** [`history-of-debt` 2.3](../../history-of-debt/lessons/02-03-the-public-debts-of-city-states.md) shows how Italian cities paid for such wars, by forcing loans from their own citizens and paying interest on them.
+- **Sideways:** [`history-of-debt` 2.3](../../history-of-debt/lessons/02-03-the-public-debts-of-city-states.md) shows how Italian cities paid for such wars, by forcing loans from their own citizens and paying interest on them. The largest contract that Venice ever signed for ships, with its sums, is worked through in [`crusades` 5.4](../../crusades/lessons/05-04-the-contract.md).

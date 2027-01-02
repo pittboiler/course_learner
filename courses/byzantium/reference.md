@@ -3335,7 +3335,7 @@ This course comes after [`roman-empire`](../roman-empire/reference.md) and begin
 | **The Greek rising of the 1820s** | [`nineteenth-century-europe` 1.4](../nineteenth-century-europe/lessons/01-04-greece.md) |
 | **Gallipoli, 1915,** on the shore where the Turks had crossed in 1354 | [`world-war-1` 3.2](../world-war-1/lessons/03-02-gallipoli.md) |
 
-**What comes next.** [`rise-of-islam`](../rise-of-islam/syllabus.md) tells the conquests of the 600s from the other side. `crusades` has 1096 and 1204 as the West saw them. `eastern-europe` follows the Bulgarians, the Serbs and Kyiv. `ottoman-empire` takes over in 1453, and `black-death` in 1347.
+**What comes next.** [`rise-of-islam`](../rise-of-islam/syllabus.md) tells the conquests of the 600s from the other side. [`crusades`](../crusades/syllabus.md) has 1096 and 1204 as the West saw them. `eastern-europe` follows the Bulgarians, the Serbs and Kyiv. `ottoman-empire` takes over in 1453, and `black-death` in 1347.
 
 **Arithmetic.** The worked examples use multiplication, division, percentages and shares, all in [`arithmetic-number-sense` 2.3](../arithmetic-number-sense/lessons/02-03-ratios-proportions-percents.md). See also [coins, weights and measures](#coins-weights-and-measures).
 

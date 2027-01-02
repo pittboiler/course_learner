@@ -156,4 +156,4 @@ In March 1204, after Alexios IV had been killed, the leaders signed a treaty tha
 
 - **Builds on:** [6.3](06-03-the-venetians.md), for the debt to Venice; [6.4](06-04-coming-apart.md), for a family that had been overthrowing itself since 1180; [2.2](02-02-the-persians-at-the-strait.md), when the same walls had men behind them who believed in their commanders.
 - **Forward:** [7.1](07-01-an-empire-without-its-city.md) follows Constantine's brother Theodore Laskaris to Nicaea, where Niketas ended his days. [8.4](08-04-fifty-three-days.md) brings an enemy to the land walls again.
-- **Sideways:** [`church-history` 4.3](../../church-history/lessons/04-03-the-crusades.md) tells how the crusaders came to be there, and what Rome said when it heard. `crusades` will follow the plunder.
+- **Sideways:** [`church-history` 4.3](../../church-history/lessons/04-03-the-crusades.md) tells how the crusaders came to be there, and what Rome said when it heard. [`crusades`](../../crusades/syllabus.md) will follow the plunder. The same months seen from the ships are told in [`crusades` 5.5](../../crusades/lessons/05-05-from-the-ships.md).
