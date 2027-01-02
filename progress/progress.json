@@ -1010,6 +1010,11 @@
       "status": "available",
       "started": "2026-12-29",
       "lessons": {}
+    },
+    "crusades": {
+      "status": "available",
+      "started": "2026-12-31",
+      "lessons": {}
     }
   },
   "review_queue": [],

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 400" width="540" height="400" font-family="Helvetica, Arial, sans-serif">
+<rect x="1" y="1" width="538" height="398" rx="8" fill="#ffffff" stroke="#999999"/>
+<polyline points="200,42 330,42" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="265,42 265,105" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="172,105 489,105" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="172,105 172,135" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="287,105 287,135" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="389,105 389,135" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="489,105 489,135" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="90,165 120,165" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="105,165 105,250" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="62,250 172,250" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="62,250 62,285" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="172,250 172,285" fill="none" stroke="#666666" stroke-width="2"/>
+<polyline points="287,190 287,285" fill="none" stroke="#666666" stroke-width="2"/>
+<rect x="50.0" y="18" width="150" height="43" rx="6" fill="#f5efe0" stroke="#666666" stroke-width="1.5"/>
+<text x="125" y="37" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Baldwin II</text>
+<text x="125" y="54" font-size="13" text-anchor="middle" fill="#222222">king 1118&#8211;1131</text>
+<rect x="327.0" y="18" width="170" height="43" rx="6" fill="#f5efe0" stroke="#666666" stroke-width="1.5"/>
+<text x="412" y="37" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Morphia</text>
+<text x="412" y="54" font-size="13" text-anchor="middle" fill="#222222">Armenian, of Melitene</text>
+<rect x="6.0" y="135" width="84" height="60" rx="6" fill="#f5efe0" stroke="#666666" stroke-width="1.5"/>
+<text x="48" y="154" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Fulk</text>
+<text x="48" y="171" font-size="13" text-anchor="middle" fill="#222222">of Anjou,</text>
+<text x="48" y="188" font-size="13" text-anchor="middle" fill="#222222">king 1131&#8211;43</text>
+<rect x="119.0" y="135" width="106" height="60" rx="6" fill="#f3d9d9" stroke="#9b2d30" stroke-width="3"/>
+<text x="172" y="154" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Melisende</text>
+<text x="172" y="171" font-size="13" text-anchor="middle" fill="#222222">queen</text>
+<text x="172" y="188" font-size="13" text-anchor="middle" fill="#222222">crowned 1131</text>
+<rect x="239.0" y="135" width="96" height="60" rx="6" fill="#f5efe0" stroke="#666666" stroke-width="1.5"/>
+<text x="287" y="154" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Alice</text>
+<text x="287" y="171" font-size="13" text-anchor="middle" fill="#222222">princess</text>
+<text x="287" y="188" font-size="13" text-anchor="middle" fill="#222222">of Antioch</text>
+<rect x="343.0" y="135" width="92" height="60" rx="6" fill="#f5efe0" stroke="#666666" stroke-width="1.5"/>
+<text x="389" y="154" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Hodierna</text>
+<text x="389" y="171" font-size="13" text-anchor="middle" fill="#222222">countess</text>
+<text x="389" y="188" font-size="13" text-anchor="middle" fill="#222222">of Tripoli</text>
+<rect x="443.0" y="135" width="92" height="60" rx="6" fill="#f5efe0" stroke="#666666" stroke-width="1.5"/>
+<text x="489" y="154" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Ioveta</text>
+<text x="489" y="171" font-size="13" text-anchor="middle" fill="#222222">abbess</text>
+<text x="489" y="188" font-size="13" text-anchor="middle" fill="#222222">of Bethany</text>
+<rect x="12.0" y="285" width="100" height="43" rx="6" fill="#f5efe0" stroke="#666666" stroke-width="1.5"/>
+<text x="62" y="304" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Baldwin III</text>
+<text x="62" y="321" font-size="13" text-anchor="middle" fill="#222222">king 1143&#8211;63</text>
+<rect x="120.0" y="285" width="104" height="43" rx="6" fill="#f5efe0" stroke="#666666" stroke-width="1.5"/>
+<text x="172" y="304" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Amalric</text>
+<text x="172" y="321" font-size="13" text-anchor="middle" fill="#222222">king 1163&#8211;74</text>
+<rect x="239.0" y="285" width="96" height="60" rx="6" fill="#f5efe0" stroke="#666666" stroke-width="1.5"/>
+<text x="287" y="304" font-size="15" font-weight="bold" text-anchor="middle" fill="#222222">Constance</text>
+<text x="287" y="321" font-size="13" text-anchor="middle" fill="#222222">heiress</text>
+<text x="287" y="338" font-size="13" text-anchor="middle" fill="#222222">of Antioch</text>
+<text x="20" y="378" font-size="13" fill="#222222">Hugh of Jaffa and Manasses were cousins on Baldwin II&#8217;s side.</text>
+</svg>

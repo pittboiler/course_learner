@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 384" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#222222">
+<rect width="560" height="384" fill="#ffffff"/>
+<text x="16" y="28" font-size="17" font-weight="bold">What King Louis paid overseas, 1250 to 1253</text>
+<text x="16" y="50" fill="#555555">in French pounds; total 1,053,476</text>
+<text x="204" y="92" text-anchor="end">War: knights, bowmen, horses</text>
+<rect x="214" y="74" width="250.0" height="26" fill="#8a8f98"/>
+<text x="472.0" y="92" font-weight="bold">594,600</text>
+<text x="204" y="136" text-anchor="end">Ransom for the king</text>
+<rect x="214" y="118" width="70.3" height="26" fill="#9b2d30"/>
+<text x="292.3" y="136" font-weight="bold">167,102</text>
+<text x="204" y="180" text-anchor="end">Households of king and queen</text>
+<rect x="214" y="162" width="68.5" height="26" fill="#8a8f98"/>
+<text x="290.5" y="180" font-weight="bold">162,868</text>
+<text x="204" y="224" text-anchor="end">Walls and towers</text>
+<rect x="214" y="206" width="40.3" height="26" fill="#2a6f97"/>
+<text x="262.3" y="224" font-weight="bold">95,839</text>
+<text x="204" y="268" text-anchor="end">Ships</text>
+<rect x="214" y="250" width="13.5" height="26" fill="#8a8f98"/>
+<text x="235.5" y="268" font-weight="bold">32,026</text>
+<text x="204" y="312" text-anchor="end">Buying captives</text>
+<rect x="214" y="294" width="2.0" height="26" fill="#1f6f54"/>
+<text x="224.0" y="312" font-weight="bold">1,050</text>
+<line x1="214" y1="68" x2="214" y2="340" stroke="#222222"/>
+<text x="544" y="370" text-anchor="end" font-size="13" fill="#777777">schematic; from a copy of the royal accounts</text>
+</svg>

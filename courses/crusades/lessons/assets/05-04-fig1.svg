@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" width="560" height="400" font-family="Helvetica, Arial, sans-serif" role="img"><title>The contract with Venice in marks of silver: due, expected from a third of the army, and paid</title>
+<rect width="560" height="400" fill="#ffffff"/>
+<text x="30.0" y="28" font-size="13" text-anchor="start" fill="#666666">Marks of silver. Every bar is 85,000 marks long.</text>
+<text x="30.0" y="62" font-size="15" text-anchor="start" fill="#222222" font-weight="bold">1. What was owed, and when</text>
+<rect x="30.0" y="72" width="88.2" height="44" fill="#cfe6e6" stroke="#2a8a8a" stroke-width="1.5"/>
+<text x="74.1" y="91" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">15,000</text>
+<text x="74.1" y="108" font-size="13" text-anchor="middle" fill="#222222">1 Aug. 1201</text>
+<rect x="118.2" y="72" width="58.8" height="44" fill="#cfe6e6" stroke="#2a8a8a" stroke-width="1.5"/>
+<text x="147.6" y="91" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">10,000</text>
+<text x="147.6" y="108" font-size="13" text-anchor="middle" fill="#222222">1 Nov.</text>
+<rect x="177.1" y="72" width="58.8" height="44" fill="#cfe6e6" stroke="#2a8a8a" stroke-width="1.5"/>
+<text x="206.5" y="91" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">10,000</text>
+<text x="206.5" y="108" font-size="13" text-anchor="middle" fill="#222222">2 Feb.</text>
+<rect x="235.9" y="72" width="294.1" height="44" fill="#cfe6e6" stroke="#2a8a8a" stroke-width="1.5"/>
+<text x="382.9" y="91" font-size="13" text-anchor="middle" fill="#222222" font-weight="bold">50,000</text>
+<text x="382.9" y="108" font-size="13" text-anchor="middle" fill="#222222">end of April 1202</text>
+<text x="30.0" y="162" font-size="15" text-anchor="start" fill="#222222" font-weight="bold">2. If a third of the army came and paid the agreed fare</text>
+<rect x="30.0" y="172" width="166.7" height="44" fill="#9b2d30" stroke="#9b2d30" stroke-width="1.5"/>
+<text x="113.3" y="191" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">28,333</text>
+<text x="113.3" y="208" font-size="13" text-anchor="middle" fill="#ffffff">fares</text>
+<rect x="196.7" y="172" width="333.3" height="44" fill="#ffffff" stroke="#9b2d30" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="363.3" y="191" font-size="13" text-anchor="middle" fill="#9b2d30" font-weight="bold">56,667</text>
+<text x="363.3" y="208" font-size="13" text-anchor="middle" fill="#9b2d30">missing</text>
+<text x="30.0" y="262" font-size="15" text-anchor="start" fill="#222222" font-weight="bold">3. After the collections, summer 1202 (Villehardouin)</text>
+<rect x="30.0" y="272" width="300.0" height="44" fill="#9b2d30" stroke="#9b2d30" stroke-width="1.5"/>
+<text x="180.0" y="291" font-size="13" text-anchor="middle" fill="#ffffff" font-weight="bold">51,000</text>
+<text x="180.0" y="308" font-size="13" text-anchor="middle" fill="#ffffff">paid: fares, silver plate, loans</text>
+<rect x="330.0" y="272" width="200.0" height="44" fill="#ffffff" stroke="#9b2d30" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="430.0" y="291" font-size="13" text-anchor="middle" fill="#9b2d30" font-weight="bold">34,000</text>
+<text x="430.0" y="308" font-size="13" text-anchor="middle" fill="#9b2d30">missing</text>
+<text x="30.0" y="352" font-size="13" text-anchor="start" fill="#666666">The paid part of bar 3 is 1.8 times as long as in bar 2. Those who came</text>
+<text x="30.0" y="370" font-size="13" text-anchor="start" fill="#666666">had paid for many who didn’t, and it still wasn’t enough.</text>
+</svg>
